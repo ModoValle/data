@@ -61,3 +61,15 @@ Source: each retailer's own website only, read on 2026-12-16 with an honest User
 ## Notes
 - Pages fetched earlier that a stricter robots.txt reading (RFC 9309, all matching groups) disallows were discarded and not used.
 - `work/prices-urls.json` (outside this PR) lists, per retailer, the household price pages read, with HTTP status, date, and whether the URL is already in the retailer file's evidence.
+
+## Batch 2, partial (19 of retailers 41-80)
+Collection of batch 2 stopped early so the remaining retailers can be split across parallel passes. Rows below follow the same rules as the corrected batch 1.
+
+- Retailers with rows: 19; tariff rows: 59; rows flagged `unusual`: 11.
+- Tariff type: fixed 18, time_of_use 17, indexed 16, not_published 5, flat_fee 3.
+- Retailer status: active 16, blocked_by_robots 2 (Alcanzia, CHC Energía: robots.txt disallows all pages), unknown 1 (Alió Energía: connection closed when requesting robots.txt; nothing read).
+- Shared sites: Doméstica Gas y Electricidad and Servigas S XXI (census sites redirect to visalia.es), MET Energía España (es.met.com, shared with MET Energía), Endesa Generación (endesa.com, shared with Endesa). Their rows repeat the tariffs of the shared site, with a note.
+- Activa Comercializadora de Energía: activaenergia.es redirects to activaenergia.com; the legal notice at https://www.activaenergia.com/terminos-legales names ACTIVA COMERCIALIZADORA DE ENERGÍA SL, NIF B40620742. Its fixed tariff publishes a base energy price that excludes regulated tolls and charges, so it is flagged unusual.
+- Gana Energía values in batch 1 come from the retailer file evidence, read with a browser on 2026-12-16.
+- Barcelona Energia (tractament i selecció de residus): prices are rendered by JavaScript ('...'); tariff names recorded, prices not_published, needs a browser visit.
+- Retailers 41-80 without rows yet, and retailers 81-139, are listed for the next passes in work/batches/plan.json (outside this PR).
