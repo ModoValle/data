@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "activa-comercializadora-de-energia",
+  "tariff_id": "activa-pool-insuperable-2-0td",
+  "name": "Activa Pool Insuperable 2.0TD",
+  "url": "https://www.activaenergia.com/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.092254,
+    "p2": 0.012121
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.092254,
+        "p2": 0.012121
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": 0.018,
+    "formula_text": "margin: 0.018 EUR/kWh ('Gastos de comercialización') | 'Precio indexado por horas'. Formula includes ATR, deviations 0,0025 EUR/kWh, green energy cost 0,0005 EUR/kWh, 'Gastos de comercialización: 0,018 €/kWh', constant 0,015."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Precio indexado por horas'. Formula includes ATR, deviations 0,0025 EUR/kWh, green energy cost 0,0005 EUR/kWh, 'Gastos de comercialización: 0,018 €/kWh', constant 0,015.",
+      "source_url": "https://www.activaenergia.com/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://www.activaenergia.com/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fecha de validez de las ofertas: hasta el 30 de abril de 2027. | Service area: mainland Spain only ('España peninsular'). sells_gas=false: no household gas offer found on the pages read. Domain check: activaenergia.es redirects to activaenergia.com; the legal notice on activaenergia.com/terminos-legales names ACTIVA COMERCIALIZADORA DE ENERGÍA SL, NIF B40620742.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2027-04-30",
+  "checked_at": "2026-12-16T15:34:03+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.activaenergia.com/",
+      "checked_at": "2026-12-16T15:34:03+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

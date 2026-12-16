@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "gaolania-servicios",
+  "tariff_id": "tarifa-tramos-horarios",
+  "name": "Tarifa Tramos Horarios",
+  "url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.201,
+    "p2": 0.134,
+    "p3": 0.11
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099,
+    "p2": 0.099
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.201,
+        "p2": 0.134,
+        "p3": 0.11
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099,
+        "p2": 0.099
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Precio del kWh fijo durante 12 meses | Source: read with a browser on 2026-12-16, values from retailers/gaolania-servicios.json evidence (direct requests blocked by a Cloudflare challenge; not fetched again). Up to 15 kW.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:20:00+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/lock_in/permanence",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
+      "checked_at": "2026-12-16T14:20:00+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

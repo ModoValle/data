@@ -1,0 +1,105 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "next-energy-plus",
+  "tariff_id": "tarifa-indexada",
+  "name": "Tarifa Indexada",
+  "url": "https://nextenergyplus.com/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 30.82,
+    "p2": 0.73
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": 0.03,
+    "formula_text": "margin: 0.030 EUR/kWh | 'Precio de mercado + 0,030 €/kWh de cuota de gestión'. Reference values: '0,205 €/kWh de media en los últimos 12 meses' (OMIE December 2025 to November 2026), 'Último mes (noviembre de 2026): 0,297 €/kWh'; 12-month average by period Punta 0,270 / Llano 0,196 / Valle 0,174. 'Precio medio orientativo'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Precio de mercado + 0,030 €/kWh de cuota de gestión'. Reference values: '0,205 €/kWh de media en los últimos 12 meses' (OMIE December 2025 to November 2026), 'Último mes (noviembre de 2026): 0,297 €/kWh'; 12-month average by period Punta 0,270 / Llano 0,196 / Valle 0,174. 'Precio medio orientativo'.",
+      "source_url": "https://nextenergyplus.com/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Precios en vigor a 01/12/2026' | Power 'Peajes y cargos del BOE + margen en punta y llano'; 'Al día: 0,0844 y 0,0020 €/kW'. 'Cuota de gestión de la tarifa Máximo Ahorro: 30 €/MWh.' 'Sin permanencia'. 'Coste de los desvíos: 3 €/MWh.' Page option 'Incluir impuestos (precios sin impuestos)'. 'Tarifas de luz · hasta 15 kW ... para hogares y negocios'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:58:48+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://nextenergyplus.com/",
+      "checked_at": "2026-12-16T15:58:48+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

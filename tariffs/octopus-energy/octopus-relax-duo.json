@@ -1,0 +1,90 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "octopus-energy",
+  "tariff_id": "octopus-relax-duo",
+  "name": "Octopus Relax Dúo",
+  "url": "https://octopusenergy.es/precios",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.132,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_month",
+    "p1": 3.6,
+    "p2": 3.6
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Precios fijos durante 24 meses, Permanencia de 1 año' | Price page has a 'Con impuestos' toggle; the static page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:52:20+01:00",
+  "not_published": [
+    "/lock_in/exit_penalty",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://octopusenergy.es/precios",
+      "checked_at": "2026-12-16T14:52:20+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

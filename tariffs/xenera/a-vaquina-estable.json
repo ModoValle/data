@@ -1,0 +1,146 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "xenera",
+  "tariff_id": "a-vaquina-estable",
+  "name": "A vaquiña estable",
+  "url": "https://xenera.com/gl/tarifas/luz/estable",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.10893,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.09374,
+    "p2": 0.09374
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.10893,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.09374,
+        "p2": 0.09374
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "service_fee",
+      "amount": 3,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'o mesmo prezo todo o día'. With taxes 0,138544 €/kWh. 'Prezo exclusivo web'.",
+      "source_url": "https://xenera.com/gl/tarifas/luz/estable"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "UnitElectric electrical assistance, 6 months free",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 6.82,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "6.82 EUR/month"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    },
+    {
+      "name": "Amiguiños referral programme, up to 300 EUR for the referrer and 20 EUR per friend",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not_published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "invitando aos teus amigos",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Oferta válida ata 31/12/2026 | 'Subministracións con potencia contratada de ata 10 kW'; 'Só dispoñible para novas contratacións'. Power: '0,093740 €/kW día en P1 e P3'. 'Custo de xestión 3 € / mes', 'Para subministracións con potencia contratada inferior a 10 kW e consumo anual menor de 8.000 kWh/ano.' Stable energy price applies to consumption until 30 June 2027; afterwards a single 24h price based on wholesale markets. Prices toggle 'Sen impostos / Con impostos'.",
+  "unusual": true,
+  "unusual_reason": "doubtful period assignment: power labelled \"en P1 e P3\"",
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-16T16:03:18+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://xenera.com/gl/tarifas/luz/estable",
+      "checked_at": "2026-12-16T16:03:18+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

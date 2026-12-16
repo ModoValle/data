@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "elected-energy",
+  "tariff_id": "hora-solar-bateria",
+  "name": "Hora Solar + Batería",
+  "url": "https://www.electedenergy.com/tarifas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": null,
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": 0.129999,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Described as 'Máximo ahorro garantizado con precios adaptados a tu ritmo de consumo', but only one energy price ('T.Energía') is shown. Only one energy price ('T.Energía') is shown per tariff; no power price, taxes, periods or conditions published on the tariffs page. The 'Más información' links of the four tariffs return HTTP 404. The page also offers a personalised tariff after a study of the bill.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:56:11+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/pricing_type",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.electedenergy.com/tarifas/",
+      "checked_at": "2026-12-16T15:56:11+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

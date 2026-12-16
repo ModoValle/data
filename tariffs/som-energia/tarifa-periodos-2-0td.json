@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "som-energia",
+  "tariff_id": "tarifa-periodos-2-0td",
+  "name": "Tarifa Periodos (2.0TD)",
+  "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.288,
+    "p2": 0.196,
+    "p3": 0.175
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 30.496,
+    "p2": 3.517
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.288,
+        "p2": 0.196,
+        "p3": 0.175
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 30.496,
+        "p2": 3.517
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'El precio de la energía no incluye los Servicios de Ajuste' (0,022 euros/kWh, average of last month, set by REE). Meter rental 'En general, 0,81 euros/mes sin impuestos'.",
+      "source_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.03,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Precios válidos a partir del 1 de enero de 2027'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2027-01-01",
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:00:49+01:00",
+  "not_published": [
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+      "checked_at": "2026-12-16T15:00:49+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.somenergia.coop/es/contrata-la-luz-domestico",
+      "checked_at": "2026-12-16T15:00:49+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

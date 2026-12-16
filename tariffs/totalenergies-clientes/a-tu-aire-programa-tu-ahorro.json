@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "totalenergies-clientes",
+  "tariff_id": "a-tu-aire-programa-tu-ahorro",
+  "name": "A Tu Aire Programa Tu Ahorro",
+  "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-programa-tu-ahorro",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.223572,
+    "p2": 0.15393,
+    "p3": 0.126176
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.094493,
+    "p2": 0.094493
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.223572,
+        "p2": 0.15393,
+        "p3": 0.126176
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.094493,
+        "p2": 0.094493
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'*Precio para consumos inferiores a 3.500 kWh/año'. With taxes P1 0.284346, P2 0.195773, P3 0.160475.",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-programa-tu-ahorro"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": null,
+  "unusual": true,
+  "unusual_reason": "price applies only below an annual consumption threshold",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:56:38+01:00",
+  "not_published": [
+    "/extras",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-programa-tu-ahorro",
+      "checked_at": "2026-12-16T14:56:38+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
+      "checked_at": "2026-12-16T14:56:38+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

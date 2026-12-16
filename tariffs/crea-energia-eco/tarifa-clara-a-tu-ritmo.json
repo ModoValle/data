@@ -1,0 +1,126 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "crea-energia-eco",
+  "tariff_id": "tarifa-clara-a-tu-ritmo",
+  "name": "Tarifa clara \"a tu ritmo\"",
+  "url": "https://www.crea-energia.com/es/tarifas-luz/variable",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.083,
+    "p2": 0.0105
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.083,
+        "p2": 0.0105
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 5.89,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "Energy at cost price by regulated periods. Reference values shown: Valle 0.2335, Llano 0.2631, Punta 0.3630 EUR/kWh (with taxes 0.296 / 0.334 / 0.461). 'Los precios de la energía están calculados en base a la media del último mes.'"
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Energy at cost price by regulated periods. Reference values shown: Valle 0.2335, Llano 0.2631, Punta 0.3630 EUR/kWh (with taxes 0.296 / 0.334 / 0.461). 'Los precios de la energía están calculados en base a la media del último mes.'",
+      "source_url": "https://www.crea-energia.com/es/tarifas-luz/variable"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'una pequeña cuota de 5,89 + IVA' per month. 'Sin permanencia'. Power prices are behind a 'Potencia' tab and are not in the static HTML. Overview page names it 'Tarifa clara, \"a tu ritmo\"'. Read with a browser 2026-12-16 16:14. Power (Potencia tab): Punta 0.0830 and Valle 0.0105 €/kW día; in the Potencia tab the middle card, labelled 'Llano', repeats the Llano energy figure (0.2631 €/kWh, con impuestos 0.334) instead of a power price.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:14:38+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.crea-energia.com/es/tarifas-luz/variable",
+      "checked_at": "2026-12-16T16:14:38+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

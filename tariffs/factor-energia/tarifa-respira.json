@@ -1,0 +1,141 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "factor-energia",
+  "tariff_id": "tarifa-respira",
+  "name": "Tarifa Respira",
+  "url": "https://www.factorenergia.com/es/tarifas-de-luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": null,
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Precios con descuentos aplicados.' Discounted prices shown without taxes: horas baratas 0,1831, intermedias 0,2421, punta 0,2829. Second figures 0,2329/0,3079/0,3598 are the same discounted prices with taxes (x1,0511 x1,21). Price without discount not published.",
+      "source_url": "https://www.factorenergia.com/es/tarifas-de-luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://www.factorenergia.com/es/tarifas-de-luz/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "prices shown with discounts applied",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not_published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "not_published",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "'Precios actualizados: ... 2026'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:01:50+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/fees",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/price",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.factorenergia.com/es/tarifas-de-luz/",
+      "checked_at": "2026-12-16T15:01:50+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.factorenergia.com/es/placas-solares/bateria-virtual/",
+      "checked_at": "2026-12-16T15:01:50+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/offered",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

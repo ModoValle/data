@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "naturgy",
+  "tariff_id": "tarifa-por-uso-luz",
+  "name": "Tarifa Por Uso Luz",
+  "url": "https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.148,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.12303,
+    "p2": 0.061562
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.148,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.12303,
+        "p2": 0.061562
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual Solar",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free ('sin coste adicional')"
+      },
+      "expiry": null,
+      "conditions": "Stores surplus that cannot be compensated; 'Para consumo <0,4 GWh'; managed from customer area",
+      "availability": {
+        "mode": "included",
+        "cost_text": null,
+        "tariffs": null
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "With taxes: 0.188236 EUR/kWh; power 0.156477 / 0.078299 EUR/kW*día. Surplus modality listed as compatible with Tarifa Por Uso.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:55:30+01:00",
+  "not_published": [
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar/luz",
+      "checked_at": "2026-12-16T14:55:30+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/solar",
+      "checked_at": "2026-12-16T14:55:30+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

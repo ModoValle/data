@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "bassols-energia",
+  "tariff_id": "llar-solar-bateria-virtual-kwh",
+  "name": "Llar Solar (Bateria Virtual kWh)",
+  "url": "https://bassolsenergia.com/tarifes/autoconsum/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.305,
+    "p2": 0.241,
+    "p3": 0.211
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.096,
+    "p2": 0.019
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.305,
+        "p2": 0.241,
+        "p3": 0.211
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.096,
+        "p2": 0.019
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://bassolsenergia.com/tarifes/autoconsum/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Bateria Virtual kWh",
+      "cost": {
+        "amount": 6.5,
+        "unit": "eur_month",
+        "text": "'Cost del servei Balanç Net Infinit: 6,50 €/kW/mes' per kW of nominal self-consumption power"
+      },
+      "expiry": "'Sense caducitat'",
+      "conditions": "'es compensa kWh per kWh'",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": null,
+  "unusual": true,
+  "unusual_reason": "virtual battery compensated kWh for kWh with a service fee",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:37:42+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/price",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://bassolsenergia.com/tarifes/autoconsum/",
+      "checked_at": "2026-12-16T15:37:42+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

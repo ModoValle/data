@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "naturgy",
+  "tariff_id": "tarifa-con-discriminacion-horaria-tarifa-por-uso-luz-3-periods",
+  "name": "Tarifa con discriminación horaria (Tarifa Por Uso Luz, 3 periods)",
+  "url": "https://www.naturgy.es/hogar/luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.218,
+    "p2": 0.145,
+    "p3": 0.11
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.12303,
+    "p2": 0.061562
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.218,
+        "p2": 0.145,
+        "p3": 0.11
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.12303,
+        "p2": 0.061562
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual Solar",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free ('sin coste adicional')"
+      },
+      "expiry": null,
+      "conditions": "Stores surplus that cannot be compensated; 'Para consumo <0,4 GWh'; managed from customer area",
+      "availability": {
+        "mode": "included",
+        "cost_text": null,
+        "tariffs": null
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Name not shown as a separate product on the static page; listed under 'Un precio diferente por cada tramo horario de Punta, Llano y Valle'. With taxes P1 0.277266, P2 0.184420, P3 0.139905.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:55:30+01:00",
+  "not_published": [
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar/luz",
+      "checked_at": "2026-12-16T14:55:30+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/solar",
+      "checked_at": "2026-12-16T14:55:30+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

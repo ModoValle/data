@@ -1,0 +1,131 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "axeo-energia",
+  "tariff_id": "axeo-pulso",
+  "name": "AXEO Pulso",
+  "url": "https://axeoenergia.es/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "unknown",
+    "p1": 2.28,
+    "p2": 0.06
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "unknown",
+        "p1": 2.28,
+        "p2": 0.06
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 0.123,
+      "unit": "eur_day",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": null,
+    "formula_text": "'Precio variable por periodo de consumo'. Formula: 'Energía = suma de consumo por intervalo × [OMIE × pérdidas / 1000 + diferencias de compra + ajustes + desvíos + OM + OS + capacidad + peajes y cargos de energía + FNEE/CAE + financiación + representación + OPEX variable + margen variable]'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Precio variable por periodo de consumo'. Formula: 'Energía = suma de consumo por intervalo × [OMIE × pérdidas / 1000 + diferencias de compra + ajustes + desvíos + OM + OS + capacidad + peajes y cargos de energía + FNEE/CAE + financiación + representación + OPEX variable + margen variable]'.",
+      "source_url": "https://axeoenergia.es/"
+    },
+    {
+      "field": "/power_price/unit",
+      "kind": "other",
+      "text": "Power price unit as published: \"EUR/kW/30 days\"; stored as unknown, values not converted.",
+      "source_url": "https://axeoenergia.es/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Cuota de gestión 0,123 €/día'. 'Importes sin impuestos.' 'Pulso: potencia por kW y 30 días.' Power periods labelled 'P1 · Punta' and 'P2 · Valle'. No separate conditions page for Pulso was read, so permanence is not_published.",
+  "unusual": true,
+  "unusual_reason": "Power price unit as published (\"EUR/kW/30 days\") is not a known power unit; stored as unknown",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:43:09+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/extras",
+    "/indexed/margin_eur_kwh",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://axeoenergia.es/",
+      "checked_at": "2026-12-16T15:43:09+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

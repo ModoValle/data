@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "electricidad-eleia",
+  "tariff_id": "precio-unico-24-h",
+  "name": "Precio único 24 h",
+  "url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.129,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 34.6385,
+    "p2": 34.6385
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.129,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 34.6385,
+        "p2": 34.6385
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: hourly OMIE price of that hour minus 10 EUR/MWh",
+      "source_url": "https://www.eleiaenergia.com/contratacion-luz-gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": {
+      "mode": "addon",
+      "cost_text": "not_published",
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Precios sin impuestos · Válidas en todo el territorio nacional excepto Ceuta y Melilla | The 'Luz + Gas' option shows the same electricity price (0,129 EUR/kWh; power 34,6385 EUR/kW año), so it is not a pack with different electricity prices. Surplus compensation comes with the 'tarifa solar' compensation contract.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:34:27+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/lock_in/permanence",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
+      "checked_at": "2026-12-16T15:34:27+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.eleiaenergia.com/tarifa-solar/",
+      "checked_at": "2026-12-16T15:34:27+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price"
+      ]
+    }
+  ]
+}

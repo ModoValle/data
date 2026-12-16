@@ -1,0 +1,108 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "electrica-de-cadiz",
+  "tariff_id": "tres-periodos",
+  "name": "Tres periodos",
+  "url": "https://comercializadora.electricadecadiz.es/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.1856,
+    "p2": 0.1175,
+    "p3": 0.0799
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.0923,
+    "p2": 0.0924
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.1856,
+        "p2": 0.1175,
+        "p3": 0.0799
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.0923,
+        "p2": 0.0924
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'No incluye los servicios de ajuste ni el Fondo Nacional de Eficiencia Energética' (SS.AA ~0.019 EUR/kWh, FNEE 0.0026 EUR/kWh, bono social 0.0247 EUR/día).",
+      "source_url": "https://comercializadora.electricadecadiz.es/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Condiciones durante 12 meses' | promociones.electricadecadiz.es could not be read (TLS error other than a certificate error).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:22:35+01:00",
+  "not_published": [
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://comercializadora.electricadecadiz.es/",
+      "checked_at": "2026-12-16T15:22:35+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

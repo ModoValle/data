@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "helia-v",
+  "tariff_id": "tarifa-helia-2-0td-online",
+  "name": "Tarifa Helia 2.0TD Online",
+  "url": "https://www.helialuz.com/tarifas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.119,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.128767,
+    "p2": 0.049315
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.119,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.128767,
+        "p2": 0.049315
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Tarifa para hogares con consumo < 4000 kwh al año y factura electrónica.' With taxes 0,151352 €/kWh.",
+      "source_url": "https://www.helialuz.com/tarifas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "e-invoice condition",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not_published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "factura electrónica",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Tarifas vigentes hasta el 30 de septiembre de 2026 | 'No hay permanencia en ninguna de nuestras tarifas domésticas.' 'Precios con impuestos aplicados para Península.' The stated validity end (30 September 2026) is earlier than the reading date, but the tariffs are still listed.",
+  "unusual": true,
+  "unusual_reason": "limited by annual consumption: households with consumption below 4,000 kWh/year",
+  "valid_from": null,
+  "valid_to": "2026-09-30",
+  "checked_at": "2026-12-16T16:00:21+01:00",
+  "not_published": [
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.helialuz.com/tarifas/",
+      "checked_at": "2026-12-16T16:00:21+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

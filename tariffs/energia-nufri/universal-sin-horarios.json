@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "energia-nufri",
+  "tariff_id": "universal-sin-horarios",
+  "name": "Universal sin horarios",
+  "url": "https://www.energianufri.com/es/tarifas-luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.223832,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.08373,
+    "p2": 0.009815
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Mismo precio todo el día' '0,224 €/kWh'.",
+      "source_url": "https://www.energianufri.com/es/tarifas-luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.04,
+      "includes_taxes": null
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices read with a browser 2026-12-16 16:14 from the 'Ver precios' modal, 'Ver precios con impuestos' switch off (without taxes). The modal lists Punta (P1), Llano (P2) and Valle (P3) each 0,223832 €/kWh.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:14:49+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.energianufri.com/es/tarifas-luz",
+      "checked_at": "2026-12-16T16:14:49+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.energianufri.com/es",
+      "checked_at": "2026-12-16T16:14:49+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

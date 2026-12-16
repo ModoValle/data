@@ -1,0 +1,152 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "xenera",
+  "tariff_id": "a-vaquina-contigo",
+  "name": "A vaquiña contigo",
+  "url": "https://xenera.com/gl/tarifas/luz/contigo",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.073192,
+    "p2": 0.073192
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.073192,
+        "p2": 0.073192
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 3,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'a enerxía págase ao prezo dos mercados maioristas'. Page shows 'Prezo medio do último mes': Val 0,211004, Chan 0,250421, Punta 0,334520 €/kWh without taxes; the month is not named."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'a enerxía págase ao prezo dos mercados maioristas'. Page shows 'Prezo medio do último mes': Val 0,211004, Chan 0,250421, Punta 0,334520 €/kWh without taxes; the month is not named.",
+      "source_url": "https://xenera.com/gl/tarifas/luz/contigo"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "UnitElectric electrical assistance, 6 months free",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 6.82,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "6.82 EUR/month"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    },
+    {
+      "name": "Amiguiños referral programme, up to 300 EUR for the referrer and 20 EUR per friend",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not_published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "invitando aos teus amigos",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Power: '0,073192 €/kW día en P1 e P3'. 'Custo de xestión 3 € / mes', 'Para subministracións con potencia contratada inferior a 15 kW e consumo anual menor de 12.000 kWh/ano.' Prices toggle 'Sen impostos / Con impostos'.",
+  "unusual": true,
+  "unusual_reason": "doubtful period assignment: power labelled \"en P1 e P3\"",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:03:21+01:00",
+  "not_published": [
+    "/indexed/margin_eur_kwh",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://xenera.com/gl/tarifas/luz/contigo",
+      "checked_at": "2026-12-16T16:03:21+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

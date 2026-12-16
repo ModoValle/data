@@ -1,0 +1,168 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "repsol-energia-digital",
+  "tariff_id": "precio-justo-tarifa-2-0td",
+  "name": "Precio Justo (Tarifa 2.0TD)",
+  "url": "https://ekiluzenergia.com/precio-justo/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": null,
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 0.177534,
+      "unit": "eur_day",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: 'Tarifa de comercialización fija 0.177534 €/día (sin impuestos)' and 'Tarifa de comercialización fija 0.0255 €/kWh (sin impuestos)' both listed under Tarifa 2.0TD | 'La energía que consumes te la damos a precio de coste, esto se llama producto indexado, varía según el precio del mercado eléctrico'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'La energía que consumes te la damos a precio de coste, esto se llama producto indexado, varía según el precio del mercado eléctrico'.",
+      "source_url": "https://ekiluzenergia.com/precio-justo/"
+    },
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: surplus 'se venderá al mercado eléctrico' (ClickGo)",
+      "source_url": "https://ekiluzenergia.com/precio-justo/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "only_certain_tariffs",
+      "cost_text": null,
+      "tariffs": [
+        "ClickGo autoconsumo remoto"
+      ]
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "monedero (ClickGo)",
+      "cost": null,
+      "expiry": null,
+      "conditions": "Remote self-consumption: customer reserves panels and gets their output at '0€/kWh'; unconsumed energy/earnings accumulate in a 'monedero virtual' for later bills",
+      "availability": {
+        "mode": "only_certain_tariffs",
+        "cost_text": null,
+        "tariffs": [
+          "ClickGo autoconsumo remoto"
+        ]
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "ClickGo remote solar panel reservation",
+      "kind": "other",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not_published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Brand Ekiluz. Not stated whether both commercialisation fees apply together.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:57:29+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://ekiluzenergia.com/precio-justo/",
+      "checked_at": "2026-12-16T14:57:29+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://ekiluzenergia.com/clickgo-autoconsumo-remoto/",
+      "checked_at": "2026-12-16T14:57:29+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/offered",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "u-energia",
+  "tariff_id": "luz-dinamica",
+  "name": "Luz Dinamica",
+  "url": "https://www.uenergia.es/es/luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.094146,
+    "p2": 0.01348
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.094146,
+        "p2": 0.01348
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 4,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": null,
+    "formula_text": "'Tarifa referenciada a mercado + 4€ cuota  U energia'. 'Luz Dinámica es una tarifa indexada: el precio de la energía sigue el del mercado mayorista (OMIE), más un coeficiente de gestión.' Coefficient not published."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Tarifa referenciada a mercado + 4€ cuota  U energia'. 'Luz Dinámica es una tarifa indexada: el precio de la energía sigue el del mercado mayorista (OMIE), más un coeficiente de gestión.' Coefficient not published.",
+      "source_url": "https://www.uenergia.es/es/luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free"
+      },
+      "expiry": "'el saldo de la batería virtual no tiene caducidad'",
+      "conditions": "'La batería virtual se puede compartir con otro suministro' with the same payer.",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Promo Amigo, 30 EUR discount pool for the customer and the referred friend",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 30,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "30 EUR"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Sólo es válido para particulares. Promoción válida sólo para contratos introducidos desde la página web",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "'* menos de 15 kW de potencia contratada'. Power 'Sin impuestos' 0,094146 / 0,013480; 'Con impuestos**' 0,119741 / 0,017145. '** Se han aplicado impuestos vigentes según normativa a 01/01/2026'. '*** Los valores indicados serán vigentes a partir del 01/01/2026'. Fee 'cuota de servicio de 4,00 €/mes' (with taxes 4,84). Only this tariff is shown in the table. Brand U energia of Eléctrica Sollerense.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:59:27+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/indexed/margin_eur_kwh",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/availability",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.uenergia.es/es/luz/",
+      "checked_at": "2026-12-16T15:59:27+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.uenergia.es/es/bateria-virtual/",
+      "checked_at": "2026-12-16T15:59:27+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/cost",
+        "/surplus_compensation/virtual_battery/expiry",
+        "/surplus_compensation/virtual_battery/conditions"
+      ]
+    },
+    {
+      "url": "https://www.uenergia.es/es/promoamigo/",
+      "checked_at": "2026-12-16T15:59:27+01:00",
+      "quote": null,
+      "fields": [
+        "/extras"
+      ]
+    }
+  ]
+}

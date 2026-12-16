@@ -1,0 +1,153 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "energy-strom-xxi",
+  "tariff_id": "precio-fijo-por-kwh-24-horas",
+  "name": "Precio fijo por kWh (24 horas)",
+  "url": "https://www.opcionenergia.com/ofertas-luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.10056,
+    "p2": 0.10056
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.10056,
+        "p2": 0.10056
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'30 % de descuento incluido'. Discounted price shown: 0,139500 EUR/kWh. Price without discount not published. Page has tabs 'Hasta 5 kW' / 'Más de 5 kW'; static text shows one set of values.",
+      "source_url": "https://www.opcionenergia.com/ofertas-luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería virtual",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free ('incluida y sin coste')"
+      },
+      "expiry": null,
+      "conditions": null,
+      "availability": {
+        "mode": "included",
+        "cost_text": null,
+        "tariffs": null
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "30% included in price",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": null,
+      "restricted_to_tariffs": null,
+      "condition": "not_published",
+      "evidence": null
+    },
+    {
+      "name": "100 EUR off electricity with fibre and mobile",
+      "kind": "bundle",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not_published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "fibre+mobile contract",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Brand Opción Energía. Tariff name not shown beyond 'Precio fijo por kWh'. Home also mentions an indexed tariff ('coste real de cada hora ... más una cuota fija de gestión') without figures on the pages read.",
+  "unusual": true,
+  "unusual_reason": "price depends on contracted power (tabs up to 5 kW / more than 5 kW)",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:15:19+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/lock_in/permanence",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/conditions",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.opcionenergia.com/ofertas-luz",
+      "checked_at": "2026-12-16T15:15:19+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.opcionenergia.com/",
+      "checked_at": "2026-12-16T15:15:19+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/offered",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

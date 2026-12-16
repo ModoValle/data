@@ -1,0 +1,143 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "endesa",
+  "tariff_id": "tarifa-endesa-solar",
+  "name": "Tarifa Endesa Solar",
+  "url": "https://www.endesa.com/es/solar/tarifa-solar.html",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1849,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_month",
+    "p1": 2.849,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.1849,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_month",
+        "p1": 2.849,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Price without discount (base price): 0,184900 EUR/kWh without taxes, labelled \"Precio Base T. energía\" in the FAQ table. Discounted price shown: 0,166410 EUR/kWh without taxes, labelled \"Precio 10% dto. T. energía\".",
+      "source_url": "https://www.endesa.com/es/solar/tarifa-solar.html"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://www.endesa.com/es/solar/tarifa-solar.html"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "batería virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": "balance returned as points of the PARA TI programme",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "10% on the energy term",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-10% energy"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "not_published",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Surplus price published as '0,06€' with no unit on the compensation page.",
+  "unusual": true,
+  "unusual_reason": "virtual battery balance returned as loyalty points (PARA TI)",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:28:42+01:00",
+  "not_published": [
+    "/power_price/p2",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.endesa.com/es/solar/tarifa-solar.html",
+      "checked_at": "2026-12-16T15:28:42+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.endesa.com/es/solar/compensacion-excedentes.html",
+      "checked_at": "2026-12-16T15:28:42+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "iner-euskadi",
+  "tariff_id": "tarifa-2-0-td-tranquilidad",
+  "name": "Tarifa 2.0 TD \"TRANQUILIDAD\"",
+  "url": "https://inerenergia.es/luz/hogar",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1986,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.0889,
+    "p2": 0.0889
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'PRECIO FIJO TODO EL AÑO'.",
+      "source_url": "https://inerenergia.es/luz/hogar"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Oferta válida hasta el 31 de diciembre de 2026 | Read with a browser 2026-12-16 16:10. Estándar segment (default); Solar and Coche Eléctrico segments not opened. Power labelled 'Valle' and 'Punta', both 0,0889 €/kW día. Tax basis of the headline prices not stated; the page has a 'Ver precios con impuestos y descuentos' checkbox, left untouched, so the default prices are recorded. 'Sin permanencia'. Shared website of INER MADRID, INER ENERGIA CASTILLA LA MANCHA and INER EUSKADI. Unclear whether default prices (toggle 'Ver precios con impuestos y descuentos' off) include discounts; to be checked",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-16T16:10:49+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://inerenergia.es/luz/hogar",
+      "checked_at": "2026-12-16T16:10:49+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

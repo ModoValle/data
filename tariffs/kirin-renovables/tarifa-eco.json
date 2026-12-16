@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "kirin-renovables",
+  "tariff_id": "tarifa-eco",
+  "name": "Tarifa ECO",
+  "url": "https://kirinrenovables.com/tarifas/tarifa-eco/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: 0 | 'luz indexada para el hogar'; 'Su término de energía está vinculado al mercado eléctrico'. Formula not published."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'luz indexada para el hogar'; 'Su término de energía está vinculado al mercado eléctrico'. Formula not published.",
+      "source_url": "https://kirinrenovables.com/tarifas/tarifa-eco/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": null,
+      "expiry": "'Sin caducidad.'",
+      "conditions": "'Te permite desviar el dinero generado por tus placas a tus otras residencias.'",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Sin márgenes en el kWh: Pagas el consumo a precio de coste real' (margin recorded as 0). 'qué pagas por nuestra gestión, 5.95€': the billing period of the 5,95 EUR fee is not stated. The page also says 'Revisa en tu propuesta el margen de energía y la cuota de gestión'. Battery page: 'Inversión inicial: 0€'. Management fee published as '5.95€' with no billing period; fixed_fee not_published and the figure kept here.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:58:06+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://kirinrenovables.com/tarifas/tarifa-eco/",
+      "checked_at": "2026-12-16T15:58:06+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://kirinrenovables.com/bateria-virtual/",
+      "checked_at": "2026-12-16T15:58:06+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/expiry",
+        "/surplus_compensation/virtual_battery/conditions"
+      ]
+    }
+  ]
+}

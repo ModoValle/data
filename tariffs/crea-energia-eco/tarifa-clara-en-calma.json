@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "crea-energia-eco",
+  "tariff_id": "tarifa-clara-en-calma",
+  "name": "Tarifa clara \"en calma\"",
+  "url": "https://www.crea-energia.com/es/tarifas-luz/en-calma",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.3601,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.0967,
+    "p2": 0.0243
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.3601,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.0967,
+        "p2": 0.0243
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Displayed price 0,2683 EUR/kWh is the price with the discount, without taxes (0,3412 with taxes and discount). 'Precios sin impuestos y sin descuento 0,3601€/kWh.' 0,3601 x (1 - 25,5%) = 0,2683, so the displayed 0,2683 is the price after the 25,5% discount.",
+      "source_url": "https://www.crea-energia.com/es/tarifas-luz/en-calma"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "25.5%",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 25.5,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "25.5%"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "not_published",
+      "evidence": null
+    },
+    {
+      "name": "additional 10%",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 10,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "10%"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "para la primera anualidad",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "'tiene un descuento de un 25.5%'. 'El precio incluye un descuento adicional del 10% para la primera anualidad, que dejará de aplicarse transcurrido este periodo.' 'Si contratas luz al mismo precio estás exento de la cuota de gestión 5,89€+IVA.' 'Sin permanencia'. Power prices are behind a 'Potencia' tab and are not in the static HTML. Read with a browser 2026-12-16 16:14. Energy note: 'Precios sin impuestos y sin descuento 0,3601€/kWh. Precios de la energía con impuestos y con descuento 0,3412€/kWh.' Power (Potencia tab): Punta 0,0967 and Valle 0,0243 €/kW día without taxes; the 'con impuestos' power figures are printed with unit €/kWh (0,1230 and 0,0309).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:14:14+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.crea-energia.com/es/tarifas-luz/en-calma",
+      "checked_at": "2026-12-16T16:14:14+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}
