@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enerkore-pequena",
+  "name": "ENERKORE S COOP PEQUEÑA",
+  "tax_id": "F95936282",
+  "census_entries": [
+    {
+      "code": "R2-762",
+      "status": "deregistered",
+      "registered_at": "2019-05-04",
+      "deregistered_at": "2025-05-21"
+    }
+  ],
+  "census_website": "www.enerkore.es",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

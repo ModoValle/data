@@ -27,7 +27,7 @@
   "evidence": [
     {
       "url": "https://coopealbaterense.es/contratacion",
-      "note": "Tarifa indexada a precio medio OMIE; 'Margen comercial (0,008 €/kWh)'. Impuesto eléctrico e IVA se añaden aparte."
+      "note": "Tariff indexed to the OMIE average price; 'Margen comercial (0,008 €/kWh)'. Electricity tax and VAT are added separately."
     },
     {
       "url": "https://coopealbaterense.es/",
@@ -41,17 +41,17 @@
     {
       "url": "https://coopealbaterense.es/contratacion",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: habla de socios, sin decir si son hogares."
+      "note": "segments: talks about members, without saying whether they are households."
     }
   ],
   "membership_required": {
     "required": false,
     "fee": null,
-    "notes": "Los estatutos permiten suministrar también a terceros o abonados no socios."
+    "notes": "The bylaws allow supply also to third parties or non-member subscribers."
   },
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Cooperativa; distinta de ELECTRICA DE ALBATERENSE, S.L (R2-215, electricalbaterense.es).",
+  "conditions": "Cooperative; different from ELECTRICA DE ALBATERENSE, S.L (R2-215, electricalbaterense.es).",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 4
 }

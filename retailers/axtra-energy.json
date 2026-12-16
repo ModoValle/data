@@ -31,7 +31,7 @@
   "evidence": [
     {
       "url": "https://axtraenergy.com/",
-      "note": "'Ofrecer la energía a un precio ajustado que cubra todas las necesidades de hogares, pymes y grandes empresas'; 'Contacta y estudiaremos tu factura'; sin precios publicados."
+      "note": "'Ofrecer la energía a un precio ajustado que cubra todas las necesidades de hogares, pymes y grandes empresas'; 'Contacta y estudiaremos tu factura'; no published prices."
     },
     {
       "url": "https://axtraenergy.com/",
@@ -39,7 +39,7 @@
       "note": "segments: 'necesidades de hogares, pymes y grandes empresas'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: sin páginas de tarifas enlazadas.",
+  "conditions": "Second review 2026-12-16: no linked tariff pages.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

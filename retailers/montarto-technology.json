@@ -34,12 +34,12 @@
   "evidence": [
     {
       "url": "https://montartoenergy.wordpress.com/",
-      "note": "curl devolvió 403; el lector web sí la leyó. 'Montarto – La comercializadora energética con un precio justo'; energía indexada 'a precio de coste' más 'un pequeño gasto de gestión'. No dice a qué clientes vende ni publica el gasto de gestión."
+      "note": "curl returned 403; the web reader did read it. 'Montarto – La comercializadora energética con un precio justo'; indexed energy 'a precio de coste' plus 'un pequeño gasto de gestión'. Does not say which customers it sells to or publish the management fee."
     },
     {
       "url": "https://montartoenergy.wordpress.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no se dice a qué clientes vende."
+      "note": "segments: does not say which customers it sells to."
     }
   ],
   "membership_required": null,

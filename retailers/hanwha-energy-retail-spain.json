@@ -30,12 +30,12 @@
   "evidence": [
     {
       "url": "https://imaginaenergia.com/",
-      "note": "Menú Hogar / Empresa. Tarifas con precios, p. ej. 'Ahora 20%: 0,129 €/kWh'; '*Precios sin impuestos'."
+      "note": "Menu Hogar / Empresa. Tariffs with prices, e.g. 'Ahora 20%: 0,129 €/kWh'; '*Precios sin impuestos'."
     },
     {
       "url": "https://imaginaenergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: menú Hogar, Empresa."
+      "note": "segments: menu Hogar, Empresa."
     }
   ],
   "membership_required": null,

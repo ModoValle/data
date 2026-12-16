@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://epacenergia.es/particulares/",
-      "note": "'PARTICULARES'; 'ENERGÍA PARA SU HOGAR'; 'Precios de energía de la tarifa fija 2.0 TD, en céntimos de euro por kWh Precio EP 32,3823 Precio EV 25,3866 Precio ELL 22,8968'. No dice si incluyen impuestos."
+      "note": "'PARTICULARES'; 'ENERGÍA PARA SU HOGAR'; 'Precios de energía de la tarifa fija 2.0 TD, en céntimos de euro por kWh Precio EP 32,3823 Precio EV 25,3866 Precio ELL 22,8968'. Does not say whether taxes are included."
     },
     {
       "url": "https://epacenergia.es/particulares/",

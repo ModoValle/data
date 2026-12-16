@@ -33,19 +33,19 @@
   "evidence": [
     {
       "url": "https://www.avangreen.com/",
-      "note": "Líneas de negocio: ingeniería e infraestructuras eléctricas, inversión en plantas renovables, zonas aisladas, tratamiento de agua. Sin comercialización minorista."
+      "note": "Business lines: electrical engineering and infrastructure, investment in renewable plants, isolated areas, water treatment. No retail supply."
     },
     {
       "url": "https://www.avangreen.com/empresa/",
-      "note": "Ayuda a 'instituciones públicas y privadas' en sostenibilidad e infraestructuras energéticas."
+      "note": "Helps 'instituciones públicas y privadas' with sustainability and energy infrastructure."
     },
     {
       "url": "https://www.avangreen.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: no se ve venta de suministro eléctrico a clientes finales; segments []."
+      "note": "segments: no sale of electricity supply to end customers visible; segments []."
     }
   ],
-  "conditions": "Ingeniería e inversión en renovables; sin venta minorista.",
+  "conditions": "Engineering and investment in renewables; no retail sales.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

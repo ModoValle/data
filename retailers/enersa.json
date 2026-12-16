@@ -36,16 +36,16 @@
   "evidence": [
     {
       "url": "https://enersaenergia.com/",
-      "note": "Sección Hogar: Relax 10, 0,169 €/kWh 'Impuestos no incluidos', precio fijo 24 horas, sin permanencia."
+      "note": "Hogar section: Relax 10, 0,169 €/kWh 'Impuestos no incluidos', fixed 24-hour price, no lock-in."
     },
     {
       "url": "https://enersaenergia.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: tarifas etiquetadas 'Hogar'; menú 'Empresas' y 'Enersa Pymes'."
+      "note": "segments: tariffs labelled 'Hogar'; menu 'Empresas' and 'Enersa Pymes'."
     }
   ],
-  "conditions": "Precios sin impuestos.",
-  "checked_at": "2026-12-16T11:48:05+01:00",
+  "conditions": "Prices without taxes.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 1,
   "membership_required": null,
   "service_area": null,

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "seven-trade-solutions",
+  "name": "SEVEN TRADE SOLUTIONS, S.L.U.",
+  "tax_id": "B01813104",
+  "census_entries": [
+    {
+      "code": "R2-868",
+      "status": "deregistered",
+      "registered_at": "2021-05-13",
+      "deregistered_at": "2023-07-28"
+    }
+  ],
+  "census_website": "https://neogy.es/",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

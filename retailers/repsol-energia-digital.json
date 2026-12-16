@@ -37,12 +37,12 @@
   "evidence": [
     {
       "url": "https://ekiluzenergia.com/",
-      "note": "'Ekiluz Click & Go Tarifa 2.0TD Tarifa de comercialización fija 0.177534 €/día (sin impuestos) Tarifa de comercialización fija 0.0255 €/kWh (sin impuestos) Precio indexado a mercado'. La tarifa 2.0TD es la doméstica."
+      "note": "'Ekiluz Click & Go Tarifa 2.0TD Tarifa de comercialización fija 0.177534 €/día (sin impuestos) Tarifa de comercialización fija 0.0255 €/kWh (sin impuestos) Precio indexado a mercado'. The 2.0TD tariff is the domestic one."
     },
     {
       "url": "https://ekiluzenergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: Tarifa 2.0TD con tarifa de comercialización publicada."
+      "note": "segments: 2.0TD tariff with published supply fee."
     }
   ],
   "membership_required": null,

@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://multitec.es/",
-      "note": "Empresa de mantenimiento: 'Multitec gestiona el cambio de empresa comercializadora.' No ofrece tarifas propias."
+      "note": "Maintenance company: 'Multitec gestiona el cambio de empresa comercializadora.' Does not offer tariffs of its own."
     },
     {
       "url": "https://multitec.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: empresa de mantenimiento, no venta minorista propia."
+      "note": "segments: maintenance company, no retail sales of its own."
     }
   ],
   "membership_required": null,

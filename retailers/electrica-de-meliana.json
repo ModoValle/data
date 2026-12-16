@@ -27,7 +27,7 @@
   "evidence": [
     {
       "url": "https://electricademeliana.com/tarifes/",
-      "note": "'NOVES TARIFES FIXES 2026': 2.0TD Horària energía P1 0,202469 €, P2 0,127960 €, P3 0,097097 €; 2.0TD 24h 0,129496 €. Precios dirigidos 'a totes les persones sòcies'. No indica IVA."
+      "note": "'NOVES TARIFES FIXES 2026': 2.0TD Horària energy P1 0,202469 €, P2 0,127960 €, P3 0,097097 €; 2.0TD 24h 0,129496 €. Prices addressed 'a totes les persones sòcies'. Does not state VAT."
     },
     {
       "url": "https://electricademeliana.com/acuerdos-sociales/",
@@ -37,13 +37,13 @@
     {
       "url": "https://electricademeliana.com/tarifes/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web habla de socis y habitatge, sin distinguir tipos de cliente."
+      "note": "segments: the website talks about members (socis) and homes (habitatge), without distinguishing customer types."
     }
   ],
   "membership_required": {
     "required": true,
     "fee": null,
-    "notes": "Los estatutos publicados limitan la comercialización de energía eléctrica al uso y consumo de las personas socias y quienes conviven con ellas. No se publica la cuota."
+    "notes": "The published bylaws limit electricity supply to the use and consumption of members and those living with them. The fee is not published."
   },
   "service_area": null,
   "accepting_new_customers": null,

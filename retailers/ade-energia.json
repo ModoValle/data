@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://a2jenergia.es/",
-      "note": "'ADE Energía es la comercializadora de luz y gas creada para los jóvenes'; 'Electricidad para tu hogar con precio fijo o indexado'; sin precios en la portada. Leída con el lector web (HTML vacío, JS)."
+      "note": "'ADE Energía es la comercializadora de luz y gas creada para los jóvenes'; 'Electricidad para tu hogar con precio fijo o indexado'; no prices on the home page. Read with the web reader (empty HTML, JS)."
     },
     {
       "url": "https://a2jenergia.es/",
@@ -44,8 +44,8 @@
       "note": "segments: 'soluciones de energía eléctrica y energía solar para hogares y pequeños negocios'."
     }
   ],
-  "conditions": "Solo se revisó la portada (no se encontró página de tarifas enlazada). Verificar.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Only the home page was reviewed (no linked tariff page found). To be verified.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 5,
   "membership_required": null,
   "service_area": null,

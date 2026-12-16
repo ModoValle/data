@@ -27,18 +27,18 @@
   "evidence": [
     {
       "url": "https://epresaenergia.es/",
-      "note": "curl devuelve 'WordPress › Error' (500); leída con el lector web. 'Epresa. Internet y telefonía'; '¿Quieres pagar menos en la factura de la luz?'; 'servicios de energía y telecomunicaciones que ofrecemos a las empresas de nuestro entorno'. No dice claramente a quién vende luz ni publica precios."
+      "note": "curl returns 'WordPress › Error' (500); read with the web reader. 'Epresa. Internet y telefonía'; '¿Quieres pagar menos en la factura de la luz?'; 'servicios de energía y telecomunicaciones que ofrecemos a las empresas de nuestro entorno'. Does not clearly say who it sells electricity to or publish prices."
     },
     {
       "url": "https://epresaenergia.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: la web no dice a quién vende el suministro."
+      "note": "segments: the website does not say who it sells supply to."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Segunda revisión dentro del lote.",
+  "conditions": "Second review.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

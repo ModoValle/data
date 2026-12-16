@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://www.loviluz.com/tarifas.html",
-      "note": "Tarifa plana Lov Zen: 'cuota calculada con tu consumo real'; 'Calcula tu cuota subiendo tu factura'. La portada muestra '61 €/mes' pero '*Ejemplo ilustrativo, no una oferta real'."
+      "note": "Lov Zen flat tariff: 'cuota calculada con tu consumo real'; 'Calcula tu cuota subiendo tu factura'. The home page shows '61 €/mes' but '*Ejemplo ilustrativo, no una oferta real'."
     },
     {
       "url": "https://www.loviluz.com/tarifas.html",
@@ -38,7 +38,7 @@
       "note": "segments: 'tarifas justas para hogares y empresas'; 'Hogar | Tarifas estables para consumo doméstico'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: cuota personalizada; el único importe es un ejemplo ilustrativo.",
+  "conditions": "Second review 2026-12-16: custom fee; the only amount is an illustrative example.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

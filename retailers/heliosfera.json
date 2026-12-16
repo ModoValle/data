@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "http://www.heliosfera.es",
-  "website": null,
+  "website": "https://www.heliosfera.es",
   "scope": [
     "GC",
     "FL",
@@ -31,12 +31,12 @@
   "evidence": [
     {
       "url": "https://heliosfera.es/",
-      "note": "Dominio aparcado: 'Parked Domain name on Hostinger DNS system'. La búsqueda no encontró otra web."
+      "note": "Parked domain: 'Parked Domain name on Hostinger DNS system'. Search found no other website."
     },
     {
       "url": "https://heliosfera.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: dominio aparcado."
+      "note": "segments: parked domain."
     }
   ],
   "membership_required": null,

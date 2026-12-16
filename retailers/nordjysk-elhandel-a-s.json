@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nordjysk-elhandel-a-s",
+  "name": "NORDJYSK ELHANDEL A/S",
+  "tax_id": "NORDJYSK",
+  "census_entries": [
+    {
+      "code": "R2-422",
+      "status": "deregistered",
+      "registered_at": "2011-03-24",
+      "deregistered_at": "2012-03-05"
+    }
+  ],
+  "census_website": "www.neasenergy.com",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

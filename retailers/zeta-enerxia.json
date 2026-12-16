@@ -36,20 +36,20 @@
   "evidence": [
     {
       "url": "https://www.zetaenerxia.com/tarifas-fogares/",
-      "note": "Tarifas Fogares (Fixa, Indexada, Fixa por periodos) 'para fogares e pequenos negocios'; sin ningún precio numérico."
+      "note": "Fogares tariffs (Fixa, Indexada, Fixa por periodos) 'para fogares e pequenos negocios'; no numeric price at all."
     },
     {
       "url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
-      "note": "Particulares: potencia P1 0,061375 €/kW/día, P2 0,002128 €/kW/día (precio BOE). \"Que é a marxe de comercialización de Zeta?... Aplicamos entre un 15-20% sobre o custo do kWh\". El margen se publica solo como rango (15-20 %), no como precio concreto; un rango no cuenta como precio publicado (decisión CTO 2026-12-16)."
+      "note": "Private customers: power P1 0,061375 €/kW/día, P2 0,002128 €/kW/día (BOE price). \"Que é a marxe de comercialización de Zeta?... Aplicamos entre un 15-20% sobre o custo do kWh\". The margin is published only as a range (15-20 %), not as a specific price; a range does not count as a published price (classification criterion, 2026-12-16)."
     },
     {
       "url": "https://www.zetaenerxia.com/tarifas-fogares/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú Tarifas 'Fogares | Empresas | Gran Consumidor'."
+      "note": "segments: Tarifas menu 'Fogares | Empresas | Gran Consumidor'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: indexada con margen publicado solo como rango (15-20 %) sobre el precio de mercado; potencia publicada a precio BOE. Clasificada no_public_prices porque un rango no es un precio.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Second review 2026-12-16: indexed with margin published only as a range (15-20 %) on the market price; power published at the BOE price. Classified no_public_prices because a range is not a price.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 5,
   "membership_required": null,
   "service_area": null,

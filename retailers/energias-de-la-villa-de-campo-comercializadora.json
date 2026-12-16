@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.campo.es/",
-      "note": "La web del censo es la del Ayuntamiento de Campo. No hay página de la comercializadora ni tarifas."
+      "note": "The census website is that of the Campo Town Council. No retailer page or tariffs."
     },
     {
       "url": "https://www.campo.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: web municipal sin información de la comercializadora."
+      "note": "segments: municipal website without retailer information."
     }
   ],
   "membership_required": null,

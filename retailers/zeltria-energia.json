@@ -30,20 +30,20 @@
   "evidence": [
     {
       "url": "https://www.zeltria.es/comercializacion-de-energia-electrica",
-      "note": "La web del censo no responde; zeltria-energia.es (encontrada por búsqueda) sí."
+      "note": "The census website does not respond; zeltria-energia.es (found by search) does."
     },
     {
       "url": "https://zeltria-energia.es/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de zeltria-energia.es dice 'el titular del sitio web es ZELTRIA ENERGIA, S.L. ... CIF B73727927', mismo NIF que el censo (B73727927)."
+      "note": "Website found by search; checked against its legal notice: the legal notice of zeltria-energia.es says 'el titular del sitio web es ZELTRIA ENERGIA, S.L. ... CIF B73727927', same NIF as the census (B73727927)."
     },
     {
       "url": "https://zeltria-energia.es/tarifa-hogar/",
-      "note": "'TARIFA HOGAR' sin precios: 'Para conocer el precio final y obtener una oferta personalizada, contactar...'."
+      "note": "'TARIFA HOGAR' without prices: 'Para conocer el precio final y obtener una oferta personalizada, contactar...'."
     },
     {
       "url": "https://zeltria-energia.es/",
-      "note": "Menú Tarifa HOGAR, PYME, INDUSTRIA."
+      "note": "Menu Tarifa HOGAR, PYME, INDUSTRIA."
     },
     {
       "url": "https://zeltria-energia.es/",
@@ -55,6 +55,6 @@
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "checked_at": "2026-12-16T13:19:11+01:00",
   "requests": 7
 }

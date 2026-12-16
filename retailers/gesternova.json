@@ -27,18 +27,18 @@
   "evidence": [
     {
       "url": "https://gesternova.com/",
-      "note": "curl sin respuesta; leída con el lector web. 'Representación de productores de energía - Gesternova'; 'Trabajamos por y para los productores'. No se ve venta de suministro a consumidores."
+      "note": "curl no response; read with the web reader. 'Representación de productores de energía - Gesternova'; 'Trabajamos por y para los productores'. No sale of supply to consumers visible."
     },
     {
       "url": "https://gesternova.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: representación de productores; no se ve venta a clientes finales. segments []."
+      "note": "segments: representation of producers; no sales to end customers visible. segments []."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Segunda revisión dentro del lote.",
+  "conditions": "Second review.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://eamsalvaterra.com/energia-electrica",
-      "note": "'Tarifa Fija 24h ... 0.15 €/kWh. Precio garantizado 12 meses'. No indica si incluye impuestos."
+      "note": "'Tarifa Fija 24h ... 0.15 €/kWh. Precio garantizado 12 meses'. Does not state whether taxes are included."
     },
     {
       "url": "https://eamsalvaterra.com/",
@@ -39,7 +39,7 @@
     {
       "url": "https://eamsalvaterra.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menú 'Hogar | Empresa'; 'particulares y empresas'."
+      "note": "segments: menu 'Hogar | Empresa'; 'particulares y empresas'."
     }
   ],
   "membership_required": null,

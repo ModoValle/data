@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.enerplusenergia.es",
-  "website": null,
+  "website": "https://www.enerplusenergia.es",
   "scope": [
     "N"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.enerplusenergia.es/",
-      "note": "La web del censo no responde (curl, navegador y lector web); la búsqueda no encuentra web oficial alternativa."
+      "note": "The census website does not respond (curl, browser and web reader); search finds no alternative official website."
     },
     {
       "url": "https://www.enerplusenergia.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: web no disponible."
+      "note": "segments: website unavailable."
     }
   ],
   "membership_required": null,

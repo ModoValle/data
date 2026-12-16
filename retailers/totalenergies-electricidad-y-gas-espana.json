@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "totalenergies-electricidad-y-gas-espana",
+  "name": "TOTALENERGIES ELECTRICIDAD Y GAS ESPAÑA, S.A.U. (EXTINGUIDA)",
+  "tax_id": "A87803862",
+  "census_entries": [
+    {
+      "code": "R2-687",
+      "status": "deregistered",
+      "registered_at": "2017-09-13",
+      "deregistered_at": "2026-10-21"
+    }
+  ],
+  "census_website": "www.totalenergies.es",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

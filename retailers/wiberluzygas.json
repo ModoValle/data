@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "wiberluzygas",
+  "name": "WIBERLUZYGAS, S.L.",
+  "tax_id": "B01625656",
+  "census_entries": [
+    {
+      "code": "R2-831",
+      "status": "deregistered",
+      "registered_at": "2020-10-07",
+      "deregistered_at": "2026-01-23"
+    }
+  ],
+  "census_website": "www.wiber.es/luz",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

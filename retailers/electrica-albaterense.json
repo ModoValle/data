@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://www.electricalbaterense.es/tarifas",
-      "note": "Tarifa 2.0TD indexada para ámbito doméstico: 'esta comercializadora aplica un margen comercial de 0,02 €/kWh'; 'Los precios ... no incluyen impuesto eléctrico ni IVA'."
+      "note": "Indexed 2.0TD tariff for domestic use: 'esta comercializadora aplica un margen comercial de 0,02 €/kWh'; 'Los precios ... no incluyen impuesto eléctrico ni IVA'."
     },
     {
       "url": "https://www.electricalbaterense.es/",
@@ -45,7 +45,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Indexada con margen propio publicado.",
+  "conditions": "Indexed with its own margin published.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 4
 }

@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.watiox.com/",
-      "note": "La web del censo es 'Watiox Panel', plataforma de marketing por WhatsApp, sin relación con la energía."
+      "note": "The census website is 'Watiox Panel', a WhatsApp marketing platform, unrelated to energy."
     },
     {
       "url": null,
-      "note": "La búsqueda solo encuentra registros mercantiles y la marca 'WATIOX GREEN ENERGY' de QUIERO LUZ SL; no aparece una web de la comercializadora."
+      "note": "Search only finds company registry records and the brand 'WATIOX GREEN ENERGY' of QUIERO LUZ SL; no retailer website appears."
     },
     {
       "url": "https://www.watiox.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: la web del censo no es de energía."
+      "note": "segments: the census website is not about energy."
     }
   ],
   "membership_required": null,

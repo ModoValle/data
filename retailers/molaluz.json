@@ -29,15 +29,15 @@
   "evidence": [
     {
       "url": "https://molaluzenergia.es/tarifas/",
-      "note": "Tarifas: precio fijo 24h (sin cifra) y 'Potencia y energía a precio de coste. Nuestro único beneficio: 0,15€/día'. Los botones 'Ver tarifa' enlazan a lucera.es."
+      "note": "Tariffs: fixed 24h price (no figure) and 'Potencia y energía a precio de coste. Nuestro único beneficio: 0,15€/día'. The 'Ver tarifa' buttons link to lucera.es."
     },
     {
       "url": "https://molaluzenergia.es/",
-      "note": "La portada de molaluz enlaza \"Tarifas de luz\" y \"Tarifa de luz a precio fijo\" a lucera.es/tarifas-luz y lucera.es/tarifas-luz/precio-fijo."
+      "note": "The Molaluz home page links \"Tarifas de luz\" and \"Tarifa de luz a precio fijo\" to lucera.es/tarifas-luz and lucera.es/tarifas-luz/precio-fijo."
     },
     {
       "url": "https://lucera.es/tarifas-luz/precio-fijo",
-      "note": "Tarifa a precio fijo: 0,125 €/kWh sin impuestos / 0,159 €/kWh con impuestos; potencia Valle 0,0880 €/kW día sin impuestos."
+      "note": "Fixed-price tariff: 0,125 €/kWh without taxes / 0,159 €/kWh with taxes; power Valle 0,0880 €/kW día without taxes."
     },
     {
       "url": "https://molaluzenergia.es/",
@@ -45,8 +45,8 @@
       "note": "segments: 'Energía Verde: Beneficios para tu Hogar y el Medio Ambiente'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: Molaluz enlaza sus tarifas a lucera.es (dominio externo enlazado desde la web oficial; relación Molaluz–Lucera no explicada en la web). Los precios están en lucera.es, mostrados sin y con impuestos a la vez.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Second review 2026-12-16: Molaluz links its tariffs to lucera.es (external domain linked from the official website; the Molaluz–Lucera relationship is not explained on the website). The prices are on lucera.es, shown both without and with taxes.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 9,
   "membership_required": null,
   "service_area": null,

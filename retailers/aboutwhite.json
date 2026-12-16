@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://www.aboutwhite.es/tarifas-particulares/",
-      "note": "'Tarifas de luz para particulares'; sin precios."
+      "note": "'Tarifas de luz para particulares'; no prices."
     },
     {
       "url": "https://www.aboutwhite.es/",
-      "note": "Tarifa indexada 'más un margen fijo por kWh' sin importe; tarifa fija 'solo bajo demanda'."
+      "note": "Indexed tariff 'más un margen fijo por kWh' with no amount; fixed tariff 'solo bajo demanda'."
     },
     {
       "url": "https://www.aboutwhite.es/tarifas-particulares/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'Luz Hogar y negocios | Empresas'."
+      "note": "segments: menu 'Luz Hogar y negocios | Empresas'."
     }
   ],
   "membership_required": null,

@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://nievesenergia.com/productos-y-servicios/electricidad-y-gas-natural/luz/",
-      "note": "'Electricidad para empresas, comunidades de propietarios y grandes consumidores' (render con navegador)."
+      "note": "'Electricidad para empresas, comunidades de propietarios y grandes consumidores' (rendered with a browser)."
     },
     {
       "url": "https://nievesenergia.com/productos-y-servicios/electricidad-y-gas-natural/luz/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: empresas, comunidades de propietarios y grandes consumidores."
+      "note": "segments: businesses, homeowners' associations and large consumers."
     }
   ],
   "membership_required": null,

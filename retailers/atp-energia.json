@@ -27,7 +27,7 @@
   "evidence": [
     {
       "url": "https://atpenergia.com/",
-      "note": "'Con ATP Energía, empresa comercializadora de energía que compra en el mercado mayorista, ofrecemos a nuestros clientes una tarifa eléctrica...'; no dice a qué tipo de clientes vende y no publica precios. 'los particulares pueden dirigir sus reclamaciones' es texto legal genérico."
+      "note": "'Con ATP Energía, empresa comercializadora de energía que compra en el mercado mayorista, ofrecemos a nuestros clientes una tarifa eléctrica...'; does not say which type of customers it sells to and does not publish prices. 'los particulares pueden dirigir sus reclamaciones' is generic legal text."
     },
     {
       "url": "https://atpenergia.com/tarifas/",
@@ -36,7 +36,7 @@
     {
       "url": "https://atpenergia.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró a qué tipo de clientes vende."
+      "note": "segments: could not find which type of customers it sells to."
     }
   ],
   "conditions": null,

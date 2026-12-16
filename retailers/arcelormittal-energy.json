@@ -27,20 +27,20 @@
   "evidence": [
     {
       "url": "https://spain.arcelormittal.com/",
-      "note": "Web del censo no es URL ('Home Page | ArcelorMittal'). La web corporativa de ArcelorMittal en España pertenece a ArcelorMittal Spain Holding S.L. (aviso legal), no a ArcelorMittal Energy S.C.A.; no menciona comercialización de electricidad."
+      "note": "Census website is not a URL ('Home Page | ArcelorMittal'). The ArcelorMittal corporate website in Spain belongs to ArcelorMittal Spain Holding S.L. (legal notice), not to ArcelorMittal Energy S.C.A.; it does not mention electricity supply."
     },
     {
       "url": "https://spain.arcelormittal.com/aviso-legal/",
-      "note": "Titular del sitio: ArcelorMittal Spain Holding S.L., C.I.F. B58597949."
+      "note": "Site owner: ArcelorMittal Spain Holding S.L., C.I.F. B58597949."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; sin web propia de comercialización."
+      "note": "segments: nothing found; no supply website of its own."
     }
   ],
-  "conditions": "Sin web propia identificada para la comercializadora (sociedad luxemburguesa). No se puede determinar si vende a hogares en España. La web del censo ('Home Page | ArcelorMittal') no es una URL; website=null.",
-  "checked_at": "2026-12-16T11:42:45+01:00",
+  "conditions": "No website of its own identified for the retailer (Luxembourg company). Cannot determine whether it sells to households in Spain. The census website ('Home Page | ArcelorMittal') is not a URL; website=null.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 6,
   "membership_required": null,
   "service_area": null,

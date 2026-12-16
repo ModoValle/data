@@ -27,11 +27,11 @@
   "evidence": [
     {
       "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
-      "note": "Hasta 10 kW: término de energía 'PRECIO DE COSTE + CUOTA FIJA' indexada a OMIE; 'Cuota fija mensual de 4,00 € ... para los socios' y '5,00 € ... para los terceros no socios'. 'le serán de aplicación los impuestos vigentes'."
+      "note": "Up to 10 kW: energy term 'PRECIO DE COSTE + CUOTA FIJA' indexed to OMIE; 'Cuota fija mensual de 4,00 € ... para los socios' and '5,00 € ... para los terceros no socios'. 'le serán de aplicación los impuestos vigentes'."
     },
     {
       "url": "https://electricadecallosa.es/",
-      "note": "Portada con enlaces a Distribución y Comercialización de energía."
+      "note": "Home page with links to energy distribution and supply."
     },
     {
       "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
@@ -41,17 +41,17 @@
     {
       "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no dice a qué tipo de cliente vende."
+      "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
   "membership_required": {
     "required": false,
     "fee": null,
-    "notes": "Publica tarifas distintas para socios y para 'terceros no socios', así que no exige ser socio."
+    "notes": "Publishes different tariffs for members and for 'terceros no socios', so membership is not required."
   },
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Indexada con cuota propia publicada. La web de comercialización está enlazada desde la portada.",
+  "conditions": "Indexed with its own fee published. The supply website is linked from the home page.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 5
 }

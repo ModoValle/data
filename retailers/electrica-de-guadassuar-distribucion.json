@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-guadassuar-distribucion",
+  "name": "ELECTRICA DE GUADASSUAR DISTRIBUCION SLU",
+  "tax_id": "B98194780",
+  "census_entries": [
+    {
+      "code": "R2-373",
+      "status": "deregistered",
+      "registered_at": "2010-03-17",
+      "deregistered_at": "2012-03-05"
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.talarn.cat/talarn-energia-electrica",
-      "note": "La URL del censo da 404; talarn.cat es la web del ayuntamiento; la búsqueda solo devuelve directorios."
+      "note": "The census URL returns 404; talarn.cat is the town council's website; search only returns directories."
     },
     {
       "url": "https://www.talarn.cat/talarn-energia-electrica",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: web no disponible."
+      "note": "segments: website unavailable."
     }
   ],
   "membership_required": null,

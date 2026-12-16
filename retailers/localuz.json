@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://localuz.com/luz/",
-      "note": "'La más adecuada para tu hogar o negocio'; '2.0TD ... Ideal para autónomos, hogares y negocios'. Sin precios."
+      "note": "'La más adecuada para tu hogar o negocio'; '2.0TD ... Ideal para autónomos, hogares y negocios'. No prices."
     },
     {
       "url": "https://localuz.com/luz/",
@@ -38,7 +38,7 @@
       "note": "segments: 'hogar o negocio'."
     }
   ],
-  "conditions": "La web tiene enlaces de spam de casinos; ignorados.",
+  "conditions": "The website has casino spam links; ignored.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

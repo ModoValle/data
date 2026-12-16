@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://nwenergie.com/",
-      "note": "'Nordwesten Energie, S.L., nace en 2015 en Galicia como una empresa de asesoramiento energético para residencial, pymes y grandes empresa'; no dice que comercialice suministro ni publica tarifas. Leída con el lector web (HTML casi vacío, JS)."
+      "note": "'Nordwesten Energie, S.L., nace en 2015 en Galicia como una empresa de asesoramiento energético para residencial, pymes y grandes empresa'; does not say it supplies energy or publish tariffs. Read with the web reader (almost empty HTML, JS)."
     },
     {
       "url": "https://nwenergie.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró suministro a la venta; 'residencial, pymes y grandes empresa' se refiere a asesoramiento energético."
+      "note": "segments: no supply for sale found; 'residencial, pymes y grandes empresa' refers to energy advisory."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

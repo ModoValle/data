@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "dreue-electric",
+  "name": "DREUE ELECTRIC, S.L.U",
+  "tax_id": "B98202237",
+  "census_entries": [
+    {
+      "code": "R2-424",
+      "status": "deregistered",
+      "registered_at": "2011-08-25",
+      "deregistered_at": "2022-07-19"
+    }
+  ],
+  "census_website": "www.dreue.com",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "TG",
+    "FL"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

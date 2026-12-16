@@ -30,18 +30,18 @@
   "evidence": [
     {
       "url": "https://www.electricaguadassuar.es/contratacion/",
-      "note": "TARIFA 2.0TD energía P1/P2/P3 0,129627 €/kWh. No indica impuestos. Contratación de PARTICULARES (vivienda) y EMPRESAS. 'Para ser socio de la cooperativa se tendrá que realizar una aportación de 100€', sin decir si es obligatorio para contratar."
+      "note": "TARIFA 2.0TD energy P1/P2/P3 0,129627 €/kWh. Does not state taxes. Contracts for PARTICULARES (homes) and EMPRESAS. 'Para ser socio de la cooperativa se tendrá que realizar una aportación de 100€', without saying whether it is mandatory to sign up."
     },
     {
       "url": "https://www.electricaguadassuar.es/contratacion/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: apartados 'PARTICULARES | VIVIENDA' y 'EMPRESAS'."
+      "note": "segments: sections 'PARTICULARES | VIVIENDA' and 'EMPRESAS'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Cooperativa; la web no dice si exige ser socio para contratar.",
+  "conditions": "Cooperative; the website does not say whether membership is required to sign up.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

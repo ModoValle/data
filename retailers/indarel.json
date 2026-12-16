@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://indarel.net/",
-      "note": "'Comercializadora de energía eléctrica · Contratación online de suministro de energía · Baterías virtuales'; solo formulario de contacto, sin tarifas."
+      "note": "'Comercializadora de energía eléctrica · Contratación online de suministro de energía · Baterías virtuales'; contact form only, no tariffs."
     },
     {
       "url": "https://indarel.net/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró a qué tipo de clientes vende suministro; 'vivienda, comercio o industria' solo en instalación domótica."
+      "note": "segments: could not find which type of customers it sells supply to; 'vivienda, comercio o industria' only for home automation installation."
     }
   ],
-  "conditions": "No se puede saber a quién vende; sin precios. Segunda revisión 2026-12-16: /inicio es sobre instalación eléctrica/domótica; sin tarifas.",
-  "checked_at": "2026-12-16T11:47:55+01:00",
+  "conditions": "Cannot tell who it sells to; no prices. Second review 2026-12-16: /inicio is about electrical/home automation installation; no tariffs.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

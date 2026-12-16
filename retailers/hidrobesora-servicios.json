@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.hidrobesoraservicios.es/",
-      "note": "Tienda online casi vacía ('Tarifas', 'La Empresa') sin contenido sobre clientes ni precios."
+      "note": "Almost empty online shop ('Tarifas', 'La Empresa') with no content about customers or prices."
     },
     {
       "url": "https://www.hidrobesoraservicios.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: sin contenido."
+      "note": "segments: no content."
     }
   ],
   "membership_required": null,

@@ -38,16 +38,16 @@
   "evidence": [
     {
       "url": "https://clientes.engie.es/",
-      "note": "La web del censo (ignisluz.es) redirige a clientes.engie.es."
+      "note": "The census website (ignisluz.es) redirects to clientes.engie.es."
     },
     {
       "url": "https://clientes.engie.es/hogares/",
-      "note": "'Tarifas de luz y gas para tu hogar'; 'Solicitar oferta'; sin precios publicados."
+      "note": "'Tarifas de luz y gas para tu hogar'; 'Solicitar oferta'; no published prices."
     },
     {
       "url": "https://clientes.engie.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'Hogares | Negocios | Grandes clientes'."
+      "note": "segments: menu 'Hogares | Negocios | Grandes clientes'."
     }
   ],
   "membership_required": null,

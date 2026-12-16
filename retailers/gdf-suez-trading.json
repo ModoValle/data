@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.gdfsuez-trading.com/en/homepage",
-  "website": null,
+  "website": "https://www.gdfsuez-trading.com/en/homepage",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.gdfsuez-trading.com/en/homepage",
-      "note": "La web del censo no responde (curl y lector web)."
+      "note": "The census website does not respond (curl and web reader)."
     },
     {
       "url": "https://www.gdfsuez-trading.com/en/homepage",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no carga."
+      "note": "segments: the website does not load."
     }
   ],
   "membership_required": null,

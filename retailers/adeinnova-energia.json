@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://www.energia.adeinnova.com/",
-      "note": "Página de gestor energético: eficiencia de 'la teva llar, edifici o instal.lació'; Adeinnova Energia, S.L. CIF B25794207; sin oferta de suministro ni precios."
+      "note": "Energy manager page: efficiency of 'la teva llar, edifici o instal.lació'; Adeinnova Energia, S.L. CIF B25794207; no supply offer or prices."
     },
     {
       "url": "https://www.energia.adeinnova.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: servicios de eficiencia, sin oferta de suministro."
+      "note": "segments: efficiency services, no supply offer."
     }
   ],
   "membership_required": null,

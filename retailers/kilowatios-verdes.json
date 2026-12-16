@@ -31,12 +31,12 @@
   "evidence": [
     {
       "url": "https://kverdes.eu/tarifa-de-luz/",
-      "note": "'Particulares - Kverdes'; 'Tarifa Ajustada': potencia y energía 'siempre a precio de coste'; estudio gratuito; sin cuota ni precios publicados."
+      "note": "'Particulares - Kverdes'; 'Tarifa Ajustada': power and energy 'siempre a precio de coste'; free study; no published fee or prices."
     },
     {
       "url": "https://kverdes.eu/tarifa-de-luz/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'Tarifas Hogar | Tarifas Empresa'."
+      "note": "segments: menu 'Tarifas Hogar | Tarifas Empresa'."
     }
   ],
   "membership_required": null,

@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://www.activaenergia.es/",
-      "note": "Redirige a activaenergia.com. Sección 'HOGAR'. 'Tarifas de luz Activa PFijo 2.0TD 0,179200 €/kWh de energía base'. No dice si incluye impuestos."
+      "note": "Redirects to activaenergia.com. 'HOGAR' section. 'Tarifas de luz Activa PFijo 2.0TD 0,179200 €/kWh de energía base'. Does not say whether taxes are included."
     },
     {
       "url": "https://www.activaenergia.com/",
@@ -39,7 +39,7 @@
     {
       "url": "https://www.activaenergia.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: sección 'HOGAR'; 2.0TD."
+      "note": "segments: 'HOGAR' section; 2.0TD."
     }
   ],
   "membership_required": null,

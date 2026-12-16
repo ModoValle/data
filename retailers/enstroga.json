@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://enstroga.es/tarifas",
-      "note": "'Tarifas para hogares y empresas'; sin precios."
+      "note": "'Tarifas para hogares y empresas'; no prices."
     },
     {
       "url": "https://enstroga.es/",
@@ -45,7 +45,7 @@
     {
       "url": "https://enstroga.es/tarifas",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: hogares y empresas."
+      "note": "segments: households and businesses."
     }
   ],
   "membership_required": null,

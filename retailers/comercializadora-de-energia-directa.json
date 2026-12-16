@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.edirecta.es",
-  "website": null,
+  "website": "https://www.edirecta.es",
   "scope": [
     "P",
     "SB",
@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://www.edirecta.es/",
-      "note": "La web devuelve 403 a curl y al navegador, y no se pudo leer con el lector web; la búsqueda no aporta contenido oficial."
+      "note": "The website returns 403 to curl and to the browser, and could not be read with the web reader; search provides no official content."
     },
     {
       "url": "https://www.edirecta.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: web no accesible."
+      "note": "segments: website not accessible."
     }
   ],
   "membership_required": null,

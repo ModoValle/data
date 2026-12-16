@@ -31,16 +31,16 @@
   "evidence": [
     {
       "url": "https://comercial.respiraenergia.com/",
-      "note": "respiraenergia.com redirige a comercial.respiraenergia.com, la misma web usada para RESPIRA ENERGIA MEDITERRANIA (clasificada no_public_prices)."
+      "note": "respiraenergia.com redirects to comercial.respiraenergia.com, the same website used for RESPIRA ENERGIA MEDITERRANIA (classified no_public_prices)."
     },
     {
       "url": "https://comercial.respiraenergia.com/llars/",
-      "note": "'Llars, comunitats veïnals i administracions de finques'; sin precios propios publicados."
+      "note": "'Llars, comunitats veïnals i administracions de finques'; no prices of its own published."
     },
     {
       "url": "https://comercial.respiraenergia.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: llars, comunitats veïnals; empresas y pymes."
+      "note": "segments: homes (llars), neighbours' associations; businesses and SMEs."
     }
   ],
   "membership_required": null,

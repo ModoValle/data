@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "https://ourgreenenergy.es",
-  "website": null,
+  "website": "https://ourgreenenergy.es",
   "scope": [
     "P"
   ],
@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://ourgreenenergy.es/",
-      "note": "Sin respuesta (curl 000) en https, http y www; el lector web también falló (la conexión se cortó). Búsqueda por nombre: solo directorios de empresas."
+      "note": "No response (curl 000) over https, http and www; the web reader also failed (the connection was dropped). Search by name: business directories only."
     },
     {
       "url": "https://ourgreenenergy.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: web caída."
+      "note": "segments: website down."
     }
   ],
-  "conditions": "Reintentos tras el primer intento del lote.",
+  "conditions": "Retried after the first attempt.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 5,
   "membership_required": null,

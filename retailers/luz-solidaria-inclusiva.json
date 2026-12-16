@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://luzinclusiva.com/",
-      "note": "'Luz Inclusiva es una compañía de multiservicios energéticos dirigida a empresas del sector energético'; inclusión laboral. No ofrece tarifas a hogares."
+      "note": "'Luz Inclusiva es una compañía de multiservicios energéticos dirigida a empresas del sector energético'; labour inclusion. Does not offer tariffs to households."
     },
     {
       "url": "https://luzinclusiva.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: multiservicios para empresas del sector energético."
+      "note": "segments: multi-services for companies in the energy sector."
     }
   ],
   "membership_required": null,

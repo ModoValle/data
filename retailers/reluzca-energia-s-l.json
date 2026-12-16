@@ -38,12 +38,12 @@
   "evidence": [
     {
       "url": "https://reluzca.es/particulares/luz-a-precio-de-coste/",
-      "note": "Menú Particulares / Empresas. 'pagarás la luz a precio de coste ... por una pequeña cuota de gestión'; el importe de la cuota no se publica."
+      "note": "Menu Particulares / Empresas. 'pagarás la luz a precio de coste ... por una pequeña cuota de gestión'; the fee amount is not published."
     },
     {
       "url": "https://reluzca.es/particulares/luz-a-precio-de-coste/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: menú Particulares, Empresas."
+      "note": "segments: menu Particulares, Empresas."
     }
   ],
   "membership_required": null,

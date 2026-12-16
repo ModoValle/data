@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.nextenergyplus.com/",
-      "note": "'Tarifas de luz · hasta 15 kW'; Tarifa Indexada 'Precio de mercado + 0,030 €/kWh de cuota de gestión'; 'Precio Fijo 24 h 0,221€/kWh'; opción 'Incluir impuestos (precios sin impuestos)'. curl devolvió 429; leída con el lector web."
+      "note": "'Tarifas de luz · hasta 15 kW'; indexed tariff 'Precio de mercado + 0,030 €/kWh de cuota de gestión'; 'Precio Fijo 24 h 0,221€/kWh'; option 'Incluir impuestos (precios sin impuestos)'. curl returned 429; read with the web reader."
     },
     {
       "url": "https://www.nextenergyplus.com/",
@@ -44,7 +44,7 @@
       "note": "segments: 'A precio de mercado o con un precio fijo, para hogares y negocios'."
     }
   ],
-  "conditions": "Indexada con cuota de gestión propia publicada.",
+  "conditions": "Indexed with its own management fee published.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

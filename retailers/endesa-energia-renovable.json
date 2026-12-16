@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "endesa-energia-renovable",
+  "name": "ENDESA ENERGÍA RENOVABLE, S.L.",
+  "tax_id": "B88298864",
+  "census_entries": [
+    {
+      "code": "R2-779",
+      "status": "deregistered",
+      "registered_at": "2019-07-22",
+      "deregistered_at": "2025-03-12"
+    }
+  ],
+  "census_website": "www.endesa.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

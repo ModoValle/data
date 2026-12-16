@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.aizenenergia.com/",
-      "note": "Portada genérica ('Energía inteligente para un futuro sostenible'; 'Tarifas de Luz' como servicio); el enlace 'Luz' lleva al área de clientes. Sin precios."
+      "note": "Generic home page ('Energía inteligente para un futuro sostenible'; 'Tarifas de Luz' as a service); the 'Luz' link leads to the customer area. No prices."
     },
     {
       "url": "https://www.aizenenergia.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró a qué tipo de clientes vende suministro; 'hogar o negocio' solo en 'Asesoría personalizada para mejorar el uso de la energía'."
+      "note": "segments: could not find which type of customers it sells supply to; 'hogar o negocio' only in 'Asesoría personalizada para mejorar el uso de la energía'."
     }
   ],
-  "conditions": "No queda claro el público ni hay precios. Revisar a mano. Segunda revisión 2026-12-16: sin sitemap; enlaces solo a área de clientes. Sin tarifas visibles.",
-  "checked_at": "2026-12-16T11:47:52+01:00",
+  "conditions": "Target audience unclear and no prices. Second review 2026-12-16: no sitemap; links only to the customer area. No visible tariffs.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

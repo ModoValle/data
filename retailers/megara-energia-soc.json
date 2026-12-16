@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://www.megaraenergia.com/tarifas/",
-      "note": "'Nuevas tarifas eléctricas para empresas y particulares'; tabla 'Precio total energía (€/kWh)' sin valores; tarifas indexadas; compensación de excedentes 0.1038 €/kWh."
+      "note": "'Nuevas tarifas eléctricas para empresas y particulares'; 'Precio total energía (€/kWh)' table without values; indexed tariffs; surplus compensation 0.1038 €/kWh."
     },
     {
       "url": "https://www.megaraenergia.com/hazte-socio/",
-      "note": "Cooperativa con opción '¡Hazte socio!'; no se dice que sea obligatorio para contratar."
+      "note": "Cooperative with a '¡Hazte socio!' option; does not say membership is mandatory to sign up."
     },
     {
       "url": "https://www.megaraenergia.com/tarifas/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: empresas y particulares."
+      "note": "segments: businesses and private customers."
     }
   ],
   "membership_required": null,

@@ -38,18 +38,18 @@
   "evidence": [
     {
       "url": "https://nordy.es/tarifas",
-      "note": "escandinavaelectricidad.es redirige a nordy.es. 'Tarifas para tu hogar'; 'Tarifa 24 Horas 0,179 €/kWh sin IVA'; selector 'Sin IVA | Con IVA'."
+      "note": "escandinavaelectricidad.es redirects to nordy.es. 'Tarifas para tu hogar'; 'Tarifa 24 Horas 0,179 €/kWh sin IVA'; selector 'Sin IVA | Con IVA'."
     },
     {
       "url": "https://nordy.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menú 'Hogares | Negocios | Empresas e industria'."
+      "note": "segments: menu 'Hogares | Negocios | Empresas e industria'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Marca Nordy.",
+  "conditions": "Brand Nordy.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 2
 }

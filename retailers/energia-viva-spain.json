@@ -36,16 +36,16 @@
   "evidence": [
     {
       "url": "https://energia-viva.com/",
-      "note": "Menú 'Hogar | Empresas'; pie 'Electricidad para Hogar | Electricidad para Empresa'; sin precios."
+      "note": "Menu 'Hogar | Empresas'; footer 'Electricidad para Hogar | Electricidad para Empresa'; no prices."
     },
     {
       "url": "https://energia-viva.com/hogar/",
-      "note": "La página Hogar devuelve 404 ('No se ha podido encontrar la página')."
+      "note": "The Hogar page returns 404 ('No se ha podido encontrar la página')."
     },
     {
       "url": "https://energia-viva.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: Hogar y Empresas."
+      "note": "segments: Hogar and Empresas."
     }
   ],
   "membership_required": null,

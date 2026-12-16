@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.enerli.es/preguntas-frecuentes",
-      "note": "FAQ de atención al cliente de ENERGIA LIBRE COMERCIALIZADORA S.L.U. (lecturas, pagos, reclamaciones); no dice a quién vende ni publica precios."
+      "note": "Customer service FAQ of ENERGIA LIBRE COMERCIALIZADORA S.L.U. (meter readings, payments, complaints); does not say who it sells to or publish prices."
     },
     {
       "url": "https://www.enerli.es/preguntas-frecuentes",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: sin información de clientes."
+      "note": "segments: no customer information."
     }
   ],
   "membership_required": null,

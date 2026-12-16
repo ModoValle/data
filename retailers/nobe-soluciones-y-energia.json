@@ -31,7 +31,7 @@
   "evidence": [
     {
       "url": "https://nobe.es/particulares/tarifas-nobe/",
-      "note": "Tarifas para particulares 2.0TD: 'Precio sin impuestos' energía 0,159569 €/kWh; 'Precio con impuestos' 0,202950 €/kWh."
+      "note": "2.0TD tariffs for private customers: 'Precio sin impuestos' energy 0,159569 €/kWh; 'Precio con impuestos' 0,202950 €/kWh."
     },
     {
       "url": "https://nobe.es/",
@@ -40,7 +40,7 @@
     {
       "url": "https://nobe.es/particulares/tarifas-nobe/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: hogar, comunidad de propietarios y empresa."
+      "note": "segments: home, homeowners' association and business."
     }
   ],
   "membership_required": null,

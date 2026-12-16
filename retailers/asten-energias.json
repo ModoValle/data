@@ -33,7 +33,7 @@
     },
     {
       "url": "https://astenenergias.com/oferta/",
-      "note": "'Actualmente no tenemos posibilidad de firmar nuevos contratos.' Los precios siguen publicados en la portada."
+      "note": "'Actualmente no tenemos posibilidad de firmar nuevos contratos.' Prices are still published on the home page."
     },
     {
       "url": "https://astenenergias.com/",
@@ -46,8 +46,8 @@
       "note": "accepting_new_customers: 'Actualmente no tenemos posibilidad de firmar nuevos contratos.'"
     }
   ],
-  "conditions": "No admite nuevas contrataciones ahora mismo, pero publica precio para particulares.",
-  "checked_at": "2026-12-16T12:32:09+01:00",
+  "conditions": "Not accepting new contracts right now, but publishes a price for private customers.",
+  "checked_at": "2026-12-16T12:34:00+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

@@ -35,11 +35,11 @@
     {
       "url": "https://libresoy.es/ofertas?tipo=hogar",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'Tarifas de Luz para Hogar, Empresas y Más'; categorías 'Hogar | Empresas | Locales | Corporaciones'."
+      "note": "segments: 'Tarifas de Luz para Hogar, Empresas y Más'; categories 'Hogar | Empresas | Locales | Corporaciones'."
     }
   ],
-  "conditions": "No indica claramente si los precios incluyen impuestos.",
-  "checked_at": "2026-12-16T11:49:09+01:00",
+  "conditions": "Does not clearly state whether prices include taxes.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

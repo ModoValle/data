@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://drk.es/",
-      "note": "drkenergia.es redirige a drk.es. 'Hogar | Luz y gas explicados con claridad'; 'El precio del kWh se acuerda según las condiciones de tu propuesta'; sin precios publicados."
+      "note": "drkenergia.es redirects to drk.es. 'Hogar | Luz y gas explicados con claridad'; 'El precio del kWh se acuerda según las condiciones de tu propuesta'; no published prices."
     },
     {
       "url": "https://drk.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: Hogar, autónomos y PYME, Empresa."
+      "note": "segments: households, self-employed and SMEs, businesses."
     }
   ],
   "membership_required": null,

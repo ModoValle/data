@@ -30,18 +30,23 @@
   "evidence": [
     {
       "url": "https://www.curenergia.es/",
-      "note": "curl 403; leída con el lector web. 'Contrata la tarifa regulada de luz (PVPC), exclusiva para particulares y microempresas.' Sin importes."
+      "note": "curl 403; read with the web reader. 'Contrata la tarifa regulada de luz (PVPC), exclusiva para particulares y microempresas.' No amounts."
     },
     {
       "url": "https://www.curenergia.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
       "note": "segments: 'particulares y microempresas'."
+    },
+    {
+      "url": "https://www.curenergia.es/",
+      "checked_at": "2026-12-16T14:15:04+01:00",
+      "note": "Reference retailer (comercializadora de referencia, Iberdrola group) selling the regulated PVPC. Recheck on 2026-12-16: curl received 403 (Access Denied) on both attempts, so the page could not be re-read. The earlier reading with the web reader found no amounts. No link to public PVPC values could be verified, so it stays no_public_prices."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Comercializadora de referencia.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Reference retailer.",
+  "checked_at": "2026-12-16T14:15:04+01:00",
   "requests": 2
 }

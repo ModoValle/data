@@ -29,16 +29,16 @@
   "evidence": [
     {
       "url": "https://www.electedenergy.es",
-      "note": "Redirige a electedenergy.com."
+      "note": "Redirects to electedenergy.com."
     },
     {
       "url": "https://www.electedenergy.com/tarifas/",
-      "note": "'Porque practicamente estás mucho tiempo en casa. Necesitna menos de 15 Kw contratados. T.Energía 0,119999€/kWh'. No dice si incluye impuestos."
+      "note": "'Porque practicamente estás mucho tiempo en casa. Necesitna menos de 15 Kw contratados. T.Energía 0,119999€/kWh'. Does not say whether taxes are included."
     },
     {
       "url": "https://www.electedenergy.es",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: tarifas para menos de 15 kW, 'en casa'."
+      "note": "segments: tariffs for less than 15 kW, 'en casa'."
     }
   ],
   "membership_required": null,

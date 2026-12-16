@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://interenergia.es/",
-      "note": "curl devolvió 429; el lector web sí leyó la web: 'Hogares y empresas', tarifas indexadas. Sin precios publicados."
+      "note": "curl returned 429; the web reader did read the website: 'Hogares y empresas', indexed tariffs. No published prices."
     },
     {
       "url": "https://interenergia.es/",

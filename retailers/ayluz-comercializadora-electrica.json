@@ -29,12 +29,12 @@
   "evidence": [
     {
       "url": "https://www.ayluz.com/",
-      "note": "La web devuelve una página vacía a curl y al navegador; el lector web muestra 'comercializadora de confianza del sector empresarial e industrial'."
+      "note": "The website returns an empty page to curl and to the browser; the web reader shows 'comercializadora de confianza del sector empresarial e industrial'."
     },
     {
       "url": "https://www.ayluz.com/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: sector empresarial e industrial."
+      "note": "segments: business and industrial sector."
     }
   ],
   "membership_required": null,

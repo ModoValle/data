@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.gistain.es/",
-      "note": "La web del censo es la del Ayuntamiento de Gistaín."
+      "note": "The census website is that of the Gistaín Town Council."
     },
     {
       "url": "https://www.dphuesca.es/web/ayuntamiento-de-gistain/lachistabina",
-      "note": "Página 'LA CHISTABINA Comercializadora S.L.' dentro de la web municipal: solo email y teléfono. Sin tarifas ni clientes."
+      "note": "'LA CHISTABINA Comercializadora S.L.' page within the municipal website: email and phone only. No tariffs or customers."
     },
     {
       "url": "https://www.gistain.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: solo datos de contacto."
+      "note": "segments: contact details only."
     }
   ],
   "membership_required": null,

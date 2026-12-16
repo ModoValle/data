@@ -31,16 +31,16 @@
   "evidence": [
     {
       "url": "https://www.virtum.es/",
-      "note": "'pensada para que tu hogar o tu negocio puedan planificar sin sorpresas'; formulario con opción 'Hogar'."
+      "note": "'pensada para que tu hogar o tu negocio puedan planificar sin sorpresas'; form with a 'Hogar' option."
     },
     {
       "url": "https://www.virtum.es/tarifas/",
-      "note": "'Tarifas de luz y gas para empresas en Aragón'; precios publicados solo para 3.0TD y 6.1TD. No hay precios 2.0TD de hogar."
+      "note": "'Tarifas de luz y gas para empresas en Aragón'; prices published only for 3.0TD and 6.1TD. No household 2.0TD prices."
     },
     {
       "url": "https://www.virtum.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: 'tu hogar o tu negocio'; formulario Hogar, Autónomo, Empresa, Comunidad de propietarios, Ayuntamiento."
+      "note": "segments: 'tu hogar o tu negocio'; form Hogar, Autónomo, Empresa, Comunidad de propietarios, Ayuntamiento."
     }
   ],
   "membership_required": null,

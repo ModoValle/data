@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://energia.tormesh.com/",
-      "note": "'Tormesh — La Neo-Energética para empresas'; 'Neo-Energética B2B'; 'Y sí, también somos tu comercializadora. ... Energía eléctrica con registro R2-1122.' Sin precios. curl devolvió poco contenido; leída con el lector web."
+      "note": "'Tormesh — La Neo-Energética para empresas'; 'Neo-Energética B2B'; 'Y sí, también somos tu comercializadora. ... Energía eléctrica con registro R2-1122.' No prices. curl returned little content; read with the web reader."
     },
     {
       "url": "https://energia.tormesh.com/",
@@ -37,7 +37,7 @@
       "note": "segments: 'La Neo-Energética para empresas', 'B2B'."
     }
   ],
-  "conditions": "Solo empresas.",
+  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

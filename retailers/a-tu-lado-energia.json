@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://atuladoenergia.com/tarifas/",
-      "note": "Tarifa MILENIAL: consumo 0,135959 €/kWh y 0,172921 €/kWh; Discriminación Horaria: Punta 0,213420, Llano 0,134353, Valle 0,109399 €/kWh. Botón 'Mostrar precios con Impuestos'."
+      "note": "Tarifa MILENIAL: consumption 0,135959 €/kWh and 0,172921 €/kWh; Discriminación Horaria: Punta 0,213420, Llano 0,134353, Valle 0,109399 €/kWh. Button 'Mostrar precios con Impuestos'."
     },
     {
       "url": "https://atuladoenergia.com/",

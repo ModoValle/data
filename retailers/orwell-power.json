@@ -29,16 +29,16 @@
   "evidence": [
     {
       "url": "https://www.holaluz.com/",
-      "note": "'Somos tu compañía de luz, gas y placas solares'; 'te ofrecemos la cuota que mejor se adapta a ti'; clientes hablan de sus viviendas. Sin precios publicados."
+      "note": "'Somos tu compañía de luz, gas y placas solares'; 'te ofrecemos la cuota que mejor se adapta a ti'; customers talk about their homes. No published prices."
     },
     {
       "url": "https://www.holaluz.com/luz-justa",
-      "note": "'personalizamos tu cuota para que pagues lo justo'; 'Calcula tu cuota'. Sin importe."
+      "note": "'personalizamos tu cuota para que pagues lo justo'; 'Calcula tu cuota'. No amount."
     },
     {
       "url": "https://www.holaluz.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: viviendas; cuota personalizada."
+      "note": "segments: homes; custom fee."
     }
   ],
   "membership_required": null,

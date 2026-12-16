@@ -29,12 +29,12 @@
   "evidence": [
     {
       "url": "https://evoluz.es/",
-      "note": "'Acompañamos a las empresas en la implementación de medidas que mejoran su eficiencia energética'; comercialización para empresas."
+      "note": "'Acompañamos a las empresas en la implementación de medidas que mejoran su eficiencia energética'; supply for businesses."
     },
     {
       "url": "https://evoluz.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: empresas."
+      "note": "segments: businesses."
     }
   ],
   "membership_required": null,

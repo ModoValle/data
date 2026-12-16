@@ -28,11 +28,11 @@
     {
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; no hay web."
+      "note": "segments: nothing found; no website."
     }
   ],
-  "conditions": "Sin web en el censo. Una búsqueda rápida solo devuelve directorios de empresas, ninguna web propia. Segunda revisión 2026-12-16: nueva búsqueda por nombre solo devuelve directorios de empresas; no se encontró web propia.",
-  "checked_at": "2026-12-16T11:56:00+01:00",
+  "conditions": "No website in the census. A quick search only returns business directories, no website of its own. Second review 2026-12-16: new search by name only returns business directories; no website of its own found.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

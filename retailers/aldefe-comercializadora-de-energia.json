@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://www.aldefenergia.com/formulario-de-contacto.html",
-      "note": "La web solo muestra datos de contacto y un formulario; no dice a quién vende ni publica precios."
+      "note": "The website only shows contact details and a form; it does not say who it sells to or publish prices."
     },
     {
       "url": "https://www.aldefenergia.com/formulario-de-contacto.html",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: solo contacto."
+      "note": "segments: contact details only."
     }
   ],
   "membership_required": null,

@@ -38,12 +38,12 @@
   "evidence": [
     {
       "url": "https://www.gbpenergia.com/hogares/",
-      "note": "globalbiosfera.com redirige a gbpenergia.com. Sección HOGARES: 'te ayudamos a ahorrar en la factura de la luz'; sin precios."
+      "note": "globalbiosfera.com redirects to gbpenergia.com. HOGARES section: 'te ayudamos a ahorrar en la factura de la luz'; no prices."
     },
     {
       "url": "https://www.gbpenergia.com/hogares/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'HOGARES | NEGOCIOS | EMPRESAS'."
+      "note": "segments: menu 'HOGARES | NEGOCIOS | EMPRESAS'."
     }
   ],
   "membership_required": null,

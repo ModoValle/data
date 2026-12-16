@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://dueroluzenergia.com/soluciones-consumo-energetico/",
-      "note": "'Tarifas para hogar ... opciones fijas o indexadas'; sin precios publicados."
+      "note": "'Tarifas para hogar ... opciones fijas o indexadas'; no published prices."
     },
     {
       "url": "https://dueroluzenergia.com/soluciones-consumo-energetico/",
@@ -38,7 +38,7 @@
       "note": "segments: 'Comercializadora de energía para hogar, empresa e organismos públicos'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

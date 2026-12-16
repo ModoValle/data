@@ -31,20 +31,20 @@
   "evidence": [
     {
       "url": "https://enex.es/tarifa-plana",
-      "note": "Tarifa Plana: cuota fija calculada con tu consumo real; sin precios publicados."
+      "note": "Tarifa Plana: fixed fee calculated from your actual consumption; no published prices."
     },
     {
       "url": "https://enex.es/",
-      "note": "'Sube tu factura y comprueba cuánto pagarías'; 'Nadie entra en tu casa'; oferta personalizada."
+      "note": "'Sube tu factura y comprueba cuánto pagarías'; 'Nadie entra en tu casa'; custom offer."
     },
     {
       "url": "https://enex.es/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'la tarifa que elijas (2.0TD doméstica o 3.0TD pyme)'; sección 'Tarifa plana | Comunidad de vecinos' ('en las viviendas que se apunten y en las zonas comunes')."
+      "note": "segments: 'la tarifa que elijas (2.0TD doméstica o 3.0TD pyme)'; section 'Tarifa plana | Comunidad de vecinos' ('en las viviendas que se apunten y en las zonas comunes')."
     }
   ],
-  "conditions": "Vende a hogares con oferta personalizada a partir de la factura; no publica precios unitarios.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Sells to households with a custom offer based on the bill; does not publish unit prices.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

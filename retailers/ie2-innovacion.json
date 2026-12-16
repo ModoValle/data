@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ie2-innovacion",
+  "name": "IE2 INNOVACION, S.L.U.",
+  "tax_id": "B39829197",
+  "census_entries": [
+    {
+      "code": "R2-670",
+      "status": "deregistered",
+      "registered_at": "2016-12-12",
+      "deregistered_at": "2018-03-23"
+    }
+  ],
+  "census_website": "www.jadeenergia.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

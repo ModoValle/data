@@ -37,7 +37,7 @@
   "evidence": [
     {
       "url": "https://servinergia.com/tarifas-de-luz/",
-      "note": "'Servihogar | Tarifa ideal para particulares'; precios solo como mínimo: 'Servinergia hogar P1: Desde 0,135900€'; un precio 'desde' no es un precio concreto."
+      "note": "'Servihogar | Tarifa ideal para particulares'; prices only as a minimum: 'Servinergia hogar P1: Desde 0,135900€'; a 'desde' price is not a specific price."
     },
     {
       "url": "https://servinergia.com/tarifas-de-luz/",
@@ -45,7 +45,7 @@
       "note": "segments: 'tarifas de luz para particulares y empresas'; 'Energia estable | La tarifa de luz ideal para pequeños negocios y comunidades de vecinos'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: solo precios 'desde'.",
+  "conditions": "Second review 2026-12-16: only 'desde' prices.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

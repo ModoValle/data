@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "https://shareyourenergy.es/",
-  "website": null,
+  "website": "https://shareyourenergy.es/",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://shareyourenergy.es/",
-      "note": "La web del censo no responde (curl, lector web y navegador sin interfaz). La búsqueda solo devuelve directorios y comparadores de terceros."
+      "note": "The census website does not respond (curl, web reader and headless browser). Search only returns third-party directories and comparators."
     },
     {
       "url": "https://shareyourenergy.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: web caída."
+      "note": "segments: website down."
     }
   ],
   "membership_required": null,

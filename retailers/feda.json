@@ -30,22 +30,22 @@
   "evidence": [
     {
       "url": "https://www.feda.ad/cat/index.aspx",
-      "note": "La URL del censo da 404; la portada https://www.feda.ad/ carga."
+      "note": "The census URL returns 404; the home page https://www.feda.ad/ loads."
     },
     {
       "url": "https://www.feda.ad/per-particulars/tarifes",
-      "note": "'Tarifes particulars': tarifa BDP, término de energía 0,1266 €/kWh; discriminación horaria 0,1397 €/kWh. Tarifas reguladas de Andorra (BOPA). La facturación incluye IGI."
+      "note": "'Tarifes particulars': BDP tariff, energy term 0,1266 €/kWh; time-of-use 0,1397 €/kWh. Regulated Andorran tariffs (BOPA). Billing includes IGI."
     },
     {
       "url": "https://www.feda.ad/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: 'Per a particulars' y 'Per a empreses'."
+      "note": "segments: 'Per a particulars' and 'Per a empreses'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Suministrador de Andorra; tarifas reguladas andorranas.",
+  "conditions": "Andorran supplier; regulated Andorran tariffs.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

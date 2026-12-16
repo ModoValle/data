@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.sampolenergia.com/planes/plan-rentabilidad/",
-      "note": "Plan Rentabilidad, 'tarifa de luz para el hogar': energía a precio de mercado + 'Costes de Gestión 0,008 €/kWh'. Pestañas 'SIN IMPUESTOS' y 'CON IMPUESTOS' (con impuestos 0,010175 €/kWh)."
+      "note": "Plan Rentabilidad, 'tarifa de luz para el hogar': energy at market price + 'Costes de Gestión 0,008 €/kWh'. 'SIN IMPUESTOS' and 'CON IMPUESTOS' tabs (with taxes 0,010175 €/kWh)."
     },
     {
       "url": "https://www.sampolenergia.com/",
@@ -51,7 +51,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Indexada con coste de gestión propio publicado.",
+  "conditions": "Indexed with its own management cost published.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

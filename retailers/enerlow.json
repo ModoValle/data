@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://enerlow.es/",
-      "note": "'Una propuesta para tu suministro... En casa, en tu negocio y en tu industria'; '2.0TD Hogares y pequeños negocios'; precios solo en la propuesta. Leída con el lector web (HTML casi vacío, JS)."
+      "note": "'Una propuesta para tu suministro... En casa, en tu negocio y en tu industria'; '2.0TD Hogares y pequeños negocios'; prices only in the proposal. Read with the web reader (almost empty HTML, JS)."
     },
     {
       "url": "https://enerlow.es/",
@@ -46,7 +46,7 @@
       "note": "segments: 'En casa, en tu negocio y en tu industria'; '2.0TD Hogares y pequeños negocios'."
     }
   ],
-  "conditions": "Marca Enerlow (Ladywarsaw Investment, S.L.). Segunda revisión 2026-12-16.",
+  "conditions": "Brand Enerlow (Ladywarsaw Investment, S.L.). Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

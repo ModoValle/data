@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "atel-energia",
+  "name": "ATEL ENERGÍA, S.A.",
+  "tax_id": "A63952477",
+  "census_entries": [
+    {
+      "code": "R2-260",
+      "status": "deregistered",
+      "registered_at": "2006-02-27",
+      "deregistered_at": "2011-01-21"
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

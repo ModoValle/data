@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.enermia.es",
-  "website": null,
+  "website": "https://www.enermia.es",
   "scope": [
     "P",
     "SB",
@@ -33,16 +33,16 @@
   "evidence": [
     {
       "url": "https://www.enermia.es/",
-      "note": "Error de certificado SSL (no coincide el nombre); el lector web devuelve 500."
+      "note": "SSL certificate error (name mismatch); the web reader returns 500."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; la web no carga."
+      "note": "segments: nothing found; the website does not load."
     }
   ],
-  "conditions": "Web inaccesible el 2026-12-16. Segunda revisión 2026-12-16: reintentos (https con -k devuelve 403, certificado de otro dominio; lector web 500/rechazo). Búsqueda sin web alternativa clara.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Website unreachable on 2026-12-16. Second review 2026-12-16: retries (https with -k returns 403, certificate of another domain; web reader 500/rejected). Search found no clear alternative website.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 9,
   "membership_required": null,
   "service_area": null,

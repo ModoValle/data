@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://uborasolar.com/ubora-energy/",
-      "note": "'Cámbiate a UboraEnergy y empieza a pagar tu luz con una comercializadora cercana'; 'Gestionamos el cambio de comercializadora por ti'. Habla de 'muchas personas' pero no dice a qué tipo de cliente vende; sin precios."
+      "note": "'Cámbiate a UboraEnergy y empieza a pagar tu luz con una comercializadora cercana'; 'Gestionamos el cambio de comercializadora por ti'. Talks about 'muchas personas' but does not say which type of customer it sells to; no prices."
     },
     {
       "url": "https://uborasolar.com/ubora-energy/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la página no dice a quién vende el suministro."
+      "note": "segments: the page does not say who it sells supply to."
     }
   ],
-  "conditions": "Segunda revisión dentro del lote.",
+  "conditions": "Second review.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

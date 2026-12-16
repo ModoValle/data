@@ -39,11 +39,11 @@
   "evidence": [
     {
       "url": "https://www.jovenergia.es/electricidad-y-gas",
-      "note": "'Para tu hogar, tu negocio o tu comunidad. Una propuesta adaptada a cómo consumes'; propuestas personalizadas, sin precios publicados."
+      "note": "'Para tu hogar, tu negocio o tu comunidad. Una propuesta adaptada a cómo consumes'; custom proposals, no published prices."
     },
     {
       "url": "https://www.jovenergia.es/portfolio-productos",
-      "note": "Segunda revisión: portfolio para profesionales en plataforma externa; sin precios."
+      "note": "Second review: portfolio for professionals on an external platform; no prices."
     },
     {
       "url": "https://www.jovenergia.es/electricidad-y-gas",
@@ -51,7 +51,7 @@
       "note": "segments: 'Para tu hogar, tu negocio o tu comunidad'; selector 'Mi hogar | Mi empresa | Mi comunidad'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

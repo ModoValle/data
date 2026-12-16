@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.beroil.es/beroil-energia/",
-      "note": "Web de Beroil (gasóleo a domicilio): 'compañía comercializadora de luz y gas'. 'Residencial' aparece como sector del gasóleo. No dice a qué clientes vende luz ni publica precios."
+      "note": "Beroil website (home heating oil): 'compañía comercializadora de luz y gas'. 'Residencial' appears as a heating-oil sector. Does not say which customers it sells electricity to or publish prices."
     },
     {
       "url": "https://www.beroil.es/beroil-energia/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no se dice a qué clientes vende luz."
+      "note": "segments: does not say which customers it sells electricity to."
     }
   ],
   "membership_required": null,

@@ -30,28 +30,28 @@
   "evidence": [
     {
       "url": "https://www.serosense.com/llum/",
-      "note": "'Llum per a particulars i empreses'; la página no muestra ningún precio (leída con el lector web)."
+      "note": "'Llum per a particulars i empreses'; the page shows no price (read with the web reader)."
     },
     {
       "url": "https://www.serosense.com/",
-      "note": "'Il·lumina la teva llar amb energia de Lleida'; luz, fibra y móvil."
+      "note": "'Il·lumina la teva llar amb energia de Lleida'; electricity, fibre and mobile."
     },
     {
       "url": "https://www.serosense.com/llum/",
-      "note": "La página Llum tiene el enlace \"Consulta tarifes\" a https://serosense.cat/."
+      "note": "The Llum page has the link \"Consulta tarifes\" to https://serosense.cat/."
     },
     {
       "url": "https://serosense.cat/",
-      "note": "Sección Llar: \"Llum a 0,119995 €/kWh\"; tarifas Fix 24h, Tarifa indexada 2.0TD, Tarifa indexada +10. Pie legal: ELECTRICA SEROSENSE, S.L., CIF B25051947."
+      "note": "Llar section: \"Llum a 0,119995 €/kWh\"; tariffs Fix 24h, Tarifa indexada 2.0TD, Tarifa indexada +10. Legal footer: ELECTRICA SEROSENSE, S.L., CIF B25051947."
     },
     {
       "url": "https://www.serosense.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú 'Llar | Empreses'."
+      "note": "segments: menu 'Llar | Empreses'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: los precios están en serosense.cat, dominio enlazado desde la web oficial. La página de tarifa dice \"Precios con impuestos\" pero muestra 0 €/kWh (probablemente cargado por JS), así que no se sabe si el 0,119995 incluye impuestos.",
-  "checked_at": "2026-12-16T11:51:41+01:00",
+  "conditions": "Second review 2026-12-16: the prices are on serosense.cat, a domain linked from the official website. The tariff page says \"Precios con impuestos\" but shows 0 €/kWh (probably loaded by JS), so it is unknown whether the 0,119995 includes taxes.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 7,
   "membership_required": null,
   "service_area": null,

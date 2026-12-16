@@ -36,11 +36,11 @@
   "evidence": [
     {
       "url": "https://www.naginienergia.com",
-      "note": "La web del censo redirige a lidera-energia.com."
+      "note": "The census website redirects to lidera-energia.com."
     },
     {
       "url": "https://lidera-energia.com/tarifas-particulares/",
-      "note": "'Tarifas para particulares'; 'Plan de Precio para HOGARES Y PARTICULARES'. La página de tarifas muestra '0,000 €/kWh Precio pendiente': sin precios reales."
+      "note": "'Tarifas para particulares'; 'Plan de Precio para HOGARES Y PARTICULARES'. The tariffs page shows '0,000 €/kWh Precio pendiente': no real prices."
     },
     {
       "url": "https://www.naginienergia.com",

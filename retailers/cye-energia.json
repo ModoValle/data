@@ -33,16 +33,16 @@
   "evidence": [
     {
       "url": "https://cye-energia.com/tarifas-electricas-hogar/",
-      "note": "'Tarifas Eléctricas Hogar'; 'Tarifa 2.0TD ... Para hogares y pequeños' (render con navegador)."
+      "note": "'Tarifas Eléctricas Hogar'; 'Tarifa 2.0TD ... Para hogares y pequeños' (rendered with a browser)."
     },
     {
       "url": "https://cye-energia.com/tarifa-electricidad-20td/",
-      "note": "Tarifa 2.0TD: columnas 'Sin impuestos' y 'Con impuestos' (modalidad indexada, p. ej. energía Punta 0.245814 / 0.312643 €/kWh, promedio de 12 meses); 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'; modalidad fija. Leída con el lector web."
+      "note": "Tarifa 2.0TD: 'Sin impuestos' and 'Con impuestos' columns (indexed option, e.g. energy Punta 0.245814 / 0.312643 €/kWh, 12-month average); 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'; fixed option. Read with the web reader."
     },
     {
       "url": "https://cye-energia.com/tarifas-electricas-hogar/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'Hogar | Negocio | Autoconsumo'."
+      "note": "segments: menu 'Hogar | Negocio | Autoconsumo'."
     }
   ],
   "membership_required": null,

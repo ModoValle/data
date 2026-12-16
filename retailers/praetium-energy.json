@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://praetium-energy.github.io/site/",
-      "note": "'dedicada a optimizar el consumo energético para empresas'; 'Adquisición de Energía Industrial'. Sin oferta para hogares."
+      "note": "'dedicada a optimizar el consumo energético para empresas'; 'Adquisición de Energía Industrial'. No household offer."
     },
     {
       "url": "https://praetium-energy.github.io/site/",
@@ -37,7 +37,7 @@
       "note": "segments: 'para empresas'; 'Adquisición de Energía Industrial'."
     }
   ],
-  "conditions": "Web en github.io indicada en el censo. Solo empresas/industria.",
+  "conditions": "github.io website listed in the census. Businesses/industry only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 1,
   "membership_required": null,

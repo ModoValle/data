@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.enercoop.es",
-  "website": null,
+  "website": "https://www.enercoop.es",
   "scope": [
     "P"
   ],
@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.grupoenercoop.es/",
-      "note": "La web del censo (enercoop.es) redirige a grupoenercoop.es, que corta la conexión (curl y lector web)."
+      "note": "The census website (enercoop.es) redirects to grupoenercoop.es, which drops the connection (curl and web reader)."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; la web no carga."
+      "note": "segments: nothing found; the website does not load."
     }
   ],
-  "conditions": "Web inaccesible el 2026-12-16. Segunda revisión 2026-12-16: reintentos de grupoenercoop.es (https/http, con y sin www) sin respuesta; lector web tampoco. Búsqueda sin web alternativa.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Website unreachable on 2026-12-16. Second review 2026-12-16: retries of grupoenercoop.es (https/http, with and without www) with no response; web reader neither. Search found no alternative website.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 12,
   "membership_required": null,
   "service_area": null,

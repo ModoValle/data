@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.aeqenergia.com/",
-      "note": "Menú 'Pymes y Autónomos | Gran Empresa | Comunidades | Generadores de Energía'. Sin hogares."
+      "note": "Menu 'Pymes y Autónomos | Gran Empresa | Comunidades | Generadores de Energía'. No households."
     },
     {
       "url": "https://www.aeqenergia.com/",
@@ -54,7 +54,7 @@
     "todo el territorio nacional excepto Ceuta y Melilla"
   ],
   "accepting_new_customers": null,
-  "conditions": "Entidad distinta de AEQ W2M (aeq-energia, R2-1093), con otro NIF; misma web.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Different entity from AEQ W2M (aeq-energia, R2-1093), with a different NIF; same website.",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 1
 }

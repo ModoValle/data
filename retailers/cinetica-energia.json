@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://cineticaenergia.es/",
-      "note": "'Cinética Energía para empresas: luz y gas sin letra pequeña'; 'Luz para empresas'; 'Energía para comunidades de propietarios'. Sin oferta para hogares."
+      "note": "'Cinética Energía para empresas: luz y gas sin letra pequeña'; 'Luz para empresas'; 'Energía para comunidades de propietarios'. No offer for households."
     },
     {
       "url": "https://cineticaenergia.es/",
@@ -38,7 +38,7 @@
       "note": "segments: 'Luz para empresas'; 'Energía para comunidades de propietarios'."
     }
   ],
-  "conditions": "Solo empresas y comunidades.",
+  "conditions": "Businesses and communities only.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

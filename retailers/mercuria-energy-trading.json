@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.mercuria.com/",
-      "note": "La web del censo no responde con curl; el lector web muestra un grupo global de trading de materias primas y energía, sin oferta minorista para hogares."
+      "note": "The census website does not respond to curl; the web reader shows a global commodity and energy trading group, with no retail offer for households."
     },
     {
       "url": "https://www.mercuria.com/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: grupo de trading; sin mención a clientes domésticos."
+      "note": "segments: trading group; no mention of domestic customers."
     }
   ],
   "membership_required": null,

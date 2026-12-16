@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://electroroute.com/",
-      "note": "'Energy Services and Trading': trading, PPAs corporativos, route to market."
+      "note": "'Energy Services and Trading': trading, corporate PPAs, route to market."
     },
     {
       "url": "https://electroroute.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: trading y servicios a productores; sin oferta a hogares."
+      "note": "segments: trading and services to producers; no offer to households."
     }
   ],
   "membership_required": null,

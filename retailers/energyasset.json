@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://www.energyasset.es/",
-      "note": "'Tarifas personalizadas para autónomos y PYMES'; 'Autónomos - Pequeñas empresas - Grandes proyectos'. Leída con el lector web (HTML casi vacío, JS)."
+      "note": "'Tarifas personalizadas para autónomos y PYMES'; 'Autónomos - Pequeñas empresas - Grandes proyectos'. Read with the web reader (almost empty HTML, JS)."
     },
     {
       "url": "https://www.energyasset.es/",
@@ -38,7 +38,7 @@
       "note": "segments: 'Autónomos y pymes'."
     }
   ],
-  "conditions": "Solo autónomos y pymes.",
+  "conditions": "Self-employed and SMEs only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

@@ -28,12 +28,12 @@
   "evidence": [
     {
       "url": "https://www.trailstonegroup.com/",
-      "note": "Plataforma de trading y servicios financieros de energía; no venta minorista."
+      "note": "Energy trading and financial services platform; not retail sales."
     },
     {
       "url": "https://www.trailstonegroup.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: trading, no venta minorista."
+      "note": "segments: trading, not retail sales."
     }
   ],
   "membership_required": null,

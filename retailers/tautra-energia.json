@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://tautra.es/",
-      "note": "'Representación en el mercado eléctrico': 'Representamos a comercializadoras eléctricas que deseen reducir su factura en sus compras de energía frente a OMIE.' No vende a consumidores finales."
+      "note": "'Representación en el mercado eléctrico': 'Representamos a comercializadoras eléctricas que deseen reducir su factura en sus compras de energía frente a OMIE.' Does not sell to end consumers."
     },
     {
       "url": "https://tautra.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: representa a comercializadoras; no es venta minorista."
+      "note": "segments: represents retailers; not retail sales."
     }
   ],
   "membership_required": null,

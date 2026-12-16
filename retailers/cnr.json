@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.cnr.tm.fr/",
-      "note": "Web corporativa en francés: productor hidroeléctrico y gestor del Ródano; sin oferta minorista."
+      "note": "Corporate website in French: hydroelectric producer and manager of the Rhône; no retail offer."
     },
     {
       "url": "https://www.cnr.tm.fr/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: sin venta minorista visible; segments []."
+      "note": "segments: no retail sales visible; segments []."
     }
   ],
   "membership_required": null,

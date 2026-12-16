@@ -33,19 +33,19 @@
   "evidence": [
     {
       "url": "https://www.ibermaxenergy.com/",
-      "note": "Consultoría y eficiencia: 'Soluciones energéticas', 'Instalaciones Fotovoltaicas', 'Sistemas de Aerotermia'. No aparece 'comercializadora' ni suministro."
+      "note": "Consultancy and efficiency: 'Soluciones energéticas', 'Instalaciones Fotovoltaicas', 'Sistemas de Aerotermia'. Neither 'comercializadora' nor supply appears."
     },
     {
       "url": "https://www.ibermaxenergy.com/contacto/",
-      "note": "Solo datos de contacto."
+      "note": "Contact details only."
     },
     {
       "url": "https://www.ibermaxenergy.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la web es de consultoría/instalaciones y no ofrece suministro; 'hogar o negocio' se refiere a instalaciones solares. segments [] por la regla de la CTO (segments solo describe a quién vende una comercializadora real)."
+      "note": "segments: the website is about consultancy/installations and does not offer supply; 'hogar o negocio' refers to solar installations. segments [] because segments only describes who a real retailer sells to."
     }
   ],
-  "conditions": "Consultoría e instalaciones; no se ve venta de suministro. Caso límite.",
+  "conditions": "Consultancy and installations; no sale of supply visible. Borderline case.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

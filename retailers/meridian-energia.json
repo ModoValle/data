@@ -33,15 +33,15 @@
   "evidence": [
     {
       "url": "https://electrica-meridian.com/",
-      "note": "'Comercializadora de energía'; 'Cada cliente recibe una propuesta personalizada según su consumo'. Sin precios ni tipo de cliente."
+      "note": "'Comercializadora de energía'; 'Cada cliente recibe una propuesta personalizada según su consumo'. No prices or customer type."
     },
     {
       "url": "https://electrica-meridian.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la web no dice a qué tipo de cliente vende."
+      "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
-  "conditions": "Comercializadora con propuestas personalizadas; la web no dice si vende a hogares. Segunda revisión dentro del lote.",
+  "conditions": "Retailer with custom proposals; the website does not say whether it sells to households. Second review.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

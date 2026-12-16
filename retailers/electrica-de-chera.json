@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "electricadechera.ecsocial.com",
-  "website": null,
+  "website": "https://electricadechera.ecsocial.com",
   "scope": [
     "V"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://electricadechera.ecsocial.com/",
-      "note": "La web del censo no responde por https ni por http; el lector web da error. La búsqueda no encuentra otra web oficial."
+      "note": "The census website does not respond over https or http; the web reader gives an error. Search finds no other official website."
     },
     {
       "url": "https://electricadechera.ecsocial.com/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no carga."
+      "note": "segments: the website does not load."
     }
   ],
   "membership_required": null,

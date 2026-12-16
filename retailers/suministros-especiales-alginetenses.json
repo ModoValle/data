@@ -27,22 +27,22 @@
   "evidence": [
     {
       "url": "https://www.electricadealginet.com/tarifas-20td/",
-      "note": "'TARIFA ESTABLE 24H ... 0,129500 €/kWh'; por periodos P1 0,211843 €/kWh. No indica impuestos."
+      "note": "'TARIFA ESTABLE 24H ... 0,129500 €/kWh'; by periods P1 0,211843 €/kWh. Does not state taxes."
     },
     {
       "url": "https://www.electricadealginet.com/",
-      "note": "Cooperativa 'Suministros Especiales Alginetenses, Coop.V.'; menú 'ACCESO SOCIOS'."
+      "note": "Cooperative 'Suministros Especiales Alginetenses, Coop.V.'; menu 'ACCESO SOCIOS'."
     },
     {
       "url": "https://www.electricadealginet.com/tarifas-20td/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no dice a qué tipo de cliente vende."
+      "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Misma web que electrica-de-alginet (R2-331, comercializadora S.L.); cooperativa distinta.",
+  "conditions": "Same website as electrica-de-alginet (R2-331, the S.L. retailer); different cooperative.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 3
 }

@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://www.swapenergia.com/es/tarifas-de-luz/hogares/",
-      "note": "'Tarifas de luz para hogares'; tarifa indexada a OMIE 'RECOMENDADA PARA Clientes domésticos con tarifa 2.0 TD'; sin margen propio publicado."
+      "note": "'Tarifas de luz para hogares'; tariff indexed to OMIE 'RECOMENDADA PARA Clientes domésticos con tarifa 2.0 TD'; no margin of its own published."
     },
     {
       "url": "https://www.swapenergia.com/es/",
@@ -48,7 +48,7 @@
     {
       "url": "https://www.swapenergia.com/es/tarifas-de-luz/hogares/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'HOGARES | NEGOCIOS | EMPRESAS'."
+      "note": "segments: menu 'HOGARES | NEGOCIOS | EMPRESAS'."
     }
   ],
   "membership_required": null,

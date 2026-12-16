@@ -37,12 +37,12 @@
   "evidence": [
     {
       "url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
-      "note": "'ENERGÍA PARA EL HOGAR TARIFAS PARA CONSUMO DOMÉSTICO'; tarifa indexada con fórmula; solo aparece el componente regulado CC (0,0019 €/kWh), no el margen propio (render con navegador)."
+      "note": "'ENERGÍA PARA EL HOGAR TARIFAS PARA CONSUMO DOMÉSTICO'; indexed tariff with a formula; only the regulated CC component appears (0,0019 €/kWh), not its own margin (rendered with a browser)."
     },
     {
       "url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'Luz Hogares | Luz Negocios | Luz Empresas'; comunidades de propietarios."
+      "note": "segments: menu 'Luz Hogares | Luz Negocios | Luz Empresas'; homeowners' associations."
     }
   ],
   "membership_required": null,

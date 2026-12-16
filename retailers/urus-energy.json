@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://www.urusenergy.com/",
-      "note": "'URUS 24h 0,1169 €/kWh'; potencia P1 33,945 €/kW año; 'Precios sin impuesto eléctrico ni IVA'."
+      "note": "'URUS 24h 0,1169 €/kWh'; power P1 33,945 €/kW año; 'Precios sin impuesto eléctrico ni IVA'."
     },
     {
       "url": "https://www.urusenergy.com/particulares",
-      "note": "Página 'Hogares'."
+      "note": "'Hogares' page."
     },
     {
       "url": "https://www.urusenergy.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Hogares | Pymes y negocios | Grandes empresas'."
+      "note": "segments: menu 'Hogares | Pymes y negocios | Grandes empresas'."
     },
     {
       "url": "https://www.urusenergy.com/",
@@ -48,7 +48,7 @@
     }
   ],
   "conditions": null,
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": [

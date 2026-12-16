@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio",
-      "note": "Fijo Uniprecio 2.0TD, potencia ≤ 15kW: término de energía P1 0,236926 €/kWh y 0,301330 €/kWh, este último marcado 'Precio con impuestos incluidos'."
+      "note": "Fijo Uniprecio 2.0TD, power ≤ 15kW: energy term P1 0,236926 €/kWh and 0,301330 €/kWh, the latter marked 'Precio con impuestos incluidos'."
     },
     {
       "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz",
@@ -39,7 +39,7 @@
     {
       "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: menú 'Hogares' y 'Empresas'."
+      "note": "segments: menu 'Hogares' and 'Empresas'."
     }
   ],
   "membership_required": null,

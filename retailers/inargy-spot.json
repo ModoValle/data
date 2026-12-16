@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://www.inargy.com/",
-      "note": "'Inargy Investments — IA para los mercados energéticos'; 'especializándonos en la predicción del mercado spot eléctrico'; traders y analistas. Sin oferta minorista. Leída con el lector web (HTML casi vacío, JS)."
+      "note": "'Inargy Investments — IA para los mercados energéticos'; 'especializándonos en la predicción del mercado spot eléctrico'; traders and analysts. No retail offer. Read with the web reader (almost empty HTML, JS)."
     },
     {
       "url": "https://www.inargy.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; empresa de análisis/trading de mercados, sin venta minorista."
+      "note": "segments: nothing found; market analysis/trading company, no retail sales."
     }
   ],
-  "conditions": "Sin oferta de suministro a clientes finales.",
+  "conditions": "No supply offer to end customers.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

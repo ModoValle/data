@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://missuministros.es/",
-      "note": "'Suministros Propios: tu comercializadora de luz con condiciones claras'; 'Contratamos tu luz con condiciones claras, sin permanencia'. No dice a qué tipo de cliente vende ni publica precios. /preguntas-frecuentes da 404."
+      "note": "'Suministros Propios: tu comercializadora de luz con condiciones claras'; 'Contratamos tu luz con condiciones claras, sin permanencia'. Does not say which type of customer it sells to or publish prices. /preguntas-frecuentes returns 404."
     },
     {
       "url": "https://missuministros.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la web no dice a quién vende."
+      "note": "segments: the website does not say who it sells to."
     }
   ],
-  "conditions": "Segunda revisión dentro del lote: FAQ 404; sin más datos.",
+  "conditions": "Second review: FAQ 404; no further data.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

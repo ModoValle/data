@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://maisenerxia.com/luz/",
-      "note": "enerxiagalegamais.es redirige a maisenerxia.com. 'Máis Estable Única': energía 0,149 €/kWh en P1/P2/P3; 'Máis Estable' por tramos; 'Máis Justa' a coste de mercado con 'Coste de gestión'. No se indica si incluyen impuestos."
+      "note": "enerxiagalegamais.es redirects to maisenerxia.com. 'Máis Estable Única': energy 0,149 €/kWh in P1/P2/P3; 'Máis Estable' by tiers; 'Máis Justa' at market cost with 'Coste de gestión'. Does not state whether taxes are included."
     },
     {
       "url": "https://maisenerxia.com/luz/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: tarifas de luz; sección Empresas."
+      "note": "segments: electricity tariffs; Empresas section."
     }
   ],
   "membership_required": null,

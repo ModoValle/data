@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "https://www.on510.es",
-  "website": null,
+  "website": "https://www.on510.es",
   "scope": [
     "GC",
     "FL",
@@ -31,16 +31,16 @@
   "evidence": [
     {
       "url": "https://www.on510.es/",
-      "note": "La web del censo no responde (timeout con curl y con el lector web)."
+      "note": "The census website does not respond (timeout with curl and with the web reader)."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; la web no responde."
+      "note": "segments: nothing found; the website does not respond."
     }
   ],
-  "conditions": "Web inaccesible el 2026-12-16. Segunda revisión 2026-12-16: on510.es conecta pero no responde (timeout) en http/https; lector web también. Sigue inaccesible.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Website unreachable on 2026-12-16. Second review 2026-12-16: on510.es connects but does not respond (timeout) over http/https; web reader too. Still unreachable.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 11,
   "membership_required": null,
   "service_area": null,

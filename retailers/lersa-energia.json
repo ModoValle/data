@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://lersaenergia.com/es/inicio/",
-      "note": "Web con servicios (factura electrónica, nuevo suministro, cambio de potencia, baja, acceso y conexión); no muestra tarifas ni precios."
+      "note": "Website with services (e-bill, new supply, power change, cancellation, access and connection); shows no tariffs or prices."
     },
     {
       "url": "https://lersaenergia.com/es/inicio/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró a qué tipo de clientes vende ('Escoge la [tarifa] que mejor se adapte a tu consumo diario', sin indicar tipo de cliente)."
+      "note": "segments: could not find which type of customers it sells to ('Escoge la [tarifa] que mejor se adapte a tu consumo diario', without stating the customer type)."
     }
   ],
-  "conditions": "Parece comercializadora local ligada a distribuidora; no se ve oferta explícita para hogares ni precios. Revisar a mano. Segunda revisión 2026-12-16: la portada dice \"Ahorra con nuestras tarifas\" pero no enlaza ninguna página de tarifas ni muestra precios. Sigue unclear.",
-  "checked_at": "2026-12-16T11:47:35+01:00",
+  "conditions": "Looks like a local retailer linked to a distributor; no explicit household offer or prices visible. Second review 2026-12-16: the home page says \"Ahorra con nuestras tarifas\" but links no tariff page and shows no prices. Still unclear.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 5,
   "membership_required": null,
   "service_area": null,

@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://grupocox.com/",
-      "note": "La web del censo (coxenergy.es) redirige a la web corporativa del grupo Cox."
+      "note": "The census website (coxenergy.es) redirects to the corporate website of the Cox group."
     },
     {
       "url": "https://grupocox.com/nosotros/nuestra-actividad/energia/",
-      "note": "Describe generación, transmisión y comercialización de energía del grupo; no hay oferta minorista ni se dice si vende a hogares."
+      "note": "Describes the group's energy generation, transmission and supply; no retail offer and it does not say whether it sells to households."
     },
     {
       "url": "https://grupocox.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: web corporativa de grupo, sin oferta minorista."
+      "note": "segments: group corporate website, no retail offer."
     }
   ],
   "membership_required": null,

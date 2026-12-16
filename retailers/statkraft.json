@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://www.statkraft.es/",
-      "note": "statkraft.com enlaza 'Statkraft España?'. 'PPAs y gestión de energía para empresas'."
+      "note": "statkraft.com links 'Statkraft España?'. 'PPAs y gestión de energía para empresas'."
     },
     {
       "url": "https://www.statkraft.es/",
@@ -40,7 +40,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Solo empresas.",
+  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 3
 }

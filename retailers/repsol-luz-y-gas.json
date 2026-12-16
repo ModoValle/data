@@ -36,31 +36,31 @@
   "evidence": [
     {
       "url": "https://www.repsolluzygas.com/",
-      "note": "Web del censo sin respuesta (curl 000, error TLS) en varios intentos; lector web 500."
+      "note": "Census website no response (curl 000, TLS error) on several attempts; web reader 500."
     },
     {
       "url": "https://www.repsol.es/particulares/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de repsol.es dice 'Repsol Comercializadora de Electricidad y Gas, S.L.U. con NIF B39540760', mismo NIF que el censo (B39540760)."
+      "note": "Website found by search; checked against its legal notice: the legal notice of repsol.es says 'Repsol Comercializadora de Electricidad y Gas, S.L.U. con NIF B39540760', same NIF as the census (B39540760)."
     },
     {
       "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
-      "note": "Tarifas de luz para particulares ('Tarifa Sin Horarios', 'Tarifa Tranquilísima'...), pero no se muestra ningún precio por kWh en el HTML ni con el lector web (precios cargados dinámicamente; no se ha usado API)."
+      "note": "Electricity tariffs for private customers ('Tarifa Sin Horarios', 'Tarifa Tranquilísima'...), but no price per kWh is shown in the HTML or with the web reader (prices loaded dynamically; no API used)."
     },
     {
       "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-te-da-mas/",
-      "note": "'El precio del kWh es fijo' pero sin importe visible."
+      "note": "'El precio del kWh es fijo' but with no visible amount."
     },
     {
       "url": "https://www.repsol.es/particulares/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menú 'Particulares | Empresas'."
+      "note": "segments: menu 'Particulares | Empresas'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Web real repsol.es (la del censo no responde). Caso límite: vende a hogares pero los precios no aparecen en el HTML estático.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Real website repsol.es (the census one does not respond). Borderline case: sells to households but prices do not appear in the static HTML.",
+  "checked_at": "2026-12-16T13:19:11+01:00",
   "requests": 13
 }

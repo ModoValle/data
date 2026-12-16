@@ -35,19 +35,19 @@
   "evidence": [
     {
       "url": "https://www.fuseenergy.com/es",
-      "note": "'Regional information for Spain': datos de Fuse Energy Ibérica S.L.U. y procedimiento de reclamaciones; sin tarifas para España."
+      "note": "'Regional information for Spain': details of Fuse Energy Ibérica S.L.U. and complaints procedure; no tariffs for Spain."
     },
     {
       "url": "https://www.fuseenergy.com/home-energy",
-      "note": "Tarifas domésticas del suministrador británico ('best bill forecasting in the UK'); 'Fuse Energy is an Ofgem regulated energy supplier in the United Kingdom'."
+      "note": "Domestic tariffs of the British supplier ('best bill forecasting in the UK'); 'Fuse Energy is an Ofgem regulated energy supplier in the United Kingdom'."
     },
     {
       "url": "https://www.fuseenergy.com/es",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró oferta de suministro en España; las tarifas de hogar son del mercado británico."
+      "note": "segments: no supply offer in Spain found; the household tariffs are for the British market."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

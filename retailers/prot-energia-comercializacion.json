@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://protenergia.com/luz/",
-      "note": "'Energía Verde para viviendas'; 'Ofrecemos precios competitivos' y estudio de factura; sin precios publicados. Leída con el lector web."
+      "note": "'Energía Verde para viviendas'; 'Ofrecemos precios competitivos' and bill study; no published prices. Read with the web reader."
     },
     {
       "url": "https://protenergia.com/luz/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: viviendas; menú 'luz-negocios'."
+      "note": "segments: homes; 'luz-negocios' menu."
     }
   ],
   "membership_required": null,

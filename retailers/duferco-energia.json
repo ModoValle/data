@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://dufercoenergia.es/",
-      "note": "'PRESENCIA EN LOS PRINCIPALES MERCADOS EUROPEOS'; trading OTC, futuros, origination con productores. Sin oferta minorista. curl 202 vacío; leída con el lector web."
+      "note": "'PRESENCIA EN LOS PRINCIPALES MERCADOS EUROPEOS'; OTC trading, futures, origination with producers. No retail offer. curl 202 empty; read with the web reader."
     },
     {
       "url": "https://dufercoenergia.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; trading mayorista."
+      "note": "segments: nothing found; wholesale trading."
     }
   ],
-  "conditions": "Trading, sin venta minorista.",
+  "conditions": "Trading, no retail sales.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 4,
   "membership_required": null,

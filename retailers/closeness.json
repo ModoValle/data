@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "closeness",
+  "name": "CLOSENESS, S.L.",
+  "tax_id": "B98469380",
+  "census_entries": [
+    {
+      "code": "R2-927",
+      "status": "deregistered",
+      "registered_at": "2022-04-26",
+      "deregistered_at": "2024-02-21"
+    }
+  ],
+  "census_website": "https://closeness.es/energia/",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

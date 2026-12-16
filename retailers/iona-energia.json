@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://www.iona.es/tarifas",
-      "note": "'INDEX IONA ... 0,020 €/kWh Componente de gestión · Antes de impuestos'; 'Energía y costes asociados: Precio variable'. Indexada con valor propio publicado."
+      "note": "'INDEX IONA ... 0,020 €/kWh Componente de gestión · Antes de impuestos'; 'Energía y costes asociados: Precio variable'. Indexed with its own value published."
     },
     {
       "url": "https://www.iona.es/",
@@ -38,7 +38,7 @@
       "note": "segments: 'Hogar y negocio'; 'Tu hogar', 'Tu negocio'."
     }
   ],
-  "conditions": "Indexada; se publica la gestión propia.",
+  "conditions": "Indexed; its own management fee is published.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "naturwatio",
+  "name": "NATURWATIO, S.L.U.",
+  "tax_id": "B87489993",
+  "census_entries": [
+    {
+      "code": "R2-713",
+      "status": "deregistered",
+      "registered_at": "2018-01-17",
+      "deregistered_at": "2021-03-14"
+    }
+  ],
+  "census_website": "www.naturwatio.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

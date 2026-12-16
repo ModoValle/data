@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "profit-energy",
+  "name": "PROFIT ENERGY, S.L.",
+  "tax_id": "B10790137",
+  "census_entries": [
+    {
+      "code": "R2-955",
+      "status": "deregistered",
+      "registered_at": "2023-01-31",
+      "deregistered_at": "2025-02-06"
+    }
+  ],
+  "census_website": "www.solarprofit.es",
+  "website": null,
+  "scope": [
+    "P",
+    "TG",
+    "ML",
+    "HI",
+    "FL",
+    "CE",
+    "GC",
+    "SB",
+    "PA"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

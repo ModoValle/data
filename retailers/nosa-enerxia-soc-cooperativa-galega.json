@@ -30,15 +30,15 @@
   "evidence": [
     {
       "url": "https://www.nosaenerxia.com/es",
-      "note": "La web del censo no responde (curl, navegador y lector web)."
+      "note": "The census website does not respond (curl, browser and web reader)."
     },
     {
       "url": "https://nosaenerxia.gal/es/aviso-legal/",
-      "note": "Web encontrada por búsqueda: el aviso legal dice 'NOSA ENERXIA SOCIEDADE COOPERATIVA GALEGA' y 'Número de IVA: F94090792', mismo NIF que el censo (F94090792)."
+      "note": "Website found by search: the legal notice says 'NOSA ENERXIA SOCIEDADE COOPERATIVA GALEGA' and 'Número de IVA: F94090792', same NIF as the census (F94090792)."
     },
     {
       "url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
-      "note": "'Hogar y negocios Tarifa trimestral 2.0TD': energía P1 0,334069 / P2 0,246375 / P3 0,199718 €/kWh; 'No incluye alquiler de contador, impuesto de electricidad, IVA'. Menú 'Asóciate' y 'Contrata' por separado; no se dice que haya que ser socio."
+      "note": "'Hogar y negocios Tarifa trimestral 2.0TD': energy P1 0,334069 / P2 0,246375 / P3 0,199718 €/kWh; 'No incluye alquiler de contador, impuesto de electricidad, IVA'. Separate 'Asóciate' and 'Contrata' menus; does not say membership is required."
     },
     {
       "url": "https://www.nosaenerxia.com/es",

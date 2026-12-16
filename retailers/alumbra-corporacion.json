@@ -38,12 +38,12 @@
   "evidence": [
     {
       "url": "https://www.alumbraenergia.es/hogares-luz/",
-      "note": "'Hogares Luz'; 'Tarifas indexadas y fijas'; tarifas fijas 'para familias'. Sin precios publicados."
+      "note": "'Hogares Luz'; 'Tarifas indexadas y fijas'; fixed tariffs 'para familias'. No published prices."
     },
     {
       "url": "https://www.alumbraenergia.es/hogares-luz/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: menú Negocios, Hogares, Comunidades."
+      "note": "segments: menu Negocios, Hogares, Comunidades."
     }
   ],
   "membership_required": null,

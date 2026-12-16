@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://almaluzygas.es/servicios/",
-      "note": "'Nuestro suministro de luz se adapta a las necesidades de tu hogar o empresa'; 'Déjanos tus datos de contacto'; sin precios."
+      "note": "'Nuestro suministro de luz se adapta a las necesidades de tu hogar o empresa'; 'Déjanos tus datos de contacto'; no prices."
     },
     {
       "url": "https://almaluzygas.es/servicios/",
@@ -44,8 +44,8 @@
       "note": "segments: 'Nuestro suministro de luz se adapta a las necesidades de tu hogar o empresa'."
     }
   ],
-  "conditions": "Vende a hogares; sin precios publicados (solo formulario de contacto).",
-  "checked_at": "2026-12-16T11:49:09+01:00",
+  "conditions": "Sells to households; no published prices (contact form only).",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

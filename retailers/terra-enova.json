@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://www.terra-enova.com/particulares/",
-      "note": "'Particulares · Ahorra en tu factura, sin complicaciones'; luz y gas sin precios ('Contactar')."
+      "note": "'Particulares · Ahorra en tu factura, sin complicaciones'; electricity and gas without prices ('Contactar')."
     },
     {
       "url": "https://www.terra-enova.com/particulares/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú 'Particulares' y 'Empresas'."
+      "note": "segments: menu 'Particulares' and 'Empresas'."
     }
   ],
-  "conditions": "Vende a particulares sin precios publicados.",
-  "checked_at": "2026-12-16T11:49:22+01:00",
+  "conditions": "Sells to private customers without published prices.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

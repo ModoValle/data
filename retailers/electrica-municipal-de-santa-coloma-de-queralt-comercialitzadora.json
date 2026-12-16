@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.stacqueralt.altanet.org/ajuntament/electrica-municipal",
-  "website": null,
+  "website": "https://www.stacqueralt.altanet.org/ajuntament/electrica-municipal",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.stacqueralt.altanet.org/ajuntament/electrica-municipal",
-      "note": "La web del censo no responde (curl, navegador y lector web); la búsqueda solo devuelve directorios."
+      "note": "The census website does not respond (curl, browser and web reader); search only returns directories."
     },
     {
       "url": "https://www.stacqueralt.altanet.org/ajuntament/electrica-municipal",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: web no disponible."
+      "note": "segments: website unavailable."
     }
   ],
   "membership_required": null,

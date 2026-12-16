@@ -37,12 +37,12 @@
   "evidence": [
     {
       "url": "https://www.hazdeluz.com/",
-      "note": "Portada 'Empresas - hazdeLuz': 'nuestra oferta de energía renovable para tu empresa'; secciones Empresas, Grandes consumidores, Productores de energía. El menú tiene 'Hogar', pero /hogar y /old-home dan 404."
+      "note": "Home page 'Empresas - hazdeLuz': 'nuestra oferta de energía renovable para tu empresa'; sections Empresas, Grandes consumidores, Productores de energía. The menu has 'Hogar', but /hogar and /old-home return 404."
     },
     {
       "url": "https://www.hazdeluz.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: oferta para empresas y grandes consumidores."
+      "note": "segments: offer for businesses and large consumers."
     }
   ],
   "membership_required": null,

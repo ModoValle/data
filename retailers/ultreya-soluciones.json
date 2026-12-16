@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ultreya-soluciones",
+  "name": "ULTREYA SOLUCIONES, S.L.",
+  "tax_id": "B47762497",
+  "census_entries": [
+    {
+      "code": "R2-873",
+      "status": "deregistered",
+      "registered_at": "2021-05-26",
+      "deregistered_at": "2025-06-21"
+    }
+  ],
+  "census_website": "www.energilandia.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

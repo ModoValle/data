@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://lucera.es/tarifas-luz/precio-fijo",
-      "note": "Precio fijo: 'Sin impuestos | Con impuestos 0,125 €/kWh 0,159 €/kWh'."
+      "note": "Fixed price: 'Sin impuestos | Con impuestos 0,125 €/kWh 0,159 €/kWh'."
     },
     {
       "url": "https://lucera.es/tarifas-luz/precio-fijo",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: tarifas de luz domésticas; 'persona física con vivienda habitual'."
+      "note": "segments: domestic electricity tariffs; 'persona física con vivienda habitual'."
     }
   ],
   "membership_required": null,

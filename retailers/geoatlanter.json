@@ -38,22 +38,22 @@
   "evidence": [
     {
       "url": "https://www.geoatlanter.com/comercializacion/",
-      "note": "'GeoAtlanter te ofrece la tarifa cristalina'; 'sumamos una pequeña comisión de gestión'; 'Anímate a cambiar. Vente a próxima energía' enlaza proximaenergia.com."
+      "note": "'GeoAtlanter te ofrece la tarifa cristalina'; 'sumamos una pequeña comisión de gestión'; 'Anímate a cambiar. Vente a próxima energía' links to proximaenergia.com."
     },
     {
       "url": "https://proximaenergia.com/",
-      "note": "Próxima Energía, responsable del tratamiento GEOATLANTER, SL: tarifa variable a precio de mercado mayorista; 'Cargo de gestión: 4,9 € al mes ... para la mayoría de viviendas y pequeños comercios (hasta 10 kW)'. Dominio enlazado desde geoatlanter.com."
+      "note": "Próxima Energía, data controller GEOATLANTER, SL: variable tariff at wholesale market price; 'Cargo de gestión: 4,9 € al mes ... para la mayoría de viviendas y pequeños comercios (hasta 10 kW)'. Domain linked from geoatlanter.com."
     },
     {
       "url": "https://proximaenergia.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: 'viviendas y pequeños comercios' (proximaenergia.com); menú 'Empresas'."
+      "note": "segments: 'viviendas y pequeños comercios' (proximaenergia.com); 'Empresas' menu."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "La venta minorista se hace con la marca Próxima Energía en proximaenergia.com, enlazado desde geoatlanter.com.",
+  "conditions": "Retail sales are made under the Próxima Energía brand at proximaenergia.com, linked from geoatlanter.com.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 3
 }

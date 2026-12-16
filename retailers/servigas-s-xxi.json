@@ -34,7 +34,7 @@
   "evidence": [
     {
       "url": "https://visalia.es/comunidades/",
-      "note": "La web del censo (gashogar.info) redirige a visalia.es (redirección, no búsqueda)."
+      "note": "The census website (gashogar.info) redirects to visalia.es (redirect, not search)."
     },
     {
       "url": "https://visalia.es/luz/",
@@ -43,7 +43,7 @@
     {
       "url": "https://visalia.es/comunidades/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'Hogar | Empresas | Comunidades'."
+      "note": "segments: menu 'Hogar | Empresas | Comunidades'."
     }
   ],
   "membership_required": null,

@@ -27,18 +27,18 @@
   "evidence": [
     {
       "url": "https://www.electracentelles.cat/tarifes-electracomercial/",
-      "note": "'TARIFA 2.0TD Per a subministraments amb potència contractada inferior a 15 kW'; energía P1 0,217466 €/kW[h]; 'Els preus no inclouen IVA ni IEE'."
+      "note": "'TARIFA 2.0TD Per a subministraments amb potència contractada inferior a 15 kW'; energy P1 0,217466 €/kW[h]; 'Els preus no inclouen IVA ni IEE'."
     },
     {
       "url": "https://www.electracentelles.cat/tarifes-electracomercial/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: la web no dice a qué tipo de cliente vende."
+      "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Tarifa 2.0TD publicada.",
+  "conditions": "2.0TD tariff published.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 4
 }

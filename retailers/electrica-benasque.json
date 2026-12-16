@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://electrica.benasque.es/",
-      "note": "La web es solo el acceso a la Oficina Virtual (usuario y contraseña); no hay información de tarifas ni clientes."
+      "note": "The website is only the login to the virtual office (username and password); there is no tariff or customer information."
     },
     {
       "url": "https://electrica.benasque.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: solo oficina virtual."
+      "note": "segments: virtual office only."
     }
   ],
   "membership_required": null,

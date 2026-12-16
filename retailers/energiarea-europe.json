@@ -29,12 +29,12 @@
   "evidence": [
     {
       "url": "https://www.energiarea.es/",
-      "note": "curl no conectó; el lector web sí la leyó. 'acercamos la oportunidad a nuestros clientes industriales de disponer de una instalación fotovoltaica'; PPA de autoconsumo."
+      "note": "curl did not connect; the web reader did read it. 'acercamos la oportunidad a nuestros clientes industriales de disponer de una instalación fotovoltaica'; self-consumption PPA."
     },
     {
       "url": "https://www.energiarea.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: clientes industriales."
+      "note": "segments: industrial customers."
     }
   ],
   "membership_required": null,

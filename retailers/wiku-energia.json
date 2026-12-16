@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://wiku.es/tarifas/",
-      "note": "Tarifa Indexada 'para hogares y empresas': precio mayorista + 'un pequeño margen de gestión... siempre lo conocerás de antemano'; no publica el margen."
+      "note": "Indexed tariff 'para hogares y empresas': wholesale price + 'un pequeño margen de gestión... siempre lo conocerás de antemano'; does not publish the margin."
     },
     {
       "url": "https://wiku.es/tarifas/",
@@ -38,8 +38,8 @@
       "note": "segments: 'Para hogares y empresas'; 'Para hogares, pymes y autónomos'."
     }
   ],
-  "conditions": "Vende a hogares; el margen de la indexada no aparece en la web.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Sells to households; the indexed margin does not appear on the website.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

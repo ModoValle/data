@@ -29,18 +29,23 @@
   "evidence": [
     {
       "url": "https://www.energiaceutaxxi.com/",
-      "note": "Comercializadora de referencia: menú PVPC y Bono Social; sin precios propios publicados."
+      "note": "Reference retailer: PVPC and Bono Social menu; no prices of its own published."
     },
     {
       "url": "https://www.energiaceutaxxi.com/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: comercializadora de referencia (PVPC, bono social)."
+      "note": "segments: reference retailer (PVPC, social bonus)."
+    },
+    {
+      "url": "https://www.energiaceutaxxi.com/",
+      "checked_at": "2026-12-16T14:14:42+01:00",
+      "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC section explains the regulated price but shows no amounts and does not link to REE or ESIOS, so it stays no_public_prices."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "checked_at": "2026-12-16T14:14:42+01:00",
   "requests": 3
 }

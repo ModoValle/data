@@ -38,12 +38,12 @@
   "evidence": [
     {
       "url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
-      "note": "'Tarifa de Luz Fija para tu Hogar': Tarifa Fija Tranquilidad, Energía 0,128 €/kWh; Tarifa Maxima. No se indica si incluye impuestos."
+      "note": "'Tarifa de Luz Fija para tu Hogar': Tarifa Fija Tranquilidad, Energía 0,128 €/kWh; Tarifa Maxima. Does not state whether taxes are included."
     },
     {
       "url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'Hogares | Empresas'."
+      "note": "segments: menu 'Hogares | Empresas'."
     }
   ],
   "membership_required": null,

@@ -36,16 +36,16 @@
   "evidence": [
     {
       "url": "https://leonenergia.com/ahorra-en-tu-factura-energetica-particulares/",
-      "note": "'Recibe una oferta personalizada para particulares': adjunta tu factura y recibes propuesta en 48 h; sin precios."
+      "note": "'Recibe una oferta personalizada para particulares': attach your bill and receive a proposal within 48 h; no prices."
     },
     {
       "url": "https://leonenergia.com/ahorra-en-tu-factura-energetica-particulares/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: páginas 'Particulares' y 'Empresas' ('las facturas de electricidad y gas de tu empresa')."
+      "note": "segments: 'Particulares' and 'Empresas' pages ('las facturas de electricidad y gas de tu empresa')."
     }
   ],
-  "conditions": "Vende a particulares solo con oferta personalizada.",
-  "checked_at": "2026-12-16T11:49:17+01:00",
+  "conditions": "Sells to private customers only with a custom offer.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

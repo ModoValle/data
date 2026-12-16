@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.powermart.eu/",
-      "note": "'Successful energy trading'; 'energy trading company with offices in Denmark and Singapore'. 'CVR/VAT: DK36201770', mismo identificador que el censo. No vende a consumidores finales."
+      "note": "'Successful energy trading'; 'energy trading company with offices in Denmark and Singapore'. 'CVR/VAT: DK36201770', same identifier as the census. Does not sell to end consumers."
     },
     {
       "url": "https://www.powermart.eu/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: trading de energía, no venta minorista."
+      "note": "segments: energy trading, not retail sales."
     }
   ],
   "membership_required": null,

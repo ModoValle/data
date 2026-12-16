@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.nemon.io/energia/",
-      "note": "'la comercializadora del grupo Nemon para la familia de Nemon'; productos indexados sin precios; no dice si vende a hogares."
+      "note": "'la comercializadora del grupo Nemon para la familia de Nemon'; indexed products without prices; does not say whether it sells to households."
     },
     {
       "url": "https://www.nemon.io/energia/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: 'familia de Nemon', sin especificar."
+      "note": "segments: 'familia de Nemon', unspecified."
     }
   ],
   "membership_required": null,

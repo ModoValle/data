@@ -36,16 +36,16 @@
     },
     {
       "url": "https://www.endesaclientes.com",
-      "note": "La web del censo redirige a https://www.endesa.com/ (sección Hogares)."
+      "note": "The census website redirects to https://www.endesa.com/ (Hogares section)."
     },
     {
       "url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú 'Hogares | Empresas y Autónomos' y 'Administradores de fincas | Comunidades de propietarios'."
+      "note": "segments: menu 'Hogares | Empresas y Autónomos' and 'Administradores de fincas | Comunidades de propietarios'."
     }
   ],
-  "conditions": "Precios sin impuestos (*). La web endesaclientes.com del censo redirige a endesa.com.",
-  "checked_at": "2026-12-16T11:40:10+01:00",
+  "conditions": "Prices without taxes (*). The census website endesaclientes.com redirects to endesa.com.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

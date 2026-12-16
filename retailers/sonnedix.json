@@ -41,7 +41,7 @@
     },
     {
       "url": "https://www.sonnedix.com/es/offer/",
-      "note": "'Sonnedix ofrece una gama completa de productos de energía renovable diseñados en torno a las necesidades de tu negocio'; PPAs y coberturas."
+      "note": "'Sonnedix ofrece una gama completa de productos de energía renovable diseñados en torno a las necesidades de tu negocio'; PPAs and hedging."
     },
     {
       "url": "https://www.sonnedix.com/es/",
@@ -49,7 +49,7 @@
       "note": "segments: 'necesidades de tu negocio'."
     }
   ],
-  "conditions": "Productor independiente; venta a empresas mediante PPAs.",
+  "conditions": "Independent producer; sales to businesses through PPAs.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

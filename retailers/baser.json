@@ -33,18 +33,23 @@
     },
     {
       "url": "https://www.basercor.es/es/luz/pvpc/",
-      "note": "Explica el PVPC, precio fijado por el Gobierno y publicado por Red Eléctrica; no muestra importes propios."
+      "note": "Explains the PVPC, a price set by the Government and published by Red Eléctrica; shows no amounts of its own."
     },
     {
       "url": "https://www.basercor.es/es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: comercializadora de referencia (PVPC, pequeños consumidores); la web no nombra el tipo de cliente."
+      "note": "segments: reference retailer (PVPC, small consumers); the website does not name the customer type."
+    },
+    {
+      "url": "https://www.basercor.es/es/luz/pvpc/",
+      "checked_at": "2026-12-16T14:14:27+01:00",
+      "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts and links only to the general REE home page (https://www.ree.es/es), not to the public PVPC values page, so it stays no_public_prices. Borderline: the REE link could be read as an official link to the public values."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Comercializadora de referencia: PVPC regulado, sin precios propios publicados.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Reference retailer: regulated PVPC, no prices of its own published.",
+  "checked_at": "2026-12-16T14:14:27+01:00",
   "requests": 2
 }

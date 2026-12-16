@@ -39,16 +39,16 @@
   "evidence": [
     {
       "url": "https://comercial.respiraenergia.com/llars/",
-      "note": "'TARIFA MERCAT, llum a preu de cost' e 'Indexada 24 h'; sin margen ni cuota propios publicados."
+      "note": "'TARIFA MERCAT, llum a preu de cost' and 'Indexada 24 h'; no margin or fee of its own published."
     },
     {
       "url": "https://comercial.respiraenergia.com/",
-      "note": "'Tarifa SOLAR ... Entre 0,03 i 0,055 €/kWh' es un rango, no un precio concreto."
+      "note": "'Tarifa SOLAR ... Entre 0,03 i 0,055 €/kWh' is a range, not a specific price."
     },
     {
       "url": "https://comercial.respiraenergia.com/llars/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: 'Llars, comunitats veïnals i administracions de finques'; menú Empresas, Pimes."
+      "note": "segments: 'Llars, comunitats veïnals i administracions de finques'; menu Empresas, Pimes."
     }
   ],
   "membership_required": null,

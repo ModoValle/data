@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://iberelectrica.com/suministro-de-luz/",
-      "note": "Tabla 2.0TD: potencia con precios, energía 'INDEX.'; 'Ibereléctrica aplicará un Coste de Gestión o FEE' sin importe."
+      "note": "2.0TD table: power with prices, energy 'INDEX.'; 'Ibereléctrica aplicará un Coste de Gestión o FEE' without amount."
     },
     {
       "url": "https://iberelectrica.com/iberelectrica-comercializadora-luz-gas/",
@@ -45,7 +45,7 @@
     {
       "url": "https://iberelectrica.com/suministro-de-luz/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: hogares, PYMES, gran industria."
+      "note": "segments: households, SMEs, large industry."
     }
   ],
   "membership_required": null,

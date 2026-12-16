@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://pisuergaenergia.com/",
-      "note": "'nos especializamos en la comercialización de energía eléctrica'; 'tarifas diseñadas para adaptarse a las necesidades de tu compañía'; menciona 'gestión del suministro eléctrico para su actividad empresarial'. Sin precios."
+      "note": "'nos especializamos en la comercialización de energía eléctrica'; 'tarifas diseñadas para adaptarse a las necesidades de tu compañía'; mentions 'gestión del suministro eléctrico para su actividad empresarial'. No prices."
     },
     {
       "url": "https://pisuergaenergia.com/servicios/",
@@ -41,7 +41,7 @@
       "note": "segments: 'tarifas diseñadas para adaptarse a las necesidades de tu compañía'; 'actividad empresarial'."
     }
   ],
-  "conditions": "Orientada a empresas; no menciona hogares.",
+  "conditions": "Aimed at businesses; does not mention households.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

@@ -33,7 +33,7 @@
   "evidence": [
     {
       "url": "https://www.bp.com/es_es/spain/home/productos-y-servicios/para-su-negocio/gas-natural.html",
-      "note": "Sin web en el censo. bp.com España: 'bp Gas and Power Iberia tiene firmados contratos de abastecimiento con importantes grupos industriales'."
+      "note": "No website in the census. bp.com Spain: 'bp Gas and Power Iberia tiene firmados contratos de abastecimiento con importantes grupos industriales'."
     },
     {
       "url": "https://www.bp.com/es_es/spain/home/quienes-somos/bp-espana/nuestros-negocios.html",
@@ -42,23 +42,23 @@
     {
       "url": "https://www.bp.com/es_es/spain/home/productos-y-servicios/para-su-negocio/gas-natural.html",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: 'grupos industriales' (sección 'Para tu negocio')."
+      "note": "segments: 'grupos industriales' ('Para tu negocio' section)."
     },
     {
       "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de bp.com España dice 'La web de bp Energía España, S.A.U. ... con CIF nº A28135846'; el censo es BP GAS & POWER IBERIA, S.A.U. (A82422031). No coincide: web de grupo, no cuenta."
+      "note": "Website found by search; checked against its legal notice: the legal notice of bp.com Spain says 'La web de bp Energía España, S.A.U. ... con CIF nº A28135846'; the census entry is BP GAS & POWER IBERIA, S.A.U. (A82422031). No match: group website, does not count."
     },
     {
       "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+      "note": "segments: website found by search with no legal match to the census company."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Sin web en el censo; se usa bp.com España, web oficial del grupo. Suministro a industria.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "No website in the census; bp.com Spain, the group's official website, is used. Supply to industry.",
+  "checked_at": "2026-12-16T13:19:11+01:00",
   "requests": 6
 }

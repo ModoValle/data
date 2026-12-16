@@ -37,12 +37,12 @@
   "evidence": [
     {
       "url": "https://solwenergia.com/hogar/",
-      "note": "'Tarifas de luz para tu hogar': 'Te ofrecemos la potencia y la energía siempre a un precio justo, más una cuota de 1,99 € + IVA/mes.' Tarifa Flex: energía indexada 'más 1,99€/mes por nuestra gestión'. Publica su cuota de gestión."
+      "note": "'Tarifas de luz para tu hogar': 'Te ofrecemos la potencia y la energía siempre a un precio justo, más una cuota de 1,99 € + IVA/mes.' Tarifa Flex: indexed energy 'más 1,99€/mes por nuestra gestión'. Publishes its management fee."
     },
     {
       "url": "https://solwenergia.com/hogar/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: menú 'Hogar | Empresas | Pymes | Grandes cuentas | Comunidades'."
+      "note": "segments: menu 'Hogar | Empresas | Pymes | Grandes cuentas | Comunidades'."
     }
   ],
   "membership_required": null,

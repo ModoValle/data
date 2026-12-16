@@ -39,7 +39,7 @@
   "evidence": [
     {
       "url": "https://acos-t.com/",
-      "note": "'Energía a precio de coste ... Solo cobramos una cuota fija de gestión'; 'una cuota fija mensual'. Importe de la cuota no publicado."
+      "note": "'Energía a precio de coste ... Solo cobramos una cuota fija de gestión'; 'una cuota fija mensual'. Fee amount not published."
     },
     {
       "url": "https://acos-t.com/",
@@ -47,7 +47,7 @@
       "note": "segments: 'Hogares'; 'Empresas y comunidades'."
     }
   ],
-  "conditions": "Indexada a coste; cuota no publicada. Segunda revisión dentro del lote.",
+  "conditions": "Indexed at cost price; fee not published. Second review.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

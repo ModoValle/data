@@ -35,7 +35,7 @@
   "evidence": [
     {
       "url": "https://danskecommodities.com/",
-      "note": "'Energy trading | Danske Commodities'; trading de electricidad y gas, PPAs; 'Corporates and industrials'."
+      "note": "'Energy trading | Danske Commodities'; electricity and gas trading, PPAs; 'Corporates and industrials'."
     },
     {
       "url": "https://danskecommodities.com/",
@@ -46,7 +46,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Trading y PPAs; sin venta minorista a hogares.",
+  "conditions": "Trading and PPAs; no retail sales to households.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 1
 }

@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.enercoop.es",
-  "website": null,
+  "website": "https://www.enercoop.es",
   "scope": [
     "AL"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.enercoop.es",
-      "note": "La web del censo redirige a grupoenercoop.es, que corta la conexión (curl https y http, y lector web). Misma web que LA UNIÓN ELECTRO INDUSTRIAL (R2-102)."
+      "note": "The census website redirects to grupoenercoop.es, which drops the connection (curl https and http, and web reader). Same website as LA UNIÓN ELECTRO INDUSTRIAL (R2-102)."
     },
     {
       "url": "https://www.enercoop.es",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no carga."
+      "note": "segments: the website does not load."
     }
   ],
   "membership_required": null,

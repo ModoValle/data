@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "alnair-energia",
+  "name": "ALNAIR ENERGÍA, S.L",
+  "tax_id": "B98719503",
+  "census_entries": [
+    {
+      "code": "R2-571",
+      "status": "deregistered",
+      "registered_at": "2015-04-14",
+      "deregistered_at": "2016-11-04"
+    }
+  ],
+  "census_website": "www.alnairenergia.com",
+  "website": null,
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://abenergia.es/",
-      "note": "La web del censo por http no respondía; por https carga. Secciones HOGARES y EMPRESAS; 'Luz Justa: Toda la energía que consumas a precio de mercado más nuestro coste de gestión' (coste de gestión sin importe)."
+      "note": "The census website did not respond over http; over https it loads. HOGARES and EMPRESAS sections; 'Luz Justa: Toda la energía que consumas a precio de mercado más nuestro coste de gestión' (management cost without amount)."
     },
     {
       "url": "https://abenergia.es/tarifas-luz",
-      "note": "'tarifas de luz para hogares' sin precios publicados; invita a contactar con un asesor."
+      "note": "'tarifas de luz para hogares' with no published prices; invites visitors to contact an advisor."
     },
     {
       "url": "https://abenergia.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: menú 'HOGARES' y 'EMPRESAS'."
+      "note": "segments: menu 'HOGARES' and 'EMPRESAS'."
     }
   ],
   "membership_required": null,

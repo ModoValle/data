@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "j-p-morgan-energy-europe-espana",
+  "name": "J.P. MORGAN ENERGY EUROPE ESPAÑA, S.L.U.",
+  "tax_id": "B62139274",
+  "census_entries": [
+    {
+      "code": "R2-124",
+      "status": "deregistered",
+      "registered_at": null,
+      "deregistered_at": "2014-08-20"
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

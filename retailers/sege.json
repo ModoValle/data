@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://www.airliquide.com/group/spain",
-      "note": "Página corporativa de Air Liquide en España (gases industriales y medicinales); lista 'SEGE (Société Européenne de Gestion de L'Energie SA)' con sede en Bruselas. Sin oferta minorista en España. curl 403; leída con el lector web."
+      "note": "Air Liquide corporate page in Spain (industrial and medical gases); lists 'SEGE (Société Européenne de Gestion de L'Energie SA)' based in Brussels. No retail offer in Spain. curl 403; read with the web reader."
     },
     {
       "url": "https://www.airliquide.com/group/spain",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; sin oferta minorista."
+      "note": "segments: nothing found; no retail offer."
     }
   ],
-  "conditions": "Entidad belga del grupo Air Liquide; sin venta a hogares.",
+  "conditions": "Belgian entity of the Air Liquide group; no sales to households.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

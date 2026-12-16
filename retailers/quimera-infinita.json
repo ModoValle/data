@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://www.quimerainfinita.es/",
-      "note": "Menú 'Hogares ... Luz 100% renovable para tu casa' y 'Empresas y autónomos'. Sin precios."
+      "note": "Menu 'Hogares ... Luz 100% renovable para tu casa' and 'Empresas y autónomos'. No prices."
     },
     {
       "url": "https://www.quimerainfinita.es/hogares.php",
-      "note": "'Electricidad renovable para tu hogar'. Sin precios."
+      "note": "'Electricidad renovable para tu hogar'. No prices."
     },
     {
       "url": "https://www.quimerainfinita.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: 'Hogares' y 'Empresas y autónomos'."
+      "note": "segments: 'Hogares' and 'Empresas y autónomos'."
     }
   ],
   "membership_required": null,

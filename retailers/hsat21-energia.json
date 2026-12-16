@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://hsatenergia.com/",
-      "note": "'HSAT Energía - Mayor rentabilidad de tu cartera de activos energéticos'. Servicios para propietarios de activos; no ofrece tarifas a consumidores."
+      "note": "'HSAT Energía - Mayor rentabilidad de tu cartera de activos energéticos'. Services for asset owners; does not offer tariffs to consumers."
     },
     {
       "url": "https://hsatenergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: gestión de activos energéticos."
+      "note": "segments: energy asset management."
     }
   ],
   "membership_required": null,

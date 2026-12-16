@@ -30,19 +30,19 @@
   "evidence": [
     {
       "url": "https://indaloenergia.es/",
-      "note": "'Particulares - Indalo Energía'; 'diseñamos tarifas a tu medida'; sin precios."
+      "note": "'Particulares - Indalo Energía'; 'diseñamos tarifas a tu medida'; no prices."
     },
     {
       "url": "https://indaloenergia.es/particulares/por-que-indalo-energia/",
-      "note": "Segunda revisión: sin precios."
+      "note": "Second review: no prices."
     },
     {
       "url": "https://indaloenergia.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Particulares | Empresas'."
+      "note": "segments: menu 'Particulares | Empresas'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

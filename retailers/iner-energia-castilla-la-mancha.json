@@ -31,18 +31,18 @@
   "evidence": [
     {
       "url": "https://inerenergia.es/luz/hogar",
-      "note": "Web JS, leída con navegador sin interfaz: Tarifa 2.0 TD 'TRANQUILIDAD' energía 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Opción 'Ver precios con impuestos y descuentos'."
+      "note": "JS website, read with a headless browser: Tarifa 2.0 TD 'TRANQUILIDAD' energy 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Option 'Ver precios con impuestos y descuentos'."
     },
     {
       "url": "https://inerenergia.es/luz/hogar",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: menú 'Hogar' y 'Empresas'."
+      "note": "segments: menu 'Hogar' and 'Empresas'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Misma web que INER MADRID (R2-1095) e INER EUSKADI (R2-837). Renderizada con navegador sin interfaz.",
+  "conditions": "Same website as INER MADRID (R2-1095) and INER EUSKADI (R2-837). Rendered with a headless browser.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 11
 }

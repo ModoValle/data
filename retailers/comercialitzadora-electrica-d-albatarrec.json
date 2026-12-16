@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
-      "note": "La web del censo es la sede electrónica de 'Comercialitzadora Elèctrica d'Albatàrrec, S.L.U.' (trámites, facturas). No hay tarifas ni se dice a quién vende. La búsqueda no encontró otra web."
+      "note": "The census website is the electronic office of 'Comercialitzadora Elèctrica d'Albatàrrec, S.L.U.' (procedures, bills). No tariffs and it does not say who it sells to. Search found no other website."
     },
     {
       "url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: sede electrónica sin oferta comercial."
+      "note": "segments: electronic office with no commercial offer."
     }
   ],
   "membership_required": null,

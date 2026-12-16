@@ -30,11 +30,11 @@
   "evidence": [
     {
       "url": "https://soluzionatuenergia.es/",
-      "note": "soluzionatuenergia.com redirige a soluzionatuenergia.es. 'Energía 100% limpia para tu hogar o empresa'. Sin precios."
+      "note": "soluzionatuenergia.com redirects to soluzionatuenergia.es. 'Energía 100% limpia para tu hogar o empresa'. No prices."
     },
     {
       "url": "https://soluzionatuenergia.es/quienes_somos/",
-      "note": "Sin precios ni más detalle de clientes."
+      "note": "No prices or further customer details."
     },
     {
       "url": "https://soluzionatuenergia.es/",
@@ -42,7 +42,7 @@
       "note": "segments: 'para tu hogar o empresa'."
     }
   ],
-  "conditions": "Segunda revisión dentro del lote: quiénes somos y cómo funciona (404).",
+  "conditions": "Second review: about us and how it works (404).",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 3,
   "membership_required": null,

@@ -38,11 +38,11 @@
   "evidence": [
     {
       "url": "https://seravanzados.com/",
-      "note": "'Nos dirigimos a personas y a empresas'; comercialización directa e indirecta mediante agentes; 'tarifas fijas y variables muy competitivas' sin precios. Leída con el lector web (curl devolvió 202 vacío)."
+      "note": "'Nos dirigimos a personas y a empresas'; direct and indirect sales through agents; 'tarifas fijas y variables muy competitivas' without prices. Read with the web reader (curl returned 202 empty)."
     },
     {
       "url": "https://seravanzados.com/",
-      "note": "\"Nos dirigimos a personas y a empresas\"; comercialización directa \"tarifas fijas y variables muy competitivas\", sin precios publicados."
+      "note": "\"Nos dirigimos a personas y a empresas\"; direct sales \"tarifas fijas y variables muy competitivas\", no published prices."
     },
     {
       "url": "https://seravanzados.com/",
@@ -50,8 +50,8 @@
       "note": "segments: 'Nos dirigimos a personas y a empresas que quieren avanzar'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: se dirige también a personas (hogares) pero no publica precios. Caso límite: parte de su venta es por canal indirecto de agentes.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Second review 2026-12-16: also targets individuals (households) but does not publish prices. Borderline case: part of its sales go through an indirect agent channel.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

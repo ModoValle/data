@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sociedad-electricista-de-tuy",
+  "name": "SOCIEDAD ELECTRICISTA DE TUY, S.A.",
+  "tax_id": "A36000073",
+  "census_entries": [
+    {
+      "code": "R2-324",
+      "status": "deregistered",
+      "registered_at": null,
+      "deregistered_at": "2016-11-30"
+    }
+  ],
+  "census_website": "www.setatui.com",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

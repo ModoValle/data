@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.garciamunte.com/",
-      "note": "'Suministro de recursos energéticos'; 'La industria es nuestra razón de ser'; 'Distribuimos materias primas energéticas en todo el mundo'. No ofrece tarifas de luz a consumidores."
+      "note": "'Suministro de recursos energéticos'; 'La industria es nuestra razón de ser'; 'Distribuimos materias primas energéticas en todo el mundo'. Does not offer electricity tariffs to consumers."
     },
     {
       "url": "https://www.garciamunte.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: suministro de recursos energéticos a la industria."
+      "note": "segments: supply of energy resources to industry."
     }
   ],
   "membership_required": null,

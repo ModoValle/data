@@ -30,20 +30,20 @@
   "evidence": [
     {
       "url": "https://evergreen-electrica.com/comparador-tarifas",
-      "note": "Explica el proceso para cambiarse (revisión de factura personal) sin precios."
+      "note": "Explains the switching process (review of the personal bill) without prices."
     },
     {
       "url": "https://evergreen-electrica.com/energia-electrica",
-      "note": "Lector web: Tarifa Indexada 'Energía a precio del mercado', sin margen ni cuota propios publicados; Tarifa Solar con excedentes a 0,05 €/kW (compensación, no precio de consumo)."
+      "note": "Web reader: indexed tariff 'Energía a precio del mercado', with no margin or fee of its own published; solar tariff with surplus at 0,05 €/kW (compensation, not a consumption price)."
     },
     {
       "url": "https://evergreen-electrica.com/peajes",
-      "note": "Solo precios PVPC de mercado; sin precios propios."
+      "note": "Only market PVPC prices; no prices of its own."
     },
     {
       "url": "https://evergreen-electrica.com/comparador-tarifas",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: menú 'Hogares' y 'Empresas'."
+      "note": "segments: menu 'Hogares' and 'Empresas'."
     }
   ],
   "membership_required": null,

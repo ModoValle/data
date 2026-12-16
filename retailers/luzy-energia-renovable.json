@@ -29,12 +29,12 @@
   "evidence": [
     {
       "url": "https://www.luzyenergiarenovable.com/",
-      "note": "curl devolvió 202 vacío; el lector web sí la leyó. 'Luzy, tu comercializadora renovable'; 'Tarifa plana', 'Tarifa indexada'; 'Para empresas y autónomos: Soluciones a medida para pymes, autónomos y grandes cuentas.' Sin precios."
+      "note": "curl returned 202 empty; the web reader did read it. 'Luzy, tu comercializadora renovable'; 'Tarifa plana', 'Tarifa indexada'; 'Para empresas y autónomos: Soluciones a medida para pymes, autónomos y grandes cuentas.' No prices."
     },
     {
       "url": "https://www.luzyenergiarenovable.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: 'Para empresas y autónomos'; no menciona hogares."
+      "note": "segments: 'Para empresas y autónomos'; does not mention households."
     }
   ],
   "membership_required": null,

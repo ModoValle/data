@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.ades.es/nuestras-tarifas/",
-      "note": "Tarifas Indexada, Precio Fijo, Tarifa Verde descritas sin precios; FAQ '¿Puedo contratar una tarifa indexada si soy un particular?'."
+      "note": "Indexada, Precio Fijo and Tarifa Verde tariffs described without prices; FAQ '¿Puedo contratar una tarifa indexada si soy un particular?'."
     },
     {
       "url": "https://www.ades.es/nuestras-tarifas/",
@@ -44,8 +44,8 @@
       "note": "segments: 'la opción que mejor se adapta a tu hogar o negocio'; 'tanto particulares como empresas pueden acceder'."
     }
   ],
-  "conditions": "Vende a particulares sin precios publicados.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Sells to private customers without published prices.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

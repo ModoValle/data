@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://www.uniper.energy/",
-      "note": "curl 403; leída con el lector web. Grupo generador y comercializador mayorista de gas y electricidad ('midstream', GNL, almacenamiento); sin oferta minorista."
+      "note": "curl 403; read with the web reader. Wholesale gas and electricity generation and trading group ('midstream', LNG, storage); no retail offer."
     },
     {
       "url": "https://www.uniper.energy/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: sin venta minorista visible; segments []."
+      "note": "segments: no retail sales visible; segments []."
     }
   ],
-  "conditions": "Mayorista.",
+  "conditions": "Wholesale.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 3,
   "membership_required": null,

@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.urbener.com/",
-      "note": "'URBENER Acceso directo al Mercado eléctrico.' 'No comercializamos con tu energía.' Servicio de acceso al mercado, no venta minorista."
+      "note": "'URBENER Acceso directo al Mercado eléctrico.' 'No comercializamos con tu energía.' Market access service, not retail sales."
     },
     {
       "url": "https://www.urbener.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: no comercializa energía; servicio de acceso al mercado."
+      "note": "segments: does not supply energy; market access service."
     }
   ],
   "membership_required": null,

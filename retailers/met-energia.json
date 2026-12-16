@@ -29,16 +29,16 @@
   "evidence": [
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
-      "note": "Tarifas Electricidad: 'Precio de 0.210513/kWh fijo todo el año (más IVA)', potencia 0,11 €/kW/día; indexado con 'Coste de Gestión 0,0175 €/kWh'; 'Estos precios no incluyen impuestos'. Tarifa con periodos P1-P3 (2.0TD)."
+      "note": "Electricity tariffs: 'Precio de 0.210513/kWh fijo todo el año (más IVA)', power 0,11 €/kW/día; indexed with 'Coste de Gestión 0,0175 €/kWh'; 'Estos precios no incluyen impuestos'. Tariff with periods P1-P3 (2.0TD)."
     },
     {
       "url": "https://es.met.com/es",
-      "note": "La web del censo (www.metclientes.com) redirige a es.met.com/es."
+      "note": "The census website (www.metclientes.com) redirects to es.met.com/es."
     },
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: tarifas de electricidad con periodos valle/llano/punta y batería virtual 'si dispones de instalación fotovoltaica en tu domicilio'. No hay oferta de electricidad para empresas en las páginas revisadas (el gas se dirige a 'consumidores finales industriales y empresas')."
+      "note": "segments: electricity tariffs with valle/llano/punta periods and virtual battery 'si dispones de instalación fotovoltaica en tu domicilio'. No electricity offer for businesses on the reviewed pages (gas is aimed at 'consumidores finales industriales y empresas')."
     },
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
@@ -46,8 +46,8 @@
       "note": "service_area: 'Precios válidos para 12 meses en territorio Peninsular.'"
     }
   ],
-  "conditions": "Marca MET Energía España (Uranoscopidae Energía VI, S.L.).",
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "conditions": "Brand MET Energía España (Uranoscopidae Energía VI, S.L.).",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": [

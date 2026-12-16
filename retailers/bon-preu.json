@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://www.bonpreuesclat.cat/ingadjement_en",
-      "note": "La URL del censo redirige a la portada del supermercado."
+      "note": "The census URL redirects to the supermarket's home page."
     },
     {
       "url": "https://www.bonpreuesclat.cat/energia",
@@ -46,7 +46,7 @@
     },
     {
       "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
-      "note": "'plans d'energia ... per a cada llar o empresa'. 'Fem-ho Fàcil! Preu d'energia sense impostos* Preu 24 h: 0,149937 €/kWh'; opción 'Veure els preus amb impostos'."
+      "note": "'plans d'energia ... per a cada llar o empresa'. 'Fem-ho Fàcil! Preu d'energia sense impostos* Preu 24 h: 0,149937 €/kWh'; option 'Veure els preus amb impostos'."
     },
     {
       "url": "https://www.bonpreuesclat.cat/energia",

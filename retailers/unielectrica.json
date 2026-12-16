@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
-      "note": "'ACTIVA Hogar 2.0TD': término de energía P1 0.153817 €/kWh y 0.195634 €/kWh; selector 'Precios con / sin impuestos'."
+      "note": "'ACTIVA Hogar 2.0TD': energy term P1 0.153817 €/kWh and 0.195634 €/kWh; selector 'Precios con / sin impuestos'."
     },
     {
       "url": "https://www.unielectrica.com/tarifas-de-luz/",

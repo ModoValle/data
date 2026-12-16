@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://gdfsuez-globalenergy.com/",
-      "note": "Dominio del censo aparcado: 'This domain may be for sale.'"
+      "note": "Census domain parked: 'This domain may be for sale.'"
     },
     {
       "url": "https://engie.es/actividades/soluciones/supply-energy-management-sem/",
@@ -43,11 +43,11 @@
     {
       "url": "https://engie.es/aviso-legal-2/",
       "checked_at": "2026-12-16T13:21:16+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda (nombre legal, versión refinada): el aviso legal de engie.es dice 'que pone a su disposición ENGIE ESPAÑA S.L.U.' sin NIF; el censo es ENGIE ESPAÑA, S.L (B82508441). La única diferencia es la forma jurídica abreviada (S.L.U. frente a S.L.), que cuenta como coincidencia. Se restaura la clasificación anterior."
+      "note": "Website found by search; checked against the legal name in its legal notice: the legal notice of engie.es says 'que pone a su disposición ENGIE ESPAÑA S.L.U.' without NIF; the census entry is ENGIE ESPAÑA, S.L (B82508441). The only difference is the abbreviated legal form (S.L.U. versus S.L.), which counts as a match."
     }
   ],
-  "conditions": "Web real engie.es (la del censo está aparcada). Solo empresas.",
-  "checked_at": "2026-12-16T12:32:09+01:00",
+  "conditions": "Real website engie.es (the census one is parked). Businesses only.",
+  "checked_at": "2026-12-16T13:21:16+01:00",
   "requests": 8,
   "membership_required": null,
   "service_area": null,

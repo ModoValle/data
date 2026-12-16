@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.gnera.es/",
-      "note": "La URL del censo da 404; la portada muestra servicios de 'Representación de productores', centro de control, coberturas y PPAs, asesoría. No ofrece suministro a hogares."
+      "note": "The census URL returns 404; the home page shows services of 'Representación de productores', control centre, hedging and PPAs, advisory. Does not offer supply to households."
     },
     {
       "url": "https://www.gnera.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: representación de productores y servicios de mercado; no se presenta como comercializadora a consumidores. segments [] por la regla de la CTO."
+      "note": "segments: representation of producers and market services; does not present itself as a retailer to consumers. segments [] because segments only describes who a real retailer sells to."
     }
   ],
   "membership_required": null,

@@ -38,11 +38,11 @@
   "evidence": [
     {
       "url": "https://kirinrenovables.com/tarifas/",
-      "note": "'Tarifas de luz para hogares y empresas': ECO 'Luz indexada para el hogar'; 'Los importes concretos...' sin cifras."
+      "note": "'Tarifas de luz para hogares y empresas': ECO 'Luz indexada para el hogar'; 'Los importes concretos...' without figures."
     },
     {
       "url": "https://kirinrenovables.com/tarifas/tarifa-eco/",
-      "note": "Tarifa ECO, luz indexada para el hogar: \"Sin márgenes en el kWh: pagas el consumo a precio de coste real\"; \"qué pagas por nuestra gestión, 5.95€\". Pendiente para la pasada 2: la web no indica la periodicidad de la cuota de gestión de 5,95 € (decisión CTO 2026-12-16: yes)."
+      "note": "ECO tariff, indexed electricity for the home: \"Sin márgenes en el kWh: pagas el consumo a precio de coste real\"; \"qué pagas por nuestra gestión, 5.95€\". The website does not state how often the 5,95 € management fee is charged; classified as yes on 2026-12-16 because the indexed tariff publishes its own fee."
     },
     {
       "url": "https://kirinrenovables.com/tarifas/",
@@ -50,8 +50,8 @@
       "note": "segments: 'Tarifas de luz para hogares y empresas'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: indexada con valor propio publicado (gestión 5,95 €, sin indicar periodo). Caso límite: el importe es una cuota de gestión, no un margen por kWh.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Second review 2026-12-16: indexed with its own value published (management fee 5,95 €, period not stated). Borderline case: the amount is a management fee, not a per-kWh margin.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

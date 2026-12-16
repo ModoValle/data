@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://soluciones.acciona-energia.com/empresas/luz",
-      "note": "La web del censo (/hogares/luz) redirige a /empresas/luz: 'Luz 100% renovable para empresas | ACCIONA Energía'; modalidades Pass Pool y Pass Through para empresas."
+      "note": "The census website (/hogares/luz) redirects to /empresas/luz: 'Luz 100% renovable para empresas | ACCIONA Energía'; Pass Pool and Pass Through options for businesses."
     },
     {
       "url": "https://soluciones.acciona-energia.com/empresas/luz",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: solo oferta para empresas."
+      "note": "segments: only an offer for businesses."
     }
   ],
   "membership_required": null,

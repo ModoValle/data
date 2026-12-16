@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://thelectricity.com/",
-      "note": "'Hogares: Tarifa indexada 2.0TD para tu casa... El precio de cada cuarto de hora, a la vista'; el fee no aparece y el precio de mercado se carga por JS ('0,000 €/kWh Cargando…')."
+      "note": "'Hogares: Tarifa indexada 2.0TD para tu casa... El precio de cada cuarto de hora, a la vista'; the fee does not appear and the market price is loaded by JS ('0,000 €/kWh Cargando…')."
     },
     {
       "url": "https://thelectricity.com/",
@@ -46,8 +46,8 @@
       "note": "segments: 'Hecha para empresas. También para hogares.'"
     }
   ],
-  "conditions": "Vende a hogares (indexada) sin publicar el fee/margen. Foco principal en empresas.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Sells to households (indexed) without publishing the fee/margin. Main focus on businesses.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

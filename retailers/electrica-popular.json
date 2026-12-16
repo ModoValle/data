@@ -27,7 +27,7 @@
   "evidence": [
     {
       "url": "https://electricapopular.org/servicios/",
-      "note": "'Comercializamos energía eléctrica principalmente para nuestros socios de consumo y también para consumidores no socios de nuestro entorno.' Sin precios."
+      "note": "'Comercializamos energía eléctrica principalmente para nuestros socios de consumo y también para consumidores no socios de nuestro entorno.' No prices."
     },
     {
       "url": "https://electricapopular.org/servicios/",
@@ -37,13 +37,13 @@
     {
       "url": "https://electricapopular.org/servicios/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: habla de socios y consumidores, sin decir si son hogares."
+      "note": "segments: talks about members and consumers, without saying whether they are households."
     }
   ],
   "membership_required": {
     "required": false,
     "fee": null,
-    "notes": "También comercializa para consumidores no socios."
+    "notes": "Also supplies non-member consumers."
   },
   "service_area": null,
   "accepting_new_customers": null,

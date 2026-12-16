@@ -38,23 +38,23 @@
   "evidence": [
     {
       "url": "https://blunergy.es/",
-      "note": "enerkore.es no responde con curl; el lector web por http muestra blunergy.es, cuyo pie dice '© 2026 Enerkore S.L.'. Menú 'Empresas | Hogar'."
+      "note": "enerkore.es does not respond to curl; the web reader over http shows blunergy.es, whose footer says '© 2026 Enerkore S.L.'. Menu 'Empresas | Hogar'."
     },
     {
       "url": "https://blunergy.es/hogar",
-      "note": "Tarifas Calma Blu, Smart Blu, Flex Blu; 'Simula tu factura'; sin precios publicados."
+      "note": "Calma Blu, Smart Blu and Flex Blu tariffs; 'Simula tu factura'; no published prices."
     },
     {
       "url": "https://blunergy.es/condiciones-generales-de-contratacion",
-      "note": "Segunda revisión: 'sitio web blunergy.es/, propiedad de ENERKORE S.L., bajo la marca comercial de Blunergy'; sin precios."
+      "note": "Second review: 'sitio web blunergy.es/, propiedad de ENERKORE S.L., bajo la marca comercial de Blunergy'; no prices."
     },
     {
       "url": "https://blunergy.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Empresas | Hogar'; 'Luz Hogar | Cambiar la luz de tu casa'."
+      "note": "segments: menu 'Empresas | Hogar'; 'Luz Hogar | Cambiar la luz de tu casa'."
     }
   ],
-  "conditions": "Marca Blunergy (Enerkore, S.L.), en blunergy.es. Segunda revisión 2026-12-16.",
+  "conditions": "Brand Blunergy (Enerkore, S.L.), at blunergy.es. Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 8,
   "membership_required": null,

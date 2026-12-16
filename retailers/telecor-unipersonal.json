@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://www.telecor.es/",
-      "note": "Servicios digitales y de telecomunicaciones 'dirigida a empresas'. No hay oferta de electricidad."
+      "note": "Digital and telecommunications services 'dirigida a empresas'. No electricity offer."
     },
     {
       "url": "https://www.telecor.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: servicios digitales y telecom para empresas."
+      "note": "segments: digital and telecom services for businesses."
     }
   ],
   "membership_required": null,

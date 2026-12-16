@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.second-foundation.eu/",
-      "note": "'Market Making: As one of the largest market makers in European spot markets'; trading cuantitativo. No vende a consumidores."
+      "note": "'Market Making: As one of the largest market makers in European spot markets'; quantitative trading. Does not sell to consumers."
     },
     {
       "url": "https://www.second-foundation.eu/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: trading y creación de mercado."
+      "note": "segments: trading and market making."
     }
   ],
   "membership_required": null,

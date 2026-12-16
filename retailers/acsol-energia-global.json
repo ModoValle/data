@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://www.acsolenergia.es/tarifas-hogar/",
-      "note": "'Tarifas Hogar ... Plan de Precio para HOGARES Y PARTICULARES'; sin precios publicados."
+      "note": "'Tarifas Hogar ... Plan de Precio para HOGARES Y PARTICULARES'; no published prices."
     },
     {
       "url": "https://www.acsolenergia.es/tarifas-hogar/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'Tarifas empresa | Tarifas hogar'."
+      "note": "segments: menu 'Tarifas empresa | Tarifas hogar'."
     }
   ],
   "membership_required": null,

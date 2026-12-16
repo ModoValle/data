@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.tunergia.es/",
-      "note": "Consultoría y asesoría energética, solar; 'Encontramos la compañía de luz más barata'; 'Trabajamos con +35 comercializadoras'. No vende suministro propio."
+      "note": "Energy consultancy and advisory, solar; 'Encontramos la compañía de luz más barata'; 'Trabajamos con +35 comercializadoras'. Does not sell its own supply."
     },
     {
       "url": "https://www.tunergia.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: asesoría/comparador, no venta propia."
+      "note": "segments: advisory/comparator, no sales of its own."
     }
   ],
   "membership_required": null,

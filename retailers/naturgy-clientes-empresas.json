@@ -31,18 +31,18 @@
   "evidence": [
     {
       "url": "https://www.naturgy.es/hogar",
-      "note": "www.naturgy.es (web del censo) lleva a /hogar. 'Tu precio de luz fijo a 0,148000 €/kWh'; 'Precio sin impuestos'. Entidad distinta de Naturgy Clientes (R2-911), con otro NIF."
+      "note": "www.naturgy.es (census website) leads to /hogar. 'Tu precio de luz fijo a 0,148000 €/kWh'; 'Precio sin impuestos'. Different entity from Naturgy Clientes (R2-911), with a different NIF."
     },
     {
       "url": "https://www.naturgy.es/hogar",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menú 'Hogar | Empresas y autónomos | Comunidades | Grandes Clientes'."
+      "note": "segments: menu 'Hogar | Empresas y autónomos | Comunidades | Grandes Clientes'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "La web es la general de Naturgy (hogares); la razón social es Naturgy Clientes Empresas.",
+  "conditions": "The website is Naturgy's general site (households); the legal name is Naturgy Clientes Empresas.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 1
 }

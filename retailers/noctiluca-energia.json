@@ -36,15 +36,15 @@
   "evidence": [
     {
       "url": "https://noctienergia.com/",
-      "note": "'Tarifa indexada | Pagas la energía según el precio horario del mercado (OMIE). PARA HOGARES PARA EMPRESAS'; 'Sin márgenes ocultos'; no publica ningún valor propio (cuota o margen)."
+      "note": "'Tarifa indexada | Pagas la energía según el precio horario del mercado (OMIE). PARA HOGARES PARA EMPRESAS'; 'Sin márgenes ocultos'; does not publish any value of its own (fee or margin)."
     },
     {
       "url": "https://noctienergia.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'adaptado tanto a particulares como a empresas'; 'PARA HOGARES | PARA EMPRESAS'. 'Comunidades Energéticas' son comunidades energéticas, no de vecinos."
+      "note": "segments: 'adaptado tanto a particulares como a empresas'; 'PARA HOGARES | PARA EMPRESAS'. 'Comunidades Energéticas' are energy communities, not neighbours' associations."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: indexada sin valores propios publicados.",
+  "conditions": "Second review 2026-12-16: indexed without published values of its own.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

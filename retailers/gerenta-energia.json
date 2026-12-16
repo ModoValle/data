@@ -31,11 +31,11 @@
   "evidence": [
     {
       "url": "https://www.kwrenovable.es",
-      "note": "La web del censo redirige a gerentaenergia.es."
+      "note": "The census website redirects to gerentaenergia.es."
     },
     {
       "url": "https://gerentaenergia.es/tarifas/",
-      "note": "Publica precios: 'Energía consumida Punta (P1) 0.159€/kWh Llano (P2) 0.102€/kWh Valle (P3) 0.119€/kWh'; tarifa fija 0,199 €/kWh. No dice si incluyen impuestos."
+      "note": "Publishes prices: 'Energía consumida Punta (P1) 0.159€/kWh Llano (P2) 0.102€/kWh Valle (P3) 0.119€/kWh'; fixed tariff 0,199 €/kWh. Does not say whether taxes are included."
     },
     {
       "url": "https://gerentaenergia.es/",

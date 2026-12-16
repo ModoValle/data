@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://seiya-energia.com/",
-      "note": "Solo 'Seiya Energia', teléfono, email, aviso legal e imagen 'proximamente'."
+      "note": "Only 'Seiya Energia', phone, email, legal notice and a 'proximamente' image."
     },
     {
       "url": "https://seiya-energia.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: web 'próximamente'."
+      "note": "segments: 'próximamente' website."
     }
   ],
   "conditions": null,

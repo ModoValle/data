@@ -27,19 +27,19 @@
   "evidence": [
     {
       "url": "https://caorzaenergy.com/",
-      "note": "'Tu proveedor de energías renovables de confianza'; 'Soluciones solares a medida para hogares, empresas y comunidades'; 'Somos Caorza Energy, una empresa especializada en soluciones solares personalizadas'. No ofrece suministro eléctrico."
+      "note": "'Tu proveedor de energías renovables de confianza'; 'Soluciones solares a medida para hogares, empresas y comunidades'; 'Somos Caorza Energy, una empresa especializada en soluciones solares personalizadas'. Does not offer electricity supply."
     },
     {
       "url": "https://caorzaenergy.com/servicios/",
-      "note": "Servicios solo de instalaciones fotovoltaicas (viviendas, pymes, comunidades solares); no aparece 'comercializadora' ni tarifas de suministro."
+      "note": "Photovoltaic installation services only (homes, SMEs, solar communities); neither 'comercializadora' nor supply tariffs appear."
     },
     {
       "url": "https://caorzaenergy.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la web es de una instaladora solar y no ofrece suministro eléctrico, así que no se trata como comercializadora real; 'hogares, empresas y comunidades' se refiere a instalaciones solares. segments queda [] por la regla de la CTO (segments solo describe a quién vende una comercializadora real)."
+      "note": "segments: the website belongs to a solar installer and does not offer electricity supply, so it is not treated as a real retailer; 'hogares, empresas y comunidades' refers to solar installations. segments stays [] because segments only describes who a real retailer sells to."
     }
   ],
-  "conditions": "Instaladora fotovoltaica; no vende suministro. Segunda revisión dentro del lote: servicios y conócenos revisados.",
+  "conditions": "Photovoltaic installer; does not sell supply. Second review: services and about-us pages reviewed.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 3,
   "membership_required": null,

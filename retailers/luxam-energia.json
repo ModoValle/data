@@ -30,11 +30,11 @@
   "evidence": [
     {
       "url": "https://luxamenergia.com/tarifas/hogar/tarifas-de-luz-para-tu-hogar/",
-      "note": "Página 'Tarifas de luz para tu hogar' (Tarifa FIJA y VARIABLE) sin precios en €/kWh; tampoco en la ficha 'Tarifa FIJA | Menos de 10 kW' (HTML, lector web y render con navegador)."
+      "note": "'Tarifas de luz para tu hogar' page (FIJA and VARIABLE tariffs) without prices in €/kWh; nor on the 'Tarifa FIJA | Menos de 10 kW' page (HTML, web reader and browser rendering)."
     },
     {
       "url": "https://luxamenergia.com/",
-      "note": "Marca Luxam Energía de Eléctrica Antonio Madrid, S.L.U.; secciones Hogares y Empresas."
+      "note": "Brand Luxam Energía of Eléctrica Antonio Madrid, S.L.U.; Hogares and Empresas sections."
     },
     {
       "url": "https://luxamenergia.com/tarifas/hogar/tarifas-de-luz-para-tu-hogar/",

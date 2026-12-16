@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://cogen-energia.met.com/es/acerca-de/cogen-energia-espana/",
-      "note": "cogen-energia.com redirige a cogen-energia.met.com. Cogeneración 'especialmente para aquellas industrias'."
+      "note": "cogen-energia.com redirects to cogen-energia.met.com. Cogeneration 'especialmente para aquellas industrias'."
     },
     {
       "url": "https://cogen-energia.met.com/es/acerca-de/cogen-energia-espana/",
@@ -40,7 +40,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Cogeneración para industria.",
+  "conditions": "Cogeneration for industry.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 2
 }

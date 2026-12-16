@@ -33,7 +33,7 @@
   "evidence": [
     {
       "url": "https://claraenergia.com/",
-      "note": "Marca Clara Energía de Energías Renovadoras, S.L. 'te ofrecemos tarifas estables'; menciona 'tu vivienda'. Sin precios."
+      "note": "Brand Clara Energía of Energías Renovadoras, S.L. 'te ofrecemos tarifas estables'; mentions 'tu vivienda'. No prices."
     },
     {
       "url": "https://claraenergia.com/faq/",
@@ -47,7 +47,7 @@
     {
       "url": "https://claraenergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no dice claramente a qué tipo de cliente vende."
+      "note": "segments: does not clearly say which type of customer it sells to."
     }
   ],
   "membership_required": null,

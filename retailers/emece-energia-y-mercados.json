@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://emececuadrado.com/",
-      "note": "'Emececuadrado | Consultoría Energética 360°' para empresas, administraciones y comunidades. Consultoría, no venta minorista a hogares."
+      "note": "'Emececuadrado | Consultoría Energética 360°' for businesses, public administrations and communities. Consultancy, not retail sales to households."
     },
     {
       "url": "https://emececuadrado.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: consultoría energética."
+      "note": "segments: energy consultancy."
     }
   ],
   "membership_required": null,

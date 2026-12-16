@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ingem-energia",
+  "name": "INGEM ENERGIA, S.L.",
+  "tax_id": "B95695136",
+  "census_entries": [
+    {
+      "code": "R2-836",
+      "status": "deregistered",
+      "registered_at": "2020-12-15",
+      "deregistered_at": "2022-09-12"
+    }
+  ],
+  "census_website": "www.ingemenergia.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

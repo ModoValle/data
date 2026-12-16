@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://kvasir.ai/",
-      "note": "'Kvasir Technologies · Proprietary Trading · London · Copenhagen'. Sin oferta minorista."
+      "note": "'Kvasir Technologies · Proprietary Trading · London · Copenhagen'. No retail offer."
     },
     {
       "url": "https://kvasir.ai/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; trading por cuenta propia."
+      "note": "segments: nothing found; proprietary trading."
     }
   ],
-  "conditions": "Trading, sin venta minorista.",
+  "conditions": "Trading, no retail sales.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 1,
   "membership_required": null,

@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.electricadelpozo.es/servicios.php",
-      "note": "Cooperativa: 'Comercializacion de energía electríca'; sin tarifas ni tipo de cliente."
+      "note": "Cooperative: 'Comercializacion de energía electríca'; no tariffs or customer type."
     },
     {
       "url": "https://www.electricadelpozo.es/",
-      "note": "Convocatoria de asamblea a los socios; sin tarifas."
+      "note": "Notice of a general assembly for members; no tariffs."
     },
     {
       "url": "https://www.electricadelpozo.es/servicios.php",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no dice a qué tipo de cliente vende."
+      "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
   "membership_required": null,

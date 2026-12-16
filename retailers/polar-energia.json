@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://polarenergia.com/",
-      "note": "'Nuestro enfoque está dirigido a hogares y empresas'; Tarifa Congelamos tu Precio, precio fijo 0,2165 €/kWh; Tarifa a Precio de Mercado, precio medio 0,29702 €/kWh."
+      "note": "'Nuestro enfoque está dirigido a hogares y empresas'; Tarifa Congelamos tu Precio, fixed price 0,2165 €/kWh; Tarifa a Precio de Mercado, average price 0,29702 €/kWh."
     },
     {
       "url": "https://polarenergia.com/",
@@ -38,8 +38,8 @@
       "note": "segments: 'Nuestro enfoque está dirigido a hogares y empresas'."
     }
   ],
-  "conditions": "La página /tarifas-hogares-y-empresas/ está casi vacía; los precios están en la portada.",
-  "checked_at": "2026-12-16T11:49:19+01:00",
+  "conditions": "The page /tarifas-hogares-y-empresas/ is almost empty; the prices are on the home page.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

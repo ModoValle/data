@@ -29,16 +29,16 @@
   "evidence": [
     {
       "url": "https://www.electricaenergia.com.es/potencia-menor-10kw/",
-      "note": "'Consumidores con potencia contratada inferior a 10 kW'; explica opciones de tarifa sin precios."
+      "note": "'Consumidores con potencia contratada inferior a 10 kW'; explains tariff options without prices."
     },
     {
       "url": "https://www.electricaenergia.com.es/servicios/",
-      "note": "Nuevo suministro 'En viviendas'; sin precios."
+      "note": "New supply 'En viviendas'; no prices."
     },
     {
       "url": "https://www.electricaenergia.com.es/potencia-menor-10kw/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: consumidores <10 kW, viviendas."
+      "note": "segments: consumers <10 kW, homes."
     }
   ],
   "membership_required": null,

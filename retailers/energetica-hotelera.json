@@ -29,12 +29,12 @@
   "evidence": [
     {
       "url": "https://www.energeticahotelera.com/",
-      "note": "curl no conectó; el lector web sí la leyó. 'Empoderando a las empresas para que lleguen más lejos'; 'Somos expertos en gestión h[otelera]'."
+      "note": "curl did not connect; the web reader did read it. 'Empoderando a las empresas para que lleguen más lejos'; 'Somos expertos en gestión h[otelera]'."
     },
     {
       "url": "https://www.energeticahotelera.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: empresas (sector hotelero)."
+      "note": "segments: businesses (hotel sector)."
     }
   ],
   "membership_required": null,

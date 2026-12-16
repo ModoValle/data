@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://lacorrientecoop.es/",
-      "note": "curl recibe una página de captcha (no se sorteó); el lector web sí lee la web: cooperativa de comercialización de energía."
+      "note": "curl receives a captcha page (not bypassed); the web reader does read the website: energy supply cooperative."
     },
     {
       "url": "https://lacorrientecoop.es/tarifas/",
@@ -38,7 +38,7 @@
     },
     {
       "url": "https://lacorrientecoop.es/nuestras-tarifas/",
-      "note": "'Precios vigentes ... Del 1 de octubre al 31 de diciembre de 2026': 2.0TD tramos Punta 0,347728 / Llano 0,259979 / Valle 0,213356 €/kWh. No dice si incluyen impuestos."
+      "note": "'Precios vigentes ... Del 1 de octubre al 31 de diciembre de 2026': 2.0TD tiers Punta 0,347728 / Llano 0,259979 / Valle 0,213356 €/kWh. Does not say whether taxes are included."
     },
     {
       "url": "https://lacorrientecoop.es/contrata-la-luz/",
@@ -58,7 +58,7 @@
   "membership_required": {
     "required": true,
     "fee": 100,
-    "notes": "Aportación de 100 € al capital social. Para contratar la luz hay que formar parte de la cooperativa, directamente o porque una persona socia te amadrina. La aportación se recupera al darse de baja."
+    "notes": "Contribution of €100 to the share capital. To contract the electricity you must be part of the cooperative, either directly or through sponsorship by an existing member. The contribution is refunded when leaving."
   },
   "service_area": null,
   "accepting_new_customers": null,

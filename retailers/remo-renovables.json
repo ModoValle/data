@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "remo-renovables",
+  "name": "REMO RENOVABLES, S.L.",
+  "tax_id": "B01945096",
+  "census_entries": [
+    {
+      "code": "R2-879",
+      "status": "deregistered",
+      "registered_at": "2021-07-09",
+      "deregistered_at": "2025-06-04"
+    }
+  ],
+  "census_website": "www.somoselectricidad.es",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}
