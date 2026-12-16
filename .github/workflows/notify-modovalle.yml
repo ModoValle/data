@@ -1,0 +1,65 @@
+name: Notify modovalle
+
+# Tells ModoValle/modovalle that the data changed, so it redeploys production
+# with the latest data. Uses a GitHub App installation token; no personal token.
+
+on:
+  push:
+    branches: [main]
+  # Manual notification, for example after adding the App credentials.
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: notify-modovalle
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    name: Send data-updated to ModoValle/modovalle
+    # Manual runs only from main, so the payload always describes main.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for the GitHub App credentials
+        id: creds
+        env:
+          APP_ID: ${{ secrets.VATIOS_APP_ID }}
+          APP_PRIVATE_KEY: ${{ secrets.VATIOS_APP_PRIVATE_KEY }}
+        run: |
+          if [ -z "$APP_ID" ] || [ -z "$APP_PRIVATE_KEY" ]; then
+            echo "::warning title=Notification skipped::VATIOS_APP_ID and/or VATIOS_APP_PRIVATE_KEY (secrets) are not set; skipping the notification. The daily backup deploy in ModoValle/modovalle will pick up the data."
+            echo "available=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create a GitHub App installation token for ModoValle/modovalle
+        id: app-token
+        if: steps.creds.outputs.available == 'true'
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.VATIOS_APP_ID }}
+          private-key: ${{ secrets.VATIOS_APP_PRIVATE_KEY }}
+          owner: ModoValle
+          repositories: modovalle
+          permission-contents: write
+
+      - name: Send repository_dispatch (data-updated)
+        if: steps.creds.outputs.available == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          DATA_SHA: ${{ github.sha }}
+          DATA_REF: ${{ github.ref }}
+        run: |
+          payload=$(jq -n --arg sha "$DATA_SHA" --arg ref "$DATA_REF" \
+            '{event_type: "data-updated", client_payload: {sha: $sha, ref: $ref}}')
+          printf '%s' "$payload" | gh api --method POST repos/ModoValle/modovalle/dispatches --input -
+          echo "Sent data-updated to ModoValle/modovalle for $DATA_REF at $DATA_SHA."
+          {
+            echo "Sent \`data-updated\` to ModoValle/modovalle."
+            echo ""
+            echo "- sha: \`$DATA_SHA\`"
+            echo "- ref: \`$DATA_REF\`"
+          } >> "$GITHUB_STEP_SUMMARY"
