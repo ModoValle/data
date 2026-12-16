@@ -4,6 +4,8 @@ Open data on Spanish household electricity tariffs and retailers, kept fresh by 
 
 > Work in progress. The data is being collected and is not complete yet.
 
+> Data is provided for information only. Always check the current price with the retailer before signing a contract.
+
 ## What is here
 
 - `retailers/<slug>.json`: one file per electricity retailer in the CNMC census, with its website, whether it sells to households, where it publishes its prices, and the evidence for each answer.
