@@ -73,7 +73,7 @@ General encoding rules:
   - unusual: definition tightened (see the unusual row).
   - power_price_p1/p2 accept regulated_passthrough when power is billed at the regulated price.
   - taxes_included accepts selectable when the page has a tax toggle.
-  - status accepts blocked_by_robots and pending. Retailers whose site was not read carry not_published in the tariff columns, and no URL pointing to a host whose robots.txt disallows it or could not be read.
+  - Retailers whose site was not read carry not_published in the tariff columns, and no URL pointing to a host whose robots.txt disallows it or could not be read.
   - extras: conditional always carries a condition, or conditional:not_published.
   - field_evidence: only 'column=URL' pairs.
   - fixed_fee and surplus_price: numeric only (surplus_price may also be 'indexed: <text>').

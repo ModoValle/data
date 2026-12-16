@@ -116,3 +116,39 @@ Parallel pass over 27 retailers of the remaining list (group 1 of work/batches/p
 - Base price stored with the discount in extras: Crea Energía Eco "Tarifa clara \"en calma\"" (0,3601 base without taxes and discount; 0,2683 displayed with discount).
 - Eléctrica de Callosa de Segura: monthly fixed fee differs for members (4,00 EUR) and non-members (5,00 EUR); fixed_fee not_published, both variants in extras.
 - Doubtful figures flagged unusual: Mediterráneo (power figures and 1-year vs 5-year wording differ between pages), Desma (power values labelled P1 and P3), Elega (surplus up to 0,14 EUR/kWh vs 0,07 EUR/kWh), bualá market tariff (two sets of reference prices), Solabria (power unit printed EUR/kWh), URUS 24h (P2 power above P1), URUS FLEX (power-like figures under "Energía"), Vimco fixed tariffs (surplus printed "0.02 €/Wh").
+
+## Browser visits for JavaScript-rendered pages (2026-12-16)
+Browser visits on 2026-12-16 between 15:38 and 16:17 CET, used only where plain HTTP did not return the prices. No new HTTP requests were made for this update. Rows filled from these visits say "read with a browser" with the visit time, and checked_at is the visit time.
+
+| time (CET) | URL | result |
+|---|---|---|
+| 15:38 | https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones | loaded; overview without prices |
+| 15:38 | https://www.esferaluz.es/ | blocked: connection closed (net::ERR_CONNECTION_CLOSED), page never loaded |
+| 16:10 | https://inerenergia.es/luz/hogar | loaded; 3 household tariffs in the Estándar segment |
+| 16:10 | https://www.cebinenergy.es/tarifas/ | loaded; tariff names only, no prices |
+| 16:11 | https://cye-energia.com/tarifa-electricidad-20td/ | loaded; Modalidad fija and Modalidad indexada |
+| 16:11 | https://numinarion.com/ | loaded; 5 household tariffs in the FAQ |
+| 16:11 | https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre | loaded; same prices as recorded |
+| 16:11 | https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-programa-tu-ahorro | loaded; same prices as recorded |
+| 16:13 | https://www.cebinenergy.es/tarifas/hogar/ | loaded; only Hogar 24h offered |
+| 16:13 | https://www.crea-energia.com/es/tarifas-luz/fija | loaded; no prices (phone-only page) |
+| 16:14 | https://www.crea-energia.com/es/tarifas-luz/en-calma | loaded; power prices read |
+| 16:14 | https://www.crea-energia.com/es/tarifas-luz/variable | loaded; power prices read |
+| 16:14 | https://www.energianufri.com/es/tarifas-luz | loaded; price modals read |
+| 16:15 | https://serosense.cat/llar-llum-preu-fix-24-hores/ | loaded |
+| 16:16 | https://serosense.cat/llar-llum-tarifa-indexada-2-0td/ | loaded; 12-month averages |
+| 16:16 | https://serosense.cat/llar-llum-tarifa-indexada-10/ | loaded; 12-month averages |
+| 16:16 | https://serosense.cat/hogar-pack-ahorro-catala/ | loaded; no electricity prices |
+| 16:17 | https://www.barcelonaenergia.cat/es/tarifas-ciudadanas | loaded; only Tarifa Variable shown |
+| 16:17 | https://www.barcelonaenergia.cat/es/tarifa-variable | loaded; only Tarifa Variable shown |
+
+Blocked: only Esferaluz (connection closed). No bot challenges on the other visits.
+
+Notes on the browser-read values:
+- INER: the same three tariffs are recorded for the three census retailers that share inerenergia.es (INER Energía, INER Energía Castilla-La Mancha, INER Euskadi), each with its own evidence.
+- Crea Energía Eco "en calma": 0,3601 EUR/kWh is the price "sin impuestos y sin descuento"; the displayed 0,2683 is 0,3601 after the 25,5% discount.
+- CYE Energía: the browser opened the 2.0TD page, which shows "Modalidad fija" and "Modalidad indexada". Tarifa Confianza and Tarifa Solar 2.0 TD Residencial were not visited with the browser.
+- Serosense "Llum Fix 24h": the tariff page shows 0,144757 EUR/kWh, the home page 0,119995 EUR/kWh. The label says "Preus amb impostos" but the footnote excludes electricity tax and VAT; taxes_included follows the footnote and the row is flagged unusual.
+- Cebin Energy "Hogar 24h": the tax basis of the displayed figures is not stated in the browser record; taxes_included not_published.
+- Barcelona Energia "Tarifa Variable": power prices recorded; the energy figures shown have no reference period and are quoted in notes.
+- Not visited with the browser: CYE Tarifa Confianza and Tarifa Solar pages.
