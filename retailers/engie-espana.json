@@ -43,7 +43,7 @@
     {
       "url": "https://engie.es/aviso-legal-2/",
       "checked_at": "2026-12-16T13:21:16+01:00",
-      "note": "CTO rule for websites found by search (legal name, refined version): the legal notice of engie.es says 'que pone a su disposición ENGIE ESPAÑA S.L.U.' without NIF; the census entry is ENGIE ESPAÑA, S.L (B82508441). The only difference is the abbreviated legal form (S.L.U. versus S.L.), which counts as a match. The previous classification is restored."
+      "note": "Website found by search; checked against the legal name in its legal notice: the legal notice of engie.es says 'que pone a su disposición ENGIE ESPAÑA S.L.U.' without NIF; the census entry is ENGIE ESPAÑA, S.L (B82508441). The only difference is the abbreviated legal form (S.L.U. versus S.L.), which counts as a match."
     }
   ],
   "conditions": "Real website engie.es (the census one is parked). Businesses only.",

@@ -47,7 +47,7 @@
     {
       "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "CTO rule for websites found by search: the legal notice of bp.com Spain says 'La web de bp Energía España, S.A.U. ... con CIF nº A28135846'; the census entry is BP GAS & POWER IBERIA, S.A.U. (A82422031). No match: group website, does not count."
+      "note": "Website found by search; checked against its legal notice: the legal notice of bp.com Spain says 'La web de bp Energía España, S.A.U. ... con CIF nº A28135846'; the census entry is BP GAS & POWER IBERIA, S.A.U. (A82422031). No match: group website, does not count."
     },
     {
       "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",

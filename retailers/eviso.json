@@ -44,7 +44,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Second review within the batch: offer and conditions reviewed; no published prices.",
+  "conditions": "Second review: offer and conditions reviewed; no published prices.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

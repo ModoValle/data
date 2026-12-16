@@ -46,7 +46,7 @@
       "note": "segments: the FAQ on tariff eligibility cites 'negocio', 'industria', 'hogar'."
     }
   ],
-  "conditions": "Indexed; its own fee is not published. Second review within the batch: FAQ reviewed.",
+  "conditions": "Indexed; its own fee is not published. Second review: FAQ reviewed.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

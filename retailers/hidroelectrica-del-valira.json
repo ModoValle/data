@@ -45,7 +45,7 @@
     {
       "url": "https://www.peusa.org/avis-legal",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "CTO rule for websites found by search: the legal notice of peusa.org says 'El titular del Lloc Web www.peusa.org és l’entitat mercantil PRODUCTORA ELÈCTRICA URGELLENCA, S.A. ... NIF número A-25000217'; the census entry is HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180). No match: group website, does not count."
+      "note": "Website found by search; checked against its legal notice: the legal notice of peusa.org says 'El titular del Lloc Web www.peusa.org és l’entitat mercantil PRODUCTORA ELÈCTRICA URGELLENCA, S.A. ... NIF número A-25000217'; the census entry is HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180). No match: group website, does not count."
     },
     {
       "url": "https://www.peusa.org/avis-legal",

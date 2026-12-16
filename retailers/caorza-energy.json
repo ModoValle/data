@@ -36,10 +36,10 @@
     {
       "url": "https://caorzaenergy.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: the website belongs to a solar installer and does not offer electricity supply, so it is not treated as a real retailer; 'hogares, empresas y comunidades' refers to solar installations. segments stays [] under the CTO rule (segments only describes who a real retailer sells to)."
+      "note": "segments: the website belongs to a solar installer and does not offer electricity supply, so it is not treated as a real retailer; 'hogares, empresas y comunidades' refers to solar installations. segments stays [] because segments only describes who a real retailer sells to."
     }
   ],
-  "conditions": "Photovoltaic installer; does not sell supply. Second review within the batch: services and about-us pages reviewed.",
+  "conditions": "Photovoltaic installer; does not sell supply. Second review: services and about-us pages reviewed.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 3,
   "membership_required": null,

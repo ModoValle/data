@@ -54,7 +54,7 @@
     {
       "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock says it is not a retailer (collective purchases). segments stays [] under the CTO rule (2026-12-16): segments only describes who a real retailer sells to, and Spock says it is not a retailer."
+      "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock says it is not a retailer (collective purchases). segments stays [] (2026-12-16) because segments only describes who a real retailer sells to, and Spock says it is not a retailer."
     }
   ],
   "conditions": "Second review 2026-12-16: Spock states it is not a retailer; it does not sell supply directly. Although listed in the census as a retailer, it does not sell to households as such.",

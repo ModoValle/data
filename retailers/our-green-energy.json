@@ -35,7 +35,7 @@
       "note": "segments: website down."
     }
   ],
-  "conditions": "Retries after the first attempt of the batch.",
+  "conditions": "Retried after the first attempt.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 5,
   "membership_required": null,

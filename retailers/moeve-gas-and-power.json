@@ -42,7 +42,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Second review within the batch.",
+  "conditions": "Second review.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

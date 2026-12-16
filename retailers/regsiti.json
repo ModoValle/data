@@ -43,7 +43,7 @@
     {
       "url": "https://www.regsiti.com/pvpc/",
       "checked_at": "2026-12-16T14:14:30+01:00",
-      "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts and links only to the ESIOS home page (https://www.esios.ree.es/es), not to the public PVPC values page, so it stays no_public_prices. Borderline: reviewers may count the ESIOS link as an official link to the public values."
+      "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts and links only to the ESIOS home page (https://www.esios.ree.es/es), not to the public PVPC values page, so it stays no_public_prices. Borderline: the ESIOS link could be read as an official link to the public values."
     }
   ],
   "membership_required": null,

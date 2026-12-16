@@ -41,7 +41,7 @@
     {
       "url": "https://www.repsol.es/particulares/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "CTO rule for websites found by search: the legal notice of repsol.es says 'Repsol Comercializadora de Electricidad y Gas, S.L.U. con NIF B39540760', same NIF as the census (B39540760)."
+      "note": "Website found by search; checked against its legal notice: the legal notice of repsol.es says 'Repsol Comercializadora de Electricidad y Gas, S.L.U. con NIF B39540760', same NIF as the census (B39540760)."
     },
     {
       "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
