@@ -101,3 +101,18 @@ Parallel pass over 27 retailers of the remaining list (group 2 of work/batches/p
 - Indexed tariffs whose pages show only reference averages have the energy price columns as not_published and the averages quoted in energy_price_notes: Xenera "A vaquiña contigo" and "A vaquiña contigo única" (last month, month not named), Voltiva "TARIFA DINÁMICA" and "TARIFA VALOR" (November 2026), Enérgya-VM "Fórmula Variable Cristal Luz" (Nov'26).
 - Base price stored with the discount in extras: Enérgya-VM "Fórmula Fija 24h Asistencia Luz" (0,147000 base, 0,124950 with the 15% promotion).
 - Prices depending on consumption, consumption profile or contracted power, flagged unusual: Axeo Calma and Ritmo (annual consumption caps), Church Energy fixed 2.0TD (up to 3,000 kWh/year), Energía Nufri "Con horarios" and "Sin horarios" (800 kWh per kW), Enérgya-VM fixed formulas (up to 5,000 kWh/year), Helia Online (below 4,000 kWh/year), Serosense "Tarifa Indexada + 10" (10-15 kW).
+
+## Group 1
+Parallel pass over 27 retailers of the remaining list (group 1 of work/batches/plan.json, outside this PR). Same rules as the corrected batch 1, plus: status only active / discontinued / unknown (a site blocked by robots.txt or left pending is recorded as unknown, with the reason in notes).
+
+- Retailers with rows: 27; rows: 51; rows flagged unusual: 15.
+- Tariff type: fixed 18, indexed 16, time_of_use 9, not_published 8.
+- La Corriente Sdad Coop: status unknown; robots.txt returned HTTP 202 (challenge page) on 2026-12-16, no retry, nothing read. URLs omitted because robots.txt could not be read.
+- Needs a browser visit: INER Energía, INER Energía Castilla-La Mancha and INER Euskadi (shared site inerenergia.es; the HTML returned to plain HTTP contains no tariff data), and Cebin Energy "Crypto 24h", "Tarifa Variable" and "Hogar Noche" (named on the tariffs page, prices not in the static HTML; prices not_published). Crea Energía Eco power prices are behind a "Potencia" tab that is not in the static HTML.
+- FEDA (Andorra): the household tariffs page publishes regulated Andorran tariffs; no Spanish 2.0TD tariff. Status unknown, placeholder row.
+- Reazziona Renovables: values from the copy of https://reazziona.es/luz/ saved earlier on 2026-12-16 (13:26 CET); a later request at 15:59 CET returned HTTP 403 and was not retried.
+- Asten Energías: the price is still published, but the contracting page says "Actualmente no tenemos posibilidad de firmar nuevos contratos."
+- URUS Energía: "URUS 24h" and "URUS 3P" are marked "Agotado temporalmente"; status unknown.
+- Base price stored with the discount in extras: Crea Energía Eco "Tarifa clara \"en calma\"" (0,3601 base without taxes and discount; 0,2683 displayed with discount).
+- Eléctrica de Callosa de Segura: monthly fixed fee differs for members (4,00 EUR) and non-members (5,00 EUR); fixed_fee not_published, both variants in extras.
+- Doubtful figures flagged unusual: Mediterráneo (power figures and 1-year vs 5-year wording differ between pages), Desma (power values labelled P1 and P3), Elega (surplus up to 0,14 EUR/kWh vs 0,07 EUR/kWh), bualá market tariff (two sets of reference prices), Solabria (power unit printed EUR/kWh), URUS 24h (P2 power above P1), URUS FLEX (power-like figures under "Energía"), Vimco fixed tariffs (surplus printed "0.02 €/Wh").
