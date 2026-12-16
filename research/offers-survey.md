@@ -73,3 +73,18 @@ Collection of batch 2 stopped early so the remaining retailers can be split acro
 - Gana Energía values in batch 1 come from the retailer file evidence, read with a browser on 2026-12-16.
 - Barcelona Energia (tractament i selecció de residus): prices are rendered by JavaScript ('...'); tariff names recorded, prices not_published, needs a browser visit.
 - Retailers 41-80 without rows yet, and retailers 81-139, are listed for the next passes in work/batches/plan.json (outside this PR).
+
+## Group 3
+Parallel pass over 26 retailers of the remaining list (group 3 of work/batches/plan.json, outside this PR). Same rules as the corrected batch 1, plus: status only active / discontinued / unknown (a site blocked by robots.txt is recorded as unknown, with the reason in notes).
+
+- Retailers with rows: 26; rows: 51; rows flagged unusual: 13.
+- Tariff type: indexed 21, fixed 17, not_published 9, time_of_use 4.
+- Cooperativa Eléctrica de Castellar: status unknown, blocked by robots.txt (coopcastellar.com disallows all pages for automated agents other than named search engines); nothing read, URL omitted.
+- Numinarion: status unknown; https://numinarion.com/ returns only the page title, the content is rendered by JavaScript. Needs a browser visit.
+- Personalised tariffs without published prices recorded as rows flagged unusual: Arsus Energía "Tarifas a medida", Enersa "Tarifa Personalizada".
+- Indexed tariffs whose pages show only reference averages (last month, last 6 or 12 months, or estimates) have the energy price columns as not_published and the averages quoted in energy_price_notes: Aire Limpio, Aldea, Arsus Energía, Catgas 2.0 TD, Daimuz (Eres Flexible, Eres Donde Estés), Oppidum Energía, Next Energy Plus, Quasar Energía.
+- Veleta Energía: the page shows a base price 0,199469 and a final price 0,159575 with "Descuento 20 %"; the base price is stored and the discount is in extras (condition not published).
+- Doubtful figures flagged unusual: Aldea "Diocesanos 2.0TD 2026" (labelled 2.0TD, six power periods), Arsus "Tarifa directa" (power figure with taxes inconsistent), Sudanell (monthly heading, pricing model not stated), Meliana (fixed 2026 prices but a discount to match monthly costs is mentioned), AS Energy (power 0,99 EUR/kW/day), Plena Energía (home page shows different DENIM prices).
+- Prices depending on consumption or contracted power, flagged unusual: Movier "Tarifa Pepino" / "Tarifa Pepino Max" (annual consumption up to or above 5000 kWh), Quasar "2.0 TD Fija" (power between 4 and 6 kW, annual consumption below 5,000 kWh).
+- Elected Energy: the "Más información" links of its four tariffs return HTTP 404; only the energy price is published on the tariffs page.
+- Gas + electricity: Catgas shows the same electricity prices on its combo pages, so no pack row was added.
