@@ -10,6 +10,10 @@ Open data on Spanish household electricity tariffs and retailers, kept fresh by 
 
 - `retailers/<slug>.json`: one file per electricity retailer in the CNMC census, with its website, whether it sells to households, where it publishes its prices, and the evidence for each answer.
 - `tariffs/<retailer_id>/<tariff_id>.json`: one file per household tariff (coming soon).
+  - `retailer_id` is the retailer file name in `retailers/`; `tariff_id` is a stable slug, unique within that retailer.
+  - One tariff per file, validated against `schemas/tariff.schema.json`. Prices are stored exactly as published, with their units and tax flags.
+  - Fields that were looked for and are not published by the retailer are `null`, and their JSON pointer is listed in `not_published`.
+  - Each `evidence` entry has the source `url`, `checked_at`, an optional `quote`, and `fields`: the JSON pointers of the fields it backs.
 - `schemas/`: JSON Schemas that every file is validated against.
 
 Every file links to the public source it was taken from and the date it was checked.
