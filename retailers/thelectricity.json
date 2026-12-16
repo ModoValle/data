@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "thelectricity",
+  "name": "TH ELECTRICITY GAS, S.L.",
+  "tax_id": "B56642879",
+  "census_entries": [
+    {
+      "code": "R2-1027",
+      "status": "active",
+      "registered_at": "2024-03-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://thelectricity.com/",
+  "website": "https://thelectricity.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://thelectricity.com/",
+  "evidence": [
+    {
+      "url": "https://thelectricity.com/",
+      "note": "'Hogares: Tarifa indexada 2.0TD para tu casa... El precio de cada cuarto de hora, a la vista'; el fee no aparece y el precio de mercado se carga por JS ('0,000 €/kWh Cargando…')."
+    },
+    {
+      "url": "https://thelectricity.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Hecha para empresas. También para hogares.'"
+    }
+  ],
+  "conditions": "Vende a hogares (indexada) sin publicar el fee/margen. Foco principal en empresas.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

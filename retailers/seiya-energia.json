@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "seiya-energia",
+  "name": "SEIYA ENERGIA, S.L.",
+  "tax_id": "B23884653",
+  "census_entries": [
+    {
+      "code": "R2-1149",
+      "status": "active",
+      "registered_at": "2026-06-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://seiya-energia.com",
+  "website": "https://seiya-energia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "launching",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://seiya-energia.com/",
+  "evidence": [
+    {
+      "url": "https://seiya-energia.com/",
+      "note": "Solo 'Seiya Energia', teléfono, email, aviso legal e imagen 'proximamente'."
+    },
+    {
+      "url": "https://seiya-energia.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: web 'próximamente'."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "caorza-energy",
+  "name": "EFIRAM PATRIMONIO, S.L.",
+  "tax_id": "B93480408",
+  "census_entries": [
+    {
+      "code": "R2-1120",
+      "status": "active",
+      "registered_at": "2025-11-17",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://caorzaenergy.com/",
+  "website": "https://caorzaenergy.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://caorzaenergy.com/",
+  "evidence": [
+    {
+      "url": "https://caorzaenergy.com/",
+      "note": "'Tu proveedor de energías renovables de confianza'; 'Soluciones solares a medida para hogares, empresas y comunidades'; 'Somos Caorza Energy, una empresa especializada en soluciones solares personalizadas'. No ofrece suministro eléctrico."
+    },
+    {
+      "url": "https://caorzaenergy.com/servicios/",
+      "note": "Servicios solo de instalaciones fotovoltaicas (viviendas, pymes, comunidades solares); no aparece 'comercializadora' ni tarifas de suministro."
+    },
+    {
+      "url": "https://caorzaenergy.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: la web es de una instaladora solar y no ofrece suministro eléctrico, así que no se trata como comercializadora real; 'hogares, empresas y comunidades' se refiere a instalaciones solares. segments queda [] por la regla de la CTO (segments solo describe a quién vende una comercializadora real)."
+    }
+  ],
+  "conditions": "Instaladora fotovoltaica; no vende suministro. Segunda revisión dentro del lote: servicios y conócenos revisados.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

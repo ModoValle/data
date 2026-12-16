@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "quasar-energia",
+  "name": "QUASAR ENERGÍA, S.L.",
+  "tax_id": "B99514374",
+  "census_entries": [
+    {
+      "code": "R2-716",
+      "status": "active",
+      "registered_at": "2018-03-09",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.qener.es",
+  "website": "https://www.qener.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.qener.es/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.qener.es/",
+  "evidence": [
+    {
+      "url": "https://www.qener.es/",
+      "note": "'Tarifas Particulares / Empresas'; tarifa 2.0 TD fija 0,129 €/kWh. 'Estos precios incluyen todos los costes regulados ... no incluyen impuesto eléctrico, IVA'."
+    },
+    {
+      "url": "https://www.qener.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Tarifas Particulares / Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

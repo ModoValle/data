@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ahorreluz-servicios-online",
+  "name": "AHORRELUZ SERVICIOS ONLINE S.L",
+  "tax_id": "B66868902",
+  "census_entries": [
+    {
+      "code": "R2-752",
+      "status": "active",
+      "registered_at": "2019-01-24",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.acisenergia.com",
+  "website": "https://acisenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://acisenergia.com/tarifas/ecoluz/",
+  "evidence": [
+    {
+      "url": "https://acisenergia.com/tarifas/ecoluz/",
+      "note": "'Tarifas de luz para hogares y particulares'; describe tarifas Smart, Ecoluz, Equal. Sin precios publicados."
+    },
+    {
+      "url": "https://acisenergia.com/tarifas/ecoluz/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'hogares y particulares'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energias-de-la-villa-de-campo-comercializadora",
+  "name": "ENERGIAS DE LA VILLA DE CAMPO COMERCIALIZADORA, S.L.",
+  "tax_id": "B22411433",
+  "census_entries": [
+    {
+      "code": "R2-733",
+      "status": "active",
+      "registered_at": "2018-07-06",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.campo.es",
+  "website": "https://www.campo.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.campo.es/",
+  "evidence": [
+    {
+      "url": "https://www.campo.es/",
+      "note": "La web del censo es la del Ayuntamiento de Campo. No hay página de la comercializadora ni tarifas."
+    },
+    {
+      "url": "https://www.campo.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: web municipal sin información de la comercializadora."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 4
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nordy",
+  "name": "ESCANDINAVA DE ELECTRICIDAD, S.L.U",
+  "tax_id": "B85551273",
+  "census_entries": [
+    {
+      "code": "R2-288",
+      "status": "active",
+      "registered_at": "2009-06-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://escandinavaelectricidad.es/",
+  "website": "https://nordy.es/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG",
+    "CE",
+    "ML"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://nordy.es/tarifas",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://nordy.es/tarifas",
+  "evidence": [
+    {
+      "url": "https://nordy.es/tarifas",
+      "note": "escandinavaelectricidad.es redirige a nordy.es. 'Tarifas para tu hogar'; 'Tarifa 24 Horas 0,179 €/kWh sin IVA'; selector 'Sin IVA | Con IVA'."
+    },
+    {
+      "url": "https://nordy.es/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: menú 'Hogares | Negocios | Empresas e industria'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Marca Nordy.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 2
+}

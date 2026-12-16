@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enerxia-galega-mais",
+  "name": "ENERXIA GALEGA MAIS SLU",
+  "tax_id": "B27266279",
+  "census_entries": [
+    {
+      "code": "R2-543",
+      "status": "active",
+      "registered_at": "2014-11-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enerxiagalegamais.es",
+  "website": "https://maisenerxia.com/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://maisenerxia.com/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://maisenerxia.com/luz/",
+  "evidence": [
+    {
+      "url": "https://maisenerxia.com/luz/",
+      "note": "enerxiagalegamais.es redirige a maisenerxia.com. 'Máis Estable Única': energía 0,149 €/kWh en P1/P2/P3; 'Máis Estable' por tramos; 'Máis Justa' a coste de mercado con 'Coste de gestión'. No se indica si incluyen impuestos."
+    },
+    {
+      "url": "https://maisenerxia.com/luz/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: tarifas de luz; sección Empresas."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 2
+}

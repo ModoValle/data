@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "reus-serveis-municipals",
+  "name": "REUS SERVEIS MUNICIPALS, S.A.",
+  "tax_id": "A43673839",
+  "census_entries": [
+    {
+      "code": "R2-938",
+      "status": "active",
+      "registered_at": "2022-05-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.reusenergia.cat",
+  "website": "https://www.reusenergia.cat/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.reusenergia.cat/",
+  "evidence": [
+    {
+      "url": "https://www.reusenergia.cat/",
+      "note": "'Reus Energia és la comercialitzadora i productora elèctrica pública municipal'; 'La nostra missió és la transició energètica dels equipaments públics municipals'."
+    },
+    {
+      "url": "https://www.reusenergia.cat/que-fem/",
+      "note": "'Subministrem electricitat a l'Ajuntament i als diferents equipaments públics'."
+    },
+    {
+      "url": "https://www.reusenergia.cat/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: solo suministra al ayuntamiento y equipamientos públicos municipales."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 4
+}

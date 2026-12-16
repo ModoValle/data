@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electra-avellana",
+  "name": "ELECTRA AVELLANA COMERCIAL, S.L",
+  "tax_id": "B17659111",
+  "census_entries": [
+    {
+      "code": "R2-078",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "electraavellana.com",
+  "website": "https://electraavellana.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
+  "evidence": [
+    {
+      "url": "https://electraavellana.com/tarifes/habitatge/",
+      "note": "'Encantats d'oferir-te tarifes per la teva llar'; tarifas Habitatge / Habitatge Estalvi sin ningún precio en el HTML (0 símbolos €)."
+    },
+    {
+      "url": "https://electraavellana.com/",
+      "note": "Menú Tarifes: Habitatge, Empresa, Autoconsum."
+    },
+    {
+      "url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
+      "note": "Segunda revisión: la página de detalle Habitatge Estalvi publica la tabla de precios: potència P1 0,097820, P2 0,023905 €/kW-dia; energia P1 0,257860, P2 0,179563, P3 0,159633 €/kWh; \"Aquests preus no inclouen l'Impost Elèctric... l'IVA\". Las imágenes de /tarifes/habitatge/ son fotos decorativas."
+    },
+    {
+      "url": "https://electraavellana.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú Tarifes 'Habitatge | Empresa | Petit comerç | PIME i gran empresa'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: precios en la página de detalle de la tarifa (no en el listado). Precios sin impuestos. Vigentes hasta 31/12/2026.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 10,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energia-nordica-gas-y-electricidad",
+  "name": "ENERGIA NORDICA GAS Y ELECTRICIDAD",
+  "tax_id": "B90038886",
+  "census_entries": [
+    {
+      "code": "R2-494",
+      "status": "active",
+      "registered_at": "2013-12-12",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://energynordic.com/",
+  "website": "https://energynordic.com/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energynordic.com/services/tariff/",
+  "evidence": [
+    {
+      "url": "https://energynordic.com/services/tariff/",
+      "note": "'Electricity Tariffs: Smart Offers for Your Home'; sin precios publicados (render con navegador)."
+    },
+    {
+      "url": "https://energynordic.com/services/tariff/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'for Your Home'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 4
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "noctiluca-energia",
+  "name": "NOCTILUCA ENERGIA, S.L.",
+  "tax_id": "B75927681",
+  "census_entries": [
+    {
+      "code": "R2-1091",
+      "status": "active",
+      "registered_at": "2025-06-16",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.noctienergia.com",
+  "website": "https://noctienergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://noctienergia.com/",
+  "evidence": [
+    {
+      "url": "https://noctienergia.com/",
+      "note": "'Tarifa indexada | Pagas la energía según el precio horario del mercado (OMIE). PARA HOGARES PARA EMPRESAS'; 'Sin márgenes ocultos'; no publica ningún valor propio (cuota o margen)."
+    },
+    {
+      "url": "https://noctienergia.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'adaptado tanto a particulares como a empresas'; 'PARA HOGARES | PARA EMPRESAS'. 'Comunidades Energéticas' son comunidades energéticas, no de vecinos."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: indexada sin valores propios publicados.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

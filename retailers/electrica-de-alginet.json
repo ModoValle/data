@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-alginet",
+  "name": "COMERCIALIZADORA SUMINISTROS ESPECIALES ALGINETENSES, S.L",
+  "tax_id": "B97007975",
+  "census_entries": [
+    {
+      "code": "R2-331",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electricadealginet.com",
+  "website": "https://www.electricadealginet.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": "https://www.electricadealginet.com/tarifas-20td/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.electricadealginet.com/tarifas-20td/",
+  "evidence": [
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "note": "'TARIFA ESTABLE 24H ... 0,129500 €/kWh'; por periodos P1 0,211843 €/kWh. No indica impuestos."
+    },
+    {
+      "url": "https://www.electricadealginet.com/",
+      "note": "Cooperativa 'Suministros Especiales Alginetenses, Coop.V.'; menú 'ACCESO SOCIOS'."
+    },
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: la web no dice a qué tipo de cliente vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Cooperativa local de Alginet; la web no dice si exige ser socio. Entidad distinta de Suministros Especiales Alginetenses S.Coop V. (R2-384).",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 4
+}

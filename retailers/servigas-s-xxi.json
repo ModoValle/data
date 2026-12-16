@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "servigas-s-xxi",
+  "name": "SERVIGAS S XXI SA",
+  "tax_id": "A99262610",
+  "census_entries": [
+    {
+      "code": "R2-546",
+      "status": "active",
+      "registered_at": "2014-12-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.gashogar.info",
+  "website": "https://visalia.es/comunidades/",
+  "scope": [
+    "P",
+    "SB",
+    "CE",
+    "ML"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://visalia.es/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://visalia.es/comunidades/",
+  "evidence": [
+    {
+      "url": "https://visalia.es/comunidades/",
+      "note": "La web del censo (gashogar.info) redirige a visalia.es (redirección, no búsqueda)."
+    },
+    {
+      "url": "https://visalia.es/luz/",
+      "note": "'Solo para particulares. Precio Fijo 24 horas...'; 'Precios con impuestos': Luz fijo 24h 0,144757 €/kWh; Luz 3 Periodos Valle 0,142047 / Llano 0,170417 / Punta 0,260402 €/kWh; Coste + Cuota 4,95 €/mes."
+    },
+    {
+      "url": "https://visalia.es/comunidades/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: menú 'Hogar | Empresas | Comunidades'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

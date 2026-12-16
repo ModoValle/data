@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "vivo-energia-futura",
+  "name": "VIVO ENERGIA FUTURA S.A",
+  "tax_id": "A66783515",
+  "census_entries": [
+    {
+      "code": "R2-642",
+      "status": "active",
+      "registered_at": "2016-11-17",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.vivoenergia.com",
+  "website": "https://www.vivoenergia.es/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.vivoenergia.es/hogares-3/",
+  "evidence": [
+    {
+      "url": "https://www.vivoenergia.es/hogares-3/",
+      "note": "Sección HOGARES: tarifas a precio competitivo e indexadas; sin precios ni margen publicados."
+    },
+    {
+      "url": "https://www.vivoenergia.es/hogares-3/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: menú 'hogares | empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 2
+}

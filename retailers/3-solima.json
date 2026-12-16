@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "3-solima",
+  "name": "3 SOLIMA, S.L.",
+  "tax_id": "B23957541",
+  "census_entries": [
+    {
+      "code": "R2-1124",
+      "status": "active",
+      "registered_at": "2026-02-02",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.3solima.com/",
+  "website": "https://www.3solima.com/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.3solima.com/",
+  "evidence": [
+    {
+      "url": "https://www.3solima.com/",
+      "note": "'te ofrecemos una tarifa de luz a precio de mercado más un coste de gestión'; importe de la cuota de gestión no publicado. FAQ: '¿La tarifa es válida para un/una (X)?' con ejemplos 'negocio', 'industria', 'hogar'."
+    },
+    {
+      "url": "https://www.3solima.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: FAQ de validez de la tarifa cita 'negocio', 'industria', 'hogar'."
+    }
+  ],
+  "conditions": "Indexada; la cuota propia no está publicada. Segunda revisión dentro del lote: FAQ revisada.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

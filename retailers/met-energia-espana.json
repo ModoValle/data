@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "met-energia-espana",
+  "name": "MET ENERGIA ESPAÑA, S.A",
+  "tax_id": "A87612644",
+  "census_entries": [
+    {
+      "code": "R2-909",
+      "status": "active",
+      "registered_at": "2022-01-17",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://es.met.com/",
+  "website": "https://es.met.com/es",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://es.met.com/es/customers/power-tariffs/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://es.met.com/es/customers/power-tariffs/",
+  "evidence": [
+    {
+      "url": "https://es.met.com/es/customers/power-tariffs/",
+      "note": "'Precio de 0.210513/kWh fijo todo el año (más IVA).' 'Estos precios no incluyen impuestos.' Indexado: 'Coste de Gestión 0,0175 €/kWh'. 'Precios válidos para 12 meses en territorio Peninsular.' Batería virtual: 'Si dispones de instalación fotovoltaica en tu domicilio'."
+    },
+    {
+      "url": "https://es.met.com/es/customers/power-tariffs/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "service_area: 'Precios válidos para 12 meses en territorio Peninsular.'"
+    },
+    {
+      "url": "https://es.met.com/es/customers/power-tariffs/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: tarifa 2.0TD (P1-P3, P1-P2) y 'instalación fotovoltaica en tu domicilio'; dudoso."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "territorio Peninsular"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 4
+}

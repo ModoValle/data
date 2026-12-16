@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "edp-espana",
+  "name": "EDP ESPAÑA, S.A",
+  "tax_id": "A33473752",
+  "census_entries": [
+    {
+      "code": "R2-156",
+      "status": "active",
+      "registered_at": "2009-04-17",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.edpenergia.es/es/",
+  "website": "https://www.edpenergia.es/empresas/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.edpenergia.es/empresas/",
+  "evidence": [
+    {
+      "url": "https://www.edpenergia.es/empresas/",
+      "note": "www.edpenergia.es/es/ y /es/hogares/ redirigen a /empresas/. 'Electricidad y Energía Solar para su empresa'; 'En EDP ayudamos a las empresas'."
+    },
+    {
+      "url": "https://www.edpenergia.es/empresas/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'para su empresa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Solo empresas. Caso límite: EDP tuvo históricamente clientes domésticos, pero la web actual solo muestra empresas.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 3
+}

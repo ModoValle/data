@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ads-energy-8-0",
+  "name": "ADS ENERGY 8.0 SL",
+  "tax_id": "B66162421",
+  "census_entries": [
+    {
+      "code": "R2-505",
+      "status": "active",
+      "registered_at": "2014-02-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.ads-energy.com",
+  "website": "https://www.ads-energy.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
+  "evidence": [
+    {
+      "url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
+      "note": "'ENERGÍA PARA EL HOGAR TARIFAS PARA CONSUMO DOMÉSTICO'; tarifa indexada con fórmula; solo aparece el componente regulado CC (0,0019 €/kWh), no el margen propio (render con navegador)."
+    },
+    {
+      "url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: menú 'Luz Hogares | Luz Negocios | Luz Empresas'; comunidades de propietarios."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 6
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "atlas-energia",
+  "name": "ATLAS ENERGIA COMERCIAL, S.L.",
+  "tax_id": "B25732314",
+  "census_entries": [
+    {
+      "code": "R2-457",
+      "status": "active",
+      "registered_at": "2013-02-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "atlas-energia.com",
+  "website": "https://atlas-energia.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://atlas-energia.com/tarifa-20-td/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://atlas-energia.com/tarifa-20-td/",
+  "evidence": [
+    {
+      "url": "https://atlas-energia.com/tarifa-20-td/",
+      "note": "'Tarifa 2.0 TD para hogares y pequeños negocios' con formulario de estudio; sin precios."
+    },
+    {
+      "url": "https://atlas-energia.com/",
+      "note": "'Tu Compañía de Luz para Empresa e Industria'; 'para particulares y empresas'."
+    },
+    {
+      "url": "https://atlas-energia.com/tarifa-20-td/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'para hogares y pequeños negocios'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 2
+}

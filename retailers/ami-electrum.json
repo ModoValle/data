@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ami-electrum",
+  "name": "AMI ELECTRUM, S.L.",
+  "tax_id": "B55719694",
+  "census_entries": [
+    {
+      "code": "R2-719",
+      "status": "deregistered",
+      "registered_at": "2018-03-23",
+      "deregistered_at": "2024-01-08"
+    },
+    {
+      "code": "R2-719",
+      "status": "active",
+      "registered_at": "2025-10-31",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://amienergia.com/es/",
+  "website": "https://amienergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://amienergia.com/es/",
+  "evidence": [
+    {
+      "url": "https://amienergia.com/es/",
+      "note": "curl devuelve 429; el lector web lee amienergia.com: 'Comercializadora de luz y gas para hogares, empresas y comunidades'; 'Adaptamos la tarifa a tu hogar o negocio'. Sin precios publicados."
+    },
+    {
+      "url": "https://amienergia.com/es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'hogares, empresas y comunidades'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 6
+}

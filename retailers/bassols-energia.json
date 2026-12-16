@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "bassols-energia",
+  "name": "BASSOLS ENERGIA COMERCIAL, S.L",
+  "tax_id": "B17653213",
+  "census_entries": [
+    {
+      "code": "R2-005",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.bassolsenergia.com",
+  "website": "https://bassolsenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://bassolsenergia.com/tarifes/",
+  "prices_format": "html",
+  "prices_include_taxes": true,
+  "evidence_url": "https://bassolsenergia.com/tarifes/",
+  "evidence": [
+    {
+      "url": "https://bassolsenergia.com/tarifes/",
+      "note": "'Tarifes de llum per a llars': Llum a preu de cost (indexada, cuota 4,95 €/mes), Llar 24 hores, Llar estalvi; precios por periodo, p. ej. Vall 0,229 / Plana 0,262 / Punta 0,331 €/kWh."
+    },
+    {
+      "url": "https://bassolsenergia.com/",
+      "note": "Menú 'Tarifes' con tarifas para el hogar."
+    },
+    {
+      "url": "https://bassolsenergia.com/tarifes/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Tarifes de llum per a llars'. Los negocios/pimes solo aparecen en autoconsumo solar ('solucions ... per particulars com per a negocis, pimes ... per connectar-les a l’energia solar'), no como suministro."
+    }
+  ],
+  "conditions": "Web en catalán. Los precios se muestran con el selector 'Preu amb impostos'. Tarifas para suministros de hasta 15 kW.",
+  "checked_at": "2026-12-16T11:40:22+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

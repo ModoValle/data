@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "trailstone-renewables",
+  "name": "TRAILSTONE RENEWABLES GMBH",
+  "tax_id": "DE815824732",
+  "census_entries": [
+    {
+      "code": "R2-820",
+      "status": "active",
+      "registered_at": "2020-10-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.trailstonegroup.com/",
+  "website": "https://www.trailstonegroup.com/",
+  "scope": [
+    "P",
+    "INT FR"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.trailstonegroup.com/",
+  "evidence": [
+    {
+      "url": "https://www.trailstonegroup.com/",
+      "note": "Plataforma de trading y servicios financieros de energía; no venta minorista."
+    },
+    {
+      "url": "https://www.trailstonegroup.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: trading, no venta minorista."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 4
+}

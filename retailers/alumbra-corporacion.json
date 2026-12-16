@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "alumbra-corporacion",
+  "name": "ALUMBRA CORPORACIÓN, S.L.",
+  "tax_id": "B66436437",
+  "census_entries": [
+    {
+      "code": "R2-849",
+      "status": "active",
+      "registered_at": "2021-02-15",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.alumbraenergia.es",
+  "website": "https://www.alumbraenergia.es/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "CE",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.alumbraenergia.es/hogares-luz/",
+  "evidence": [
+    {
+      "url": "https://www.alumbraenergia.es/hogares-luz/",
+      "note": "'Hogares Luz'; 'Tarifas indexadas y fijas'; tarifas fijas 'para familias'. Sin precios publicados."
+    },
+    {
+      "url": "https://www.alumbraenergia.es/hogares-luz/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: menú Negocios, Hogares, Comunidades."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 3
+}

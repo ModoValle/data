@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "bon-preu",
+  "name": "BON PREU, SAU",
+  "tax_id": "A08665838",
+  "census_entries": [
+    {
+      "code": "R2-796",
+      "status": "active",
+      "registered_at": "2020-03-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.bonpreuesclat.cat/ingadjement_en",
+  "website": "https://www.bonpreuesclat.cat/energia",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.bonpreuesclat.cat/ingadjement_en",
+  "evidence": [
+    {
+      "url": "https://www.bonpreuesclat.cat/ingadjement_en",
+      "note": "La URL del censo redirige a la portada del supermercado."
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/energia",
+      "note": "'BonpreuEsclat Energia ... Som una companyia de llum catalana'; 'Calcula la teva potència' 'per a casa teva'; 'llum per a empreses'."
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+      "note": "'plans d'energia ... per a cada llar o empresa'. 'Fem-ho Fàcil! Preu d'energia sense impostos* Preu 24 h: 0,149937 €/kWh'; opción 'Veure els preus amb impostos'."
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/energia",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "service_area: 'El servei de BonpreuEsclat Energia està disponible a la Península Ibèrica i a les Illes Balears.'"
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/ingadjement_en",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'cada llar o empresa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "la Península Ibèrica i a les Illes Balears"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 5
+}

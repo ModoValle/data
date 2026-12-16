@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "neton-energy-management",
+  "name": "NETON ENERGY MANAGEMENT, S.L.",
+  "tax_id": "B06835987",
+  "census_entries": [
+    {
+      "code": "R2-958",
+      "status": "active",
+      "registered_at": "2023-02-28",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://netonpower.com/",
+  "website": "https://netonpower.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://netonpower.com/",
+  "evidence": [
+    {
+      "url": "https://netonpower.com/",
+      "note": "'Autoconsumo energético para la industria del futuro'; 'soluciones integrales de energía renovable distribuida para empresas industriales ... a través de contratos de suministro (PPAs) on-site'."
+    },
+    {
+      "url": "https://netonpower.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: empresas industriales."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "quantum-lux-6-4",
+  "name": "QUANTUM LUX 6.4, S.L.",
+  "tax_id": "B09922733",
+  "census_entries": [
+    {
+      "code": "R2-959",
+      "status": "active",
+      "registered_at": "2023-02-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "Quantiumlux.com",
+  "website": "https://quantiumlux.com/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://quantiumlux.com/energia/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://quantiumlux.com/energia/",
+  "evidence": [
+    {
+      "url": "https://quantiumlux.com/energia/",
+      "note": "'HOGAR (PRODUCTO FIJO) PLAN CONSTANTE 2.0TD'; 'Precio Energia: 0.175252 €/Kwh P1-P2-P3'; potencia P1/P2 27,97 €/kW/año. 'No se incluye en los precios ni el impuesto eléctrico ni el IVA correspondiente.'"
+    },
+    {
+      "url": "https://quantiumlux.com/energia/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'HOGAR', 'PYMES', 'GRANDES CUENTAS'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

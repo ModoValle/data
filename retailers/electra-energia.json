@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electra-energia",
+  "name": "ELECTRA ENERGIA, S.A.",
+  "tax_id": "A12542296",
+  "census_entries": [
+    {
+      "code": "R2-009",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electraenergia.es",
+  "website": "https://www.electraenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.electraenergia.es/tarifas",
+  "evidence": [
+    {
+      "url": "https://www.electraenergia.es/tarifas",
+      "note": "Página TARIFAS: describe tarifa indexada (OMIE + costes + 'una constante por kWh equivalente a los costes de gestión') sin ningún valor numérico."
+    },
+    {
+      "url": "https://www.electraenergia.es/",
+      "note": "La portada menciona hogar."
+    },
+    {
+      "url": "https://www.electraenergia.es/tarifas",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Tarifa Electra Energía Hogar'. 'EMPRESA' es solo el menú corporativo."
+    }
+  ],
+  "conditions": "Solo publica la fórmula de la indexada, sin valores (ni margen ni precios). Segunda revisión 2026-12-16: la fórmula de la indexada no incluye ningún valor propio (margen/fee), así que sigue como no_public_prices.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sampol-energia",
+  "name": "SAMPOL INGENIERIA Y OBRAS SA",
+  "tax_id": "A07088206",
+  "census_entries": [
+    {
+      "code": "R2-421",
+      "status": "active",
+      "registered_at": "2011-09-13",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.sampolenergia.com/",
+  "website": "https://www.sampolenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.sampolenergia.com/planes/plan-rentabilidad/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.sampolenergia.com/planes/plan-rentabilidad/",
+  "evidence": [
+    {
+      "url": "https://www.sampolenergia.com/planes/plan-rentabilidad/",
+      "note": "Plan Rentabilidad, 'tarifa de luz para el hogar': energía a precio de mercado + 'Costes de Gestión 0,008 €/kWh'. Pestañas 'SIN IMPUESTOS' y 'CON IMPUESTOS' (con impuestos 0,010175 €/kWh)."
+    },
+    {
+      "url": "https://www.sampolenergia.com/",
+      "note": "Selector Baleares, Canarias, Península; 'tanto para hogares y particulares como para empresas'."
+    },
+    {
+      "url": "https://www.sampolenergia.com/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'tanto para hogares y particulares como para empresas y profesionales'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexada con coste de gestión propio publicado.",
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 2
+}

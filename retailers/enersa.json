@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enersa",
+  "name": "ENERSA ELECTRICIDAD, S.A.",
+  "tax_id": "A56430010",
+  "census_entries": [
+    {
+      "code": "R2-1049",
+      "status": "active",
+      "registered_at": "2024-10-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://enersaenergia.com/",
+  "website": "https://enersaenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://enersaenergia.com/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://enersaenergia.com/",
+  "evidence": [
+    {
+      "url": "https://enersaenergia.com/",
+      "note": "Sección Hogar: Relax 10, 0,169 €/kWh 'Impuestos no incluidos', precio fijo 24 horas, sin permanencia."
+    },
+    {
+      "url": "https://enersaenergia.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: tarifas etiquetadas 'Hogar'; menú 'Empresas' y 'Enersa Pymes'."
+    }
+  ],
+  "conditions": "Precios sin impuestos.",
+  "checked_at": "2026-12-16T11:48:05+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

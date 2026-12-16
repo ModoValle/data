@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "domestica-gas-y-electricidad",
+  "name": "DOMESTICA GAS Y ELECTRICIDAD SLU",
+  "tax_id": "B99340564",
+  "census_entries": [
+    {
+      "code": "R2-675",
+      "status": "active",
+      "registered_at": "2017-05-24",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.domesticaenergia.es",
+  "website": "https://visalia.es/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://visalia.es/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://visalia.es/",
+  "evidence": [
+    {
+      "url": "https://visalia.es/",
+      "note": "La web del censo (domesticaenergia.es) redirige a visalia.es (redirección, no búsqueda). Menú 'Hogar | Empresas | Comunidades'."
+    },
+    {
+      "url": "https://visalia.es/luz/",
+      "note": "Mismas tarifas que Visalia: 'Solo para particulares'; Luz fijo 24h 0,144757 €/kWh; Luz 3 Periodos ('Precios con impuestos')."
+    },
+    {
+      "url": "https://visalia.es/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: menú 'Hogar | Empresas | Comunidades'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 2
+}

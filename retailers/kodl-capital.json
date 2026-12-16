@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "kodl-capital",
+  "name": "KODL CAPITAL, S.L.",
+  "tax_id": "B88640073",
+  "census_entries": [
+    {
+      "code": "R2-833",
+      "status": "active",
+      "registered_at": "2020-11-03",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.luzcanarias.es/",
+  "website": "https://www.luzcanarias.es/",
+  "scope": [
+    "P",
+    "PA",
+    "GC",
+    "HI",
+    "FL",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.luzcanarias.es/tarifas-hogar/",
+  "evidence": [
+    {
+      "url": "https://www.luzcanarias.es/tarifas-hogar/",
+      "note": "'Tarifas de luz para hogares en Canarias'; '2.0 TD Ahorro Tarifa para hogares'. Energía a precio de compra 'más un coste de gestión entre el 15 % y el 30 %'; solo publica rangos de potencia. No publica precio de energía ni cuota numérica."
+    },
+    {
+      "url": "https://www.luzcanarias.es/tarifas-hogar/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Tarifas Hogar', 'Tarifas Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

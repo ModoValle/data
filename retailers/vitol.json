@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "vitol",
+  "name": "VITOL, S.A.",
+  "tax_id": "N0392231G",
+  "census_entries": [
+    {
+      "code": "R2-970",
+      "status": "active",
+      "registered_at": "2023-07-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.vitol.com/contact/",
+  "website": "https://www.vitol.com/contact/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.vitol.com/contact/",
+  "evidence": [
+    {
+      "url": "https://www.vitol.com/contact/",
+      "note": "Web corporativa del grupo trader Vitol (petróleo, gas, power trading); sin oferta de tarifas ni mención a España."
+    },
+    {
+      "url": "https://www.vitol.com/solutions/power/",
+      "note": "'A strong and experienced power trading team in the world's largest markets'; sin tarifas para clientes finales."
+    },
+    {
+      "url": "https://www.vitol.com/sitemap/",
+      "note": "El mapa del sitio no contiene ninguna página sobre España ni de comercialización minorista."
+    },
+    {
+      "url": "https://www.vitol.com/contact/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró nada; web corporativa de trading sin oferta minorista."
+    }
+  ],
+  "conditions": "No se ha encontrado web propia con oferta de comercialización en España; no se puede determinar si vende a hogares. La web del censo apunta a la página de contacto corporativa del grupo.",
+  "checked_at": "2026-12-16T11:42:01+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "edfa-casablanca",
+  "name": "ELECTRODISTRIBUIDORA DE FUERZA Y ALUMBRADO CASABLANCA, S.COOP.V",
+  "tax_id": "F12010179",
+  "census_entries": [
+    {
+      "code": "R2-380",
+      "status": "active",
+      "registered_at": "2010-05-06",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://edfacasablanca.com/",
+  "website": "https://edfacasablanca.com/",
+  "scope": [
+    "V"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://edfacasablanca.com/",
+  "evidence": [
+    {
+      "url": "https://edfacasablanca.com/",
+      "note": "curl: 202 vacío o sin conexión. Lector web: cooperativa con trámites de alta de socio y cambio de comercializador; no dice a quién vende electricidad ni publica tarifas."
+    },
+    {
+      "url": "https://edfacasablanca.com/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: la web no dice a qué tipo de cliente vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 3
+}

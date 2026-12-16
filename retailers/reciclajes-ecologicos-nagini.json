@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "reciclajes-ecologicos-nagini",
+  "name": "RECICLAJES ECOLOGICOS NAGINI, S.L.",
+  "tax_id": "B01635069",
+  "census_entries": [
+    {
+      "code": "R2-856",
+      "status": "active",
+      "registered_at": "2021-02-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.naginienergia.com",
+  "website": "https://lidera-energia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.naginienergia.com",
+  "evidence": [
+    {
+      "url": "https://www.naginienergia.com",
+      "note": "La web del censo redirige a lidera-energia.com."
+    },
+    {
+      "url": "https://lidera-energia.com/tarifas-particulares/",
+      "note": "'Tarifas para particulares'; 'Plan de Precio para HOGARES Y PARTICULARES'. La página de tarifas muestra '0,000 €/kWh Precio pendiente': sin precios reales."
+    },
+    {
+      "url": "https://www.naginienergia.com",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Particulares', 'Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

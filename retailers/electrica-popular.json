@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-popular",
+  "name": "ELECTRICA POPULAR, S. COOP. MAD",
+  "tax_id": "F28201374",
+  "census_entries": [
+    {
+      "code": "R2-394",
+      "status": "active",
+      "registered_at": "2011-01-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "electricapopular.org",
+  "website": "https://electricapopular.org/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://electricapopular.org/servicios/",
+  "evidence": [
+    {
+      "url": "https://electricapopular.org/servicios/",
+      "note": "'Comercializamos energía eléctrica principalmente para nuestros socios de consumo y también para consumidores no socios de nuestro entorno.' Sin precios."
+    },
+    {
+      "url": "https://electricapopular.org/servicios/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "membership_required: 'también para consumidores no socios de nuestro entorno.'"
+    },
+    {
+      "url": "https://electricapopular.org/servicios/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: habla de socios y consumidores, sin decir si son hogares."
+    }
+  ],
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "También comercializa para consumidores no socios."
+  },
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 2
+}

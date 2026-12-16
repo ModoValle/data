@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-catralense",
+  "name": "ELÉCTRICA CATRALENSE, SLU",
+  "tax_id": "B53485140",
+  "census_entries": [
+    {
+      "code": "R2-194",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.cooperativaelectricacatral.es",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "no_website",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.cooperativaelectricacatral.es/",
+  "evidence": [
+    {
+      "url": "https://www.cooperativaelectricacatral.es/",
+      "note": "curl sin respuesta (000) en variantes; el lector web muestra la página por defecto de Plesk ('Web Server's Default Page'). Sin contenido de la comercializadora."
+    },
+    {
+      "url": "https://www.cooperativaelectricacatral.es/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: sin web con contenido."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Segunda revisión dentro del lote.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 8
+}

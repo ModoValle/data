@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "visalia-energia",
+  "name": "VISALIA ENERGIA S.L.",
+  "tax_id": "B67302489",
+  "census_entries": [
+    {
+      "code": "R2-747",
+      "status": "active",
+      "registered_at": "2019-01-02",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.nace-energia.com",
+  "website": "https://grupovisalia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "CE",
+    "ML"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://visalia.es/luz/fijo24horas/",
+  "prices_format": "html",
+  "prices_include_taxes": true,
+  "evidence_url": "https://www.nace-energia.com",
+  "evidence": [
+    {
+      "url": "https://www.nace-energia.com",
+      "note": "La web del censo no responde."
+    },
+    {
+      "url": "https://grupovisalia.com/aviso-legal/",
+      "note": "Web encontrada por búsqueda: el aviso legal dice 'el titular de la presente página web ... es Visalia Energía, S.L' y 'CIF B67302489', mismo NIF que el censo (B67302489)."
+    },
+    {
+      "url": "https://grupovisalia.com/conocenos/productos-y-servicios/",
+      "note": "'Todo lo que ofrecemos ... se comercializa en la web comercial, visalia.es.' '100% renovable en el hogar'."
+    },
+    {
+      "url": "https://visalia.es/luz/fijo24horas/",
+      "note": "'Luz Fijo 24 horas' 'Precios con impuestos': energía 0,144757 €/kWh; 'Esta tarifa es para mí si… Tu hogar ideal'."
+    },
+    {
+      "url": "https://www.nace-energia.com",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'empresas, AAFF y hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 10
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comercializadora-de-energia-directa",
+  "name": "COMERCIALIZADORA DE ENERGIA DIRECTA SL",
+  "tax_id": "B12965059",
+  "census_entries": [
+    {
+      "code": "R2-640",
+      "status": "active",
+      "registered_at": "2016-09-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.edirecta.es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.edirecta.es/",
+  "evidence": [
+    {
+      "url": "https://www.edirecta.es/",
+      "note": "La web devuelve 403 a curl y al navegador, y no se pudo leer con el lector web; la búsqueda no aporta contenido oficial."
+    },
+    {
+      "url": "https://www.edirecta.es/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: web no accesible."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 6
+}

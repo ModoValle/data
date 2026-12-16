@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "serelia-energia",
+  "name": "IMAXINA ENERGIA, S.L.",
+  "tax_id": "B26646810",
+  "census_entries": [
+    {
+      "code": "R2-1158",
+      "status": "active",
+      "registered_at": "2026-07-07",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://sereliaenergia.com/",
+  "website": "https://sereliaenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://sereliaenergia.com/",
+  "evidence": [
+    {
+      "url": "https://sereliaenergia.com/",
+      "note": "'comercialización de electricidad, ofreciendo tarifas competitivas para hogares y empresas'. Sin precios."
+    },
+    {
+      "url": "https://sereliaenergia.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'para hogares y empresas'."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

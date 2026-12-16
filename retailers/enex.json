@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enex",
+  "name": "ENEX SOCIAL ENERGY, S.L.",
+  "tax_id": "B05405204",
+  "census_entries": [
+    {
+      "code": "R2-1001",
+      "status": "active",
+      "registered_at": "2023-11-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enex.es",
+  "website": "https://enex.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://enex.es/tarifa-plana",
+  "evidence": [
+    {
+      "url": "https://enex.es/tarifa-plana",
+      "note": "Tarifa Plana: cuota fija calculada con tu consumo real; sin precios publicados."
+    },
+    {
+      "url": "https://enex.es/",
+      "note": "'Sube tu factura y comprueba cuánto pagarías'; 'Nadie entra en tu casa'; oferta personalizada."
+    },
+    {
+      "url": "https://enex.es/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'la tarifa que elijas (2.0TD doméstica o 3.0TD pyme)'; sección 'Tarifa plana | Comunidad de vecinos' ('en las viviendas que se apunten y en las zonas comunes')."
+    }
+  ],
+  "conditions": "Vende a hogares con oferta personalizada a partir de la factura; no publica precios unitarios.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "telecor-unipersonal",
+  "name": "TELECOR S.A. UNIPERSONAL",
+  "tax_id": "A80028731",
+  "census_entries": [
+    {
+      "code": "R2-852",
+      "status": "active",
+      "registered_at": "2021-01-19",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.telecor.es",
+  "website": "https://www.telecor.es/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.telecor.es/",
+  "evidence": [
+    {
+      "url": "https://www.telecor.es/",
+      "note": "Servicios digitales y de telecomunicaciones 'dirigida a empresas'. No hay oferta de electricidad."
+    },
+    {
+      "url": "https://www.telecor.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: servicios digitales y telecom para empresas."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

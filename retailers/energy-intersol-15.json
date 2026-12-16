@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energy-intersol-15",
+  "name": "ENERGY INTERSOL 15, S.L.",
+  "tax_id": "B05382965",
+  "census_entries": [
+    {
+      "code": "R2-892",
+      "status": "active",
+      "registered_at": "2021-10-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://energyintersol.com",
+  "website": "https://energyintersol.com/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energyintersol.com/tarifas-de-la-luz/",
+  "evidence": [
+    {
+      "url": "https://energyintersol.com/tarifas-de-la-luz/",
+      "note": "Lista 'TARIFA PLANA PARA 2.0 TD', tarifas a precio fijo por periodo para 2.0TD, 3.0TD y 6.XTD y 'TARIFA INDEXADA', sin precios; pide rellenar un formulario para que contacte un asesor."
+    },
+    {
+      "url": "https://energyintersol.com/tarifas-de-la-luz/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: no dice a qué tipo de cliente vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 3
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "respira-energia-espana",
+  "name": "RESPIRA ENERGÍA ESPAÑA, S.L.",
+  "tax_id": "B64445224",
+  "census_entries": [
+    {
+      "code": "R2-674",
+      "status": "active",
+      "registered_at": "2017-07-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.respiraenergia.com",
+  "website": "https://comercial.respiraenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://comercial.respiraenergia.com/",
+  "evidence": [
+    {
+      "url": "https://comercial.respiraenergia.com/",
+      "note": "respiraenergia.com redirige a comercial.respiraenergia.com, la misma web usada para RESPIRA ENERGIA MEDITERRANIA (clasificada no_public_prices)."
+    },
+    {
+      "url": "https://comercial.respiraenergia.com/llars/",
+      "note": "'Llars, comunitats veïnals i administracions de finques'; sin precios propios publicados."
+    },
+    {
+      "url": "https://comercial.respiraenergia.com/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: llars, comunitats veïnals; empresas y pymes."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 3
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energreen-mobility",
+  "name": "ENERGREEN MOBILITY S.L",
+  "tax_id": "B88424445",
+  "census_entries": [
+    {
+      "code": "R2-1069",
+      "status": "active",
+      "registered_at": "2024-12-02",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.energreenmobi.com",
+  "website": "https://www.energreenmobi.com/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "FL",
+    "HI",
+    "GC",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.energreenmobi.com/",
+  "evidence": [
+    {
+      "url": "https://www.energreenmobi.com/",
+      "note": "'Gas y electricidad para empresas'; 'Suministramos gas y electricidad a empresas'."
+    },
+    {
+      "url": "https://www.energreenmobi.com/servicios/",
+      "note": "Servicios de movilidad, gas natural para flotas y estaciones de servicio."
+    },
+    {
+      "url": "https://www.energreenmobi.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'Gas y electricidad para empresas'."
+    }
+  ],
+  "conditions": "Solo empresas.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

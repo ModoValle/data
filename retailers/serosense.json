@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "serosense",
+  "name": "ELECTRICA SEROSENSE, S.L.",
+  "tax_id": "B25051947",
+  "census_entries": [
+    {
+      "code": "R2-014",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.serosense.com",
+  "website": "https://serosense.cat/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://serosense.cat/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://serosense.cat/",
+  "evidence": [
+    {
+      "url": "https://www.serosense.com/llum/",
+      "note": "'Llum per a particulars i empreses'; la página no muestra ningún precio (leída con el lector web)."
+    },
+    {
+      "url": "https://www.serosense.com/",
+      "note": "'Il·lumina la teva llar amb energia de Lleida'; luz, fibra y móvil."
+    },
+    {
+      "url": "https://www.serosense.com/llum/",
+      "note": "La página Llum tiene el enlace \"Consulta tarifes\" a https://serosense.cat/."
+    },
+    {
+      "url": "https://serosense.cat/",
+      "note": "Sección Llar: \"Llum a 0,119995 €/kWh\"; tarifas Fix 24h, Tarifa indexada 2.0TD, Tarifa indexada +10. Pie legal: ELECTRICA SEROSENSE, S.L., CIF B25051947."
+    },
+    {
+      "url": "https://www.serosense.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú 'Llar | Empreses'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: los precios están en serosense.cat, dominio enlazado desde la web oficial. La página de tarifa dice \"Precios con impuestos\" pero muestra 0 €/kWh (probablemente cargado por JS), así que no se sabe si el 0,119995 incluye impuestos.",
+  "checked_at": "2026-12-16T11:51:41+01:00",
+  "requests": 7,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

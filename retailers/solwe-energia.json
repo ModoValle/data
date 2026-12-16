@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "solwe-energia",
+  "name": "SOLWE ENERGIA, S.L.",
+  "tax_id": "B02815546",
+  "census_entries": [
+    {
+      "code": "R2-862",
+      "status": "active",
+      "registered_at": "2021-04-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.solwenergia.com",
+  "website": "https://solwenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://solwenergia.com/hogar/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://solwenergia.com/hogar/",
+  "evidence": [
+    {
+      "url": "https://solwenergia.com/hogar/",
+      "note": "'Tarifas de luz para tu hogar': 'Te ofrecemos la potencia y la energía siempre a un precio justo, más una cuota de 1,99 € + IVA/mes.' Tarifa Flex: energía indexada 'más 1,99€/mes por nuestra gestión'. Publica su cuota de gestión."
+    },
+    {
+      "url": "https://solwenergia.com/hogar/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: menú 'Hogar | Empresas | Pymes | Grandes cuentas | Comunidades'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

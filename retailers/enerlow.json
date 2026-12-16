@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enerlow",
+  "name": "LADYWARSAW INVESTMENT, S.L.",
+  "tax_id": "B56854516",
+  "census_entries": [
+    {
+      "code": "R2-1075",
+      "status": "active",
+      "registered_at": "2025-04-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enerlow.es",
+  "website": "https://enerlow.es/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG",
+    "SB",
+    "CE",
+    "ML"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://enerlow.es/",
+  "evidence": [
+    {
+      "url": "https://enerlow.es/",
+      "note": "'Una propuesta para tu suministro... En casa, en tu negocio y en tu industria'; '2.0TD Hogares y pequeños negocios'; precios solo en la propuesta. Leída con el lector web (HTML casi vacío, JS)."
+    },
+    {
+      "url": "https://enerlow.es/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'En casa, en tu negocio y en tu industria'; '2.0TD Hogares y pequeños negocios'."
+    }
+  ],
+  "conditions": "Marca Enerlow (Ladywarsaw Investment, S.L.). Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

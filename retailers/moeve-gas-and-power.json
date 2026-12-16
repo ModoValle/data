@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "moeve-gas-and-power",
+  "name": "MOEVE GAS AND POWER, S.A.U.",
+  "tax_id": "A28142552",
+  "census_entries": [
+    {
+      "code": "R2-239",
+      "status": "active",
+      "registered_at": "2002-11-04",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.cepsa.com",
+  "website": "https://www.moeveglobal.com/es",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.moeveglobal.com/es",
+  "evidence": [
+    {
+      "url": "https://www.moeveglobal.com/es",
+      "note": "cepsa.com redirige al portal corporativo de Moeve; sin oferta de suministro eléctrico visible."
+    },
+    {
+      "url": "https://www.moeve.es/",
+      "note": "Web comercial de Moeve (enlazada desde el portal) centrada en carburantes, club y recarga de vehículo eléctrico; no se ve venta de luz. Leída con el lector web."
+    },
+    {
+      "url": "https://www.moeveglobal.com/es",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: no se ve a quién vende suministro eléctrico."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Segunda revisión dentro del lote.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 5
+}

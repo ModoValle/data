@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "totalenergies-clientes",
+  "name": "TOTALENERGIES CLIENTES S.A.U.",
+  "tax_id": "A95000295",
+  "census_entries": [
+    {
+      "code": "R2-182",
+      "status": "active",
+      "registered_at": "2001-10-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.totalenergies.es",
+  "website": "https://www.totalenergies.es/es/hogares",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.totalenergies.es/es/hogares",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.totalenergies.es/es/hogares",
+  "evidence": [
+    {
+      "url": "https://www.totalenergies.es/es/hogares",
+      "note": "'Precio luz 0.1599 €/kWh. Precio con impuestos 0.203366 €/kWh'."
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: selector 'Hogares | Pymes | Clientes industriales'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}

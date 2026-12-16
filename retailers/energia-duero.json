@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energia-duero",
+  "name": "DON BELTRAN MARKET, S.L.",
+  "tax_id": "B19827153",
+  "census_entries": [
+    {
+      "code": "R2-1079",
+      "status": "active",
+      "registered_at": "2025-05-07",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://energiaduero.com/",
+  "website": "https://energiaduero.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energiaduero.com/",
+  "evidence": [
+    {
+      "url": "https://energiaduero.com/",
+      "note": "'Expertos en instalación y comercialización de sistemas fotovoltáicos'; hogares = 'Instalación de sistemas solares en viviendas'."
+    },
+    {
+      "url": "https://energiaduero.com/servicios/",
+      "note": "Industrias: 'Condiciones exclusivas en comercialización'; hogares solo autoconsumo."
+    },
+    {
+      "url": "https://energiaduero.com/nosotros/",
+      "note": "Segunda revisión: empresa fotovoltaica; sin tarifas de suministro."
+    },
+    {
+      "url": "https://energiaduero.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró suministro a hogares; 'hogares' solo aparece en instalación solar, y la comercialización solo se menciona para industrias."
+    }
+  ],
+  "conditions": "Marca Energia Duero (Don Beltran Market, S.L.). Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

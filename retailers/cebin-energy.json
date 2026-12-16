@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cebin-energy",
+  "name": "CEBIN ENERGY, S.L.",
+  "tax_id": "B26781773",
+  "census_entries": [
+    {
+      "code": "R2-1143",
+      "status": "active",
+      "registered_at": "2026-04-29",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.cebinenergy.es",
+  "website": "https://cebinenergy.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://cebinenergy.es/tarifas/hogar/",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://cebinenergy.es/tarifas/hogar/",
+  "evidence": [
+    {
+      "url": "https://cebinenergy.es/tarifas/hogar/",
+      "note": "'Hogar 24h ... Energía consumida 0,229 €/kWh'; 'mira los precios al detalle, con o sin impuestos'; opciones 'Sin impuestos | Con impuestos'."
+    },
+    {
+      "url": "https://cebinenergy.es/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'Hogar | Empresas y Autónomos'."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

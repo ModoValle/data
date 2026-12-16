@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "totalenergies-gas-power",
+  "name": "TOTALENERGIES GAS & POWER LIMITED, LONDRES, SUCURSAL DE MEYRIN-GINEBRA",
+  "tax_id": "CHE309541427",
+  "census_entries": [
+    {
+      "code": "R2-320",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.totalgp.com",
+  "website": "https://business.totalenergies.uk/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://business.totalenergies.uk/",
+  "evidence": [
+    {
+      "url": "https://business.totalenergies.uk/",
+      "note": "totalgp.com redirige a business.totalenergies.uk. 'Business Energy Supplier'; 'Choose us as your business energy supplier'."
+    },
+    {
+      "url": "https://business.totalenergies.uk/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'business energy supplier'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Solo empresas (Reino Unido).",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 4
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "molaluz",
+  "name": "MOLALUZ ENERGIA, S.L.",
+  "tax_id": "B16351314",
+  "census_entries": [
+    {
+      "code": "R2-1035",
+      "status": "active",
+      "registered_at": "2024-07-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.molaluzenergia.es",
+  "website": "https://molaluzenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "evidence": [
+    {
+      "url": "https://molaluzenergia.es/tarifas/",
+      "note": "Tarifas: precio fijo 24h (sin cifra) y 'Potencia y energía a precio de coste. Nuestro único beneficio: 0,15€/día'. Los botones 'Ver tarifa' enlazan a lucera.es."
+    },
+    {
+      "url": "https://molaluzenergia.es/",
+      "note": "La portada de molaluz enlaza \"Tarifas de luz\" y \"Tarifa de luz a precio fijo\" a lucera.es/tarifas-luz y lucera.es/tarifas-luz/precio-fijo."
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz/precio-fijo",
+      "note": "Tarifa a precio fijo: 0,125 €/kWh sin impuestos / 0,159 €/kWh con impuestos; potencia Valle 0,0880 €/kW día sin impuestos."
+    },
+    {
+      "url": "https://molaluzenergia.es/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Energía Verde: Beneficios para tu Hogar y el Medio Ambiente'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: Molaluz enlaza sus tarifas a lucera.es (dominio externo enlazado desde la web oficial; relación Molaluz–Lucera no explicada en la web). Los precios están en lucera.es, mostrados sin y con impuestos a la vez.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 9,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

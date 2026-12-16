@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energia-transparente",
+  "name": "COMERCIALIZADORA DE ENERGIA TRANSPARENTE, S.L.",
+  "tax_id": "B44540607",
+  "census_entries": [
+    {
+      "code": "R2-1097",
+      "status": "active",
+      "registered_at": "2025-01-29",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://energiatransparente.eu/",
+  "website": "https://energiatransparente.eu/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energiatransparente.eu/tarifas/",
+  "evidence": [
+    {
+      "url": "https://energiatransparente.eu/tarifas/",
+      "note": "'Precio de luz dinámico | El precio real de la energía, hora a hora. 0,122 €/kWh | Te ofrecemos una luz indexada a mercado con una comisión por nuestra gestión'; la comisión no se publica y 0,122 €/kWh es el precio de mercado mostrado, sin valor propio."
+    },
+    {
+      "url": "https://energiatransparente.eu/tarifas/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'Luz para hogares' y 'Luz para negocios'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: caso límite; indexada sin comisión publicada.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-sot-de-chera",
+  "name": "ELECTRICA DE SOT DE CHERA SCV",
+  "tax_id": "F46027298",
+  "census_entries": [
+    {
+      "code": "R2-381",
+      "status": "active",
+      "registered_at": "2010-10-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://electricasot.es",
+  "website": "https://electricasot.es/",
+  "scope": [
+    "V"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://electricasot.es/",
+  "evidence": [
+    {
+      "url": "https://electricasot.es/",
+      "note": "Cooperativa; sin tarifas publicadas ni tipo de cliente indicado."
+    },
+    {
+      "url": "https://electricasot.es/2023/10/01/vuelta-de-socios/",
+      "note": "Carta de 2023 que pide a los socios volver a 'nuestra comercializadora'; precio aproximado de entonces ('sobre 0,14 € el Kw'), no una tarifa actual. 'los estatutos dicen que se tiene que estar en nuestra comercializadora para ser socio' (no dice lo contrario)."
+    },
+    {
+      "url": "https://electricasot.es/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: la web habla de socios, sin decir si son hogares."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 3
+}

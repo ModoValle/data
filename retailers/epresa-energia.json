@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "epresa-energia",
+  "name": "EPRESA ENERGÍA, S.A.U.",
+  "tax_id": "A11508629",
+  "census_entries": [
+    {
+      "code": "R2-155",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://epresaenergia.es/",
+  "website": "https://epresaenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://epresaenergia.es/",
+  "evidence": [
+    {
+      "url": "https://epresaenergia.es/",
+      "note": "curl devuelve 'WordPress › Error' (500); leída con el lector web. 'Epresa. Internet y telefonía'; '¿Quieres pagar menos en la factura de la luz?'; 'servicios de energía y telecomunicaciones que ofrecemos a las empresas de nuestro entorno'. No dice claramente a quién vende luz ni publica precios."
+    },
+    {
+      "url": "https://epresaenergia.es/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: la web no dice a quién vende el suministro."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Segunda revisión dentro del lote.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 5
+}

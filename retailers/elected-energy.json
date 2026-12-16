@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "elected-energy",
+  "name": "ELECTED ENERGY, S.L -",
+  "tax_id": "B90486572",
+  "census_entries": [
+    {
+      "code": "R2-842",
+      "status": "active",
+      "registered_at": "2020-12-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electedenergy.es",
+  "website": "https://www.electedenergy.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.electedenergy.com/tarifas/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.electedenergy.es",
+  "evidence": [
+    {
+      "url": "https://www.electedenergy.es",
+      "note": "Redirige a electedenergy.com."
+    },
+    {
+      "url": "https://www.electedenergy.com/tarifas/",
+      "note": "'Porque practicamente estás mucho tiempo en casa. Necesitna menos de 15 Kw contratados. T.Energía 0,119999€/kWh'. No dice si incluye impuestos."
+    },
+    {
+      "url": "https://www.electedenergy.es",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: tarifas para menos de 15 kW, 'en casa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

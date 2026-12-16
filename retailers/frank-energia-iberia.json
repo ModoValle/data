@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "frank-energia-iberia",
+  "name": "FRANK ENERGIA IBERIA, S.L.",
+  "tax_id": "B13936968",
+  "census_entries": [
+    {
+      "code": "R2-998",
+      "status": "active",
+      "registered_at": "2023-11-22",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.frankenergia.es/es",
+  "website": "https://www.frankenergy.es/es",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
+  "prices_format": "html",
+  "prices_include_taxes": true,
+  "evidence_url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
+  "evidence": [
+    {
+      "url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
+      "note": "'Nuestros ingresos son una cuota mensual fija de 9,99 €.' 'Nuestra tarifa de luz | Incl. IVA | Energía kWh Punta 0,307 € | Llano 0,220 € | Valle 0,182 €'."
+    },
+    {
+      "url": "https://www.frankenergy.es/es",
+      "note": "'Precio real de la luz, hora a hora | 9,99 €/mes'; 'la energía de tu hogar'."
+    },
+    {
+      "url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'tu hogar', 'los hogares'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

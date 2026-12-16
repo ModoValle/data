@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "hidroelectrica-del-valira",
+  "name": "HIDROELÉCTRICA DEL VALIRA, S.L.",
+  "tax_id": "B25365180",
+  "census_entries": [
+    {
+      "code": "R2-018",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.peusa.es",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.peusa.org/energia/llum",
+  "evidence": [
+    {
+      "url": "https://www.peusa.es/",
+      "note": "La web del censo no responde (timeout con curl y con el lector web)."
+    },
+    {
+      "url": "https://www.peusa.org/",
+      "note": "Búsqueda por nombre (PEUSA): la web del censo (peusa.es) no responde; peusa.org es la web de PEUSA, La Seu d'Urgell, que agrupa los servicios energéticos del grupo."
+    },
+    {
+      "url": "https://www.peusa.org/energia/llum",
+      "note": "\"Tarifes | Sense permanència, adreçat a particulars i petits negocis\": Conscient P1 0,316006 / P2 0,238379 / P3 0,212843 €/kWh; Constant 0,170569 €/kWh; Constant 3 períodes; Constant solar."
+    },
+    {
+      "url": "https://www.peusa.org/energia/llum",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: tarifas 'Sense permanència, adreçat a particulars i petits negocis'."
+    },
+    {
+      "url": "https://www.peusa.org/avis-legal",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de peusa.org dice 'El titular del Lloc Web www.peusa.org és l’entitat mercantil PRODUCTORA ELÈCTRICA URGELLENCA, S.A. ... NIF número A-25000217'; el censo es HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180). No coincide: web de grupo, no cuenta."
+    },
+    {
+      "url": "https://www.peusa.org/avis-legal",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: web real peusa.org (la del censo, peusa.es, no responde). No indica si los precios incluyen impuestos.",
+  "checked_at": "2026-12-16T11:49:20+01:00",
+  "requests": 11,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

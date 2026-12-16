@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iberelectrica-comercializadora",
+  "name": "IBERELECTRICA COMERCIALIZADORA, SL",
+  "tax_id": "B90037243",
+  "census_entries": [
+    {
+      "code": "R2-521",
+      "status": "active",
+      "registered_at": "2014-06-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.iberelectrica.com",
+  "website": "https://iberelectrica.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://iberelectrica.com/suministro-de-luz/",
+  "evidence": [
+    {
+      "url": "https://iberelectrica.com/suministro-de-luz/",
+      "note": "Tabla 2.0TD: potencia con precios, energía 'INDEX.'; 'Ibereléctrica aplicará un Coste de Gestión o FEE' sin importe."
+    },
+    {
+      "url": "https://iberelectrica.com/iberelectrica-comercializadora-luz-gas/",
+      "note": "'orientada a cualquier tipo de cliente: hogares, PYMES, gran industria'."
+    },
+    {
+      "url": "https://iberelectrica.com/suministro-de-luz/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: hogares, PYMES, gran industria."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

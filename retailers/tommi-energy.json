@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "tommi-energy",
+  "name": "TOMMI ENERGY, S.L.",
+  "tax_id": "B44680882",
+  "census_entries": [
+    {
+      "code": "R2-1054",
+      "status": "active",
+      "registered_at": "2024-10-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://tommienergy.es/",
+  "website": "https://tommienergy.es/",
+  "scope": [
+    "P",
+    "FL",
+    "HI",
+    "GC",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://tommienergy.es/",
+  "evidence": [
+    {
+      "url": "https://tommienergy.es/",
+      "note": "'Te ayudamos a optimizar tus costos y a encontrar las mejores soluciones energéticas para tu empresa'; 'Solicitar Oferta'; portal de agentes."
+    },
+    {
+      "url": "https://tommienergy.es/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'encontrar las mejores soluciones energéticas para tu empresa'."
+    }
+  ],
+  "conditions": "Mensaje solo para empresas; sin mención a hogares en la portada.",
+  "checked_at": "2026-12-16T11:48:07+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

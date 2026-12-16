@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "olivia-comercializadora",
+  "name": "OLIVIA COMERCIALIZADORA S.L.U.",
+  "tax_id": "B72352503",
+  "census_entries": [
+    {
+      "code": "R2-756",
+      "status": "active",
+      "registered_at": "2019-01-28",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.oliviacomercializadora.es",
+  "website": "https://oliviacomercializadora.es/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "SB",
+    "GC",
+    "HI",
+    "FL",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://oliviacomercializadora.es/",
+  "evidence": [
+    {
+      "url": "https://oliviacomercializadora.es/",
+      "note": "'ofrece electricidad a pequeñas y medianas empresas'; 'FAMILIAS: Queremos que en los hogares españoles ... ahorrar en su factura de la luz.' Sin precios publicados."
+    },
+    {
+      "url": "https://oliviacomercializadora.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'PYMES' y 'FAMILIAS ... hogares españoles'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

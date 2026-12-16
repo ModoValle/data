@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "lonjastec",
+  "name": "LONJAS TECNOLOGÍA, S.A.",
+  "tax_id": "A28039469",
+  "census_entries": [
+    {
+      "code": "R2-367",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.lonjastec.es",
+  "website": "https://lonjastec.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://lonjastec.es/gestion-energetica/",
+  "evidence": [
+    {
+      "url": "https://lonjastec.es/gestion-energetica/",
+      "note": "'Desde 2020, Lonjastec ENERGIA actúa como comercializadora de energía eléctrica. Estamos especializados en el sector industrial y en grandes consumidores'."
+    },
+    {
+      "url": "https://lonjastec.es/",
+      "note": "https://www.lonjastec.es no respondía; https://lonjastec.es sí."
+    },
+    {
+      "url": "https://lonjastec.es/gestion-energetica/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'sector industrial y en grandes consumidores'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 6
+}

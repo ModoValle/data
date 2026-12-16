@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "viva-energia-y-soluciones",
+  "name": "VIVA ENERGÍA Y SOLUCIONES, S.L.",
+  "tax_id": "B87717823",
+  "census_entries": [
+    {
+      "code": "R2-660",
+      "status": "active",
+      "registered_at": "2017-03-27",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.vivaenergia.com",
+  "website": "https://vivaenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://vivaenergia.com/tarifas/",
+  "evidence": [
+    {
+      "url": "https://vivaenergia.com/tarifas/",
+      "note": "Menú 'Tarifas Hogar | Tarifas Empresa | Tarifas Colectivos'; sin precios."
+    },
+    {
+      "url": "https://vivaenergia.com/transparencia-en-nuestros-precios/",
+      "note": "Tarifas indexadas; el coste de gestión no tiene importe."
+    },
+    {
+      "url": "https://vivaenergia.com/tarifas/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: Tarifas Hogar, Empresa, Colectivos."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 3
+}

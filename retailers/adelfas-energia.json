@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "adelfas-energia",
+  "name": "ADELFAS ENERGIA SL",
+  "tax_id": "B26500231",
+  "census_entries": [
+    {
+      "code": "R2-466",
+      "status": "active",
+      "registered_at": "2013-04-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.adelfas.es",
+  "website": "https://adelfas.es/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://adelfasenergia.es/tarifas/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://adelfasenergia.es/tarifas/",
+  "evidence": [
+    {
+      "url": "https://adelfasenergia.es/tarifas/",
+      "note": "'la vendemos al mismo precio que la compramos, además de una pequeña cuota fija diaria de 0,16€'."
+    },
+    {
+      "url": "https://adelfas.es/luz-gas/",
+      "note": "'Luz y gas para tu hogar o tu empresa'. Enlaza a adelfasenergia.es."
+    },
+    {
+      "url": "https://adelfas.es/luz-gas/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'Luz y gas para tu hogar o tu empresa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexada a precio de coste con cuota propia publicada. adelfasenergia.es enlazado desde adelfas.es.",
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 4
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cooperativa-electrica-benefica-albaterense",
+  "name": "COOPERATIVA ELÉCTRICA-BENÉFICA ALBATERENSE, COOP.V",
+  "tax_id": "F03013323",
+  "census_entries": [
+    {
+      "code": "R2-438",
+      "status": "active",
+      "registered_at": "2012-02-15",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "coopealbaterense.es",
+  "website": "https://coopealbaterense.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": "https://coopealbaterense.es/contratacion",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://coopealbaterense.es/contratacion",
+  "evidence": [
+    {
+      "url": "https://coopealbaterense.es/contratacion",
+      "note": "Tarifa indexada a precio medio OMIE; 'Margen comercial (0,008 €/kWh)'. Impuesto eléctrico e IVA se añaden aparte."
+    },
+    {
+      "url": "https://coopealbaterense.es/",
+      "note": "'Suministro cercano ... para nuestros socios'."
+    },
+    {
+      "url": "https://coopealbaterense.es/estatutos",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "membership_required: 'Esta actividad cooperativizada podrá ser realizada con terceros o abonados no socios'."
+    },
+    {
+      "url": "https://coopealbaterense.es/contratacion",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: habla de socios, sin decir si son hogares."
+    }
+  ],
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "Los estatutos permiten suministrar también a terceros o abonados no socios."
+  },
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Cooperativa; distinta de ELECTRICA DE ALBATERENSE, S.L (R2-215, electricalbaterense.es).",
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 4
+}

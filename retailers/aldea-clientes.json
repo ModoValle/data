@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "aldea-clientes",
+  "name": "ALDEA CLIENTES, S.L.",
+  "tax_id": "B98583115",
+  "census_entries": [
+    {
+      "code": "R2-520",
+      "status": "active",
+      "registered_at": "2014-05-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://www.elevauno.es/",
+  "website": "https://www.aldeaenergy.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://www.aldeaenergy.com/tarifas",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.aldeaenergy.com/",
+  "evidence": [
+    {
+      "url": "https://www.aldeaenergy.com/",
+      "note": "La web del censo (elevauno.es) redirige a aldeaenergy.com. Menú 'Hogar | Empresas | Ciudades | Comunidades de vecinos'."
+    },
+    {
+      "url": "https://www.aldeaenergy.com/tarifas",
+      "note": "'Hogares y Empresas'; selector 'Sin impuestos | Con impuestos'; p. ej. Tarifa Dinámica 0,2848 / 0,3623 €/kWh medio."
+    },
+    {
+      "url": "https://www.aldeaenergy.com/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: Hogar, Empresas, Comunidades de vecinos."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

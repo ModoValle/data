@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrodistribuidora-serrallo",
+  "name": "COOP VALENCIANA ELECTRODISTRIBUIDORA DE FUERZA Y ALUMBRADO SERRALLO",
+  "tax_id": "F12057196",
+  "census_entries": [
+    {
+      "code": "R2-401",
+      "status": "active",
+      "registered_at": "2010-07-09",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "no_website",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": null,
+  "evidence": [
+    {
+      "url": null,
+      "note": "El censo no da web y la búsqueda por nombre solo devuelve directorios de empresas."
+    },
+    {
+      "url": null,
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: no se encontró web oficial."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 1
+}

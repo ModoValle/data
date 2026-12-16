@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "kinestalia-energia",
+  "name": "KINESTALIA ENERGIA, S.L.",
+  "tax_id": "B09941592",
+  "census_entries": [
+    {
+      "code": "R2-968",
+      "status": "active",
+      "registered_at": "2023-02-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.kinestalia.com",
+  "website": "https://www.kinestalia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.kinestalia.com/",
+  "evidence": [
+    {
+      "url": "https://www.kinestalia.com/",
+      "note": "'Para Hogares | Para Empesas'; 'Tarifas eléctricas claras y competitivas'."
+    },
+    {
+      "url": "https://www.kinestalia.com/contratar-energias-renovables/luz-hogar/",
+      "note": "'Suministro de luz en el hogar para particulares'. Sin precios en €/kWh."
+    },
+    {
+      "url": "https://www.kinestalia.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Para Hogares', 'Para Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 3
+}

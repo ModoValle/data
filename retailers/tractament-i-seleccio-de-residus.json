@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "tractament-i-seleccio-de-residus",
+  "name": "TRACTAMENT I SELECCIÓ DE RESIDUS, S.A.",
+  "tax_id": "A08800880",
+  "census_entries": [
+    {
+      "code": "R2-694",
+      "status": "active",
+      "registered_at": "2017-09-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
+  "website": "https://www.barcelonaenergia.cat/es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.barcelonaenergia.cat/es/tarifas-ciudadanas",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
+  "evidence": [
+    {
+      "url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
+      "note": "La URL del censo da 404."
+    },
+    {
+      "url": "https://www.tersa.cat/ca-es/energia-renovable/barcelona-energia/",
+      "note": "tersa.cat enlaza Barcelona Energia: 'Barcelona Energia, gestionada per TERSA, comercialitza energia 100% d'origen renovable'; 'tarifes i potències adequades a les característiques de consum de cada llar'."
+    },
+    {
+      "url": "https://www.barcelonaenergia.cat/es/tarifas-ciudadanas",
+      "note": "'Tarifas ciudadanas': Tarifa Fija Clásica energía Punta 0,222166 / Llano 0,146315 / Valle 0,126367 €/kWh; opción 'Incluir impuestos (IE 5,1127% - IVA 21%)'."
+    },
+    {
+      "url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Tarifas ciudadanas' y 'Tarifas empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 9
+}

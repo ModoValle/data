@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ads-energia-auditores-y-consultores",
+  "name": "ADS ENERGIA AUDITORES Y CONSULTORES, S.L..",
+  "tax_id": "B40657405",
+  "census_entries": [
+    {
+      "code": "R2-855",
+      "status": "active",
+      "registered_at": "2021-02-15",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://www.solutionsads.es/",
+  "website": "https://solutionsads.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://solutionsads.es/",
+  "evidence": [
+    {
+      "url": "https://solutionsads.es/",
+      "note": "'Consultoría, Correduría y Eficiencia Energética'; gestiona contratos de luz y gas de sus clientes."
+    },
+    {
+      "url": "https://solutionsads.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: consultoría y correduría."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 3
+}

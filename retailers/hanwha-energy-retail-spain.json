@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "hanwha-energy-retail-spain",
+  "name": "HANWHA ENERGY RETAIL SPAIN SL",
+  "tax_id": "B88480330",
+  "census_entries": [
+    {
+      "code": "R2-795",
+      "status": "active",
+      "registered_at": "2020-03-02",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://imaginaenergia.com/",
+  "website": "https://imaginaenergia.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://imaginaenergia.com/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://imaginaenergia.com/",
+  "evidence": [
+    {
+      "url": "https://imaginaenergia.com/",
+      "note": "Menú Hogar / Empresa. Tarifas con precios, p. ej. 'Ahora 20%: 0,129 €/kWh'; '*Precios sin impuestos'."
+    },
+    {
+      "url": "https://imaginaenergia.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: menú Hogar, Empresa."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

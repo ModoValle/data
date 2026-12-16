@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "servinergia",
+  "name": "SERVINERGIA ELECTRICA, S.L.",
+  "tax_id": "B70921416",
+  "census_entries": [
+    {
+      "code": "R2-1089",
+      "status": "active",
+      "registered_at": "2024-11-21",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://servinergia.com/",
+  "website": "https://servinergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://servinergia.com/tarifas-de-luz/",
+  "evidence": [
+    {
+      "url": "https://servinergia.com/tarifas-de-luz/",
+      "note": "'Servihogar | Tarifa ideal para particulares'; precios solo como mínimo: 'Servinergia hogar P1: Desde 0,135900€'; un precio 'desde' no es un precio concreto."
+    },
+    {
+      "url": "https://servinergia.com/tarifas-de-luz/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'tarifas de luz para particulares y empresas'; 'Energia estable | La tarifa de luz ideal para pequeños negocios y comunidades de vecinos'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: solo precios 'desde'.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

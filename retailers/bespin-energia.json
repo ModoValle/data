@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "bespin-energia",
+  "name": "BESPIN ENERGÍA, S.L.",
+  "tax_id": "B56814387",
+  "census_entries": [
+    {
+      "code": "R2-1052",
+      "status": "active",
+      "registered_at": "2024-09-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://bespinenergia.es/",
+  "website": "https://bespinenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://bespinenergia.es/",
+  "evidence": [
+    {
+      "url": "https://bespinenergia.es/",
+      "note": "'Comercializadora de suministro eléctrico para empresas'."
+    },
+    {
+      "url": "https://bespinenergia.es/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Comercializadora de suministro eléctrico para empresas'."
+    }
+  ],
+  "conditions": "Solo empresas.",
+  "checked_at": "2026-12-16T11:48:04+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

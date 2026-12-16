@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "dx-comercializadora-energetica",
+  "name": "DX COMERCIALIZADORA ENERGÉTICA, S.A.",
+  "tax_id": "A81798480",
+  "census_entries": [
+    {
+      "code": "R2-695",
+      "status": "active",
+      "registered_at": "2017-10-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "dxenergia.com",
+  "website": null,
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://dxenergia.com",
+  "evidence": [
+    {
+      "url": "https://dxenergia.com",
+      "note": "La web del censo no responde (curl, navegador y lector web)."
+    },
+    {
+      "url": "https://dxenergia.com",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: no se encontró nada; la web no responde."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 7
+}

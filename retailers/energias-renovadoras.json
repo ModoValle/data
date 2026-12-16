@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energias-renovadoras",
+  "name": "ENERGIAS RENOVADORAS, S.L.",
+  "tax_id": "B16803959",
+  "census_entries": [
+    {
+      "code": "R2-908",
+      "status": "active",
+      "registered_at": "2021-12-13",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://claraenergia.com/",
+  "website": "https://claraenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://claraenergia.com/",
+  "evidence": [
+    {
+      "url": "https://claraenergia.com/",
+      "note": "Marca Clara Energía de Energías Renovadoras, S.L. 'te ofrecemos tarifas estables'; menciona 'tu vivienda'. Sin precios."
+    },
+    {
+      "url": "https://claraenergia.com/faq/",
+      "note": "'¿Puedo contratar luz de Clara Energía en toda España? Por el momento, operamos en España peninsular.'"
+    },
+    {
+      "url": "https://claraenergia.com/faq/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "service_area: 'Por el momento, operamos en España peninsular.'"
+    },
+    {
+      "url": "https://claraenergia.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: no dice claramente a qué tipo de cliente vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "España peninsular"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

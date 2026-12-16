@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "helioelec-energia-electrica",
+  "name": "HELIOELEC ENERGIA ELECTRICA, S.L.",
+  "tax_id": "B42555284",
+  "census_entries": [
+    {
+      "code": "R2-736",
+      "status": "active",
+      "registered_at": "2018-08-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.helioelec.com",
+  "website": "https://www.helioelec.com/es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.helioelec.com/es/electricidad/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.helioelec.com/es/electricidad/",
+  "evidence": [
+    {
+      "url": "https://www.helioelec.com/es/electricidad/",
+      "note": "'Compara tu tarifa: Empresa - Particular'. 'Tarifa 2.0TD ACTIVA ... Precios de energía: P1: 0,22474 €/kWh P2: 0,17826 €/kWh P3: 0,13835 €/kWh'. No dice si incluyen impuestos."
+    },
+    {
+      "url": "https://www.helioelec.com/es/electricidad/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Empresa - Particular'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

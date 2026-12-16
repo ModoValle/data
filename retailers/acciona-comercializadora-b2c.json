@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "acciona-comercializadora-b2c",
+  "name": "ACCIONA COMERCIALIZADORA B2C, S.L.",
+  "tax_id": "B09712837",
+  "census_entries": [
+    {
+      "code": "R2-960",
+      "status": "active",
+      "registered_at": "2023-02-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://soluciones.acciona-energia.com/hogares/luz",
+  "website": "https://soluciones.acciona-energia.com/empresas/luz",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://soluciones.acciona-energia.com/empresas/luz",
+  "evidence": [
+    {
+      "url": "https://soluciones.acciona-energia.com/empresas/luz",
+      "note": "La web del censo (/hogares/luz) redirige a /empresas/luz: 'Luz 100% renovable para empresas | ACCIONA Energía'; modalidades Pass Pool y Pass Through para empresas."
+    },
+    {
+      "url": "https://soluciones.acciona-energia.com/empresas/luz",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: solo oferta para empresas."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

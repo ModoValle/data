@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "gunvor-international",
+  "name": "GUNVOR INTERNATIONAL B.V",
+  "tax_id": "N0036358J",
+  "census_entries": [
+    {
+      "code": "R2-947",
+      "status": "active",
+      "registered_at": "2022-10-06",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [
+    "p"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "no_website",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": null,
+  "evidence": [
+    {
+      "url": null,
+      "note": "El censo no da web y la búsqueda por nombre solo devuelve noticias del grupo Gunvor, ninguna web de comercialización en España."
+    },
+    {
+      "url": null,
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: sin web."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

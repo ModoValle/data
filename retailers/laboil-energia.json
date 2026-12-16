@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "laboil-energia",
+  "name": "LABOIL ENERGIA, S. L.",
+  "tax_id": "B22373948",
+  "census_entries": [
+    {
+      "code": "R2-448",
+      "status": "active",
+      "registered_at": "2012-10-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.laboilenergia.es",
+  "website": "https://www.laboilenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.laboilenergia.es/luz/",
+  "evidence": [
+    {
+      "url": "https://www.laboilenergia.es/luz/",
+      "note": "'Plan Hogar: Pensada para suministros domésticos y comunidades de vecinos', Plan Pyme, Plan Negocio; sin precios."
+    },
+    {
+      "url": "https://www.laboilenergia.es/contratar/",
+      "note": "Pide enviar la factura para recibir una comparativa; sin precios."
+    },
+    {
+      "url": "https://www.laboilenergia.es/luz/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'Plan Hogar: Suministros domésticos y comunidades de vecinos'; 'Plan Pyme'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 3
+}

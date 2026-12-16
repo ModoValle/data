@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energyasset",
+  "name": "ENERGYASSET COMERCIALIZADORA DE ENERGÍA, S.L.",
+  "tax_id": "B44562825",
+  "census_entries": [
+    {
+      "code": "R2-1105",
+      "status": "active",
+      "registered_at": "2025-09-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.energyasset.es",
+  "website": "https://www.energyasset.es/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.energyasset.es/",
+  "evidence": [
+    {
+      "url": "https://www.energyasset.es/",
+      "note": "'Tarifas personalizadas para autónomos y PYMES'; 'Autónomos - Pequeñas empresas - Grandes proyectos'. Leída con el lector web (HTML casi vacío, JS)."
+    },
+    {
+      "url": "https://www.energyasset.es/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'Autónomos y pymes'."
+    }
+  ],
+  "conditions": "Solo autónomos y pymes.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

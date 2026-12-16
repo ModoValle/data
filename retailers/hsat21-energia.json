@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "hsat21-energia",
+  "name": "HSAT21 ENERGIA, S.L.",
+  "tax_id": "B67631036",
+  "census_entries": [
+    {
+      "code": "R2-913",
+      "status": "active",
+      "registered_at": "2021-12-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.hsatenergia.com/",
+  "website": "https://hsatenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://hsatenergia.com/",
+  "evidence": [
+    {
+      "url": "https://hsatenergia.com/",
+      "note": "'HSAT Energía - Mayor rentabilidad de tu cartera de activos energéticos'. Servicios para propietarios de activos; no ofrece tarifas a consumidores."
+    },
+    {
+      "url": "https://hsatenergia.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: gestión de activos energéticos."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "meridian-energia",
+  "name": "MERIDIAN COMERCIALIZADORA DE ENERGIA RENOVABLE, S.L.U.",
+  "tax_id": "B26967315",
+  "census_entries": [
+    {
+      "code": "R2-1161",
+      "status": "active",
+      "registered_at": "2026-07-23",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://electrica-meridian.com/",
+  "website": "https://electrica-meridian.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://electrica-meridian.com/",
+  "evidence": [
+    {
+      "url": "https://electrica-meridian.com/",
+      "note": "'Comercializadora de energía'; 'Cada cliente recibe una propuesta personalizada según su consumo'. Sin precios ni tipo de cliente."
+    },
+    {
+      "url": "https://electrica-meridian.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: la web no dice a qué tipo de cliente vende."
+    }
+  ],
+  "conditions": "Comercializadora con propuestas personalizadas; la web no dice si vende a hogares. Segunda revisión dentro del lote.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

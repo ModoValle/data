@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "endi-energy-trading",
+  "name": "ENDI ENERGY TRADING SL",
+  "tax_id": "B95960365",
+  "census_entries": [
+    {
+      "code": "R2-778",
+      "status": "active",
+      "registered_at": "2019-10-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.endienergia.com",
+  "website": "https://www.endienergia.com/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.endienergia.com/",
+  "evidence": [
+    {
+      "url": "https://www.endienergia.com/",
+      "note": "'te vendemos la luz al precio que nos cuesta cada día, más una cuota de 4,95€ cada mes'. Publica la cuota, pero no dice a qué clientes vende (solo menciona 'tu propio hogar' al hablar de puntos de recarga)."
+    },
+    {
+      "url": "https://www.endienergia.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: no se dice a qué clientes vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comercializadora-electrica-sudanell",
+  "name": "COMERCIALIZADORA ELÉCTRICA SUDANELL, S.L.U.",
+  "tax_id": "B25818733",
+  "census_entries": [
+    {
+      "code": "R2-710",
+      "status": "active",
+      "registered_at": "2017-08-04",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "sudanell.ddl.net",
+  "website": "https://electricasudanell.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://electricasudanell.com/es/tarifas/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://sudanell.ddl.net",
+  "evidence": [
+    {
+      "url": "https://sudanell.ddl.net",
+      "note": "La web del censo no responde."
+    },
+    {
+      "url": "https://electricasudanell.com/avis-legal/",
+      "note": "Web encontrada por búsqueda: el aviso legal dice 'Denominación Social: COMERCIALITZADORA ELÈCTRICA SUDANELL, SL' y 'NIF: B25818733', mismo NIF que el censo (B25818733)."
+    },
+    {
+      "url": "https://electricasudanell.com/es/tarifas/",
+      "note": "'Tarifas NOVIEMBRE 2026 Tarifa 2.0 TD TÉRMINO POTENCIA Potencia menor a 15kW'; energía P1 0,373675 / P2 0,294703 / P3 0,265231 €/kWh. No dice si incluyen impuestos."
+    },
+    {
+      "url": "https://electricasudanell.com/es/tarifas/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "service_area: 'Somos una empresa comercializadora y distribuidora de energía eléctrica dentro del término municipal de Sudanell'."
+    },
+    {
+      "url": "https://sudanell.ddl.net",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: Tarifa 2.0 TD para potencia menor a 15 kW; vecinos del municipio."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "término municipal de Sudanell"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 7
+}

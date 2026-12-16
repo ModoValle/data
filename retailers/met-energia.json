@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "met-energia",
+  "name": "URANOSCOPIDAE ENERGIA VI, S.L.",
+  "tax_id": "B05421219",
+  "census_entries": [
+    {
+      "code": "R2-1063",
+      "status": "active",
+      "registered_at": "2024-11-07",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.metclientes.com",
+  "website": "https://es.met.com/es",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://es.met.com/es/customers/power-tariffs/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://es.met.com/es/customers/power-tariffs/",
+  "evidence": [
+    {
+      "url": "https://es.met.com/es/customers/power-tariffs/",
+      "note": "Tarifas Electricidad: 'Precio de 0.210513/kWh fijo todo el año (más IVA)', potencia 0,11 €/kW/día; indexado con 'Coste de Gestión 0,0175 €/kWh'; 'Estos precios no incluyen impuestos'. Tarifa con periodos P1-P3 (2.0TD)."
+    },
+    {
+      "url": "https://es.met.com/es",
+      "note": "La web del censo (www.metclientes.com) redirige a es.met.com/es."
+    },
+    {
+      "url": "https://es.met.com/es/customers/power-tariffs/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: tarifas de electricidad con periodos valle/llano/punta y batería virtual 'si dispones de instalación fotovoltaica en tu domicilio'. No hay oferta de electricidad para empresas en las páginas revisadas (el gas se dirige a 'consumidores finales industriales y empresas')."
+    },
+    {
+      "url": "https://es.met.com/es/customers/power-tariffs/",
+      "checked_at": "2026-12-16T14:01:36+01:00",
+      "note": "service_area: 'Precios válidos para 12 meses en territorio Peninsular.'"
+    }
+  ],
+  "conditions": "Marca MET Energía España (Uranoscopidae Energía VI, S.L.).",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": [
+    "territorio Peninsular"
+  ],
+  "accepting_new_customers": null
+}

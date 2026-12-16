@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "som-energia",
+  "name": "SOM ENERGIA SCCL",
+  "tax_id": "F55091367",
+  "census_entries": [
+    {
+      "code": "R2-415",
+      "status": "active",
+      "registered_at": "2011-06-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.somenergia.coop",
+  "website": "https://www.somenergia.coop/es",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+  "evidence": [
+    {
+      "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+      "note": "Tarifa 2.0 TD periodos, 'Sin impuestos': Punta 0,288, Llano 0,196, Valle 0,175 euros/kWh. Precios válidos desde el 1 de enero de 2027."
+    },
+    {
+      "url": "https://www.somenergia.coop/es/cooperativa/asociarse",
+      "note": "Aportación única al capital social de 100 euros. Menciona apadrinar personas 'para que contraten la luz con Som Energia sin necesidad de asociarse', lo que indica que normalmente hay que asociarse."
+    },
+    {
+      "url": "https://www.somenergia.coop/es/cooperativa/asociarse",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "membership_required: 'Cualquier persona o entidad puede unirse haciendo una aportación única al capital social de 100 euros'; 'apadrinar hasta a 5 personas para que contraten la luz con Som Energia sin necesidad de asociarse'."
+    },
+    {
+      "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: tarifas 'Doméstico' y 'Entidades y empresas'."
+    }
+  ],
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "Cooperativa: para contratar normalmente hay que ser socio (aportación de 100 €); la web contempla que personas apadrinadas contraten sin asociarse. Dudoso."
+  },
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 3
+}

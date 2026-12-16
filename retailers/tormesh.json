@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "tormesh",
+  "name": "TORMESH SOLUTIONS, S.L.",
+  "tax_id": "B95950119",
+  "census_entries": [
+    {
+      "code": "R2-1122",
+      "status": "active",
+      "registered_at": "2025-11-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://energia.tormesh.com/",
+  "website": "https://energia.tormesh.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energia.tormesh.com/",
+  "evidence": [
+    {
+      "url": "https://energia.tormesh.com/",
+      "note": "'Tormesh — La Neo-Energética para empresas'; 'Neo-Energética B2B'; 'Y sí, también somos tu comercializadora. ... Energía eléctrica con registro R2-1122.' Sin precios. curl devolvió poco contenido; leída con el lector web."
+    },
+    {
+      "url": "https://energia.tormesh.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'La Neo-Energética para empresas', 'B2B'."
+    }
+  ],
+  "conditions": "Solo empresas.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

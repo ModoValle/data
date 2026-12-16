@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "alcanzia",
+  "name": "ALCANZIA ENERGIA, S.L.",
+  "tax_id": "B98373269",
+  "census_entries": [
+    {
+      "code": "R2-455",
+      "status": "active",
+      "registered_at": "2013-02-06",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.alcanzia.es",
+  "website": "https://www.alcanzia.es/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+  "evidence": [
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "note": "Tarifas EASY: energía P1 0,267788 €/kWh 'Con IEE e IVA: 0,340581 €/kWh'; P2 0,180397; P3 0,133740 €/kWh."
+    },
+    {
+      "url": "https://www.alcanzia.es/",
+      "note": "'Tarifas y servicios para cada tipo de hogar'."
+    },
+    {
+      "url": "https://www.alcanzia.es/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'para cada tipo de hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 2
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energya-vm",
+  "name": "ENERGYA VM GESTION DE ENERGÍA, S.L",
+  "tax_id": "B83393066",
+  "census_entries": [
+    {
+      "code": "R2-241",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.energyavm.es",
+  "website": "https://www.energyavm.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
+  "evidence": [
+    {
+      "url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
+      "note": "'Fórmula Fija 3 Periodos Luz ... 2.0 TD'; energía P1 0,199000, P2 0,159000, P3 0,129000; opción 'Incluir impuestos'."
+    },
+    {
+      "url": "https://www.energyavm.es/luz/formula-fija-24-horas-luz/",
+      "note": "'Fórmula de Precio Luz Fijo 24h desde: 0,147000 €/kWh' (solo 'desde')."
+    },
+    {
+      "url": "https://www.energyavm.es/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: menú 'Hogares | Negocios | Autónomos | PYMES | Grandes Empresas | Comunidades'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 3
+}

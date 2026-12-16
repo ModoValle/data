@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "greening-smart-energy",
+  "name": "GREENING SMART ENERGY, S.L.",
+  "tax_id": "B02943991",
+  "census_entries": [
+    {
+      "code": "R2-863",
+      "status": "active",
+      "registered_at": "2021-03-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.greeningenergy.com",
+  "website": "https://lidera-energia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://lidera-energia.com/",
+  "evidence": [
+    {
+      "url": "https://lidera-energia.com/",
+      "note": "La web del censo (greeningenergy.com) redirige a lidera-energia.com, la misma web que usa RECICLAJES ECOLOGICOS NAGINI (R2-856). 'Particulares | Empresas'; 'electricidad para tu hogar o empresa'."
+    },
+    {
+      "url": "https://lidera-energia.com/",
+      "note": "Tarifa 'Precio Fijo': '0,000 €/kWh Precio pendiente': sin precios reales."
+    },
+    {
+      "url": "https://lidera-energia.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Particulares', 'Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

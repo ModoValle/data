@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "fenergas-energia",
+  "name": "FENERGAS ENERGIA, S.L.",
+  "tax_id": "B24834442",
+  "census_entries": [
+    {
+      "code": "R2-1127",
+      "status": "active",
+      "registered_at": "2026-01-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.fenergas.com",
+  "website": "https://fenergas.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://fenergas.com/",
+  "evidence": [
+    {
+      "url": "https://fenergas.com/",
+      "note": "'La comercializadora eléctrica especializada en empresas'; 'Electricidad Comunidades de Propietarios'; tarifa ELECTRON 'ideal para administradores de fincas, comunidades de propietarios'. Sin oferta para hogares ni precios."
+    },
+    {
+      "url": "https://fenergas.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'especializada en empresas'; 'Electricidad Comunidades de Propietarios'."
+    }
+  ],
+  "conditions": "Solo empresas y comunidades.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

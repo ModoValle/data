@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-vaquer-energia",
+  "name": "ELÉCTRICA VAQUER ENERGIA, S.A",
+  "tax_id": "A17651829",
+  "census_entries": [
+    {
+      "code": "R2-011",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "no_website",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": null,
+  "evidence": [
+    {
+      "url": null,
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró nada; no hay web."
+    }
+  ],
+  "conditions": "Sin web en el censo. Una búsqueda rápida solo devuelve directorios de empresas, ninguna web propia. Segunda revisión 2026-12-16: nueva búsqueda por nombre solo devuelve directorios de empresas; no se encontró web propia.",
+  "checked_at": "2026-12-16T11:56:00+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

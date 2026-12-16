@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energia-y-comercializacion-empresarial",
+  "name": "ENERGÍA Y COMERCIALIZACIÓN EMPRESARIAL, S.L.",
+  "tax_id": "B47770656",
+  "census_entries": [
+    {
+      "code": "R2-735",
+      "status": "active",
+      "registered_at": "2018-07-19",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.eneryes.es",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.eneryes.es",
+  "evidence": [
+    {
+      "url": "https://www.eneryes.es",
+      "note": "La web del censo no responde (curl, navegador y lector web)."
+    },
+    {
+      "url": "https://www.eneryes.es",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: no se encontró nada; la web no responde."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 8
+}

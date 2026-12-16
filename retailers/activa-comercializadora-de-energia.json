@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "activa-comercializadora-de-energia",
+  "name": "ACTIVA COMERCIALIZADORA DE ENERGIA SL",
+  "tax_id": "B40620742",
+  "census_entries": [
+    {
+      "code": "R2-785",
+      "status": "active",
+      "registered_at": "2019-12-13",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.activaenergia.es/",
+  "website": "https://www.activaenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.activaenergia.com/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.activaenergia.es/",
+  "evidence": [
+    {
+      "url": "https://www.activaenergia.es/",
+      "note": "Redirige a activaenergia.com. Sección 'HOGAR'. 'Tarifas de luz Activa PFijo 2.0TD 0,179200 €/kWh de energía base'. No dice si incluye impuestos."
+    },
+    {
+      "url": "https://www.activaenergia.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "service_area: 'El servicio de suministro eléctrico solo puede contratarse para suministros ubicados en la España peninsular, que es el área de servicio de Activa Energía.'"
+    },
+    {
+      "url": "https://www.activaenergia.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: sección 'HOGAR'; 2.0TD."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "la España peninsular"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

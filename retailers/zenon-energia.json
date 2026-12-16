@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "zenon-energia",
+  "name": "ZENON ENERGIA, S.L.",
+  "tax_id": "B23994759",
+  "census_entries": [
+    {
+      "code": "R2-1118",
+      "status": "active",
+      "registered_at": "2025-12-19",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://zenonenergia.com/",
+  "website": "https://zenonenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://zenonenergia.com/soluciones/luz-hogar",
+  "evidence": [
+    {
+      "url": "https://zenonenergia.com/soluciones/luz-hogar",
+      "note": "'Luz Hogar ... elegimos por ti la tarifa de precio dinámico que más te conviene'; sin precios publicados."
+    },
+    {
+      "url": "https://zenonenergia.com/preguntas-frecuentes",
+      "note": "Segunda revisión: sin precios."
+    },
+    {
+      "url": "https://zenonenergia.com/soluciones/luz-hogar",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'Comercializadora eléctrica para empresas y hogares'. 'Comunidades | Autoconsumo compartido' es autoconsumo."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

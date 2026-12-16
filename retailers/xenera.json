@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "xenera",
+  "name": "XENERA COMPAÑÍA ELECTRICA, S.A",
+  "tax_id": "A94071727",
+  "census_entries": [
+    {
+      "code": "R2-456",
+      "status": "active",
+      "registered_at": "2013-02-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "xenera.com",
+  "website": "https://xenera.com/gl",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://xenera.com/gl",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://xenera.com/gl",
+  "evidence": [
+    {
+      "url": "https://xenera.com/gl",
+      "note": "'Tarifa a Vaquiña Estable por 0,108930 €/kWh', 'Prezo sen impostos'."
+    },
+    {
+      "url": "https://xenera.com/gl/tarifas/luz",
+      "note": "'tanto se es particular como se tes un negocio'."
+    },
+    {
+      "url": "https://xenera.com/gl/tarifas/luz",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'tanto se es particular como se tes un negocio'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 2
+}

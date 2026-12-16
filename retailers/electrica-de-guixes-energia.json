@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-guixes-energia",
+  "name": "ELECTRICA DE GUIXES ENERGIA, SL",
+  "tax_id": "B25780800",
+  "census_entries": [
+    {
+      "code": "R2-592",
+      "status": "active",
+      "registered_at": "2015-07-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electricaguixes.com",
+  "website": "https://www.guixes.com/es/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.electricaguixes.com/",
+  "evidence": [
+    {
+      "url": "https://www.electricaguixes.com/",
+      "note": "La web del censo no responde (curl, navegador y lector web)."
+    },
+    {
+      "url": "https://www.guixes.com/es/aviso-legal/",
+      "note": "Web encontrada por búsqueda: el aviso legal dice 'razón social del Responsable del tratamiento es ELÈCTRICA DE GUIXÉS ENERGIA SL', misma razón social que el censo (ELECTRICA DE GUIXES ENERGIA, SL; solo cambian acentos y la coma). No muestra NIF."
+    },
+    {
+      "url": "https://www.guixes.com/es/configurador-servicios-guixes/",
+      "note": "Menú 'Particulares | Empresas'; el configurador muestra la tarifa de luz 'Tarifa plana 24 h' con P.V.P. 0,00 €/kWh (marcador, no un precio)."
+    },
+    {
+      "url": "https://www.electricaguixes.com/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: 'Particulares | Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 10
+}

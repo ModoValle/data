@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sonnedix",
+  "name": "SONNEDIX ESPAÑA COMERCIALIZADORA",
+  "tax_id": "B21798178",
+  "census_entries": [
+    {
+      "code": "R2-1141",
+      "status": "active",
+      "registered_at": "2026-02-16",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.sonnedix.com/es/",
+  "website": "https://www.sonnedix.com/es/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.sonnedix.com/es/",
+  "evidence": [
+    {
+      "url": "https://www.sonnedix.com/es/",
+      "note": "'Somos una empresa global de energía renovable que suministra electricidad limpia directamente a nuestros clientes, a través de una plataforma global ... de activos solares, eólicos y de almacenamiento'."
+    },
+    {
+      "url": "https://www.sonnedix.com/es/offer/",
+      "note": "'Sonnedix ofrece una gama completa de productos de energía renovable diseñados en torno a las necesidades de tu negocio'; PPAs y coberturas."
+    },
+    {
+      "url": "https://www.sonnedix.com/es/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'necesidades de tu negocio'."
+    }
+  ],
+  "conditions": "Productor independiente; venta a empresas mediante PPAs.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

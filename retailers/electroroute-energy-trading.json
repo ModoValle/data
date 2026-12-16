@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electroroute-energy-trading",
+  "name": "ELECTROROUTE ENERGY TRADING LIMITED [EXTINGUIDA]",
+  "tax_id": "IE9783448U",
+  "census_entries": [
+    {
+      "code": "R2-573",
+      "status": "active",
+      "registered_at": "2015-05-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electroroute.com",
+  "website": "https://electroroute.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://electroroute.com/",
+  "evidence": [
+    {
+      "url": "https://electroroute.com/",
+      "note": "'Energy Services and Trading': trading, PPAs corporativos, route to market."
+    },
+    {
+      "url": "https://electroroute.com/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: trading y servicios a productores; sin oferta a hogares."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 1
+}

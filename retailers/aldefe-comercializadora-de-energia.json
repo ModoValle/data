@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "aldefe-comercializadora-de-energia",
+  "name": "ALDEFE COMERCIALIZADORA DE ENERGIA, S.L",
+  "tax_id": "B86787900",
+  "census_entries": [
+    {
+      "code": "R2-518",
+      "status": "deregistered",
+      "registered_at": "2014-05-30",
+      "deregistered_at": "2023-01-11"
+    },
+    {
+      "code": "R2-518",
+      "status": "active",
+      "registered_at": "2023-12-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "WWW.ALDEFENERGIA.COM",
+  "website": "https://www.aldefenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.aldefenergia.com/formulario-de-contacto.html",
+  "evidence": [
+    {
+      "url": "https://www.aldefenergia.com/formulario-de-contacto.html",
+      "note": "La web solo muestra datos de contacto y un formulario; no dice a quién vende ni publica precios."
+    },
+    {
+      "url": "https://www.aldefenergia.com/formulario-de-contacto.html",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: solo contacto."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

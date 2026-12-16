@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "odf-energia",
+  "name": "ON DEMAND FACILITIES, SLU",
+  "tax_id": "B91405084",
+  "census_entries": [
+    {
+      "code": "R2-402",
+      "status": "active",
+      "registered_at": "2011-01-04",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.odfenergia.es",
+  "website": "https://www.odfenergia.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.odfenergia.es/",
+  "evidence": [
+    {
+      "url": "https://www.odfenergia.es/",
+      "note": "'Comercializadora de energía para empresas'; 'Comercialización de Electricidad y Gas Natural para Empresas'."
+    },
+    {
+      "url": "https://www.odfenergia.es/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'para empresas'; Grandes corporaciones, Pymes."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 1
+}

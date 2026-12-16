@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "renovae-consulting",
+  "name": "RENOVAE CONSULTING, S.L.",
+  "tax_id": "B12960423",
+  "census_entries": [
+    {
+      "code": "R2-834",
+      "status": "active",
+      "registered_at": "2020-11-15",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.renovaenergy.es",
+  "website": "https://grupo-renovae.com/sectores/energia/luz/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://grupo-renovae.com/sectores/energia/luz/",
+  "evidence": [
+    {
+      "url": "https://grupo-renovae.com/sectores/energia/luz/",
+      "note": "'Tarifas de luz para tu hogar y tu empresa'; indexada 'más un pequeño margen de gestión' sin cifra. Sin precios publicados."
+    },
+    {
+      "url": "https://grupo-renovae.com/sectores/energia/luz/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'tu hogar y tu empresa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

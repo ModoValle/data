@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "vamos-luz",
+  "name": "EGSG ELECTRIK N1, S.L.",
+  "tax_id": "B22756886",
+  "census_entries": [
+    {
+      "code": "R2-1164",
+      "status": "active",
+      "registered_at": "2026-01-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://vamosluz.es",
+  "website": "https://www.vamosluz.es/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.vamosluz.es/servicios/",
+  "evidence": [
+    {
+      "url": "https://www.vamosluz.es/servicios/",
+      "note": "'Luz y gas para hogares y negocios'; 'te proponemos una tarifa plana y justa'. Sin precios."
+    },
+    {
+      "url": "https://www.vamosluz.es/servicios/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'Luz y gas para hogares y negocios'."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

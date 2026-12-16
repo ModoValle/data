@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "clearview-energy",
+  "name": "CLEARVIEW ENERGY S.L.",
+  "tax_id": "B88578901",
+  "census_entries": [
+    {
+      "code": "R2-928",
+      "status": "active",
+      "registered_at": "2022-02-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.clarityenergy.es",
+  "website": "https://www.clarityenergy.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.clarityenergy.es/",
+  "evidence": [
+    {
+      "url": "https://www.clarityenergy.es/",
+      "note": "'Luz Hogar'; 'Sin cuotas fijas de servicio'. Sin precios en €/kWh."
+    },
+    {
+      "url": "https://www.clarityenergy.es/tarifas-luz/",
+      "note": "Tarifa Indexada y Tarifa Fija, sin precios en €/kWh. 'En Clarity Energy ofrecemos servicio a todos los clientes particulares de la Península.'"
+    },
+    {
+      "url": "https://www.clarityenergy.es/tarifas-luz/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "service_area: 'En Clarity Energy ofrecemos servicio a todos los clientes particulares de la Península.'"
+    },
+    {
+      "url": "https://www.clarityenergy.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Luz Hogar'; 'clientes particulares de la Península'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "la Península"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

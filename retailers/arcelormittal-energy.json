@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "arcelormittal-energy",
+  "name": "ARCELORMITTAL ENERGY S.C.A.",
+  "tax_id": "N0187867G",
+  "census_entries": [
+    {
+      "code": "R2-1123",
+      "status": "active",
+      "registered_at": "2025-07-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "Home Page | ArcelorMittal",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "no_website",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://spain.arcelormittal.com/",
+  "evidence": [
+    {
+      "url": "https://spain.arcelormittal.com/",
+      "note": "Web del censo no es URL ('Home Page | ArcelorMittal'). La web corporativa de ArcelorMittal en España pertenece a ArcelorMittal Spain Holding S.L. (aviso legal), no a ArcelorMittal Energy S.C.A.; no menciona comercialización de electricidad."
+    },
+    {
+      "url": "https://spain.arcelormittal.com/aviso-legal/",
+      "note": "Titular del sitio: ArcelorMittal Spain Holding S.L., C.I.F. B58597949."
+    },
+    {
+      "url": null,
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró nada; sin web propia de comercialización."
+    }
+  ],
+  "conditions": "Sin web propia identificada para la comercializadora (sociedad luxemburguesa). No se puede determinar si vende a hogares en España. La web del censo ('Home Page | ArcelorMittal') no es una URL; website=null.",
+  "checked_at": "2026-12-16T11:42:45+01:00",
+  "requests": 6,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

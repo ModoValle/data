@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sefe-marketing-trading",
+  "name": "SEFE MARKETING  TRADING LIMITED",
+  "tax_id": "GB927405129",
+  "census_entries": [
+    {
+      "code": "R2-357",
+      "status": "active",
+      "registered_at": "2013-03-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.gazprom-mt.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.gazprom-mt.com/",
+  "evidence": [
+    {
+      "url": "https://www.gazprom-mt.com/",
+      "note": "La web del censo (gazprom-mt.com) no responde (curl y lector web)."
+    },
+    {
+      "url": "https://www.sefe.eu/en/company/business-areas/trading-sales/",
+      "note": "Web del grupo SEFE encontrada por búsqueda: trading y suministro; 'empowering businesses'. No ofrece tarifas domésticas."
+    },
+    {
+      "url": "https://www.gazprom-mt.com/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'empowering businesses with automated trading strategies'; sin mención a hogares."
+    },
+    {
+      "url": "https://www.sefe.eu/en/imprint/",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "Regla CTO de webs encontradas por búsqueda: el imprint de sefe.eu identifica 'SEFE Securing Energy for Europe GmbH', 'VAT-ID: DE137188798'; el censo es SEFE MARKETING TRADING LIMITED (GB927405129). No coincide NIF ni razón social: web de grupo, no cuenta."
+    },
+    {
+      "url": "https://www.sefe.eu/en/imprint/",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Web real: sefe.eu (grupo SEFE, antes Gazprom Marketing & Trading); no enlazada desde la web del censo, que no carga.",
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 7
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comcas-energia",
+  "name": "COMPAÑIA CASTELLANA DE COMERCIALIZACION ELECTRICA, S.L.",
+  "tax_id": "B02929131",
+  "census_entries": [
+    {
+      "code": "R2-1151",
+      "status": "active",
+      "registered_at": "2026-01-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://comcasenergia.com",
+  "website": "https://comcasenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://comcasenergia.com/",
+  "evidence": [
+    {
+      "url": "https://comcasenergia.com/",
+      "note": "'Energía para Hogar | Energía para Empresas'; 'propuestas adaptadas a tu consumo real'. Sin precios. curl devolvió casi nada; leída con el lector web."
+    },
+    {
+      "url": "https://comcasenergia.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'Energía para Hogar | Energía para Empresas'."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

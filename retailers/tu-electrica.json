@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "tu-electrica",
+  "name": "TU ELECTRICA, S.L.",
+  "tax_id": "B06969059",
+  "census_entries": [
+    {
+      "code": "R2-953",
+      "status": "active",
+      "registered_at": "2022-10-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "vitalenergy.es",
+  "website": "https://vitalenergy.es/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://vitalenergy.es/",
+  "evidence": [
+    {
+      "url": "https://vitalenergy.es/",
+      "note": "Marca VitalEnergy de Tu Electrica, S.L. 'Luz y gas pensados para el día a día ... que cuida de tu hogar y negocio'; 'Energía pensada para hogares y negocios'. Sin precios."
+    },
+    {
+      "url": "https://vitalenergy.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'hogares y negocios'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

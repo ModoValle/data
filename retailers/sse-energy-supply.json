@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sse-energy-supply",
+  "name": "SSE ENERGY SUPPLY LIMITED",
+  "tax_id": "GB553769603",
+  "census_entries": [
+    {
+      "code": "R2-1101",
+      "status": "active",
+      "registered_at": "2025-10-15",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.sse.com/",
+  "website": "https://www.sse.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.sse.com/",
+  "evidence": [
+    {
+      "url": "https://www.sse.com/",
+      "note": "Web corporativa de SSE plc (Reino Unido/Irlanda): renovables, redes, mercados de energía. Sin oferta minorista en España."
+    },
+    {
+      "url": "https://www.sse.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró nada; web corporativa sin oferta minorista en España."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

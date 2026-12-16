@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ole-energia",
+  "name": "NUKIK ENERGY, S.L.",
+  "tax_id": "B22595888",
+  "census_entries": [
+    {
+      "code": "R2-1103",
+      "status": "active",
+      "registered_at": "2025-08-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://oleenergia.eu/",
+  "website": "https://oleenergia.eu/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://oleenergia.eu/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": true,
+  "evidence_url": "https://oleenergia.eu/luz/",
+  "evidence": [
+    {
+      "url": "https://oleenergia.eu/luz/",
+      "note": "'Tarifa Olé Fija ... 0,1780 €/kWh IVA incluido'; Tarifa Valle indexada 'OMIE +4 €/mes cuota de gestión'. Las tarifas por acceso muestran 'A partir de 0,115 €/kWh', pero la tarifa fija sí da precio concreto."
+    },
+    {
+      "url": "https://oleenergia.eu/luz/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'Para familias | Para empresas | Para industrias'; 'Cliente particular, Pequeños negocios y autónomos'."
+    }
+  ],
+  "conditions": "Marca Olé energía (Nukik Energy, S.L.).",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

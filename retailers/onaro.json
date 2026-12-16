@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "onaro",
+  "name": "MERKAOÑA, S.L.",
+  "tax_id": "B20795860",
+  "census_entries": [
+    {
+      "code": "R2-1140",
+      "status": "active",
+      "registered_at": "2026-03-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.onaro.eus",
+  "website": "https://onaro.eus/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+  "evidence": [
+    {
+      "url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+      "note": "Tarifa 'Etxebizitzen 2.0TD': energía P1 0,261551, P2 0,183313, P3 0,147705 €/kWh; 'no se incluyen ... los impuestos ... Impuesto Especial sobre la Electricidad y el IVA' (traducido del euskera). www.onaro.eus falló; onaro.eus funcionó."
+    },
+    {
+      "url": "https://onaro.eus/argindarra/",
+      "note": "'Etxebizitzak 2.0TD', 'Denda eta enpresa txikiak 3.0TD'."
+    },
+    {
+      "url": "https://onaro.eus/argindarra/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'Etxebizitzak 2.0TD' (viviendas), 'Denda eta enpresa txikiak 3.0TD' (comercios y pequeñas empresas)."
+    },
+    {
+      "url": "https://onaro.eus/es/",
+      "checked_at": "2026-12-16T14:01:36+01:00",
+      "note": "service_area: 'Si no soy de Oñati, ¿puedo contratar Onaro? No. Onaro ofrece servicios de electricidad y telecomunicaciones de Oñati. Es un proyecto orientado al pueblo de Oñati.'"
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 6,
+  "membership_required": null,
+  "service_area": [
+    "Oñati"
+  ],
+  "accepting_new_customers": null
+}

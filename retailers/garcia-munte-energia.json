@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "garcia-munte-energia",
+  "name": "GARCIA MUNTE ENERGIA, S.L",
+  "tax_id": "B61474540",
+  "census_entries": [
+    {
+      "code": "R2-935",
+      "status": "active",
+      "registered_at": "2022-05-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.garciamunte.com/",
+  "website": "https://www.garciamunte.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.garciamunte.com/",
+  "evidence": [
+    {
+      "url": "https://www.garciamunte.com/",
+      "note": "'Suministro de recursos energéticos'; 'La industria es nuestra razón de ser'; 'Distribuimos materias primas energéticas en todo el mundo'. No ofrece tarifas de luz a consumidores."
+    },
+    {
+      "url": "https://www.garciamunte.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: suministro de recursos energéticos a la industria."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

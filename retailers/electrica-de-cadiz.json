@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-cadiz",
+  "name": "COMERCIALIZADORA ELECTRICA DE CADIZ, S.A.U",
+  "tax_id": "A11507357",
+  "census_entries": [
+    {
+      "code": "R2-019",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electricadecadiz.es",
+  "website": "https://comercializadora.electricadecadiz.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://promociones.electricadecadiz.es/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://promociones.electricadecadiz.es/",
+  "evidence": [
+    {
+      "url": "https://promociones.electricadecadiz.es/",
+      "note": "Tarifas de hogar 24 horas (0,1199 €/kWh), Tranquilidad y 3 Periodos, con energía, potencia, fee de gestión y condiciones; 'Precios sin impuestos'."
+    },
+    {
+      "url": "https://comercializadora.electricadecadiz.es/",
+      "note": "La web del censo (www.electricadecadiz.es) redirige a comercializadora.electricadecadiz.es."
+    },
+    {
+      "url": "https://comercializadora.electricadecadiz.es/tarifas",
+      "note": "'Descubre nuestras tarifas. Tres tarifas de hogar, sin permanencia y con el precio a la vista', con enlace 'Más información' a promociones.electricadecadiz.es/#tarifas; esta página no muestra los precios en el HTML."
+    },
+    {
+      "url": "https://comercializadora.electricadecadiz.es/tarifas",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Tres tarifas de hogar, sin permanencia'; sin oferta para empresas en las páginas guardadas."
+    }
+  ],
+  "conditions": "Los precios están en el subdominio promociones.electricadecadiz.es, no en /tarifas. Precios sin impuestos y sin servicios de ajuste ni FNEE. Solo suministros de hasta 10 kW. Sin permanencia.",
+  "checked_at": "2026-12-16T11:40:51+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

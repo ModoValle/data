@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "soluziona-tu-energia",
+  "name": "SOLUZIONA TU ENERGÍA, S.L.U.",
+  "tax_id": "B23825029",
+  "census_entries": [
+    {
+      "code": "R2-1126",
+      "status": "active",
+      "registered_at": "2026-02-09",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://soluzionatuenergia.com/",
+  "website": "https://soluzionatuenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://soluzionatuenergia.es/",
+  "evidence": [
+    {
+      "url": "https://soluzionatuenergia.es/",
+      "note": "soluzionatuenergia.com redirige a soluzionatuenergia.es. 'Energía 100% limpia para tu hogar o empresa'. Sin precios."
+    },
+    {
+      "url": "https://soluzionatuenergia.es/quienes_somos/",
+      "note": "Sin precios ni más detalle de clientes."
+    },
+    {
+      "url": "https://soluzionatuenergia.es/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'para tu hogar o empresa'."
+    }
+  ],
+  "conditions": "Segunda revisión dentro del lote: quiénes somos y cómo funciona (404).",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

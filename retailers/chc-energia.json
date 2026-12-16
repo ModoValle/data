@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "chc-energia",
+  "name": "CIDE HCENERGÍA S.A",
+  "tax_id": "A74255282",
+  "census_entries": [
+    {
+      "code": "R2-291",
+      "status": "active",
+      "registered_at": "2009-05-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.chcenergia.es",
+  "website": "https://www.chcenergia.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.chcenergia.es/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.chcenergia.es/",
+  "evidence": [
+    {
+      "url": "https://www.chcenergia.es/",
+      "note": "'Plan Estrella Dúo ... para tu vivienda o pequeño negocio'; 'Precio 0,139000 €/kWh'; 'Los precios expuestos son sin impuestos'."
+    },
+    {
+      "url": "https://www.chcenergia.es/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'vivienda o pequeño negocio'; 'tu hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}
