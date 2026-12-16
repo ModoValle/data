@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "gasiluz-eco-enercia",
+  "name": "GASILUZ ECO ENERCIA S.L.",
+  "tax_id": "B70609136",
+  "census_entries": [
+    {
+      "code": "R2-811",
+      "status": "active",
+      "registered_at": "2020-07-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://maxenergia.com/",
+  "website": "https://maxenergia.com/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://maxenergia.com/",
+  "evidence": [
+    {
+      "url": "https://maxenergia.com/",
+      "note": "'Soy PYME, Industria, Colectivos, Residencial'; menú Max Residencial."
+    },
+    {
+      "url": "https://maxenergia.com/soluciones-energeticas-residenciales/",
+      "note": "'Soluciones Energéticas Residenciales'; precio indexado o fijo. Sin precios publicados."
+    },
+    {
+      "url": "https://maxenergia.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'PYME, Industria, Colectivos, Residencial'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 3
+}

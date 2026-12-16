@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "alterna-operador-integral",
+  "name": "ALTERNA OPERADOR INTEGRAL, S.L",
+  "tax_id": "B87075982",
+  "census_entries": [
+    {
+      "code": "R2-558",
+      "status": "active",
+      "registered_at": "2015-02-12",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://alternaonline.es/",
+  "website": "https://alternaonline.es/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://alternaonline.es/",
+  "evidence": [
+    {
+      "url": "https://alternaonline.es/",
+      "note": "La web solo muestra 'Presentación | Gestionamos tus CAEs'; no ofrece suministro ni dice a quién vende."
+    },
+    {
+      "url": "https://alternaonline.es/aviso_legal.pdf",
+      "note": "Aviso legal: 'Titular: Alterna Operador Integral, S.L. ... NIF: B87075982', misma empresa que el censo."
+    },
+    {
+      "url": "https://alternaonline.es/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: gestión de CAEs; sin oferta de suministro visible."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

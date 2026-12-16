@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "atp-energia",
+  "name": "ATP ENERGIA, S.L.",
+  "tax_id": "B56245913",
+  "census_entries": [
+    {
+      "code": "R2-1058",
+      "status": "active",
+      "registered_at": "2024-06-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://atpenergia.com/",
+  "website": "https://atpenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://atpenergia.com/",
+  "evidence": [
+    {
+      "url": "https://atpenergia.com/",
+      "note": "'Con ATP Energía, empresa comercializadora de energía que compra en el mercado mayorista, ofrecemos a nuestros clientes una tarifa eléctrica...'; no dice a qué tipo de clientes vende y no publica precios. 'los particulares pueden dirigir sus reclamaciones' es texto legal genérico."
+    },
+    {
+      "url": "https://atpenergia.com/tarifas/",
+      "note": "404."
+    },
+    {
+      "url": "https://atpenergia.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró a qué tipo de clientes vende."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

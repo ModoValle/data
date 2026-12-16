@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "quiero-luz",
+  "name": "QUIERO LUZ, S.L.",
+  "tax_id": "B67572677",
+  "census_entries": [
+    {
+      "code": "R2-829",
+      "status": "active",
+      "registered_at": "2020-10-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.watiox.com",
+  "website": "https://www.watiox.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.watiox.com/",
+  "evidence": [
+    {
+      "url": "https://www.watiox.com/",
+      "note": "La web del censo es 'Watiox Panel', plataforma de marketing por WhatsApp, sin relación con la energía."
+    },
+    {
+      "url": null,
+      "note": "La búsqueda solo encuentra registros mercantiles y la marca 'WATIOX GREEN ENERGY' de QUIERO LUZ SL; no aparece una web de la comercializadora."
+    },
+    {
+      "url": "https://www.watiox.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: la web del censo no es de energía."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 9
+}

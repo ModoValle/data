@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "suca-sociedad-cooperativa-andaluza",
+  "name": "SUCA SOCIEDAD COOPERATIVA ANDALUZA",
+  "tax_id": "F04030672",
+  "census_entries": [
+    {
+      "code": "R2-699",
+      "status": "active",
+      "registered_at": "2017-08-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://energia.gruposuca.com/",
+  "website": "https://energia.gruposuca.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energia.gruposuca.com/",
+  "evidence": [
+    {
+      "url": "https://energia.gruposuca.com/",
+      "note": "curl no conecta; el lector web sí: 'Te ayudamos a optimizar el consumo de tu hogar, negocio o empresa'. Sin precios publicados."
+    },
+    {
+      "url": "https://energia.gruposuca.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'tu hogar, negocio o empresa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 4
+}

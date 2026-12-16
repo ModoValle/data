@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "corporacion-alimentaria-guissona",
+  "name": "CORPORACIÓN ALIMENTARIA GUISSONA, S.A.",
+  "tax_id": "A25445131",
+  "census_entries": [
+    {
+      "code": "R2-496",
+      "status": "active",
+      "registered_at": "2013-12-17",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "bonÀrea Energia",
+  "website": "https://www.bonarea-energia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.bonarea-energia.com/es/Electricitat/TarifaRelaxElectricitat",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.bonarea-energia.com/es/electricitat/tarifeselectricitat",
+  "evidence": [
+    {
+      "url": "https://www.bonarea-energia.com/es/electricitat/tarifeselectricitat",
+      "note": "La web del censo es solo el texto 'bonÀrea Energia'. Web encontrada por búsqueda: el pie de bonarea-energia.com identifica 'Corporación Alimentaria Guissona, S.A. ... NIF: A-25445131', mismo NIF que el censo (A25445131)."
+    },
+    {
+      "url": "https://www.bonarea-energia.com/es/Electricitat/TarifaRelaxElectricitat",
+      "note": "Tarifas Hogares, Relax: Energía Consumida P1/P2/P3 0,18442023 €/kWh y 0,14500000 €/kWh (con y sin impuestos)."
+    },
+    {
+      "url": "https://www.bonarea-energia.com/es/electricitat/tarifeselectricitat",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'Tarifas Hogares'; tarifas para negocios."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 4
+}

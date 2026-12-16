@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "zeltria-energia",
+  "name": "ZELTRIA ENERGIA",
+  "tax_id": "B73727927",
+  "census_entries": [
+    {
+      "code": "R2-426",
+      "status": "active",
+      "registered_at": "2011-11-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.zeltria.es/comercializacion-de-energia-electrica",
+  "website": "https://zeltria-energia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://zeltria-energia.es/tarifa-hogar/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.zeltria.es/comercializacion-de-energia-electrica",
+  "evidence": [
+    {
+      "url": "https://www.zeltria.es/comercializacion-de-energia-electrica",
+      "note": "La web del censo no responde; zeltria-energia.es (encontrada por búsqueda) sí."
+    },
+    {
+      "url": "https://zeltria-energia.es/aviso-legal/",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de zeltria-energia.es dice 'el titular del sitio web es ZELTRIA ENERGIA, S.L. ... CIF B73727927', mismo NIF que el censo (B73727927)."
+    },
+    {
+      "url": "https://zeltria-energia.es/tarifa-hogar/",
+      "note": "'TARIFA HOGAR' sin precios: 'Para conocer el precio final y obtener una oferta personalizada, contactar...'."
+    },
+    {
+      "url": "https://zeltria-energia.es/",
+      "note": "Menú Tarifa HOGAR, PYME, INDUSTRIA."
+    },
+    {
+      "url": "https://zeltria-energia.es/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'Tarifa HOGAR', 'Tarifa PYME', 'Tarifa INDUSTRIA'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 7
+}

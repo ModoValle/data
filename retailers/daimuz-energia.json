@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "daimuz-energia",
+  "name": "DAIMUZ ENERGÍA S.L.",
+  "tax_id": "B04787024",
+  "census_entries": [
+    {
+      "code": "R2-525",
+      "status": "active",
+      "registered_at": "2014-07-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.eresenergia.com",
+  "website": "https://www.eresenergia.com/",
+  "scope": [
+    "P",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.eresenergia.com/tarifas",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.eresenergia.com/tarifas",
+  "evidence": [
+    {
+      "url": "https://www.eresenergia.com/tarifas",
+      "note": "'Hogar y pyme'; Eres 24: Energía 0.1799 €/kWh; Eres Tres P1 0.2495 / P2 0.1899 / P3 0.1296 €/kWh; 'Ver con impuestos'; 'Los precios indicados no incluyen el IVA'. Leída con el lector web."
+    },
+    {
+      "url": "https://www.eresenergia.com/tarifas",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "service_area: 'Tarifas disponibles para todo el territorio español excepto Ceuta.'"
+    },
+    {
+      "url": "https://www.eresenergia.com/tarifas",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'tarifas de luz claras para hogares y empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "todo el territorio español excepto Ceuta"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 4
+}

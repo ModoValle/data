@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nueva-comercializadora-espanola",
+  "name": "NUEVA COMERCIALIZADORA ESPAÑOLA SL",
+  "tax_id": "B99301822",
+  "census_entries": [
+    {
+      "code": "R2-478",
+      "status": "active",
+      "registered_at": "2013-06-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.nucoes.com",
+  "website": "https://www.nucoes.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.nucoes.com/",
+  "evidence": [
+    {
+      "url": "https://www.nucoes.com/",
+      "note": "'Comercializadora de suministro eléctrico para empresas'."
+    },
+    {
+      "url": "https://www.nucoes.com/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'suministro eléctrico para empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 1
+}

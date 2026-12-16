@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "la-vall-comercializadora-electrica",
+  "name": "LA VALL COMERCIALIZADORA ELECTRICA, S.L.",
+  "tax_id": "B09868704",
+  "census_entries": [
+    {
+      "code": "R2-939",
+      "status": "active",
+      "registered_at": "2022-07-12",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.lavallcomercializadora.es",
+  "website": "https://www.lavallcomercializadora.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
+  "evidence": [
+    {
+      "url": "https://www.lavallcomercializadora.es/tarifas/2_0",
+      "note": "Tarifa 2.0 indexada: '... calculados para cada periodo. A estos precios, La Vall Comercializadora aplica un margen comercial de 0,02 €/kWh.' Publica su margen."
+    },
+    {
+      "url": "https://www.lavallcomercializadora.es/",
+      "note": "'Hogares, oficinas o pequeños negocios con potencia inferior a 15 Kw.'"
+    },
+    {
+      "url": "https://www.lavallcomercializadora.es/tarifas/2_0",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Hogares', 'Comercio y hosteleria', 'Industria'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

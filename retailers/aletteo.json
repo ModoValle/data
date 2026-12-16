@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "aletteo",
+  "name": "HAFESA MOBILITY ELC, S.L.",
+  "tax_id": "B10975266",
+  "census_entries": [
+    {
+      "code": "R2-1040",
+      "status": "active",
+      "registered_at": "2024-05-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://aletteo.net/",
+  "website": "https://aletteoenergy.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://aletteoenergy.com/",
+  "evidence": [
+    {
+      "url": "https://aletteoenergy.com/",
+      "note": "'Más que una comercializadora'; 'Quiero ser distribuidor' / 'Quiero ser cliente'; sin tarifas. La web del censo (aletteo.net) redirige a aletteoenergy.com."
+    },
+    {
+      "url": "https://aletteoenergy.com/clientes/",
+      "note": "\"Desde hogares hasta grandes empresas, en Aletteo te ofrecemos tarifas de electricidad fijas e indexadas\"."
+    },
+    {
+      "url": "https://aletteoenergy.com/tarifa-fija/",
+      "note": "Tarifa Fija descrita sin ningún precio."
+    },
+    {
+      "url": "https://aletteoenergy.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'que se adaptan a la realidad de cada hogar y empresa'; 'Desde hogares hasta grandes empresas'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: /clientes, /tarifas y /tarifa-fija describen tarifas fijas e indexadas \"para muchas familias y empresas\" sin precios. Vende a hogares pero sin precios -> veredicto no_public_prices.",
+  "checked_at": "2026-12-16T11:49:20+01:00",
+  "requests": 6,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

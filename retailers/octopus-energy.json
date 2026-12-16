@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "octopus-energy",
+  "name": "OCTOPUS ENERGY ESPAÑA, S.L.U.",
+  "tax_id": "B40563082",
+  "census_entries": [
+    {
+      "code": "R2-760",
+      "status": "active",
+      "registered_at": "2019-04-29",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.octopusenergy.es",
+  "website": "https://octopusenergy.es/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://octopusenergy.es/precios",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://octopusenergy.es/precios",
+  "evidence": [
+    {
+      "url": "https://octopusenergy.es/precios",
+      "note": "'Tarifas de Luz: Ofertas para tu hogar': Octopus Relax Dúo 0,132 €/kWh, Octopus Relax 0,149 €/kWh, Octopus 3 P1 0,158 / P2 0,149 / P3 0,144 €/kWh, Octopus Flexi indexada; potencia en €/kW/mes."
+    },
+    {
+      "url": "https://octopusenergy.es/",
+      "note": "'Octopus Energy: La compañía de luz con la mejor energía'; enlace 'Tarifas de luz y gas' -> /precios."
+    },
+    {
+      "url": "https://octopusenergy.es/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Tarifas de Luz: Ofertas para tu hogar'; menú 'Empresas | Tarifas de luz para empresas'."
+    }
+  ],
+  "conditions": "La página indica 'Con impuestos' en la vista por defecto; hay opción de alternar con/sin IVA. Permanencia de 1 año en Octopus Relax Dúo.",
+  "checked_at": "2026-12-16T11:40:18+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

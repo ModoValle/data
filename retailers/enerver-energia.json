@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enerver-energia",
+  "name": "ENERVER ENERGIA, S.L.",
+  "tax_id": "B24726044",
+  "census_entries": [
+    {
+      "code": "R2-847",
+      "status": "active",
+      "registered_at": "2021-02-12",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enerver.es",
+  "website": "https://www.enerver.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.enerver.es/",
+  "evidence": [
+    {
+      "url": "https://www.enerver.es/",
+      "note": "Autoconsumo, fotovoltaica, LED; 'viviendas' solo al hablar de batería virtual."
+    },
+    {
+      "url": "https://www.enerver.es/electricidad/",
+      "note": "'Tarifa Mercado ... podemos ofrecer un precio justo'. No dice a qué clientes vende ni publica precios."
+    },
+    {
+      "url": "https://www.enerver.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: no se dice a qué clientes vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

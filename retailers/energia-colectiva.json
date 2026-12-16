@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energia-colectiva",
+  "name": "ENERGÍA COLECTIVA, S.L.",
+  "tax_id": "B98670003",
+  "census_entries": [
+    {
+      "code": "R2-542",
+      "status": "active",
+      "registered_at": "2014-10-28",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.lucera.es",
+  "website": "https://lucera.es/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "evidence": [
+    {
+      "url": "https://lucera.es/tarifas-luz/precio-fijo",
+      "note": "Precio fijo: 'Sin impuestos | Con impuestos 0,125 €/kWh 0,159 €/kWh'."
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz/precio-fijo",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: tarifas de luz domésticas; 'persona física con vivienda habitual'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

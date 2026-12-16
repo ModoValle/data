@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "spock",
+  "name": "SPOCK P2P, S.L.",
+  "tax_id": "B67743567",
+  "census_entries": [
+    {
+      "code": "R2-1024",
+      "status": "deregistered",
+      "registered_at": "2024-03-08",
+      "deregistered_at": "2026-03-31"
+    },
+    {
+      "code": "R2-1167",
+      "status": "active",
+      "registered_at": "2026-05-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://spock.es/informacion-sobre-spock-p2p-sl",
+  "website": "https://spock.es/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://spock.es/sobre-nosotros",
+  "evidence": [
+    {
+      "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
+      "note": "'Compras colectivas de luz y gas... miles de personas sumamos fuerzas para negociar las tarifas'; sin precios propios."
+    },
+    {
+      "url": "https://spock.es/informacion-sobre-spock-p2p-sl",
+      "note": "Página de información de Spock P2P S.L. (URL del censo)."
+    },
+    {
+      "url": "https://spock.es/sobre-nosotros",
+      "note": "\"Por cierto, no somos una comercializadora energética, somos totalmente independientes\"; organiza compras colectivas."
+    },
+    {
+      "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock dice que no es comercializadora (compras colectivas). segments queda [] por la regla de la CTO (2026-12-16): segments solo describe a quién vende una comercializadora real, y Spock dice que no es comercializadora."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: Spock declara que no es comercializadora; no vende suministro directamente. Aunque esté en el censo como comercializadora, no vende a hogares como tal.",
+  "checked_at": "2026-12-16T11:49:14+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

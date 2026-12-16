@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "mercuria-energy-trading",
+  "name": "MERCURIA ENERGY TRADING, S.A.",
+  "tax_id": "CHE116348521",
+  "census_entries": [
+    {
+      "code": "R2-471",
+      "status": "active",
+      "registered_at": "2013-05-22",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.mercuria.com",
+  "website": "https://www.mercuria.com/",
+  "scope": [
+    "INT FR"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.mercuria.com/",
+  "evidence": [
+    {
+      "url": "https://www.mercuria.com/",
+      "note": "La web del censo no responde con curl; el lector web muestra un grupo global de trading de materias primas y energía, sin oferta minorista para hogares."
+    },
+    {
+      "url": "https://www.mercuria.com/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: grupo de trading; sin mención a clientes domésticos."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 4
+}

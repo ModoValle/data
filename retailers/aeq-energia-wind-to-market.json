@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "aeq-energia-wind-to-market",
+  "name": "WIND TO MARKET, S.A.",
+  "tax_id": "A84000884",
+  "census_entries": [
+    {
+      "code": "R2-248",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.aeqenergia.com",
+  "website": "https://www.aeqenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.aeqenergia.com/",
+  "evidence": [
+    {
+      "url": "https://www.aeqenergia.com/",
+      "note": "Menú 'Pymes y Autónomos | Gran Empresa | Comunidades | Generadores de Energía'. Sin hogares."
+    },
+    {
+      "url": "https://www.aeqenergia.com/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'Pymes y Autónomos | Gran Empresa | Comunidades'."
+    },
+    {
+      "url": "https://www.aeqenergia.com/",
+      "checked_at": "2026-12-16T14:01:36+01:00",
+      "note": "service_area: 'Trabajamos en todo el territorio nacional (*excepto Ceuta y Melilla).'"
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "todo el territorio nacional excepto Ceuta y Melilla"
+  ],
+  "accepting_new_customers": null,
+  "conditions": "Entidad distinta de AEQ W2M (aeq-energia, R2-1093), con otro NIF; misma web.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}

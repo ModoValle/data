@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "endesa",
+  "name": "ENDESA ENERGÍA S.A.U.",
+  "tax_id": "A81948077",
+  "census_entries": [
+    {
+      "code": "R2-001",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.endesaclientes.com",
+  "website": "https://www.endesa.com/",
+  "scope": [
+    "N",
+    "INTER AND"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
+  "evidence": [
+    {
+      "url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
+      "note": "'Comparativa de tarifas de luz de Endesa': Tarifa Conecta Luz, Tarifa Luz 24h Online, Tarifa Conecta 3 periodos; 'Precios kWh* 0,129990 €/kWh ... Punta: 0,202410 €/kWh / Llano: 0,134010 €/kWh / Valle: 0,110610 €/kWh', 2.0 TD."
+    },
+    {
+      "url": "https://www.endesaclientes.com",
+      "note": "La web del censo redirige a https://www.endesa.com/ (sección Hogares)."
+    },
+    {
+      "url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú 'Hogares | Empresas y Autónomos' y 'Administradores de fincas | Comunidades de propietarios'."
+    }
+  ],
+  "conditions": "Precios sin impuestos (*). La web endesaclientes.com del censo redirige a endesa.com.",
+  "checked_at": "2026-12-16T11:40:10+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

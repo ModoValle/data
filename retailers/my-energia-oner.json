@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "my-energia-oner",
+  "name": "MY ENERGIA ONER S.L",
+  "tax_id": "B73817033",
+  "census_entries": [
+    {
+      "code": "R2-509",
+      "status": "active",
+      "registered_at": "2014-04-07",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://voltiva.energy/",
+  "website": "https://voltiva.energy/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://voltiva.energy/tarifas-luz-hogar/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://voltiva.energy/tarifas-luz-hogar/",
+  "evidence": [
+    {
+      "url": "https://voltiva.energy/tarifas-luz-hogar/",
+      "note": "'Contrata la tarifa de luz para tu hogar'; tarifa indexada: 'Coste del servicio: 0,01 €/kWh'."
+    },
+    {
+      "url": "https://voltiva.energy/tarifas-luz-hogar/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'Tarifas Luz Hogar' y 'Tarifas Luz Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 2
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "repsol-energia-digital",
+  "name": "REPSOL ENERGÍA DIGITAL, S.L.U.",
+  "tax_id": "B75229369",
+  "census_entries": [
+    {
+      "code": "R2-822",
+      "status": "active",
+      "registered_at": "2020-09-17",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.ekiluzenergia.com",
+  "website": "https://ekiluzenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "CE",
+    "ML",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://ekiluzenergia.com/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://ekiluzenergia.com/",
+  "evidence": [
+    {
+      "url": "https://ekiluzenergia.com/",
+      "note": "'Ekiluz Click & Go Tarifa 2.0TD Tarifa de comercialización fija 0.177534 €/día (sin impuestos) Tarifa de comercialización fija 0.0255 €/kWh (sin impuestos) Precio indexado a mercado'. La tarifa 2.0TD es la doméstica."
+    },
+    {
+      "url": "https://ekiluzenergia.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: Tarifa 2.0TD con tarifa de comercialización publicada."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

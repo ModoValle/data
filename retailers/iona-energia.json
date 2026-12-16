@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iona-energia",
+  "name": "IONA ENERGÍA, S.L.",
+  "tax_id": "B23993900",
+  "census_entries": [
+    {
+      "code": "R2-1154",
+      "status": "active",
+      "registered_at": "2026-06-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.iona.es/",
+  "website": "https://www.iona.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.iona.es/tarifas",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.iona.es/tarifas",
+  "evidence": [
+    {
+      "url": "https://www.iona.es/tarifas",
+      "note": "'INDEX IONA ... 0,020 €/kWh Componente de gestión · Antes de impuestos'; 'Energía y costes asociados: Precio variable'. Indexada con valor propio publicado."
+    },
+    {
+      "url": "https://www.iona.es/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'Hogar y negocio'; 'Tu hogar', 'Tu negocio'."
+    }
+  ],
+  "conditions": "Indexada; se publica la gestión propia.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comercial-y-asesora-de-electricidad",
+  "name": "COMERCIAL Y ASESORA DE ELECTRICIDAD, S.L.",
+  "tax_id": "B14888325",
+  "census_entries": [
+    {
+      "code": "R2-379",
+      "status": "active",
+      "registered_at": "2010-05-21",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.cyade.es",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.cyade.es/",
+  "evidence": [
+    {
+      "url": "https://www.cyade.es/",
+      "note": "La web del censo no responde por https ni por http; el lector web da error. La búsqueda solo da directorios de empresas."
+    },
+    {
+      "url": "https://www.cyade.es/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: la web no carga."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 5
+}

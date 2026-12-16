@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comercialitzadora-electrica-d-albatarrec",
+  "name": "COMERCIALITZADORA ELECTRICA D'ALBATARREC, S.L.U.",
+  "tax_id": "B25813759",
+  "census_entries": [
+    {
+      "code": "R2-684",
+      "status": "active",
+      "registered_at": "2017-06-13",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+  "website": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+  "evidence": [
+    {
+      "url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+      "note": "La web del censo es la sede electrónica de 'Comercialitzadora Elèctrica d'Albatàrrec, S.L.U.' (trámites, facturas). No hay tarifas ni se dice a quién vende. La búsqueda no encontró otra web."
+    },
+    {
+      "url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: sede electrónica sin oferta comercial."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 7
+}

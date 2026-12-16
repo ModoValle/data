@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "diviconsulting-energia",
+  "name": "DIVICONSULTING ENERGIA S.L",
+  "tax_id": "B23770977",
+  "census_entries": [
+    {
+      "code": "R2-741",
+      "status": "active",
+      "registered_at": "2018-11-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.diviconsulting.com",
+  "website": "https://diviconsulting.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://diviconsulting.com/",
+  "evidence": [
+    {
+      "url": "https://diviconsulting.com/",
+      "note": "'Comercialización Grandes Corporaciones PYMES y Residencial'; 'ENERGÍA PARTICULARES ¿Cansado de pagar de más ... te haremos la tarifa que necesitas'. Sin precios publicados."
+    },
+    {
+      "url": "https://diviconsulting.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'PYMES y Residencial', 'Energía particulares'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 3
+}

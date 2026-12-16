@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "alma-luz-y-gas",
+  "name": "ALMA LUZ Y GAS, S.L",
+  "tax_id": "B87997821",
+  "census_entries": [
+    {
+      "code": "R2-1015",
+      "status": "active",
+      "registered_at": "2024-03-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://almaluzygas.es/",
+  "website": "https://almaluzygas.es/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://almaluzygas.es/servicios/",
+  "evidence": [
+    {
+      "url": "https://almaluzygas.es/servicios/",
+      "note": "'Nuestro suministro de luz se adapta a las necesidades de tu hogar o empresa'; 'Déjanos tus datos de contacto'; sin precios."
+    },
+    {
+      "url": "https://almaluzygas.es/servicios/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Nuestro suministro de luz se adapta a las necesidades de tu hogar o empresa'."
+    }
+  ],
+  "conditions": "Vende a hogares; sin precios publicados (solo formulario de contacto).",
+  "checked_at": "2026-12-16T11:49:09+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

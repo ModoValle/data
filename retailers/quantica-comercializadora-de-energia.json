@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "quantica-comercializadora-de-energia",
+  "name": "QUANTICA COMERCIALIZADORA DE ENERGIA, S.L.",
+  "tax_id": "B09615741",
+  "census_entries": [
+    {
+      "code": "R2-952",
+      "status": "active",
+      "registered_at": "2022-11-02",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.elyges.es",
+  "website": "https://www.elyges.es/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.elyges.es/",
+  "evidence": [
+    {
+      "url": "https://www.elyges.es/",
+      "note": "Marca Elyges de Quantica Comercializadora de Energia. 'Energía 100% verde y personalizada para tu hogar o empresa.'; 'Comunidades de propietarios'. Sin precios."
+    },
+    {
+      "url": "https://www.elyges.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'tu hogar o empresa'; 'Comunidades de propietarios'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

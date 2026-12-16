@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nemon-intelligence-in-business",
+  "name": "NEMON INTELLIGENCE IN BUSINESS, S.L.",
+  "tax_id": "B55522023",
+  "census_entries": [
+    {
+      "code": "R2-519",
+      "status": "active",
+      "registered_at": "2014-06-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.nemon.io/energia/",
+  "website": "https://www.nemon.io/energia/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.nemon.io/energia/",
+  "evidence": [
+    {
+      "url": "https://www.nemon.io/energia/",
+      "note": "'la comercializadora del grupo Nemon para la familia de Nemon'; productos indexados sin precios; no dice si vende a hogares."
+    },
+    {
+      "url": "https://www.nemon.io/energia/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'familia de Nemon', sin especificar."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

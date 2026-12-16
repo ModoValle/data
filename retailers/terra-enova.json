@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "terra-enova",
+  "name": "BEST OPTION ENERGY",
+  "tax_id": "B56631039",
+  "census_entries": [
+    {
+      "code": "R2-1050",
+      "status": "active",
+      "registered_at": "2024-10-30",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.terra-enova.com/",
+  "website": "https://www.terra-enova.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.terra-enova.com/particulares/",
+  "evidence": [
+    {
+      "url": "https://www.terra-enova.com/particulares/",
+      "note": "'Particulares · Ahorra en tu factura, sin complicaciones'; luz y gas sin precios ('Contactar')."
+    },
+    {
+      "url": "https://www.terra-enova.com/particulares/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú 'Particulares' y 'Empresas'."
+    }
+  ],
+  "conditions": "Vende a particulares sin precios publicados.",
+  "checked_at": "2026-12-16T11:49:22+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "prezero-energia",
+  "name": "PREZERO ENERGIA, S.L.",
+  "tax_id": "B24843088",
+  "census_entries": [
+    {
+      "code": "R2-1171",
+      "status": "active",
+      "registered_at": "2026-12-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://prezero.com/es/prezero-energia",
+  "website": "https://prezero.com/es/prezero-energia",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://prezero.com/es/prezero-energia",
+  "evidence": [
+    {
+      "url": "https://prezero.com/es/prezero-energia",
+      "note": "'comercializadora de mercado libre orientada al cliente interno de PreZero, no contratamos con clientes externos a PreZero.' Tarifa indexada con fórmula sobre OMIE."
+    },
+    {
+      "url": "https://prezero.com/es/prezero-energia",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: solo cliente interno de PreZero; no vende a clientes externos. segments []."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Comercializadora interna del grupo; no contrata con clientes externos.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}

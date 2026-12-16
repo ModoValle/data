@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ampere-energy",
+  "name": "AMPERE ENERGY COMERCIALIZADORA Y SERVICIOS ENERGETICOS, S.R.L.",
+  "tax_id": "B70963020",
+  "census_entries": [
+    {
+      "code": "R2-1041",
+      "status": "active",
+      "registered_at": "2024-10-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://ampere-energy.es/es-es/comercializadora",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://ampere-energy.com/comercializadora/",
+  "evidence": [
+    {
+      "url": "https://ampere-energy.es/es-es/comercializadora",
+      "note": "curl falla (conexión cortada) y el lector web devuelve 500."
+    },
+    {
+      "url": "https://ampere-energy.com/comercializadora/",
+      "note": "Búsqueda por nombre: ampere-energy.com/comercializadora identifica \"Ampere Energy Comercializadora y Servicios Energéticos, S.L. ... Código de comercializadora: R2-1041\". \"Estamos dando los últimos pasos para lanzar un servicio...\"; sin tarifas ni precios."
+    },
+    {
+      "url": null,
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró nada; la web está en lanzamiento o no carga."
+    },
+    {
+      "url": "https://ampere-energy.com/aviso-legal/",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de ampere-energy.com dice 'la empresa titular del Portal Web AMPERE ENERGY ... es AMPERE POWER ENERGY, S.L. ... C.I.F.: B98771116'; el censo es AMPERE ENERGY COMERCIALIZADORA Y SERVICIOS ENERGETICOS, S.R.L. (B70963020). No coincide: web de grupo, no cuenta."
+    },
+    {
+      "url": "https://ampere-energy.com/aviso-legal/",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: la web del censo (ampere-energy.es) no conecta; la comercializadora está en ampere-energy.com. Aún no publica oferta ni precios; no se sabe si venderá a hogares.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 10,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "gw-energia",
+  "name": "GWH COMERCIALIZADORA ELECTRICA, S.L.",
+  "tax_id": "B23989122",
+  "census_entries": [
+    {
+      "code": "R2-1135",
+      "status": "active",
+      "registered_at": "2026-02-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://gwenergia.com/",
+  "website": "https://gwenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://gwenergia.com/",
+  "evidence": [
+    {
+      "url": "https://gwenergia.com/",
+      "note": "'Tarifa 2.0 TD Desde 0,12€/kWh Ideal para hogares y pequeños negocios'; 'Tarifa 3.0 TD Desde 0,10€/kWh'. Solo precios 'desde', sin precio concreto."
+    },
+    {
+      "url": "https://gwenergia.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'hogares y pequeños negocios'; 'empresas'."
+    }
+  ],
+  "conditions": "Solo 'desde'.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

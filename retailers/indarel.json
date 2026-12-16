@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "indarel",
+  "name": "INDAREL KUDEAKETA, S.L.U.",
+  "tax_id": "B01537794",
+  "census_entries": [
+    {
+      "code": "R2-1032",
+      "status": "active",
+      "registered_at": "2024-06-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.indarel.net",
+  "website": "https://indarel.net/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://indarel.net/",
+  "evidence": [
+    {
+      "url": "https://indarel.net/",
+      "note": "'Comercializadora de energía eléctrica · Contratación online de suministro de energía · Baterías virtuales'; solo formulario de contacto, sin tarifas."
+    },
+    {
+      "url": "https://indarel.net/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró a qué tipo de clientes vende suministro; 'vivienda, comercio o industria' solo en instalación domótica."
+    }
+  ],
+  "conditions": "No se puede saber a quién vende; sin precios. Segunda revisión 2026-12-16: /inicio es sobre instalación eléctrica/domótica; sin tarifas.",
+  "checked_at": "2026-12-16T11:47:55+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

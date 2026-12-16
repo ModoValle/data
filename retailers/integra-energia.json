@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "integra-energia",
+  "name": "INTEGRACIÓN EUROPEA DE ENERGIA, S.A.U.",
+  "tax_id": "A74340464",
+  "census_entries": [
+    {
+      "code": "R2-469",
+      "status": "active",
+      "registered_at": "2013-05-29",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.integraenergia.es",
+  "website": "https://www.integraenergia.es/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.integraenergia.es/tarifa-vigente-hogar",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.integraenergia.es/tarifa-vigente-hogar",
+  "evidence": [
+    {
+      "url": "https://www.integraenergia.es/tarifa-vigente-hogar",
+      "note": "'Tarifas Vigentes - Luz y Gas', 'Precios sin impuestos': solo condiciones y costes de gestión por factura (1,50 €/factura); el plan de precios no aparece en el HTML ni en el lector web."
+    },
+    {
+      "url": "https://www.integraenergia.es/",
+      "note": "'Luz y servicios energéticos para empresa y hogar'."
+    },
+    {
+      "url": "https://www.integraenergia.es/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'para empresa y hogar'; Hogares, Negocios, Empresas."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 4
+}

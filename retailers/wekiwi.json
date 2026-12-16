@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "wekiwi",
+  "name": "WEKIWI, S.L.",
+  "tax_id": "B67686782",
+  "census_entries": [
+    {
+      "code": "R2-944",
+      "status": "active",
+      "registered_at": "2022-04-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.wekiwi.es",
+  "website": "https://wekiwi.es/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.wekiwi.es/",
+  "evidence": [
+    {
+      "url": "https://www.wekiwi.es/",
+      "note": "curl no conectó; el navegador sin interfaz sí cargó la web: 'Wekiwi: Somos la mejor compañía de luz para ti'; 'Wekiwi ahora forma parte de Eni Plenitude'. Sin tarifas ni precios."
+    },
+    {
+      "url": "https://wekiwi.es/te-ayudamos-plenitude/",
+      "note": "'los contratos de Wekiwi pasarán a ser gestionados por Plenitude'; 'Plenitude ha adquirido la cartera de clientes de energía de Wekiwi.' No dice si sigue aceptando nuevos clientes."
+    },
+    {
+      "url": "https://www.wekiwi.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'el aliado energético de tu hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 7
+}

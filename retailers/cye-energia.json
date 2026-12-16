@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cye-energia",
+  "name": "CYE ENERGIA SL",
+  "tax_id": "B98516693",
+  "census_entries": [
+    {
+      "code": "R2-475",
+      "status": "active",
+      "registered_at": "2013-06-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.cye-energia.com",
+  "website": "https://cye-energia.com/",
+  "scope": [
+    "P",
+    "GC",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://cye-energia.com/tarifa-electricidad-20td/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://cye-energia.com/tarifas-electricas-hogar/",
+  "evidence": [
+    {
+      "url": "https://cye-energia.com/tarifas-electricas-hogar/",
+      "note": "'Tarifas Eléctricas Hogar'; 'Tarifa 2.0TD ... Para hogares y pequeños' (render con navegador)."
+    },
+    {
+      "url": "https://cye-energia.com/tarifa-electricidad-20td/",
+      "note": "Tarifa 2.0TD: columnas 'Sin impuestos' y 'Con impuestos' (modalidad indexada, p. ej. energía Punta 0.245814 / 0.312643 €/kWh, promedio de 12 meses); 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'; modalidad fija. Leída con el lector web."
+    },
+    {
+      "url": "https://cye-energia.com/tarifas-electricas-hogar/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: menú 'Hogar | Negocio | Autoconsumo'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 9
+}

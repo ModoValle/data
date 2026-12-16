@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "equanimity-energy",
+  "name": "EQUANIMITYENERGY TO GO S.L.",
+  "tax_id": "B66787458",
+  "census_entries": [
+    {
+      "code": "R2-1169",
+      "status": "active",
+      "registered_at": "2026-02-19",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://equanimity.energy/es/comercializadora/",
+  "website": "https://equanimity.energy/es/comercializadora/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://equanimity.energy/es/comercializadora/",
+  "evidence": [
+    {
+      "url": "https://equanimity.energy/es/comercializadora/",
+      "note": "'Trabajamos con operadores logísticos y de transporte, gestores de flotas y centros de distribución'; 'cliente empresarial'; 'demanda B2B'."
+    },
+    {
+      "url": "https://equanimity.energy/es/comercializadora/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'cliente empresarial', 'demanda B2B'."
+    }
+  ],
+  "conditions": "Solo empresas de logística y flotas.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

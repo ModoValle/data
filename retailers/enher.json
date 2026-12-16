@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enher",
+  "name": "ENHER HECSA, S.A.",
+  "tax_id": "B75336313",
+  "census_entries": [
+    {
+      "code": "R2-1139",
+      "status": "active",
+      "registered_at": "2026-02-16",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enher.energy",
+  "website": "https://www.enher.energy/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "launching",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.enher.energy/",
+  "evidence": [
+    {
+      "url": "https://www.enher.energy/",
+      "note": "'En Enher, estamos en pleno proceso de alta. Podríamos haber corrido, pero hemos preferido cocinar nuestra comercializadora de energía, a fuego lento'."
+    },
+    {
+      "url": "https://www.enher.energy/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: web en proceso de alta, sin información de clientes."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

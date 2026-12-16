@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comercializadora-electrica-comunidad-solar",
+  "name": "COMERCIALIZADORA ELECTRICA COMUNIDAD SOLAR, S.L.",
+  "tax_id": "B67571802",
+  "census_entries": [
+    {
+      "code": "R2-883",
+      "status": "active",
+      "registered_at": "2021-07-16",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://comunidadsolar.es/comercializadora-y-tarifas",
+  "website": "https://comunidadsolar.es/comercializadora-y-tarifas",
+  "scope": [
+    "P",
+    "SB",
+    "ML",
+    "FL",
+    "PA",
+    "HI",
+    "CE",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "communities"
+  ],
+  "prices_url": "https://comunidadsolar.es/comercializadora-y-tarifas",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://comunidadsolar.es/comercializadora-y-tarifas",
+  "evidence": [
+    {
+      "url": "https://comunidadsolar.es/comercializadora-y-tarifas",
+      "note": "'Comercializadora eléctrica para comuneros'. Tarifa Megapark: 'Cuota Comunidad: 4 € + IVA al mes'; 'Energía de red sin margen comercial añadido'. Tarifa Megahome: '5 € + IVA al mes', contratable 'si Comunidad Solar realizó tu instalación fotovoltaica o si te invita un comunero'. Publica sus cuotas."
+    },
+    {
+      "url": "https://comunidadsolar.es/comercializadora-y-tarifas",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Comercializadora eléctrica para comuneros'; 'En tu hogar'; '+3.500 personas y empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Megahome solo si Comunidad Solar hizo tu instalación o si un comunero te invita; Megapark va con el Autoconsumo Remoto o las comunidades energéticas.",
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 4
+}

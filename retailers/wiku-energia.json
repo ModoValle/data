@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "wiku-energia",
+  "name": "WIKU ENERGIA, S.L.",
+  "tax_id": "B56230659",
+  "census_entries": [
+    {
+      "code": "R2-1016",
+      "status": "active",
+      "registered_at": "2024-01-29",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://wiku.es",
+  "website": "https://wiku.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://wiku.es/tarifas/",
+  "evidence": [
+    {
+      "url": "https://wiku.es/tarifas/",
+      "note": "Tarifa Indexada 'para hogares y empresas': precio mayorista + 'un pequeño margen de gestión... siempre lo conocerás de antemano'; no publica el margen."
+    },
+    {
+      "url": "https://wiku.es/tarifas/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Para hogares y empresas'; 'Para hogares, pymes y autónomos'."
+    }
+  ],
+  "conditions": "Vende a hogares; el margen de la indexada no aparece en la web.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

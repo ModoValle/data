@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "urus-energy",
+  "name": "URUS ENERGY SORIA, S.L.",
+  "tax_id": "B19990431",
+  "census_entries": [
+    {
+      "code": "R2-1106",
+      "status": "active",
+      "registered_at": "2025-09-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.urusenergy.com",
+  "website": "https://www.urusenergy.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.urusenergy.com/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.urusenergy.com/",
+  "evidence": [
+    {
+      "url": "https://www.urusenergy.com/",
+      "note": "'URUS 24h 0,1169 €/kWh'; potencia P1 33,945 €/kW año; 'Precios sin impuesto eléctrico ni IVA'."
+    },
+    {
+      "url": "https://www.urusenergy.com/particulares",
+      "note": "Página 'Hogares'."
+    },
+    {
+      "url": "https://www.urusenergy.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: menú 'Hogares | Pymes y negocios | Grandes empresas'."
+    },
+    {
+      "url": "https://www.urusenergy.com/",
+      "checked_at": "2026-12-16T14:01:36+01:00",
+      "note": "service_area: 'Oferta para suministros peninsulares.'"
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": [
+    "suministros peninsulares"
+  ],
+  "accepting_new_customers": null
+}

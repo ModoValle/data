@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iner-energia",
+  "name": "INER MADRID, S.L.",
+  "tax_id": "B75883934",
+  "census_entries": [
+    {
+      "code": "R2-1095",
+      "status": "active",
+      "registered_at": "2025-06-02",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.inerenergia.es",
+  "website": "https://inerenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://inerenergia.es/luz/hogar",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://inerenergia.es/",
+  "evidence": [
+    {
+      "url": "https://inerenergia.es/",
+      "note": "Web JS sin texto en HTML; descripción: 'ofrece placas solares y luz siempre con el mejor precio'. Lector web: página vacía (JS)."
+    },
+    {
+      "url": "https://inerenergia.es/sitemap.xml",
+      "note": "Segunda revisión: el sitemap incluye /luz/hogar, /luz/empresas y /tarifas/luz-y-gas."
+    },
+    {
+      "url": "https://inerenergia.es/static/js/app.001b247afc860c1f9b7a.js",
+      "note": "Segunda revisión: el código público de la web carga los precios de la luz desde datos dinámicos (no están en el HTML ni en el código); solo aparecen precios de tarifas de gas. Descripción de /luz/hogar: 'Tarifas de Luz a Precio de Coste desde tan solo 3,65€ al mes cuota fija mensual' ('desde', no precio concreto)."
+    },
+    {
+      "url": "https://inerenergia.es/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: rutas del sitemap 'luz/hogar', 'gas/hogar', 'luz/empresas', 'empresas'."
+    },
+    {
+      "url": "https://inerenergia.es/luz/hogar",
+      "checked_at": "2026-12-16T12:58:32+01:00",
+      "note": "Revisión con navegador sin interfaz (1 petición): Tarifa 2.0 TD 'TRANQUILIDAD' energía 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Opción 'Ver precios con impuestos y descuentos'. Misma web que iner-energia-castilla-la-mancha (R2-459)."
+    }
+  ],
+  "conditions": "Revisado 2026-12-16 con navegador sin interfaz: los precios de luz para el hogar sí aparecen al renderizar la web; pasa de no_public_prices a yes.",
+  "checked_at": "2026-12-16T12:58:32+01:00",
+  "requests": 8,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

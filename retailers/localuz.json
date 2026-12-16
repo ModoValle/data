@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "localuz",
+  "name": "LOCALUZ ENERGIA, S.L.",
+  "tax_id": "B19355007",
+  "census_entries": [
+    {
+      "code": "R2-1134",
+      "status": "active",
+      "registered_at": "2026-02-04",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.localuz.com",
+  "website": "https://localuz.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://localuz.com/luz/",
+  "evidence": [
+    {
+      "url": "https://localuz.com/luz/",
+      "note": "'La más adecuada para tu hogar o negocio'; '2.0TD ... Ideal para autónomos, hogares y negocios'. Sin precios."
+    },
+    {
+      "url": "https://localuz.com/luz/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'hogar o negocio'."
+    }
+  ],
+  "conditions": "La web tiene enlaces de spam de casinos; ignorados.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

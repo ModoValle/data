@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "montarto-technology",
+  "name": "MONTARTO TECHNOLOGY, S.L.",
+  "tax_id": "B88068770",
+  "census_entries": [
+    {
+      "code": "R2-966",
+      "status": "active",
+      "registered_at": "2023-03-28",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://montartoenergy.wordpress.com",
+  "website": "https://montartoenergy.wordpress.com/",
+  "scope": [
+    "P",
+    "SB: CE",
+    "ML",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://montartoenergy.wordpress.com/",
+  "evidence": [
+    {
+      "url": "https://montartoenergy.wordpress.com/",
+      "note": "curl devolvió 403; el lector web sí la leyó. 'Montarto – La comercializadora energética con un precio justo'; energía indexada 'a precio de coste' más 'un pequeño gasto de gestión'. No dice a qué clientes vende ni publica el gasto de gestión."
+    },
+    {
+      "url": "https://montartoenergy.wordpress.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: no se dice a qué clientes vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 4
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-callosa-de-segura",
+  "name": "ELÉCTRICA DE CALLOSA DE SEGURA COOP. V.L.",
+  "tax_id": "F03013331",
+  "census_entries": [
+    {
+      "code": "R2-393",
+      "status": "active",
+      "registered_at": "2010-08-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "electricadecallosa.es",
+  "website": "https://comercializacion.electricadecallosa.es/web/",
+  "scope": [
+    "V"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+  "evidence": [
+    {
+      "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+      "note": "Hasta 10 kW: término de energía 'PRECIO DE COSTE + CUOTA FIJA' indexada a OMIE; 'Cuota fija mensual de 4,00 € ... para los socios' y '5,00 € ... para los terceros no socios'. 'le serán de aplicación los impuestos vigentes'."
+    },
+    {
+      "url": "https://electricadecallosa.es/",
+      "note": "Portada con enlaces a Distribución y Comercialización de energía."
+    },
+    {
+      "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "membership_required: 'Cuota fija mensual de 5,00 €. (6,36 €. Impuestos incluidos) para los terceros no socios de la Cooperativa.'"
+    },
+    {
+      "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: la web no dice a qué tipo de cliente vende."
+    }
+  ],
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "Publica tarifas distintas para socios y para 'terceros no socios', así que no exige ser socio."
+  },
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexada con cuota propia publicada. La web de comercialización está enlazada desde la portada.",
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 5
+}

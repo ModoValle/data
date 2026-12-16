@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "jove-energia",
+  "name": "JOVE ENERGIA RENOVABLE, S.L.",
+  "tax_id": "B56720980",
+  "census_entries": [
+    {
+      "code": "R2-1065",
+      "status": "active",
+      "registered_at": "2025-01-22",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.jovenergia.es/",
+  "website": "https://www.jovenergia.es/",
+  "scope": [
+    "P",
+    "CE",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.jovenergia.es/electricidad-y-gas",
+  "evidence": [
+    {
+      "url": "https://www.jovenergia.es/electricidad-y-gas",
+      "note": "'Para tu hogar, tu negocio o tu comunidad. Una propuesta adaptada a cómo consumes'; propuestas personalizadas, sin precios publicados."
+    },
+    {
+      "url": "https://www.jovenergia.es/portfolio-productos",
+      "note": "Segunda revisión: portfolio para profesionales en plataforma externa; sin precios."
+    },
+    {
+      "url": "https://www.jovenergia.es/electricidad-y-gas",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'Para tu hogar, tu negocio o tu comunidad'; selector 'Mi hogar | Mi empresa | Mi comunidad'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

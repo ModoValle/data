@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "conecta2-energia",
+  "name": "CONECTA2 ENERGIA, S.L.",
+  "tax_id": "B66024464",
+  "census_entries": [
+    {
+      "code": "R2-491",
+      "status": "active",
+      "registered_at": "2013-11-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.conecta2energia.com",
+  "website": "https://www.conecta2energia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "CE",
+    "ML",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.conecta2energia.com/como-contratar/",
+  "evidence": [
+    {
+      "url": "https://www.conecta2energia.com/como-contratar/",
+      "note": "Formularios 'LA LUZ A LA MEDIDA DE TU EMPRESA', '... DE PYMES Y AUTÓNOMOS' y 'LA LUZ A LA MEDIDA DEL USO DOMÉSTICO'; sin precios de tarifa."
+    },
+    {
+      "url": "https://www.conecta2energia.com/",
+      "note": "Publica el 'PRECIO DE LA ENERGÍA' mensual en €/MWh (precio de mercado, p. ej. noviembre 2026: 167,89 €/MWh), no un precio de tarifa con su margen."
+    },
+    {
+      "url": "https://www.conecta2energia.com/como-contratar/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: 'uso doméstico', pymes y autónomos, empresa e industria."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 2
+}

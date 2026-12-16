@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "reciclajes-ecologicos-chanduy",
+  "name": "RECICLAJES ECOLOGICOS CHANDUY,S.L.",
+  "tax_id": "B67605584",
+  "census_entries": [
+    {
+      "code": "R2-869",
+      "status": "active",
+      "registered_at": "2021-05-03",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://happyluz.es/",
+  "website": "https://happyluz.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://happyluz.es/",
+  "evidence": [
+    {
+      "url": "https://happyluz.es/",
+      "note": "Marca Happy Luz de Reciclajes Ecológicos Chanduy, S.L. 'Conoce nuestra tarifa'; 'tu factura de la luz'. Sin precios."
+    },
+    {
+      "url": "https://happyluz.es/conocenos/",
+      "note": "Sin precios; el enlace 'Tarifas' apunta a la propia portada y /tarifas/ da 404."
+    },
+    {
+      "url": "https://happyluz.es/faqs/",
+      "note": "'la atención que brinda HappyLuz se centra en proporcionar servicios en la península.'"
+    },
+    {
+      "url": "https://happyluz.es/faqs/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "service_area: '¿Puedo contratar luz de HappyLuz en toda España? En este momento, la atención que brinda HappyLuz se centra en proporcionar servicios en la península.'"
+    },
+    {
+      "url": "https://happyluz.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: habla de 'tu factura de la luz' sin decir el tipo de cliente."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "la península"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 7
+}

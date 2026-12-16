@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "eni-plenitude-iberia",
+  "name": "ENI PLENITUDE IBERIA, S.L.",
+  "tax_id": "B39793294",
+  "census_entries": [
+    {
+      "code": "R2-506",
+      "status": "active",
+      "registered_at": "2014-03-19",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.eniplenitude.es",
+  "website": "https://eniplenitude.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://eniplenitude.es/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://eniplenitude.es/",
+  "evidence": [
+    {
+      "url": "https://eniplenitude.es/",
+      "note": "HOGAR: 'Contrata Fácil Plus 36 Meses desde 0,089 €/kWh (sin impuestos)'; 'Precio con impuestos: 0,114457 €/kWh'."
+    },
+    {
+      "url": "https://eniplenitude.es/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: menú HOGAR; 'para tu hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 1
+}

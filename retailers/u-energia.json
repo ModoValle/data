@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "u-energia",
+  "name": "ELECTRICA SOLLERENSE, S.A.",
+  "tax_id": "A57048332",
+  "census_entries": [
+    {
+      "code": "R2-046",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": [
+    "www.electricasollerense.es",
+    "www.el-gas.es"
+  ],
+  "website": "https://www.uenergia.es/es/",
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.uenergia.es/es/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.uenergia.es/es/luz/",
+  "evidence": [
+    {
+      "url": "https://www.uenergia.es/es/luz/",
+      "note": "Tabla 'Tarifas' con potencia €/kW día y energía €/kWh, sin y con impuestos; p. ej. Luz Dinámica potencia 0,094146/0,013480 sin impuestos, indexada + 4 € cuota."
+    },
+    {
+      "url": "https://www.uenergia.es/es/",
+      "note": "La web del censo (electricasollerense.es) redirige a uenergia.es (marca U energia); luz, móvil y fibra."
+    },
+    {
+      "url": "https://www.uenergia.es/es/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'adecuar el gasto mínimo a las necesidades reales de cada vivienda'; menú 'Para empresas' / '¿Eres empresa o autónomo?'."
+    }
+  ],
+  "conditions": "Marca comercial: U energia. Muestra precios sin y con impuestos. El censo lista dos webs (electricasollerense.es y el-gas.es).",
+  "checked_at": "2026-12-16T11:49:04+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

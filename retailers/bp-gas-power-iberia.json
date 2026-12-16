@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "bp-gas-power-iberia",
+  "name": "BP GAS & POWER IBERIA, S.A.U.",
+  "tax_id": "A82422031",
+  "census_entries": [
+    {
+      "code": "R2-164",
+      "status": "active",
+      "registered_at": "2018-12-03",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.bp.com/es_es/spain/home/productos-y-servicios/para-su-negocio/gas-natural.html",
+  "evidence": [
+    {
+      "url": "https://www.bp.com/es_es/spain/home/productos-y-servicios/para-su-negocio/gas-natural.html",
+      "note": "Sin web en el censo. bp.com España: 'bp Gas and Power Iberia tiene firmados contratos de abastecimiento con importantes grupos industriales'."
+    },
+    {
+      "url": "https://www.bp.com/es_es/spain/home/quienes-somos/bp-espana/nuestros-negocios.html",
+      "note": "'bp Gas & Power Iberia fue pionera en la comercialización de gas natural en España'."
+    },
+    {
+      "url": "https://www.bp.com/es_es/spain/home/productos-y-servicios/para-su-negocio/gas-natural.html",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'grupos industriales' (sección 'Para tu negocio')."
+    },
+    {
+      "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de bp.com España dice 'La web de bp Energía España, S.A.U. ... con CIF nº A28135846'; el censo es BP GAS & POWER IBERIA, S.A.U. (A82422031). No coincide: web de grupo, no cuenta."
+    },
+    {
+      "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Sin web en el censo; se usa bp.com España, web oficial del grupo. Suministro a industria.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 6
+}

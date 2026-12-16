@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "geo-luz-y-gas",
+  "name": "GEO LUZ Y GAS SLU",
+  "tax_id": "B56193790",
+  "census_entries": [
+    {
+      "code": "R2-1084",
+      "status": "active",
+      "registered_at": "2025-02-12",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://geoluzygas.com",
+  "website": "https://geoluzygas.com/",
+  "scope": [
+    "P",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://geoluzygas.com/tarifas-luz-hogar/",
+  "evidence": [
+    {
+      "url": "https://geoluzygas.com/tarifas-luz-hogar/",
+      "note": "'Tarifas Luz – Hogar... Aprovecha nuestras tarifas súper competitivas'; sin precios, remite a correo."
+    },
+    {
+      "url": "https://geoluzygas.com/nosotros/",
+      "note": "Segunda revisión: sin precios."
+    },
+    {
+      "url": "https://geoluzygas.com/tarifas-luz-hogar/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: menú 'Tarifas Luz | Hogar | Empresa'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

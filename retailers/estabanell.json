@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "estabanell",
+  "name": "ESTABANELL IMPULSA, S.A.U.",
+  "tax_id": "A62422720",
+  "census_entries": [
+    {
+      "code": "R2-013",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.estabanell.com",
+  "website": "https://estabanell.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://estabanell.com/energia/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://estabanell.com/energia/",
+  "evidence": [
+    {
+      "url": "https://estabanell.com/energia/",
+      "note": "'Tria la tarifa que s'adapta a tu i a casa teva': Tarifa de llum 24 hores 0,232 €/kWh; Tarifa de llum indexada desde 0,170 €/kWh; Tarifa amb discriminació horària desde 0,198 €/kWh; Tarifa Segona Residència desde 0,204 €/kWh."
+    },
+    {
+      "url": "https://estabanell.com/",
+      "note": "Sección 'Particulars'; tarifas de luz para la llar."
+    },
+    {
+      "url": "https://estabanell.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú 'Particulars | Empreses'."
+    }
+  ],
+  "conditions": "Web en catalán. La página no indica claramente si los precios incluyen impuestos. También venden fibra y móvil.",
+  "checked_at": "2026-12-16T11:40:26+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

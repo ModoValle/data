@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "second-foundation-trading",
+  "name": "SECOND FOUNDATION TRADING AG",
+  "tax_id": "CHE-154481776MWST",
+  "census_entries": [
+    {
+      "code": "R2-1055",
+      "status": "active",
+      "registered_at": "2024-04-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://second-foundation.ch/",
+  "website": "https://second-foundation.ch/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://second-foundation.ch/",
+  "evidence": [
+    {
+      "url": "https://second-foundation.ch/",
+      "note": "'Reshaping the world of commodity trading'; trading en mercados energéticos. Leída con el lector web (curl devolvió 429)."
+    },
+    {
+      "url": "https://second-foundation.ch/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró nada; comercio de materias primas sin oferta minorista."
+    }
+  ],
+  "conditions": "Trader; sin oferta minorista.",
+  "checked_at": "2026-12-16T11:49:20+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

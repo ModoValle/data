@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iberdesa-comercializadora",
+  "name": "IBERDESA COMERCIALIZADORA SL",
+  "tax_id": "B90393497",
+  "census_entries": [
+    {
+      "code": "R2-782",
+      "status": "active",
+      "registered_at": "2019-11-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://iberdesacomercializadora.es/",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "ML",
+    "CE",
+    "HI",
+    "PA",
+    "GC",
+    "FL",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "http://iberdesacomercializadora.es/",
+  "evidence": [
+    {
+      "url": "http://iberdesacomercializadora.es/",
+      "note": "La web del censo no responde (curl, navegador y lector web)."
+    },
+    {
+      "url": "https://iberdesa.com/aviso-legal/",
+      "note": "Web encontrada por búsqueda: el aviso legal dice 'UNION IBERDESA SL · NIF B90316597'. El censo es IBERDESA COMERCIALIZADORA SL, B90393497: otro NIF y otro nombre legal, no cuenta."
+    },
+    {
+      "url": "http://iberdesacomercializadora.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: no se encontró nada; la web no responde."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 14
+}

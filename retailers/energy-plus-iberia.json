@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energy-plus-iberia",
+  "name": "ENERGY PLUS IBERIA, S.L.",
+  "tax_id": "B13772090",
+  "census_entries": [
+    {
+      "code": "R2-984",
+      "status": "active",
+      "registered_at": "2023-09-13",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.buala.es/",
+  "website": "https://buala.es/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://buala.es/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://buala.es/",
+  "evidence": [
+    {
+      "url": "https://buala.es/",
+      "note": "Marca bualá de Energy Plus Iberia. 'Tarifa anti-cabreo 0,1699€/kWh'; precio de mercado 'Valle 0,12€/kWh | Llano 0,16€/kWh | Punta 0,23€/kWh'. No dice si incluye impuestos. FAQ sobre 'cambiar de titular el contrato de luz de una vivienda'."
+    },
+    {
+      "url": "https://buala.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: habla de viviendas y del hogar; dudoso."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

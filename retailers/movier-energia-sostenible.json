@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "movier-energia-sostenible",
+  "name": "MOVIER ENERGIA SOSTENIBLE, S.L.",
+  "tax_id": "B44959914",
+  "census_entries": [
+    {
+      "code": "R2-992",
+      "status": "active",
+      "registered_at": "2023-10-16",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.movierenergia.es",
+  "website": "https://www.movierenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://www.movierenergia.es/tarifas-de-energia",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.movierenergia.es/tarifas-de-energia",
+  "evidence": [
+    {
+      "url": "https://www.movierenergia.es/tarifas-de-energia",
+      "note": "'Tarifa Pepino 0,1299 €/kWh', potencia 0,082176 €/kW/día, 'Exclusivo para 2.0TD'; 'Tarifa Pepino Max 0,1349 €/kWh'. No dice si incluye impuestos."
+    },
+    {
+      "url": "https://www.movierenergia.es/",
+      "note": "'Hogares', 'Comunidades de Madrid', 'Pymes'. Pie: MOVIER ENERGÍA SOSTENIBLE S.L B44959914."
+    },
+    {
+      "url": "https://www.movierenergia.es/tarifas-de-energia",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Hogares', 'Comunidades', 'Pymes'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

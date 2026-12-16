@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "endesa-generacion",
+  "name": "ENDESA GENERACION SA",
+  "tax_id": "A82434697",
+  "census_entries": [
+    {
+      "code": "R2-252",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.endesa.com",
+  "website": "https://www.endesa.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.endesa.com/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.endesa.com/",
+  "evidence": [
+    {
+      "url": "https://www.endesa.com/",
+      "note": "Tarifas de luz para hogares: '0,169990 ... €/kWh'; 'Precios sin impuestos incluidos'. Entidad distinta de Endesa Energía (endesa, R2-001)."
+    },
+    {
+      "url": "https://www.endesa.com/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: menú 'Hogares | Empresas y Autónomos'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Razón social Endesa Generación; la web es la comercial de Endesa.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}

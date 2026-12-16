@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "love-energy",
+  "name": "LOVE ENERGY, S.L.",
+  "tax_id": "B67604157",
+  "census_entries": [
+    {
+      "code": "R2-826",
+      "status": "active",
+      "registered_at": "2020-10-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.loveenergy.es",
+  "website": "https://loveenergy.es/es/",
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://loveenergy.es/es/hogar-tarifas-de-luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://loveenergy.es/es/hogar-tarifas-de-luz/",
+  "evidence": [
+    {
+      "url": "https://loveenergy.es/es/hogar-tarifas-de-luz/",
+      "note": "'Hogar - Tarifas de luz'. 'Easy love 2.0TD ENERGÍA P1 0.300788€/kWh 0.382561 €/kWh iva incl.'"
+    },
+    {
+      "url": "https://loveenergy.es/es/hogar-tarifas-de-luz/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

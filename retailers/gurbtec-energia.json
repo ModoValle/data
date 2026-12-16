@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "gurbtec-energia",
+  "name": "GURBTEC ENERGIA, S.L.",
+  "tax_id": "B02782563",
+  "census_entries": [
+    {
+      "code": "R2-860",
+      "status": "active",
+      "registered_at": "2021-03-15",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://goufone.com/energia",
+  "website": "https://somvera.cat/energia/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://goufone.com/energia",
+  "evidence": [
+    {
+      "url": "https://goufone.com/energia",
+      "note": "La web del censo redirige a somvera.cat/energia/."
+    },
+    {
+      "url": "https://somvera.cat/energia/",
+      "note": "Menú 'Particulars' / 'Empreses'; 'La teva llar'; energía 'a preu de mercat', 'Exclusiva per a clients de Vera'. Sin precio de electricidad."
+    },
+    {
+      "url": "https://goufone.com/energia",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Particulars', 'Empreses'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 1
+}

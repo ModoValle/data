@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "talarn-energia-electrica",
+  "name": "TALARN ENERGÍA ELÉCTRICA, S.L.",
+  "tax_id": "B25818717",
+  "census_entries": [
+    {
+      "code": "R2-672",
+      "status": "active",
+      "registered_at": "2017-05-22",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.talarn.cat/talarn-energia-electrica",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.talarn.cat/talarn-energia-electrica",
+  "evidence": [
+    {
+      "url": "https://www.talarn.cat/talarn-energia-electrica",
+      "note": "La URL del censo da 404; talarn.cat es la web del ayuntamiento; la búsqueda solo devuelve directorios."
+    },
+    {
+      "url": "https://www.talarn.cat/talarn-energia-electrica",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: web no disponible."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 3
+}

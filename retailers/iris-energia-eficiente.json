@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iris-energia-eficiente",
+  "name": "IRIS ENERGÍA EFICIENTE S.A.",
+  "tax_id": "A73987646",
+  "census_entries": [
+    {
+      "code": "R2-744",
+      "status": "active",
+      "registered_at": "2018-08-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.irisenergia.es",
+  "website": "https://www.irisenergia.es/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.irisenergia.es/tarifas/",
+  "evidence": [
+    {
+      "url": "https://www.irisenergia.es/tarifas/",
+      "note": "'Tanto para tu hogar como para tu negocio'. Tarifa indexada: publica la fórmula, no un precio ni un margen numérico."
+    },
+    {
+      "url": "https://www.irisenergia.es/tarifas/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'tu hogar como para tu negocio'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

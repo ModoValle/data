@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "siesta-green-energy",
+  "name": "SIESTA GREEN ENERGY SL",
+  "tax_id": "B54737408",
+  "census_entries": [
+    {
+      "code": "R2-500",
+      "status": "active",
+      "registered_at": "2014-01-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.siestaenergy.es",
+  "website": "https://new.siestaenergy.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://new.siestaenergy.es/",
+  "evidence": [
+    {
+      "url": "https://new.siestaenergy.es/",
+      "note": "www.siestaenergy.es redirige a new.siestaenergy.es. 'Tarifas Actuales | Tarifa 2.0 TD'; 'Rellena tu solicitud ... y un agente especializado te contactará'; sin precios en el HTML."
+    },
+    {
+      "url": "https://new.siestaenergy.es/wp-content/uploads/2025/02/1.png",
+      "note": "La imagen de la Tarifa 2.0 TD es un diagrama de periodos horarios, sin precios."
+    },
+    {
+      "url": "https://new.siestaenergy.es/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: Tarifa 2.0 TD (doméstica); atención en inglés, español y alemán."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

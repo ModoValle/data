@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "fiberluz-comercializadora",
+  "name": "FIBERLUZ COMERCIALIZADORA, S.L",
+  "tax_id": "B86377306",
+  "census_entries": [
+    {
+      "code": "R2-902",
+      "status": "active",
+      "registered_at": "2021-12-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.fiberluz.com/",
+  "website": "https://www.fiberluz.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.fiberluz.com/",
+  "evidence": [
+    {
+      "url": "https://www.fiberluz.com/",
+      "note": "El lector web muestra: '¿Quieres vender luz con tu propia marca?' 'Con nuestro modelo de marca blanca, podrás ofrecer luz a tus clientes bajo tu nombre'. Servicio de marca blanca para otras empresas."
+    },
+    {
+      "url": "https://www.fiberluz.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: marca blanca para otras empresas."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

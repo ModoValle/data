@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "masnorte",
+  "name": "MASNORTE GLOBAL POWER, S.L.",
+  "tax_id": "B75616243",
+  "census_entries": [
+    {
+      "code": "R2-1074",
+      "status": "active",
+      "registered_at": "2025-03-07",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.masnorte.es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.masnorte.es/",
+  "evidence": [
+    {
+      "url": "https://www.masnorte.es/",
+      "note": "La web del censo no responde: curl falla/timeout (https/http, con y sin www) y el lector web agota el tiempo, también en /nosotros/. Un buscador muestra el título 'Comercializadora eléctrica honesta y cercana | Masnorte', pero no se pudo leer."
+    },
+    {
+      "url": "https://www.masnorte.es/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró nada; la web no responde."
+    }
+  ],
+  "conditions": null,
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 5,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

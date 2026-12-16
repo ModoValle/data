@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "odell-energy",
+  "name": "ODELL ENERGY, S.L",
+  "tax_id": "B22774376",
+  "census_entries": [
+    {
+      "code": "R2-1170",
+      "status": "active",
+      "registered_at": "2026-02-12",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.odellenergy.com",
+  "website": "https://www.odellenergy.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.odellenergy.com/",
+  "evidence": [
+    {
+      "url": "https://www.odellenergy.com/",
+      "note": "'odell - Comercializadora de Energía para Empresas'; 'Tarifas competitivas de luz para empresas'. Sin precios."
+    },
+    {
+      "url": "https://www.odellenergy.com/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'Comercializadora de Energía para Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Solo empresas.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}

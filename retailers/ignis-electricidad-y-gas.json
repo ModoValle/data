@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ignis-electricidad-y-gas",
+  "name": "IGNIS ELECTRICIDAD Y GAS, S.L.",
+  "tax_id": "B56989304",
+  "census_entries": [
+    {
+      "code": "R2-1083",
+      "status": "active",
+      "registered_at": "2025-02-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "grandesconsumidores.ignisenergia.es",
+  "website": "https://ignis.es/Comercializadora",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://ignis.es/Comercializadora",
+  "evidence": [
+    {
+      "url": "https://ignis.es/Comercializadora",
+      "note": "La web del censo (grandesconsumidores.ignisenergia.es) redirige a ignis.es/Comercializadora. 'entendemos que la energía es un pilar crítico para la rentabilidad y operatividad de los grandes consumidores de energía'; 'adaptándonos a las exigencias técnicas y financieras de tu empresa'. Leída con el lector web."
+    },
+    {
+      "url": "https://ignis.es/Comercializadora",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'grandes consumidores de energía'; 'tu empresa'."
+    }
+  ],
+  "conditions": "Solo grandes consumidores/empresas.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

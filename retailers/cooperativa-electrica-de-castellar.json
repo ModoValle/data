@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cooperativa-electrica-de-castellar",
+  "name": "COOPERATIVA ELECTRICA DE CASTELLAR, S.C.V",
+  "tax_id": "F46025136",
+  "census_entries": [
+    {
+      "code": "R2-376",
+      "status": "active",
+      "registered_at": "2010-04-06",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://coopcastellar.com",
+  "website": "https://coopcastellar.com/",
+  "scope": [
+    "V"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+  "prices_format": "pdf",
+  "prices_include_taxes": false,
+  "evidence_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+  "evidence": [
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+      "note": "'TARIFAS 2.0TD - CLIENTES CON POTENCIA CONTRATADA ≤ 15 kW (la mayor parte de hogares y comercios)'; TARIFA TRAMOS P1 0,216190, P2 0,139487, P3 0,107631 €/kWh; 'IMPUESTOS NO INCLUIDOS'."
+    },
+    {
+      "url": "https://coopcastellar.com/empresa/extension/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "service_area: 'La Cooperativa Eléctrica de Castellar S.C.V. puede encargarse de la comercialización de la energía eléctrica de cualquier punto de suministro dentro de la Comunidad Valenciana.'"
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: '(la mayor parte de hogares y comercios)'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": [
+    "Comunidad Valenciana"
+  ],
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 4
+}

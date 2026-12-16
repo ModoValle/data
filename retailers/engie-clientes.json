@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "engie-clientes",
+  "name": "ENGIE CLIENTES, S.L.",
+  "tax_id": "B87095543",
+  "census_entries": [
+    {
+      "code": "R2-555",
+      "status": "active",
+      "registered_at": "2016-10-28",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://ignisluz.es/",
+  "website": "https://clientes.engie.es/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://clientes.engie.es/",
+  "evidence": [
+    {
+      "url": "https://clientes.engie.es/",
+      "note": "La web del censo (ignisluz.es) redirige a clientes.engie.es."
+    },
+    {
+      "url": "https://clientes.engie.es/hogares/",
+      "note": "'Tarifas de luz y gas para tu hogar'; 'Solicitar oferta'; sin precios publicados."
+    },
+    {
+      "url": "https://clientes.engie.es/",
+      "checked_at": "2026-12-16T13:18:56+01:00",
+      "note": "segments: menú 'Hogares | Negocios | Grandes clientes'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:18:56+01:00",
+  "requests": 3
+}

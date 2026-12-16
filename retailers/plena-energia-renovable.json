@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "plena-energia-renovable",
+  "name": "PLENA ENERGIA RENOVABLE, S.L.",
+  "tax_id": "B98729486",
+  "census_entries": [
+    {
+      "code": "R2-767",
+      "status": "active",
+      "registered_at": "2019-04-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.plena-energia.com",
+  "website": "https://www.plena-energia.com/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+  "evidence": [
+    {
+      "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+      "note": "'Tarifas para tu Hogar'. 'Energía consumida (24h) 0,1299 €/kWh'; '* Impuestos NO incluidos. Ver precios con impuestos'."
+    },
+    {
+      "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Tarifas para tu Hogar'; 'Tarifa Negocio'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

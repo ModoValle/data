@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "acos-t-iberica",
+  "name": "ACOS T IBERICA, S.L.",
+  "tax_id": "B23879950",
+  "census_entries": [
+    {
+      "code": "R2-1160",
+      "status": "active",
+      "registered_at": "2026-06-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://acos-t.com/",
+  "website": "https://acos-t.com/",
+  "scope": [
+    "P",
+    "SB",
+    "CE",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://acos-t.com/",
+  "evidence": [
+    {
+      "url": "https://acos-t.com/",
+      "note": "'Energía a precio de coste ... Solo cobramos una cuota fija de gestión'; 'una cuota fija mensual'. Importe de la cuota no publicado."
+    },
+    {
+      "url": "https://acos-t.com/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: 'Hogares'; 'Empresas y comunidades'."
+    }
+  ],
+  "conditions": "Indexada a coste; cuota no publicada. Segunda revisión dentro del lote.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

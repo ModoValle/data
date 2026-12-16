@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cooperativa-electrica-san-francisco-de-asis",
+  "name": "COOPERATIVA ELÉCTRICA BENÉFICA SAN FRANCISCO DE ASÍS, COOP. V.",
+  "tax_id": "F03013257",
+  "census_entries": [
+    {
+      "code": "R2-419",
+      "status": "active",
+      "registered_at": "2011-06-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enercoop.es",
+  "website": null,
+  "scope": [
+    "AL"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.enercoop.es",
+  "evidence": [
+    {
+      "url": "https://www.enercoop.es",
+      "note": "La web del censo redirige a grupoenercoop.es, que corta la conexión (curl https y http, y lector web). Misma web que LA UNIÓN ELECTRO INDUSTRIAL (R2-102)."
+    },
+    {
+      "url": "https://www.enercoop.es",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: la web no carga."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 5
+}

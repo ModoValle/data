@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "tautra-energia",
+  "name": "TAUTRA ENERGIA S.L.",
+  "tax_id": "B04949384",
+  "census_entries": [
+    {
+      "code": "R2-878",
+      "status": "active",
+      "registered_at": "2021-07-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://tautra.es/",
+  "website": "https://tautra.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://tautra.es/",
+  "evidence": [
+    {
+      "url": "https://tautra.es/",
+      "note": "'Representación en el mercado eléctrico': 'Representamos a comercializadoras eléctricas que deseen reducir su factura en sus compras de energía frente a OMIE.' No vende a consumidores finales."
+    },
+    {
+      "url": "https://tautra.es/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: representa a comercializadoras; no es venta minorista."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

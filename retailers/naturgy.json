@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "naturgy",
+  "name": "NATURGY CLIENTES, S.A.U.",
+  "tax_id": "A67760876",
+  "census_entries": [
+    {
+      "code": "R2-911",
+      "status": "active",
+      "registered_at": "2022-02-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.naturgy.es/hogar",
+  "website": "https://www.naturgy.es/hogar",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "CE",
+    "ML",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://www.naturgy.es/hogar/luz",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.naturgy.es/hogar/luz",
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar/luz",
+      "note": "'Descubre nuestras tarifas de luz para el hogar': Tarifa Por Uso Luz 0,148000 €/kWh; Tarifa Noche Luz Valle 0,110000 / Llano 0,145000 / Punta 0,218000 €/kWh; potencia P1 0,123030, P2 0,061562 €/kW*día; 'Precio sin impuestos *'."
+    },
+    {
+      "url": "https://www.naturgy.es/hogar",
+      "note": "Sección Hogar con tarifas de luz y gas."
+    },
+    {
+      "url": "https://www.naturgy.es/hogar",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú 'Hogar | Empresas y autónomos | Comunidades | Grandes Clientes'."
+    }
+  ],
+  "conditions": "Precios sin impuestos.",
+  "checked_at": "2026-12-16T11:40:15+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

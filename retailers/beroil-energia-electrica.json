@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "beroil-energia-electrica",
+  "name": "BEROIL ENERGIA ELÉCTRICA, S.L.",
+  "tax_id": "B09607144",
+  "census_entries": [
+    {
+      "code": "R2-877",
+      "status": "active",
+      "registered_at": "2021-06-10",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.beroil.es/beroil-energia/",
+  "website": "https://www.beroil.es/beroil-energia/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.beroil.es/beroil-energia/",
+  "evidence": [
+    {
+      "url": "https://www.beroil.es/beroil-energia/",
+      "note": "Web de Beroil (gasóleo a domicilio): 'compañía comercializadora de luz y gas'. 'Residencial' aparece como sector del gasóleo. No dice a qué clientes vende luz ni publica precios."
+    },
+    {
+      "url": "https://www.beroil.es/beroil-energia/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: no se dice a qué clientes vende luz."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

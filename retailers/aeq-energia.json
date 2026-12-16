@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "aeq-energia",
+  "name": "AEQ W2M, S.A.",
+  "tax_id": "A75729822",
+  "census_entries": [
+    {
+      "code": "R2-1093",
+      "status": "active",
+      "registered_at": "2025-06-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.aeqenergia.com",
+  "website": "https://www.aeqenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.aeqenergia.com/",
+  "evidence": [
+    {
+      "url": "https://www.aeqenergia.com/",
+      "note": "Menú 'Pymes y Autónomos | Gran Empresa | Comunidades | Generadores de Energía'; 'Comunidad de Propietarios'. Sin oferta para hogares."
+    },
+    {
+      "url": "https://www.aeqenergia.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: menú 'Pymes y Autónomos | Gran Empresa | Comunidades'; 'Comunidad de Propietarios'."
+    },
+    {
+      "url": "https://www.aeqenergia.com/",
+      "checked_at": "2026-12-16T14:01:36+01:00",
+      "note": "service_area: 'Trabajamos en todo el territorio nacional (*excepto Ceuta y Melilla).'"
+    }
+  ],
+  "conditions": "Sin oferta para hogares.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": [
+    "todo el territorio nacional excepto Ceuta y Melilla"
+  ],
+  "accepting_new_customers": null
+}

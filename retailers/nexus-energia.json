@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nexus-energia",
+  "name": "NEXUS ENERGIA SA",
+  "tax_id": "A62332580",
+  "census_entries": [
+    {
+      "code": "R2-161",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.nexusenergia.com",
+  "website": "https://www.nexusenergia.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+  "evidence": [
+    {
+      "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+      "note": "'Descubre nuestras tarifas de luz para tu hogar'; 'Precio energía PUNTA 0,2107 €/kWh con impuestos 0,2680€/kWh' (ambos mostrados)."
+    },
+    {
+      "url": "https://www.nexusenergia.com/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: menú 'Hogar | Pymes | Empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 2
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "goiener",
+  "name": "GOIENER S.COOP",
+  "tax_id": "F75074872",
+  "census_entries": [
+    {
+      "code": "R2-460",
+      "status": "active",
+      "registered_at": "2013-02-27",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.goiener.com",
+  "website": "https://www.goiener.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
+  "evidence": [
+    {
+      "url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
+      "note": "Tarifa 2.0TD Fija: P1 0,344871, P2 0,258543, P3 0,213641 €/kWh; válido 01/10/2026–31/03/2027. 'no incluyen ... el Impuesto Especial de Electricidad y el IVA'."
+    },
+    {
+      "url": "https://www.goiener.com/tarifak/finkoak/",
+      "note": "'2.0TD Finkoa | Etxerako eta negozio txikietarako' (para el hogar y pequeños negocios)."
+    },
+    {
+      "url": "https://www.goiener.com/es/faq/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "membership_required: 'Para hacerte soci@ de Goiener debes hacer una aportación de 100 euros al capital social de la cooperativa. A partir de ese momento te convertiras en cooperativista y podrás contratar la luz con Goiener.'"
+    },
+    {
+      "url": "https://www.goiener.com/tarifak/finkoak/",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'Etxerako eta negozio txikietarako' (hogar y pequeños negocios); 3.0TD 'Enpresetarako'."
+    }
+  ],
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "Hay que hacerse socio (aportación de 100 € al capital social) para contratar la luz."
+  },
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 8
+}

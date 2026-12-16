@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "blunergy",
+  "name": "ENERKORE, S.L.",
+  "tax_id": "B95936282",
+  "census_entries": [
+    {
+      "code": "R2-1110",
+      "status": "active",
+      "registered_at": "2025-11-25",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://www.enerkore.es/",
+  "website": "https://blunergy.es/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "CE",
+    "ML",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://blunergy.es/",
+  "evidence": [
+    {
+      "url": "https://blunergy.es/",
+      "note": "enerkore.es no responde con curl; el lector web por http muestra blunergy.es, cuyo pie dice '© 2026 Enerkore S.L.'. Menú 'Empresas | Hogar'."
+    },
+    {
+      "url": "https://blunergy.es/hogar",
+      "note": "Tarifas Calma Blu, Smart Blu, Flex Blu; 'Simula tu factura'; sin precios publicados."
+    },
+    {
+      "url": "https://blunergy.es/condiciones-generales-de-contratacion",
+      "note": "Segunda revisión: 'sitio web blunergy.es/, propiedad de ENERKORE S.L., bajo la marca comercial de Blunergy'; sin precios."
+    },
+    {
+      "url": "https://blunergy.es/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: menú 'Empresas | Hogar'; 'Luz Hogar | Cambiar la luz de tu casa'."
+    }
+  ],
+  "conditions": "Marca Blunergy (Enerkore, S.L.), en blunergy.es. Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 8,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

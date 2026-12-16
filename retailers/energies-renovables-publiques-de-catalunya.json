@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energies-renovables-publiques-de-catalunya",
+  "name": "ENERGIES RENOVABLES PUBLIQUES DE CATALUNYA, S.A.U.",
+  "tax_id": "A72874985",
+  "census_entries": [
+    {
+      "code": "R2-982",
+      "status": "active",
+      "registered_at": "2023-09-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.lenergetica.cat",
+  "website": "https://lenergetica.cat/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://lenergetica.cat/",
+  "evidence": [
+    {
+      "url": "https://lenergetica.cat/",
+      "note": "'L'Energètica és l'empresa pública de renovables de Catalunya. Es dedica a produir i subministrar energia neta per descarbonitzar els serveis públics del país.'"
+    },
+    {
+      "url": "https://lenergetica.cat/activitat/subministrament/",
+      "note": "'Subministrem energia d'origen 100% renovable al sector públic' (centros sanitarios, escuelas, comisarías...)."
+    },
+    {
+      "url": "https://lenergetica.cat/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: solo sector público."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 4
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nabalia-energia-2000",
+  "name": "NABALIA ENERGIA 2000 S.A",
+  "tax_id": "A66585191",
+  "census_entries": [
+    {
+      "code": "R2-608",
+      "status": "active",
+      "registered_at": "2016-01-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.nabaliaenergia.com",
+  "website": "https://nabaliaenergia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://nabaliaenergia.com/tarifas/luz/",
+  "evidence": [
+    {
+      "url": "https://nabaliaenergia.com/tarifas/luz/",
+      "note": "'Tarifas de luz para empresas, pymes y negocios'."
+    },
+    {
+      "url": "https://nabaliaenergia.com/tarifas/luz/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: empresas, pymes y negocios."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 2
+}

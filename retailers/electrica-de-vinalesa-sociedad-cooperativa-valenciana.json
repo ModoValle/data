@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-vinalesa-sociedad-cooperativa-valenciana",
+  "name": "ELECTRICA DE VINALESA SOCIEDAD COOPERATIVA VALENCIANA",
+  "tax_id": "F46043733",
+  "census_entries": [
+    {
+      "code": "R2-728",
+      "status": "active",
+      "registered_at": "2018-07-24",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://www.coop-vinalesa.com/",
+  "website": "https://coop-vinalesa.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://coop-vinalesa.com/",
+  "evidence": [
+    {
+      "url": "https://coop-vinalesa.com/",
+      "note": "curl no conecta; el lector web sí: cooperativa eléctrica de Vinalesa, 'te ofrecemos tarifas competitivas'; 'Llevamos la luz a tu hogar'. Sin precios publicados. No se dice si hay que ser socio."
+    },
+    {
+      "url": "https://coop-vinalesa.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'Llevamos la luz a tu hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 4
+}

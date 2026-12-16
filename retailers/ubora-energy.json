@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ubora-energy",
+  "name": "UBORA ENERGIA SOCIAL, S.L.",
+  "tax_id": "B26676262",
+  "census_entries": [
+    {
+      "code": "R2-1148",
+      "status": "active",
+      "registered_at": "2026-06-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://uborasolar.com/ubora-energy/",
+  "website": "https://uborasolar.com/ubora-energy/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://uborasolar.com/ubora-energy/",
+  "evidence": [
+    {
+      "url": "https://uborasolar.com/ubora-energy/",
+      "note": "'Cámbiate a UboraEnergy y empieza a pagar tu luz con una comercializadora cercana'; 'Gestionamos el cambio de comercializadora por ti'. Habla de 'muchas personas' pero no dice a qué tipo de cliente vende; sin precios."
+    },
+    {
+      "url": "https://uborasolar.com/ubora-energy/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: la página no dice a quién vende el suministro."
+    }
+  ],
+  "conditions": "Segunda revisión dentro del lote.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 1,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

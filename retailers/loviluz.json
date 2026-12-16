@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "loviluz",
+  "name": "LOVILUZ ENERGIA, S.L.",
+  "tax_id": "B19828763",
+  "census_entries": [
+    {
+      "code": "R2-1102",
+      "status": "active",
+      "registered_at": "2025-07-09",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.loviluz.com",
+  "website": "https://www.loviluz.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.loviluz.com/tarifas.html",
+  "evidence": [
+    {
+      "url": "https://www.loviluz.com/tarifas.html",
+      "note": "Tarifa plana Lov Zen: 'cuota calculada con tu consumo real'; 'Calcula tu cuota subiendo tu factura'. La portada muestra '61 €/mes' pero '*Ejemplo ilustrativo, no una oferta real'."
+    },
+    {
+      "url": "https://www.loviluz.com/tarifas.html",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'tarifas justas para hogares y empresas'; 'Hogar | Tarifas estables para consumo doméstico'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: cuota personalizada; el único importe es un ejemplo ilustrativo.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

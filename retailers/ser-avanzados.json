@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ser-avanzados",
+  "name": "SERVICIOS ENERGETICOS AVANZADOS, S.L.",
+  "tax_id": "B13900816",
+  "census_entries": [
+    {
+      "code": "R2-1000",
+      "status": "active",
+      "registered_at": "2023-10-27",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "http://seravanzados.com/",
+  "website": "https://seravanzados.com/",
+  "scope": [
+    "CE",
+    "ML",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "P",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://seravanzados.com/",
+  "evidence": [
+    {
+      "url": "https://seravanzados.com/",
+      "note": "'Nos dirigimos a personas y a empresas'; comercialización directa e indirecta mediante agentes; 'tarifas fijas y variables muy competitivas' sin precios. Leída con el lector web (curl devolvió 202 vacío)."
+    },
+    {
+      "url": "https://seravanzados.com/",
+      "note": "\"Nos dirigimos a personas y a empresas\"; comercialización directa \"tarifas fijas y variables muy competitivas\", sin precios publicados."
+    },
+    {
+      "url": "https://seravanzados.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: 'Nos dirigimos a personas y a empresas que quieren avanzar'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: se dirige también a personas (hogares) pero no publica precios. Caso límite: parte de su venta es por canal indirecto de agentes.",
+  "checked_at": "2026-12-16T11:49:20+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

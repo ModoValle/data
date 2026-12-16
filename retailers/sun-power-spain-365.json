@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sun-power-spain-365",
+  "name": "SUN POWER SPAIN 365, S.L",
+  "tax_id": "B88543608",
+  "census_entries": [
+    {
+      "code": "R2-949",
+      "status": "active",
+      "registered_at": "2022-10-24",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.energysun365.com",
+  "website": "https://energysun365.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://energysun365.com/",
+  "evidence": [
+    {
+      "url": "https://energysun365.com/",
+      "note": "'¿Cuanto va a costarte la electricidad? Te vamos a cobrar exactamente lo que cueste la electricidad que consumes... SIN MARGEN COMERCIAL.' Segunda vivienda, autoconsumo residencial. No publica cuota ni precios."
+    },
+    {
+      "url": "https://energysun365.com/autoconsumo-residencial/",
+      "note": "Autoconsumo en viviendas residenciales."
+    },
+    {
+      "url": "https://energysun365.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'segunda vivienda'; 'viviendas residenciales'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

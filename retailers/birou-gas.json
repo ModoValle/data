@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "birou-gas",
+  "name": "BIROU GAS S.L.",
+  "tax_id": "B39806062",
+  "census_entries": [
+    {
+      "code": "R2-794",
+      "status": "active",
+      "registered_at": "2020-02-24",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.logosenergia.es",
+  "website": "https://logosenergia.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://logosenergia.es/",
+  "evidence": [
+    {
+      "url": "https://logosenergia.es/",
+      "note": "'Las tarifas más adecuadas para tu empresa'; secciones 'Empresas y autónomos', 'Industrial', 'Comunidades de propietarios', 'Hogares: Soluciones que se adaptan a cada hogar.' Sin precios publicados."
+    },
+    {
+      "url": "https://logosenergia.es/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: Empresas y autónomos, Comunidades de propietarios, Hogares."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 8
+}

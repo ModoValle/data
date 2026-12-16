@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "duferco-energia",
+  "name": "DUFERCO ENERGIA SPA",
+  "tax_id": "N0323299H",
+  "census_entries": [
+    {
+      "code": "R2-1108",
+      "status": "active",
+      "registered_at": "2024-06-19",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://dufercoenergia.es/",
+  "website": "https://dufercoenergia.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://dufercoenergia.es/",
+  "evidence": [
+    {
+      "url": "https://dufercoenergia.es/",
+      "note": "'PRESENCIA EN LOS PRINCIPALES MERCADOS EUROPEOS'; trading OTC, futuros, origination con productores. Sin oferta minorista. curl 202 vacío; leída con el lector web."
+    },
+    {
+      "url": "https://dufercoenergia.es/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró nada; trading mayorista."
+    }
+  ],
+  "conditions": "Trading, sin venta minorista.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 4,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

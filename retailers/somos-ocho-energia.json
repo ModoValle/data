@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "somos-ocho-energia",
+  "name": "SOMOS OCHO ENERGIA, SOCIEDAD LIMITADA",
+  "tax_id": "B24791568",
+  "census_entries": [
+    {
+      "code": "R2-1173",
+      "status": "active",
+      "registered_at": "2026-05-14",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://somos8energia.com/",
+  "website": "https://somos8energia.com/",
+  "scope": [
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://somos8energia.com/",
+  "evidence": [
+    {
+      "url": "https://somos8energia.com/",
+      "note": "'Somos una comercializadora eléctrica canaria'; FAQ '¿Atienden a particulares y empresas? Sí. Trabajamos con hogares, autónomos y empresas'. Sin precios."
+    },
+    {
+      "url": "https://somos8energia.com/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'Trabajamos con hogares, autónomos y empresas'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 3
+}

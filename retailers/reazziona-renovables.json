@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "reazziona-renovables",
+  "name": "REAZZIONA RENOVABLES, S.L.",
+  "tax_id": "B12985073",
+  "census_entries": [
+    {
+      "code": "R2-686",
+      "status": "active",
+      "registered_at": "2017-08-23",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://reazziona.es/",
+  "website": "https://reazziona.es/",
+  "scope": [
+    "P",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://reazziona.es/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://reazziona.es/luz/",
+  "evidence": [
+    {
+      "url": "https://reazziona.es/luz/",
+      "note": "'Tarifas de luz baratas para tu hogar'. 'Hogar · Península Luz Precio Único Web 0,144757 €/kWh ... sin impuestos'; fija por periodos Punta 0,260402 / Llano 0,170417 / Valle 0,142047 €/kWh sin impuestos; también Baleares."
+    },
+    {
+      "url": "https://reazziona.es/luz/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: 'para tu hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 3
+}

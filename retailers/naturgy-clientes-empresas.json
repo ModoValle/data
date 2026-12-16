@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "naturgy-clientes-empresas",
+  "name": "NATURGY CLIENTES EMPRESAS, S.A.U.",
+  "tax_id": "A08431090",
+  "census_entries": [
+    {
+      "code": "R2-142",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.naturgy.es",
+  "website": "https://www.naturgy.es/hogar",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": "https://www.naturgy.es/hogar",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.naturgy.es/hogar",
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar",
+      "note": "www.naturgy.es (web del censo) lleva a /hogar. 'Tu precio de luz fijo a 0,148000 €/kWh'; 'Precio sin impuestos'. Entidad distinta de Naturgy Clientes (R2-911), con otro NIF."
+    },
+    {
+      "url": "https://www.naturgy.es/hogar",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: menú 'Hogar | Empresas y autónomos | Comunidades | Grandes Clientes'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "La web es la general de Naturgy (hogares); la razón social es Naturgy Clientes Empresas.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 1
+}

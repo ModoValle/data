@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electra-caldense",
+  "name": "ELECTRA CALDENSE ENERGIA, S.A.",
+  "tax_id": "A62420815",
+  "census_entries": [
+    {
+      "code": "R2-006",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electracaldense.com",
+  "website": "https://electracaldenseenergia.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://electracaldenseenergia.com/es/luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://electracaldenseenergia.com/es/luz/",
+  "evidence": [
+    {
+      "url": "https://www.electracaldense.com/",
+      "note": "La web no carga: curl falla (error SSL/conexión) y el lector web devuelve 500."
+    },
+    {
+      "url": "https://electracaldenseenergia.com/es/avis-legal/",
+      "checked_at": "2026-12-16T13:19:11+01:00",
+      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de electracaldenseenergia.com dice 'Electra Caldense Energía S.A. NIF: A-62420815', mismo NIF que el censo (A62420815)."
+    },
+    {
+      "url": "https://electracaldenseenergia.com/es/luz/",
+      "note": "Búsqueda por nombre: la web del censo (electracaldense.com) no conecta; electracaldenseenergia.com es de ELECTRA CALDENSE, ENERGÍA S.A.U. (texto legal). \"Tarifas domésticas. Para potencias contratadas inferiores a 15 kW\": Plan fijo P1 0,218979 €/kWh; potencia P1 0,086376, P2 0,003485 €/kWdía; Pla Flexa 2; Plan Flexa 3. PDF de tarifas enlazado."
+    },
+    {
+      "url": "https://www.electracaldense.com/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú LUZ 'Particulares | Pimes | Grandes consumos | Grupos de compra'; 'Tarifas domésticas'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: web real electracaldenseenergia.com (la del censo no responde). No indica si los precios incluyen impuestos.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 10,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

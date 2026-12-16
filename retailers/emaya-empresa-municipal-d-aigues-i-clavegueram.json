@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "emaya-empresa-municipal-d-aigues-i-clavegueram",
+  "name": "EMAYA, EMPRESA MUNICIPAL D'AIGÜES I CLAVEGUERAM, S.A.",
+  "tax_id": "A07000029",
+  "census_entries": [
+    {
+      "code": "R2-864",
+      "status": "active",
+      "registered_at": "2021-03-23",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.emaya.es",
+  "website": "https://www.emaya.es/es",
+  "scope": [
+    "SB"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.emaya.es/es",
+  "evidence": [
+    {
+      "url": "https://www.emaya.es/es",
+      "note": "Web municipal de EMAYA (agua y recogida de residuos de Palma). No habla de comercialización de electricidad ni de a qué clientes vendería."
+    },
+    {
+      "url": "https://www.emaya.es/es",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: la web no habla de venta de electricidad."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

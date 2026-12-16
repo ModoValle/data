@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "crea-energia-eco",
+  "name": "CREA ENERGIA ECO, S.L.U.",
+  "tax_id": "B67511865",
+  "census_entries": [
+    {
+      "code": "R2-916",
+      "status": "active",
+      "registered_at": "2022-02-11",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.crea-energia.com",
+  "website": "https://www.crea-energia.com/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.crea-energia.com/es/tarifas-luz",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.crea-energia.com/es/tarifas-luz",
+  "evidence": [
+    {
+      "url": "https://www.crea-energia.com/es/tarifas-luz",
+      "note": "'La Tarifa Clara a precio de coste es la que tiene una pequeña cuota fija mensual de 5,89€+IVA.' Publica su cuota."
+    },
+    {
+      "url": "https://www.crea-energia.com/",
+      "note": "'Contratar luz online barata y gas | Luz verde con CreaEnergia'."
+    },
+    {
+      "url": "https://www.crea-energia.com/es/tarifas-luz",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'para quienes pasan poco tiempo en casa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

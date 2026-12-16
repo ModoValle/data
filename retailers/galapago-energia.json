@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "galapago-energia",
+  "name": "GALAPAGO ENERGIA, S.L.U.",
+  "tax_id": "B13970926",
+  "census_entries": [
+    {
+      "code": "R2-990",
+      "status": "active",
+      "registered_at": "2024-01-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.papernest.es/energia/",
+  "website": "https://www.papernest.es/energia/",
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.papernest.es/papernest-energia-luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.papernest.es/papernest-energia-luz/",
+  "evidence": [
+    {
+      "url": "https://www.papernest.es/papernest-energia-luz/",
+      "note": "'Energía 100% verde | Sin IVA | Con IVA | Precio de la energía 0,23373 €/kWh | 0,2973 €/kWh'."
+    },
+    {
+      "url": "https://www.papernest.es/energia/",
+      "note": "'tarifas adaptadas a tu hogar'."
+    },
+    {
+      "url": "https://www.papernest.es/papernest-energia-luz/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'tu hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 2
+}

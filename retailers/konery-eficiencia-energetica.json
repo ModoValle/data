@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "konery-eficiencia-energetica",
+  "name": "KONERY EFICIENCIA ENERGÉTICA S.L.",
+  "tax_id": "B73704405",
+  "census_entries": [
+    {
+      "code": "R2-748",
+      "status": "active",
+      "registered_at": "2019-01-09",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.konery.org",
+  "website": "https://konery.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.konery.org",
+  "evidence": [
+    {
+      "url": "https://www.konery.org",
+      "note": "La web del censo no responde."
+    },
+    {
+      "url": "https://konery.com/aviso-legal/",
+      "note": "Web encontrada por búsqueda: el aviso legal dice 'Denominación social : KONERY ENERGY S.L.U.' y 'CIF : B73704405', mismo NIF que el censo (B73704405)."
+    },
+    {
+      "url": "https://konery.com/",
+      "note": "'Somos una ingeniería especializada en energías renovables y consultora experta en eficiencia energética'; 'Ayudamos a tu empresa'. No hay oferta de suministro."
+    },
+    {
+      "url": "https://www.konery.org",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: ingeniería y consultoría para empresas; sin venta minorista visible."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 7
+}

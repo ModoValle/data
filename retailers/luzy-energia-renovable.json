@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "luzy-energia-renovable",
+  "name": "LUZY ENERGIA RENOVABLE, S.L.",
+  "tax_id": "B09876715",
+  "census_entries": [
+    {
+      "code": "R2-940",
+      "status": "active",
+      "registered_at": "2022-07-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.luzyenergiarenovable.com",
+  "website": "https://www.luzyenergiarenovable.com/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.luzyenergiarenovable.com/",
+  "evidence": [
+    {
+      "url": "https://www.luzyenergiarenovable.com/",
+      "note": "curl devolvió 202 vacío; el lector web sí la leyó. 'Luzy, tu comercializadora renovable'; 'Tarifa plana', 'Tarifa indexada'; 'Para empresas y autónomos: Soluciones a medida para pymes, autónomos y grandes cuentas.' Sin precios."
+    },
+    {
+      "url": "https://www.luzyenergiarenovable.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Para empresas y autónomos'; no menciona hogares."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 5
+}

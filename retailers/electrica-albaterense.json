@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-albaterense",
+  "name": "ELECTRICA DE ALBATERENSE, S.L",
+  "tax_id": "B53482774",
+  "census_entries": [
+    {
+      "code": "R2-215",
+      "status": "active",
+      "registered_at": null,
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.electricalbaterense.es",
+  "website": "https://www.electricalbaterense.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.electricalbaterense.es/tarifas",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.electricalbaterense.es/tarifas",
+  "evidence": [
+    {
+      "url": "https://www.electricalbaterense.es/tarifas",
+      "note": "Tarifa 2.0TD indexada para ámbito doméstico: 'esta comercializadora aplica un margen comercial de 0,02 €/kWh'; 'Los precios ... no incluyen impuesto eléctrico ni IVA'."
+    },
+    {
+      "url": "https://www.electricalbaterense.es/",
+      "note": "'Comercializadora de electricidad en Albatera'; 'precios adaptados a tu hogar, negocio o empresa'."
+    },
+    {
+      "url": "https://www.electricalbaterense.es/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: 'tu hogar, negocio o empresa'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexada con margen propio publicado.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 4
+}

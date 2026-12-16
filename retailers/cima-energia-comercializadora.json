@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cima-energia-comercializadora",
+  "name": "CIMA ENERGIA COMERCIALIZADORA SL",
+  "tax_id": "B26558056",
+  "census_entries": [
+    {
+      "code": "R2-792",
+      "status": "active",
+      "registered_at": "2020-02-28",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.cimaenergia.com",
+  "website": "https://www.cimaenergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses",
+    "communities"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.cimaenergia.com/",
+  "evidence": [
+    {
+      "url": "https://www.cimaenergia.com/",
+      "note": "Menú Comunidad, Empresa, Hogar."
+    },
+    {
+      "url": "https://www.cimaenergia.com/energia-para-tu-hogar/",
+      "note": "'Energía para tu hogar'; 'Tarifas competitivas de luz y gas natural'. Sin precios publicados."
+    },
+    {
+      "url": "https://www.cimaenergia.com/",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: menú Comunidad, Empresa, Hogar."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 2
+}

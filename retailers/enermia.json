@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enermia",
+  "name": "ENERMIA COMERCIALIZADORA ELECTRICA, S.L.",
+  "tax_id": "B72438104",
+  "census_entries": [
+    {
+      "code": "R2-1005",
+      "status": "active",
+      "registered_at": "2023-12-05",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.enermia.es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.enermia.es/",
+  "evidence": [
+    {
+      "url": "https://www.enermia.es/",
+      "note": "Error de certificado SSL (no coincide el nombre); el lector web devuelve 500."
+    },
+    {
+      "url": null,
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: no se encontró nada; la web no carga."
+    }
+  ],
+  "conditions": "Web inaccesible el 2026-12-16. Segunda revisión 2026-12-16: reintentos (https con -k devuelve 403, certificado de otro dominio; lector web 500/rechazo). Búsqueda sin web alternativa clara.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 9,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

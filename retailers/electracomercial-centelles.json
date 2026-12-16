@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electracomercial-centelles",
+  "name": "ELECTRACOMERCIAL CENTELLES, S.L.",
+  "tax_id": "B62419015",
+  "census_entries": [
+    {
+      "code": "R2-222",
+      "status": "active",
+      "registered_at": "2015-01-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.electracentelles.cat/electracomercial-2/",
+  "website": "https://www.electracentelles.cat/electracomercial-2/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": "https://www.electracentelles.cat/tarifes-electracomercial/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.electracentelles.cat/tarifes-electracomercial/",
+  "evidence": [
+    {
+      "url": "https://www.electracentelles.cat/tarifes-electracomercial/",
+      "note": "'TARIFA 2.0TD Per a subministraments amb potència contractada inferior a 15 kW'; energía P1 0,217466 €/kW[h]; 'Els preus no inclouen IVA ni IEE'."
+    },
+    {
+      "url": "https://www.electracentelles.cat/tarifes-electracomercial/",
+      "checked_at": "2026-12-16T12:41:49+01:00",
+      "note": "segments: la web no dice a qué tipo de cliente vende."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Tarifa 2.0TD publicada.",
+  "checked_at": "2026-12-16T12:41:49+01:00",
+  "requests": 4
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iberdrola-servicios-energeticos",
+  "name": "IBERDROLA SERVICIOS ENERGETICOS, S.A.U.",
+  "tax_id": "A85957520",
+  "census_entries": [
+    {
+      "code": "R2-726",
+      "status": "active",
+      "registered_at": "2018-07-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.iberdrolasen.es",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "website_down",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.iberdrolasen.es",
+  "evidence": [
+    {
+      "url": "https://www.iberdrolasen.es",
+      "note": "La web del censo no responde (curl, navegador y lector web)."
+    },
+    {
+      "url": "https://www.iberdrolasen.es",
+      "checked_at": "2026-12-16T13:40:19+01:00",
+      "note": "segments: no se encontró nada; la web no responde."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:40:19+01:00",
+  "requests": 8
+}

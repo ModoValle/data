@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "iberdrola",
+  "name": "IBERDROLA CLIENTES, S.A.U.",
+  "tax_id": "A95758389",
+  "census_entries": [
+    {
+      "code": "R2-515",
+      "status": "active",
+      "registered_at": "2014-05-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.iberdrola.es",
+  "website": "https://www.iberdrola.es/",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.iberdrola.es/luz",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.iberdrola.es/luz",
+  "evidence": [
+    {
+      "url": "https://www.iberdrola.es/luz",
+      "note": "'Tarifas y Planes de Luz Iberdrola': Plan Online, Plan Súper Tranquilidad, Plan Online 3 Periodos, Plan Volver...; p. ej. 'Precio de energía: Las 24 horas del día · Precio sin descuento (sin impuestos): 0.219867 €/kWh'."
+    },
+    {
+      "url": "https://www.iberdrola.es/",
+      "note": "Portada 'Tarifas y ofertas de luz, gas y electricidad - Iberdrola', 'Planes de luz que se adaptan al ritmo de tu hogar'. Con curl desde el box devuelve 403 (Akamai 'Access Denied'); leída con el lector web."
+    },
+    {
+      "url": "https://www.iberdrola.es/empresas",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: portada 'La compañía energética líder para hogares'; /empresas 'Ofertas de luz, electricidad y gas para empresas'. Leído con el lector web el 2026-12-16 (la página guardada era un 403)."
+    }
+  ],
+  "conditions": "Precios mostrados sin y con impuestos (selector). La web bloquea peticiones curl (403) pero es legible con otros lectores.",
+  "checked_at": "2026-12-16T11:41:10+01:00",
+  "requests": 8,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

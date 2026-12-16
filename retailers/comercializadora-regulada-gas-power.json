@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "comercializadora-regulada-gas-power",
+  "name": "COMERCIALIZADORA REGULADA, GAS & POWER, S.A.",
+  "tax_id": "A65067332",
+  "census_entries": [
+    {
+      "code": "R2-356",
+      "status": "active",
+      "registered_at": "2009-10-20",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.comercializadoraregulada.es",
+  "website": "https://www.comercializadoraregulada.es/regulada",
+  "scope": [
+    "N"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
+  "evidence": [
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
+      "note": "Comercializadora regulada (Grupo Naturgy): PVPC, cuyos precios remite a REE; no publica precios propios."
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
+      "checked_at": "2026-12-16T12:56:39+01:00",
+      "note": "segments: 'Tarifa regulada de luz para consumidores conectados a baja tensión y con una potencia contratada igual o inferior a 10 kW'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": "Comercializadora de referencia.",
+  "checked_at": "2026-12-16T12:56:39+01:00",
+  "requests": 2
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "inargy-spot",
+  "name": "INARGY SPOT, S.L.U.",
+  "tax_id": "B55442214",
+  "census_entries": [
+    {
+      "code": "R2-1064",
+      "status": "active",
+      "registered_at": "2024-09-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.inargy.com",
+  "website": "https://www.inargy.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.inargy.com/",
+  "evidence": [
+    {
+      "url": "https://www.inargy.com/",
+      "note": "'Inargy Investments — IA para los mercados energéticos'; 'especializándonos en la predicción del mercado spot eléctrico'; traders y analistas. Sin oferta minorista. Leída con el lector web (HTML casi vacío, JS)."
+    },
+    {
+      "url": "https://www.inargy.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró nada; empresa de análisis/trading de mercados, sin venta minorista."
+    }
+  ],
+  "conditions": "Sin oferta de suministro a clientes finales.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

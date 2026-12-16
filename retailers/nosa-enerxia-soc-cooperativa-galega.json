@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nosa-enerxia-soc-cooperativa-galega",
+  "name": "NOSA ENERXIA SOC COOPERATIVA GALEGA",
+  "tax_id": "F94090792",
+  "census_entries": [
+    {
+      "code": "R2-582",
+      "status": "active",
+      "registered_at": "2015-02-16",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.nosaenerxia.com/es",
+  "website": "https://nosaenerxia.gal/es/tarifas/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
+  "prices_format": "html",
+  "prices_include_taxes": false,
+  "evidence_url": "https://www.nosaenerxia.com/es",
+  "evidence": [
+    {
+      "url": "https://www.nosaenerxia.com/es",
+      "note": "La web del censo no responde (curl, navegador y lector web)."
+    },
+    {
+      "url": "https://nosaenerxia.gal/es/aviso-legal/",
+      "note": "Web encontrada por búsqueda: el aviso legal dice 'NOSA ENERXIA SOCIEDADE COOPERATIVA GALEGA' y 'Número de IVA: F94090792', mismo NIF que el censo (F94090792)."
+    },
+    {
+      "url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
+      "note": "'Hogar y negocios Tarifa trimestral 2.0TD': energía P1 0,334069 / P2 0,246375 / P3 0,199718 €/kWh; 'No incluye alquiler de contador, impuesto de electricidad, IVA'. Menú 'Asóciate' y 'Contrata' por separado; no se dice que haya que ser socio."
+    },
+    {
+      "url": "https://www.nosaenerxia.com/es",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: 'Hogar y negocios (Tarifa 2.0TD)'; Empresas 3.0TD."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 8
+}

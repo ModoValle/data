@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "suministros-propios",
+  "name": "SUMINISTROS PROPIOS ENERGIA, S.L.U.",
+  "tax_id": "B22714836",
+  "census_entries": [
+    {
+      "code": "R2-1119",
+      "status": "active",
+      "registered_at": "2025-11-18",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://missuministros.es",
+  "website": "https://missuministros.es/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://missuministros.es/",
+  "evidence": [
+    {
+      "url": "https://missuministros.es/",
+      "note": "'Suministros Propios: tu comercializadora de luz con condiciones claras'; 'Contratamos tu luz con condiciones claras, sin permanencia'. No dice a qué tipo de cliente vende ni publica precios. /preguntas-frecuentes da 404."
+    },
+    {
+      "url": "https://missuministros.es/",
+      "checked_at": "2026-12-16T12:32:09+01:00",
+      "note": "segments: la web no dice a quién vende."
+    }
+  ],
+  "conditions": "Segunda revisión dentro del lote: FAQ 404; sin más datos.",
+  "checked_at": "2026-12-16T12:32:09+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "zeta-enerxia",
+  "name": "ZETA ENERXÍA GALEGA, S.L.",
+  "tax_id": "B70785100",
+  "census_entries": [
+    {
+      "code": "R2-1033",
+      "status": "active",
+      "registered_at": "2024-06-07",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://www.zetaenerxia.com/",
+  "website": "https://www.zetaenerxia.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
+  "prices_format": "html",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
+  "evidence": [
+    {
+      "url": "https://www.zetaenerxia.com/tarifas-fogares/",
+      "note": "Tarifas Fogares (Fixa, Indexada, Fixa por periodos) 'para fogares e pequenos negocios'; sin ningún precio numérico."
+    },
+    {
+      "url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
+      "note": "Particulares: potencia P1 0,061375 €/kW/día, P2 0,002128 €/kW/día (precio BOE). \"Que é a marxe de comercialización de Zeta?... Aplicamos entre un 15-20% sobre o custo do kWh\". El margen se publica solo como rango (15-20 %), no como precio concreto; un rango no cuenta como precio publicado (decisión CTO 2026-12-16)."
+    },
+    {
+      "url": "https://www.zetaenerxia.com/tarifas-fogares/",
+      "checked_at": "2026-12-16T12:16:26+01:00",
+      "note": "segments: menú Tarifas 'Fogares | Empresas | Gran Consumidor'."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16: indexada con margen publicado solo como rango (15-20 %) sobre el precio de mercado; potencia publicada a precio BOE. Clasificada no_public_prices porque un rango no es un precio.",
+  "checked_at": "2026-12-16T11:50:23+01:00",
+  "requests": 5,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

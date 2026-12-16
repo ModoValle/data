@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "next-energy-plus",
+  "name": "NEXT ENERGY PLUS, S.L.",
+  "tax_id": "B19865534",
+  "census_entries": [
+    {
+      "code": "R2-1070",
+      "status": "active",
+      "registered_at": "2025-02-26",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.nextenergyplus.com",
+  "website": "https://www.nextenergyplus.com/",
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.nextenergyplus.com/",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.nextenergyplus.com/",
+  "evidence": [
+    {
+      "url": "https://www.nextenergyplus.com/",
+      "note": "'Tarifas de luz · hasta 15 kW'; Tarifa Indexada 'Precio de mercado + 0,030 €/kWh de cuota de gestión'; 'Precio Fijo 24 h 0,221€/kWh'; opción 'Incluir impuestos (precios sin impuestos)'. curl devolvió 429; leída con el lector web."
+    },
+    {
+      "url": "https://www.nextenergyplus.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: 'A precio de mercado o con un precio fijo, para hogares y negocios'."
+    }
+  ],
+  "conditions": "Indexada con cuota de gestión propia publicada.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 3,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}

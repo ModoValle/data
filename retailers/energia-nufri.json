@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "energia-nufri",
+  "name": "ENERGIA NUFRI SL",
+  "tax_id": "B25821356",
+  "census_entries": [
+    {
+      "code": "R2-676",
+      "status": "active",
+      "registered_at": "2017-06-21",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.energianufri.com",
+  "website": "https://www.energianufri.com/es",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://www.energianufri.com/es",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.energianufri.com/es",
+  "evidence": [
+    {
+      "url": "https://www.energianufri.com/es",
+      "note": "'Nuestras tarifas de luz para el hogar': tres tramos desde 0,130 €/kWh (P1 0,250912 / P2 0,165234 / P3 0,130031 €/kWh); mismo precio todo el día 0,178 €/kWh; 'Ver precios con impuestos'."
+    },
+    {
+      "url": "https://www.energianufri.com/es",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: 'tarifas de luz para el hogar'."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 1
+}

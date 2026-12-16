@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "drk-energy",
+  "name": "DRK ENERGY, S.L",
+  "tax_id": "B86863610",
+  "census_entries": [
+    {
+      "code": "R2-604",
+      "status": "active",
+      "registered_at": "2015-12-29",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.drkenergia.es",
+  "website": "https://drk.es/",
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://drk.es/",
+  "evidence": [
+    {
+      "url": "https://drk.es/",
+      "note": "drkenergia.es redirige a drk.es. 'Hogar | Luz y gas explicados con claridad'; 'El precio del kWh se acuerda según las condiciones de tu propuesta'; sin precios publicados."
+    },
+    {
+      "url": "https://drk.es/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: Hogar, autónomos y PYME, Empresa."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 1
+}

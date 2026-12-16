@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "hidrobesora-servicios",
+  "name": "HIDROBESORA SERVICIOS, S.L.",
+  "tax_id": "B12979605",
+  "census_entries": [
+    {
+      "code": "R2-651",
+      "status": "active",
+      "registered_at": "2017-02-03",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.hidrobesoraservicios.es",
+  "website": "https://www.hidrobesoraservicios.es/",
+  "scope": [
+    "V"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.hidrobesoraservicios.es/",
+  "evidence": [
+    {
+      "url": "https://www.hidrobesoraservicios.es/",
+      "note": "Tienda online casi vacía ('Tarifas', 'La Empresa') sin contenido sobre clientes ni precios."
+    },
+    {
+      "url": "https://www.hidrobesoraservicios.es/",
+      "checked_at": "2026-12-16T13:19:00+01:00",
+      "note": "segments: sin contenido."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:19:00+01:00",
+  "requests": 3
+}

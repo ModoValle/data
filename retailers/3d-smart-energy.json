@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "3d-smart-energy",
+  "name": "3D SMART ENERGY, S.L.",
+  "tax_id": "B06864623",
+  "census_entries": [
+    {
+      "code": "R2-901",
+      "status": "active",
+      "registered_at": "2021-12-08",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "www.3denergia.com",
+  "website": "https://3denergia.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://3denergia.com/",
+  "evidence": [
+    {
+      "url": "https://3denergia.com/",
+      "note": "'Para tu hogar: Cuéntanos tus necesidades y nuestro equipo estudiará que tarifa te conviene.'; también negocio. Sin precios."
+    },
+    {
+      "url": "https://3denergia.com/",
+      "checked_at": "2026-12-16T13:53:40+01:00",
+      "note": "segments: 'Para tu hogar' y negocio."
+    }
+  ],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": "2026-12-16T13:53:40+01:00",
+  "requests": 1
+}

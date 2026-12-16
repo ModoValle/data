@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "nordwesten-energie",
+  "name": "NORDWESTEN ENERGIE, S.L.",
+  "tax_id": "B70455019",
+  "census_entries": [
+    {
+      "code": "R2-1076",
+      "status": "active",
+      "registered_at": "2024-10-01",
+      "deregistered_at": null
+    }
+  ],
+  "census_website": "https://nwenergie.com/",
+  "website": "https://nwenergie.com/",
+  "scope": [
+    "P"
+  ],
+  "status": "active",
+  "sells_to_households": "unclear",
+  "unclear_reason": "not_stated",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://nwenergie.com/",
+  "evidence": [
+    {
+      "url": "https://nwenergie.com/",
+      "note": "'Nordwesten Energie, S.L., nace en 2015 en Galicia como una empresa de asesoramiento energético para residencial, pymes y grandes empresa'; no dice que comercialice suministro ni publica tarifas. Leída con el lector web (HTML casi vacío, JS)."
+    },
+    {
+      "url": "https://nwenergie.com/",
+      "checked_at": "2026-12-16T12:25:49+01:00",
+      "note": "segments: no se encontró suministro a la venta; 'residencial, pymes y grandes empresa' se refiere a asesoramiento energético."
+    }
+  ],
+  "conditions": "Segunda revisión 2026-12-16.",
+  "checked_at": "2026-12-16T12:25:49+01:00",
+  "requests": 2,
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null
+}
