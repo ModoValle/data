@@ -30,7 +30,7 @@
   "segments": [
     "households"
   ],
-  "prices_url": "https://buala.es/",
+  "prices_url": "https://buala.es/luz/",
   "prices_format": "html",
   "prices_include_taxes": "unknown",
   "evidence_url": "https://buala.es/",
@@ -43,6 +43,11 @@
       "url": "https://buala.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
       "note": "segments: talks about homes and the household; doubtful."
+    },
+    {
+      "url": "https://buala.es/luz/",
+      "checked_at": "2026-12-16T16:00:10+01:00",
+      "note": "Household price page 'Tarifas de luz': 'Precio de luz estable 0,1699€/kWh'; 'Precio de luz de mercado' Valle 0,12 €/kWh, Llano 0,16 €/kWh, Punta 0,23 €/kWh; '*Precios antes de impuestos y otros cargos.'"
     }
   ],
   "membership_required": null,

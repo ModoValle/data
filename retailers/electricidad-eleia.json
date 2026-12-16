@@ -31,7 +31,7 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://www.eleiaenergia.com/",
+  "prices_url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
   "prices_format": "html",
   "prices_include_taxes": "selectable",
   "evidence_url": "https://www.eleiaenergia.com/",
@@ -49,6 +49,11 @@
       "url": "https://www.eleiaenergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 'Para tu hogar'; 'Empresas'."
+    },
+    {
+      "url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
+      "checked_at": "2026-12-16T15:34:27+01:00",
+      "note": "Household price page 'Contrata luz y gas para tu hogar': 'Precio único 24 h'; 'Precios sin impuestos · Válidas en todo el territorio nacional excepto Ceuta y Melilla'; 'Con impuestos' option."
     }
   ],
   "membership_required": null,

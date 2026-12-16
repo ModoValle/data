@@ -23,7 +23,7 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://inerenergia.es/",
+  "prices_url": "https://inerenergia.es/luz/hogar",
   "prices_format": "html",
   "prices_include_taxes": "unknown",
   "evidence_url": "https://inerenergia.es/",
@@ -36,6 +36,11 @@
       "url": "https://inerenergia.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 'Particular Empresa'."
+    },
+    {
+      "url": "https://inerenergia.es/luz/hogar",
+      "checked_at": "2026-12-16T15:58:23+01:00",
+      "note": "Household price page /luz/hogar (prices rendered with JavaScript; read with a browser on 2026-12-16): Tarifa 2.0 TD 'TRANQUILIDAD' 0,1986 €/kWh, 'LA CLÁSICA', 'A PRECIO DE COSTE'."
     }
   ],
   "membership_required": null,
