@@ -83,7 +83,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Tarifas vigentes hasta el 30 de septiembre de 2026 | 'No hay permanencia en ninguna de nuestras tarifas domésticas.' 'Precios con impuestos aplicados para Península.' The stated validity end (30 September 2026) is earlier than the reading date, but the tariffs are still listed. 'AUTOCONSUMO  Batería Virtual y Compensación de excedentes a  – 0,07 €/kwh'.",
+  "conditions": "Tarifas vigentes hasta el 30 de septiembre de 2026 | 'No hay permanencia en ninguna de nuestras tarifas domésticas.' 'Precios con impuestos aplicados para Península.' The stated validity end (30 September 2026) had already passed when the page was checked, but the tariffs are still listed. 'AUTOCONSUMO  Batería Virtual y Compensación de excedentes a  – 0,07 €/kwh'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

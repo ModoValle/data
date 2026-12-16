@@ -92,7 +92,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Tariff name not shown as a product name on the static page; power values not visible in the static page.",
+  "conditions": "Tariff name not shown as a product name on the page; power values not visible on the page.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

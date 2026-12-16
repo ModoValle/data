@@ -45,7 +45,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'Precios de referencia'. 'Estos son los precios base de nuestra tarifa fija 2.0 TD. Son un punto de partida'. Columns labelled 'Precio EP', 'Precio ELL', 'Precio EV' (c.€/kWh), recorded as P1, P2, P3. 'Sin franjas horarias.'",
+      "text": "'Precios de referencia'. 'Estos son los precios base de nuestra tarifa fija 2.0 TD. Son un punto de partida'. Columns labelled 'Precio EP', 'Precio ELL', 'Precio EV' (c.€/kWh), stored as P1, P2, P3. 'Sin franjas horarias.'",
       "source_url": "https://epacenergia.es/particulares/"
     },
     {
@@ -89,7 +89,7 @@
   "bundle": null,
   "conditions": "'Tarifas personalizadas.' 'contacte con uno de nuestros gestores y estudiaremos su caso para ofrecerle una propuesta personalizada que mejore estos precios.'",
   "unusual": true,
-  "unusual_reason": "personalised price after a study; reference prices only; power in c.EUR/kW with no period; tariff described as without time bands but lists three energy prices; Power price published in EUR/kW without a time period",
+  "unusual_reason": "personalised price after a study; reference prices only; power in c.EUR/kW with no period; tariff described as without time bands but lists three energy prices",
   "valid_from": null,
   "valid_to": null,
   "checked_at": "2026-12-16T16:00:04+01:00",

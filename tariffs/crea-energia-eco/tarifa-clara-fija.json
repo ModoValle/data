@@ -62,7 +62,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "No prices published: 'Solo tienes que llamarnos. En CreaEnergia te prepararemos una oferta de luz a precio fijo teniendo en cuenta las características de tu suministro.' Read with a browser 2026-12-16 16:13: no prices and no 'Potencia' tab; phone-only page. Prices not_published.",
+  "conditions": "No prices published: 'Solo tienes que llamarnos. En CreaEnergia te prepararemos una oferta de luz a precio fijo teniendo en cuenta las características de tu suministro.' The page shows no prices and no 'Potencia' tab; prices are only given by phone. Prices not published.",
   "unusual": true,
   "unusual_reason": "price personalised after talking with the retailer",
   "valid_from": null,

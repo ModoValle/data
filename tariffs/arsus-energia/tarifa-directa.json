@@ -94,7 +94,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Fee '4,90 € + IVA/mes' (with taxes 5,17 EUR), 'hasta potencias de 10 kW'. Power: 'Periodo Punta-Llano: 0,0069543 €/kW día. (0,073385 Impuestos* Incluidos)' and 'Periodo Valle: 0,003679 €/kW día. (0,003882 Impuestos* Incluidos)'; the with-tax figure 0,073385 does not match 0,0069543. Punta-Llano recorded as P1, Valle as P2. '*Precios actualizados según Resolución de 15 de diciembre de 2022'. Dates on the page: reference prices 'para el mes de MARZO-2023', power '*Precios actualizados según Resolución de 15 de diciembre de 2022'. The page does not state that the tariff is current, so status is unknown. Published values kept.",
+  "conditions": "Fee '4,90 € + IVA/mes' (with taxes 5,17 EUR), 'hasta potencias de 10 kW'. Power: 'Periodo Punta-Llano: 0,0069543 €/kW día. (0,073385 Impuestos* Incluidos)' and 'Periodo Valle: 0,003679 €/kW día. (0,003882 Impuestos* Incluidos)'; the with-tax figure 0,073385 does not match 0,0069543. Punta-Llano stored as P1, Valle as P2. '*Precios actualizados según Resolución de 15 de diciembre de 2022'. Dates on the page: reference prices 'para el mes de MARZO-2023', power '*Precios actualizados según Resolución de 15 de diciembre de 2022'. The page does not state that the tariff is current, so status is unknown. Published values kept.",
   "unusual": true,
   "unusual_reason": "Doubtful data: conflicting power figures; the page text on the 2.0TD change is dated around 2021-2023.",
   "valid_from": null,

@@ -72,7 +72,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices read with a browser 2026-12-16 16:14 from the 'Ver precios' modal, 'Ver precios con impuestos' switch off (without taxes).",
+  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices are shown in the 'Ver precios' modal, with the 'Ver precios con impuestos' switch off (without taxes).",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

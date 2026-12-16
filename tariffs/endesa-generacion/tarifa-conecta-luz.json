@@ -105,7 +105,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Links from the homepage to /content/ paths were not followed because robots.txt disallows them.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

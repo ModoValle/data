@@ -100,7 +100,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Cuota de gestión 0,123 €/día'. 'Importes sin impuestos.' 'Pulso: potencia por kW y 30 días.' Power periods labelled 'P1 · Punta' and 'P2 · Valle'. No separate conditions page for Pulso was read, so permanence is not_published.",
+  "conditions": "'Cuota de gestión 0,123 €/día'. 'Importes sin impuestos.' 'Pulso: potencia por kW y 30 días.' Power periods labelled 'P1 · Punta' and 'P2 · Valle'. Permanence is not published.",
   "unusual": true,
   "unusual_reason": "Power price unit as published (\"EUR/kW/30 days\") is not a known power unit; stored as unknown",
   "valid_from": null,

@@ -16,7 +16,7 @@
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
-    "unit": "eur_kw_no_period",
+    "unit": null,
     "p1": null,
     "p2": null
   },
@@ -35,7 +35,7 @@
         "p3": 0.1229
       },
       "power_price": {
-        "unit": "eur_kw_no_period",
+        "unit": null,
         "p1": null,
         "p2": null
       }
@@ -105,9 +105,9 @@
     }
   ],
   "bundle": null,
-  "conditions": "Power price table header present but values not in static HTML.",
-  "unusual": true,
-  "unusual_reason": "Power price published in EUR/kW without a time period",
+  "conditions": "Power price table header present but values not shown on the page.",
+  "unusual": false,
+  "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
   "checked_at": "2026-12-16T15:28:17+01:00",

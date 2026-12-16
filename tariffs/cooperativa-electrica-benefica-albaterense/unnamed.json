@@ -80,15 +80,15 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
-      "condition": "not_published",
+      "condition": "Condition not published.",
       "evidence": null
     }
   ],
   "bundle": null,
-  "conditions": "No tariff name published. Power term components: current tolls and charges plus 'Margen comercial (€/kW año): - Tarifa 2.0TD P1: 11,713791 P2: 5,950559'; the full power price is not published. '* A los conceptos indicados, esta comercializadora puede aplicar descuentos promocionales que pueden variar con el tiempo'. Supply for cooperative members. The general conditions PDF could not be read as text (non-standard font encoding).",
+  "conditions": "No tariff name published. Power term components: current tolls and charges plus 'Margen comercial (€/kW año): - Tarifa 2.0TD P1: 11,713791 P2: 5,950559'; the full power price is not published. '* A los conceptos indicados, esta comercializadora puede aplicar descuentos promocionales que pueden variar con el tiempo'. Supply for cooperative members.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -94,7 +94,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'una pequeña cuota de 5,89 + IVA' per month. 'Sin permanencia'. Power prices are behind a 'Potencia' tab and are not in the static HTML. Overview page names it 'Tarifa clara, \"a tu ritmo\"'. Read with a browser 2026-12-16 16:14. Power (Potencia tab): Punta 0.0830 and Valle 0.0105 €/kW día; in the Potencia tab the middle card, labelled 'Llano', repeats the Llano energy figure (0.2631 €/kWh, con impuestos 0.334) instead of a power price.",
+  "conditions": "'una pequeña cuota de 5,89 + IVA' per month. 'Sin permanencia'. Power prices are behind a 'Potencia' tab and are not shown on the page. Overview page names it 'Tarifa clara, \"a tu ritmo\"'. Power (Potencia tab): Punta 0.0830 and Valle 0.0105 €/kW día; in the Potencia tab the middle card, labelled 'Llano', repeats the Llano energy figure (0.2631 €/kWh, con impuestos 0.334) instead of a power price.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

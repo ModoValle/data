@@ -117,7 +117,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Same terms for 'Hasta 10 KW' and 'Entre 10KW y 15KW de potencia'. Monthly fixed fee: '4,00 €. (5,09 €. impuestos incluidos) para los socios de la Cooperativa' and '5,00 €. (6,36 €. Impuestos incluidos) para los terceros no socios'; fee depends on membership, so fixed_fee is not_published. 'Al precio resultante del término de energía le serán de aplicación los impuestos vigentes'. 'No se establece periodo de permanencia'. Power term not published. For more than 15 kW the page gives 'MARGEN COMERCIAL DE 0,015 €/Kwh' (not 2.0TD household).",
+  "conditions": "Same terms for 'Hasta 10 KW' and 'Entre 10KW y 15KW de potencia'. Monthly fixed fee: '4,00 €. (5,09 €. impuestos incluidos) para los socios de la Cooperativa' and '5,00 €. (6,36 €. Impuestos incluidos) para los terceros no socios'; fee depends on membership, so no single fee is published. 'Al precio resultante del término de energía le serán de aplicación los impuestos vigentes'. 'No se establece periodo de permanencia'. Power term not published. For more than 15 kW the page gives 'MARGEN COMERCIAL DE 0,015 €/Kwh' (not 2.0TD household).",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

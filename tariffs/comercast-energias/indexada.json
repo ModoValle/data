@@ -99,7 +99,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Management fee depends on consumption: 'Gestión ≥ 65 kWh 4,75 €/mes', 'Gestión < 65 kWh 3,75 €/mes', 'Jubilados 3,75 €/mes'; fixed_fee left not_published because it is not a single value. 'Precios sin IVA. Todas nuestras tarifas de hogar son sin permanencia.' The solar tariff 'Solar Autoconsumo' says 'Nuevas altas temporalmente pausadas'. The page also says 'Las condiciones habituales tienen una duración de 12 meses.'",
+  "conditions": "Management fee depends on consumption: 'Gestión ≥ 65 kWh 4,75 €/mes', 'Gestión < 65 kWh 3,75 €/mes', 'Jubilados 3,75 €/mes'; the fee is not a single value, so it is not stored as a fee. 'Precios sin IVA. Todas nuestras tarifas de hogar son sin permanencia.' The solar tariff 'Solar Autoconsumo' says 'Nuevas altas temporalmente pausadas'. The page also says 'Las condiciones habituales tienen una duración de 12 meses.'",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

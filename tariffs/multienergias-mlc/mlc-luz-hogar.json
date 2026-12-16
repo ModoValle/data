@@ -101,7 +101,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "descuento especial (amount not_published)"
+        "text": "descuento especial (amount not published)"
       },
       "restricted_to_tariffs": null,
       "condition": "por contratar Luz + Gas",

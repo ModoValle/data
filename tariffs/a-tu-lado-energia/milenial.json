@@ -80,7 +80,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Selecciona una fecha para ver los precios válidos desde 01/07/2026'; 'El precio de la tarifa se actualiza cada tres meses' | Up to 15 kW. Prices shown are those valid from 01/07/2026. sells_gas=false: no household gas offer found on the pages read.",
+  "conditions": "'Selecciona una fecha para ver los precios válidos desde 01/07/2026'; 'El precio de la tarifa se actualiza cada tres meses' | Up to 15 kW. Prices shown are those valid from 01/07/2026. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": "2026-07-01",

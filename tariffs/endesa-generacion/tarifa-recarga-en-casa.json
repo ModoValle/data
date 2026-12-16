@@ -118,12 +118,12 @@
         "text": "-30% fee"
       },
       "restricted_to_tariffs": null,
-      "condition": "not_published",
+      "condition": "Condition not published.",
       "evidence": null
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Links from the homepage to /content/ paths were not followed because robots.txt disallows them. Daily fee 0,8219 EUR/day without taxes for up to 216,99 kWh per 30-day cycle, from the page footnote about contracting until 14/07/2026; excess kWh billed separately.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Daily fee 0,8219 EUR/day without taxes for up to 216,99 kWh per 30-day cycle, from the page footnote about contracting until 14/07/2026; excess kWh billed separately.",
   "unusual": true,
   "unusual_reason": "daily fee for an energy allowance (up to 216,99 kWh per 30-day cycle)",
   "valid_from": null,

@@ -105,7 +105,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "Esta tarifa es una promoción especial que está sujeta a la contratación con facturación digital",

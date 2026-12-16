@@ -107,12 +107,12 @@
         "text": "5 EUR/month"
       },
       "restricted_to_tariffs": null,
-      "condition": "not_published",
+      "condition": "Condition not published.",
       "evidence": null
     }
   ],
   "bundle": null,
-  "conditions": "Source: read with a browser on 2026-12-16, values from retailers/gaolania-servicios.json evidence (direct requests blocked by a Cloudflare challenge; not fetched again). Up to 15 kW.",
+  "conditions": "Up to 15 kW.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -81,7 +81,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Precios fijos durante 12 meses' | Price page has a 'Con impuestos' toggle; the static page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
+  "conditions": "'Precios fijos durante 12 meses' | Price page has a 'Con impuestos' toggle; the page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
   "unusual": true,
   "unusual_reason": "surplus price depends on whether the solar installation is bought from the retailer",
   "valid_from": null,

@@ -76,7 +76,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "place in an active solar neighbourhood and distributor confirmation",
@@ -84,7 +84,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Price pages have a 'Precios con impuestos' toggle and a footnote describing 'Los precios sin impuestos'; the toggle is labelled 'Precios con impuestos' (action to show prices with taxes), and the footnote describes 'Los precios sin impuestos', so the figures shown by default are without taxes. Site shared by several group retailers. Site visalia.es shared with Visalia Energía; the census website of this retailer redirects to visalia.es, so the Visalia household tariffs are recorded here too.",
+  "conditions": "Price pages have a 'Precios con impuestos' toggle and a footnote describing 'Los precios sin impuestos'; the toggle is labelled 'Precios con impuestos' (action to show prices with taxes), and the footnote describes 'Los precios sin impuestos', so the figures shown by default are without taxes. Site shared by several group retailers. Site visalia.es shared with Visalia Energía; the website of this retailer redirects to visalia.es, so the Visalia household tariffs are listed for this retailer too.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

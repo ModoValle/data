@@ -37,13 +37,13 @@
   "indexed": {
     "index": "other",
     "margin_eur_kwh": null,
-    "formula_text": "margin: 0.01982 EUR/kWh ('Nuestro margen de gestión en el precio por energía es de solo 0,01982 €/kWh') | 'se fijará cada hora en función de los precios de mercado'. Browser shows Punta (P1) 0,317845, Llano (P2) 0,212758, Valle (P3) 0,203540 €/kWh without taxes; no reference period is stated for these figures."
+    "formula_text": "Margin: 0.01982 EUR/kWh ('Nuestro margen de gestión en el precio por energía es de solo 0,01982 €/kWh') | 'se fijará cada hora en función de los precios de mercado'. The page shows Punta (P1) 0,317845, Llano (P2) 0,212758, Valle (P3) 0,203540 €/kWh without taxes; no reference period is stated for these figures."
   },
   "price_notes": [
     {
       "field": "/energy_price_eur_kwh",
       "kind": "formula",
-      "text": "'se fijará cada hora en función de los precios de mercado'. Browser shows Punta (P1) 0,317845, Llano (P2) 0,212758, Valle (P3) 0,203540 €/kWh without taxes; no reference period is stated for these figures.",
+      "text": "'se fijará cada hora en función de los precios de mercado'. The page shows Punta (P1) 0,317845, Llano (P2) 0,212758, Valle (P3) 0,203540 €/kWh without taxes; no reference period is stated for these figures.",
       "source_url": "https://www.barcelonaenergia.cat/es/tarifa-variable"
     }
   ],
@@ -77,7 +77,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Brand Barcelona Energia. Read with a browser 2026-12-16 16:17 on both https://www.barcelonaenergia.cat/es/tarifa-variable and https://www.barcelonaenergia.cat/es/tarifas-ciudadanas: same figures. Toggle 'Incluir impuestos (IE 5,1127% - IVA 21%)' off, so figures without taxes. 'Sin permanencia ni penalizaciones'.",
+  "conditions": "Brand Barcelona Energia. Toggle 'Incluir impuestos (IE 5,1127% - IVA 21%)' off, so figures without taxes. 'Sin permanencia ni penalizaciones'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

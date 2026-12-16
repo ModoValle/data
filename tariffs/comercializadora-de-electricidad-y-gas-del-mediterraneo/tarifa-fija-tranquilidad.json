@@ -80,7 +80,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "Descuento con factura electrónica",
@@ -102,7 +102,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "'Precio constante durante 1 año.' | For supplies under 15 kW. Taxes: terms page says 'Todas las tarifas se verán incrementadas con el importe correspondiente a los impuestos vigentes'. 'Sin permanencia'. Conflicts: the same page headline says 'Precio fijo durante 5 años' while the tariff card says 'Precio constante durante 1 año.'; https://www.energiasdelmediterraneo.es/hogares/ shows this tariff with power Punta 0,156193 and Valle 0,052078 EUR/kW-día. Home page https://www.energiasdelmediterraneo.es/ also says 'Precio fijo o indexado (tú eliges)', but no indexed household tariff is published on the pages read.",
+  "conditions": "'Precio constante durante 1 año.' | For supplies under 15 kW. Taxes: terms page says 'Todas las tarifas se verán incrementadas con el importe correspondiente a los impuestos vigentes'. 'Sin permanencia'. Conflicts: the same page headline says 'Precio fijo durante 5 años' while the tariff card says 'Precio constante durante 1 año.'; https://www.energiasdelmediterraneo.es/hogares/ shows this tariff with power Punta 0,156193 and Valle 0,052078 EUR/kW-día. Home page https://www.energiasdelmediterraneo.es/ also says 'Precio fijo o indexado (tú eliges)', but no indexed household tariff is published on the pages.",
   "unusual": true,
   "unusual_reason": "conflicting figures on the same site",
   "valid_from": null,

@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'una única tarifa para todos'. Tax toggle 'Sin impuestos | Con impuestos', default without taxes. With taxes: power 0.084680 / 0.003812, margin 0.165 EUR/day. Power unit printed '€ Kw/dia'. Margin: 'Este es nuestro margen'. Peak hours printed 'de 18:00 a 02:00'. 'no vamos a exigirte tiempo mínimo de permanencia'. No household gas offer found on the pages read.",
+  "conditions": "'una única tarifa para todos'. Tax toggle 'Sin impuestos | Con impuestos', default without taxes. With taxes: power 0.084680 / 0.003812, margin 0.165 EUR/day. Power unit printed '€ Kw/dia'. Margin: 'Este es nuestro margen'. Peak hours printed 'de 18:00 a 02:00'. 'no vamos a exigirte tiempo mínimo de permanencia'. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

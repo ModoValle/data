@@ -80,7 +80,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Read with a browser 2026-12-16 16:15. Power 'Terme fix en punta i vall' 0,076712 €/kW dia. Tax label 'Preus amb impostos', but the footnote says 'Els preus inclouen tots els costos regulats* excepte impost elèctric, lloguer d’equip de mesura, finançament del bo social (... 0,012742€/dia, impostos no inclosos), i IVA.'; taxes_included set per the footnote. 'Sense permanència.'",
+  "conditions": "Power 'Terme fix en punta i vall' 0,076712 €/kW dia. Tax label 'Preus amb impostos', but the footnote says 'Els preus inclouen tots els costos regulats* excepte impost elèctric, lloguer d’equip de mesura, finançament del bo social (... 0,012742€/dia, impostos no inclosos), i IVA.'; the tax basis follows the footnote. 'Sense permanència.'",
   "unusual": true,
   "unusual_reason": "doubtful data: tariff page shows 0,144757 €/kWh while the home page shows 0,119995 €/kWh; the price label says \"Preus amb impostos\" but the footnote excludes electricity tax and VAT",
   "valid_from": null,

@@ -77,7 +77,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Links from the homepage to /content/ paths were not followed because robots.txt disallows them.Personalised monthly fee, amount not published. No lock-in when contracted on the website.",
+  "conditions": "Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Personalised monthly fee, amount not published. No lock-in when contracted on the website.",
   "unusual": true,
   "unusual_reason": "personalised flat monthly fee",
   "valid_from": null,

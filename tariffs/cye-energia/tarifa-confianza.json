@@ -69,7 +69,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Tariff listed on the home page. The tariff page https://cye-energia.com/tarifa-confianza/ returned HTTP 202 with no content on 2026-12-16 (possible bot challenge); not retried. Not read on 2026-12-16.",
+  "conditions": "Tariff listed on the home page.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -83,7 +83,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Domestic contracts. Power labelled 'Cost potència anual', shown as '€/kW' (with 21% IVA 41,39 / 12,38). Surplus: 'Catgas Energia et paga els teus excedents a un preu únic de 0,0484 €/kWh (0,040 €/kWh + 21% IVA)'. The 'Gas + Llum' combo pages show the same electricity prices, so no pack row. 'Des de l'1 de juny de 2026, l'IVA torna al 21%'.",
+  "conditions": "Domestic contracts. Power labelled 'Cost potència anual', shown as '€/kW' (with 21% IVA 41,39 / 12,38). Surplus: 'Catgas Energia et paga els teus excedents a un preu únic de 0,0484 €/kWh (0,040 €/kWh + 21% IVA)'. The 'Gas + Llum' combo pages show the same electricity prices. 'Des de l'1 de juny de 2026, l'IVA torna al 21%'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

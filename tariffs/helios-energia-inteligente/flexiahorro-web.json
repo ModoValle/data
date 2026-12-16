@@ -84,7 +84,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "disponible exclusivamente para contrataciones online",
@@ -92,7 +92,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "'sin ningún tipo de permanencia ni penalización'. No household gas offer found on the pages read.",
+  "conditions": "'sin ningún tipo de permanencia ni penalización'. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

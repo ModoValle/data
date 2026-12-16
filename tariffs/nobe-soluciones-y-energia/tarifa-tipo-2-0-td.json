@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Para contratos de luz con potencia de hasta 15 kW.' Same energy price in p1, p2 and p3. 'Precio sin impuestos' recorded; with taxes 0,202950 EUR/kWh and 0,135897 / 0,059237 EUR/kW/day. Power unit printed '€/kWdía'. A 'Tarifa Personalizada' is offered after a free study, without prices. No household gas offer found on the pages read.",
+  "conditions": "'Para contratos de luz con potencia de hasta 15 kW.' Same energy price in p1, p2 and p3. 'Precio sin impuestos' is the stored value; with taxes 0,202950 EUR/kWh and 0,135897 / 0,059237 EUR/kW/day. Power unit printed '€/kWdía'. A 'Tarifa Personalizada' is offered after a free study, without prices. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -69,7 +69,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Precio garantizado 12 meses | 'Sin permanencia'. Power prices and tax basis not shown on the pages read. 'Para consumos superiores a 200 kWh al mes, consultar.'",
+  "conditions": "Precio garantizado 12 meses | 'Sin permanencia'. Power prices and tax basis not shown on the pages. 'Para consumos superiores a 200 kWh al mes, consultar.'",
   "unusual": true,
   "unusual_reason": "price depends on consumption: \"Para consumos superiores a 200 kWh al mes, consultar.\"",
   "valid_from": null,

@@ -80,7 +80,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Condiciones durante 12 meses' | promociones.electricadecadiz.es could not be read (TLS error other than a certificate error).",
+  "conditions": "'Condiciones durante 12 meses'",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

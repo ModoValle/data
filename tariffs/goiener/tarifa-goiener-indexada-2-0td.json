@@ -48,13 +48,13 @@
   "indexed": {
     "index": "other",
     "margin_eur_kwh": null,
-    "formula_text": "'precio horario variable para la energía'; 2.0TD indexed detail page not read in this batch."
+    "formula_text": "'precio horario variable para la energía'."
   },
   "price_notes": [
     {
       "field": "/energy_price_eur_kwh",
       "kind": "formula",
-      "text": "'precio horario variable para la energía'; 2.0TD indexed detail page not read in this batch.",
+      "text": "'precio horario variable para la energía'.",
       "source_url": "https://www.goiener.com/es/tarifas/indexadas/"
     }
   ],
@@ -91,7 +91,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "member cooperative",

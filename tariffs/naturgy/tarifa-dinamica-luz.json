@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Page shows several power values (0.134786/0.040776 and 0.105975/0.032060); recorded the pair in the 'Precios sin impuestos' table next to the indexed energy price.",
+  "conditions": "Page shows several power values (0.134786/0.040776 and 0.105975/0.032060); stored the pair in the 'Precios sin impuestos' table next to the indexed energy price.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

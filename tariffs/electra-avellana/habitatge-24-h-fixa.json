@@ -62,7 +62,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Listed on the household tariffs page ('La tarifa de sempre, energia verda, preus fixos i sense sorpreses'), but its detail page https://electraavellana.com/tarifes/habitatge/habitatge-24h-fixa/ returns HTTP 404. No prices found.",
+  "conditions": "Listed on the household tariffs page ('La tarifa de sempre, energia verda, preus fixos i sense sorpreses'). No prices found.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -106,7 +106,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Reference retailer (COR). Surplus wording: 'En el caso de que tengas placas solares ... y dispongas de la compensación de excedentes aprobada por la distribuidora...'; amounts not on the page. General conditions PDF is disallowed by robots.txt and was not used.",
+  "conditions": "Reference retailer (COR). Surplus wording: 'En el caso de que tengas placas solares ... y dispongas de la compensación de excedentes aprobada por la distribuidora...'; amounts not on the page.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

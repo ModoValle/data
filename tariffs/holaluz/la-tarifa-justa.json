@@ -66,7 +66,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Page links 'Ver precios con impuestos'; whether the shown figures exclude taxes is not stated in static text. Fixed monthly bill, amount not published.",
+  "conditions": "Page links 'Ver precios con impuestos'; whether the shown figures exclude taxes is not stated in page text. Fixed monthly bill, amount not published.",
   "unusual": true,
   "unusual_reason": "flat monthly bill",
   "valid_from": null,

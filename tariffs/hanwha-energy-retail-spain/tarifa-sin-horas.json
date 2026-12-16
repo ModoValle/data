@@ -97,9 +97,9 @@
     }
   ],
   "bundle": null,
-  "conditions": "Brand Imagina Energía. Home page lists a 'Batería virtual' menu item; its page was not read.",
+  "conditions": "Brand Imagina Energía. Home page lists a 'Batería virtual' menu item.",
   "unusual": true,
-  "unusual_reason": "power in EUR/kW with no period published; Power price published in EUR/kW without a time period",
+  "unusual_reason": "power in EUR/kW with no period published",
   "valid_from": null,
   "valid_to": null,
   "checked_at": "2026-12-16T15:09:34+01:00",

@@ -93,7 +93,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Tarifa limitada*' (asterisk not explained on the page). Prices read on the home page, which shows the tariffs ('/tarifas' only returns a redirect notice). Page has a 'Ver con impuestos' toggle; 'Los precios indicados no incluyen el IVA del 21% ... ni el impuesto eléctrico del 0,5%'. Fee: 'Bono social, Fondo Eficiencia Energética y Gestión Administrativa por importe de 0,125€/día'. 'Todas nuestras tarifas son sin permanencia.' Surplus page: 'Pagamos todos tus excedentes y puedes tener facturas a 0€'; 'La CaVE, nuestra batería virtual, es GRATUITA'.",
+  "conditions": "'Tarifa limitada*' (asterisk not explained on the page). Prices are on the home page, which shows the tariffs ('/tarifas' only returns a redirect notice). Page has a 'Ver con impuestos' toggle; 'Los precios indicados no incluyen el IVA del 21% ... ni el impuesto eléctrico del 0,5%'. Fee: 'Bono social, Fondo Eficiencia Energética y Gestión Administrativa por importe de 0,125€/día'. 'Todas nuestras tarifas son sin permanencia.' Surplus page: 'Pagamos todos tus excedentes y puedes tener facturas a 0€'; 'La CaVE, nuestra batería virtual, es GRATUITA'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

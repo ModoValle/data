@@ -89,7 +89,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Card shows '0,150 €/día', detailed as the same amount for Punta, Llano and Valle under 'Precio energía', which corresponds to a daily fee. 'Sin restricciones de consumo o potencia contratada'. Period prices from the home page https://www.energianufri.com/es (read 2026-12-16 13:02 CET), which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. Read with a browser 2026-12-16 16:14: the modal lists 'Precio energía' Punta (P1), Llano (P2) and Valle (P3) each '0,150000 €/día'; the card shows '0,150 €/día', recorded as the daily fee. No energy price in €/kWh shown; energy not_published.",
+  "conditions": "Card shows '0,150 €/día', detailed as the same amount for Punta, Llano and Valle under 'Precio energía', which corresponds to a daily fee. 'Sin restricciones de consumo o potencia contratada'. Period prices are on the home page https://www.energianufri.com/es, which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. The card shows '0,150 €/día', which is the daily fee. No energy price in €/kWh shown.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

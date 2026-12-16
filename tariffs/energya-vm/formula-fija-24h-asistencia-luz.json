@@ -39,7 +39,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "Summary shows 0,147000 and 0,124950 €/kWh marked 'Incluida promoción' ('Dto. 15% en T. Energía para siempre por contratar On Luz'); the base price 0,147000 is recorded. Header shows 'Luz Fijo 24h desde: 0,124950 €/kWh'.",
+      "text": "Summary shows 0,147000 and 0,124950 €/kWh marked 'Incluida promoción' ('Dto. 15% en T. Energía para siempre por contratar On Luz'); the base price 0,147000 is stored. Header shows 'Luz Fijo 24h desde: 0,124950 €/kWh'.",
       "source_url": "https://www.energyavm.es/luz/formula-fija-24horas-asistencia-luz/"
     }
   ],
@@ -76,7 +76,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "contratando On Luz",

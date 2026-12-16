@@ -69,7 +69,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Page links 'Ver precios con impuestos'; whether the shown figures exclude taxes is not stated in static text.",
+  "conditions": "Page links 'Ver precios con impuestos'; whether the shown figures exclude taxes is not stated in page text.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

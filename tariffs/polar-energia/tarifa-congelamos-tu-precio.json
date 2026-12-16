@@ -62,7 +62,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Precio fijo: 0,2165 €/kWh'. 'Mismo precio las 24h'. 'Sin permanencia'. Power prices not published. The page does not state whether taxes are included. No household gas offer found on the pages read.",
+  "conditions": "'Precio fijo: 0,2165 €/kWh'. 'Mismo precio las 24h'. 'Sin permanencia'. Power prices not published. The page does not state whether taxes are included. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

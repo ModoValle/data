@@ -105,7 +105,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "25% dto durante 25 meses en el Servicio de Mantenimiento FACILITA",
@@ -113,7 +113,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "precio trimestral | Power unit printed as '€/kWh día'. The overview page https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones has no prices (read with a browser 2026-12-16); prices read from this subpage with plain HTTP. Power unit printed as '€/kWh día'; recorded as EUR/kW/day. Confirmed read with a browser 2026-12-16 16:11: same prices.",
+  "conditions": "Precio trimestral | The overview page https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones has no prices. Power unit printed as '€/kWh día'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

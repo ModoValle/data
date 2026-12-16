@@ -77,7 +77,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Named among the four household tariffs on the tariffs page, but its prices are not in the static HTML: the household calculator only contains the 'Hogar 24h' panel. Prices need a browser visit. Crypto 24h is the tariff that allows paying with cryptocurrencies (FAQ). Browser visits on 2026-12-16 16:10 (tariffs index) and 16:13 (household calculator) showed no prices for this tariff; only 'Hogar 24h' was offered in 'Elige tu tarifa'. Prices stay not_published.",
+  "conditions": "Named among the four household tariffs on the tariffs page, but its prices are not shown on the page: the household calculator only contains the 'Hogar 24h' panel. Crypto 24h is the tariff that allows paying with cryptocurrencies (FAQ). No prices shown for this tariff. Only 'Hogar 24h' was offered in 'Elige tu tarifa'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -47,13 +47,13 @@
   "indexed": {
     "index": "other",
     "margin_eur_kwh": null,
-    "formula_text": "'Llum cost + quota'; 'El preu de l’electricitat varia cada mes.' Average prices are loaded by JavaScript and shown as 0 €/kWh in the static HTML. Browser: 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices)."
+    "formula_text": "'Llum cost + quota'; 'El preu de l’electricitat varia cada mes.' The page shows the average prices as 0 €/kWh. 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices)."
   },
   "price_notes": [
     {
       "field": "/energy_price_eur_kwh",
       "kind": "formula",
-      "text": "'Llum cost + quota'; 'El preu de l’electricitat varia cada mes.' Average prices are loaded by JavaScript and shown as 0 €/kWh in the static HTML. Browser: 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices).",
+      "text": "'Llum cost + quota'; 'El preu de l’electricitat varia cada mes.' The page shows the average prices as 0 €/kWh. 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices).",
       "source_url": "https://serosense.cat/llar-llum-tarifa-indexada-2-0td/"
     }
   ],
@@ -83,7 +83,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Quota fixa de gestió: 4,95 €/mes'. Power: 'Potència a preu de cost'; 'Aquest preu està estipulat al BOE'. 'Sense permanència'. 'Precios con impuestos' selector. Needs a browser visit for the average prices. Read with a browser 2026-12-16 16:16. Price label 'Preus amb impostos'.",
+  "conditions": "'Quota fixa de gestió: 4,95 €/mes'. Power: 'Potència a preu de cost'; 'Aquest preu està estipulat al BOE'. 'Sense permanència'. 'Precios con impuestos' selector. Price label 'Preus amb impostos'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

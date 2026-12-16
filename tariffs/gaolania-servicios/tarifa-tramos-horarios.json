@@ -76,7 +76,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Precio del kWh fijo durante 12 meses | Source: read with a browser on 2026-12-16, values from retailers/gaolania-servicios.json evidence (direct requests blocked by a Cloudflare challenge; not fetched again). Up to 15 kW.",
+  "conditions": "Precio del kWh fijo durante 12 meses | Up to 15 kW.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

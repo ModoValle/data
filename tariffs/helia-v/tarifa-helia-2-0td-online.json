@@ -87,7 +87,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "factura electrónica",
@@ -95,7 +95,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Tarifas vigentes hasta el 30 de septiembre de 2026 | 'No hay permanencia en ninguna de nuestras tarifas domésticas.' 'Precios con impuestos aplicados para Península.' The stated validity end (30 September 2026) is earlier than the reading date, but the tariffs are still listed.",
+  "conditions": "Tarifas vigentes hasta el 30 de septiembre de 2026 | 'No hay permanencia en ninguna de nuestras tarifas domésticas.' 'Precios con impuestos aplicados para Península.' The stated validity end (30 September 2026) had already passed when the page was checked, but the tariffs are still listed.",
   "unusual": true,
   "unusual_reason": "limited by annual consumption: households with consumption below 4,000 kWh/year",
   "valid_from": null,

@@ -69,7 +69,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "place in an active solar neighbourhood and distributor confirmation",
@@ -77,7 +77,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Prices not present in the static page. Site visalia.es shared with Visalia Energía; the census website of this retailer redirects to visalia.es, so the Visalia household tariffs are recorded here too.",
+  "conditions": "Prices not present on the page. Site visalia.es shared with Visalia Energía; the website of this retailer redirects to visalia.es, so the Visalia household tariffs are listed for this retailer too.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

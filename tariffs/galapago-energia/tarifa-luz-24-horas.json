@@ -90,7 +90,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "'Mismo precio durante 12 meses' | Brand papernest energía. Power table labels each column explicitly: 'Potencia Punta (P1) sin imp.' 57,305 and 'con imp.' 66,257; 'Potencia Valle (P2) sin imp.' 54,54195 and 'con imp.' 69,370 EUR/kW al año. The values without taxes are recorded.",
+  "conditions": "'Mismo precio durante 12 meses' | Brand papernest energía. Power table labels each column explicitly: 'Potencia Punta (P1) sin imp.' 57,305 and 'con imp.' 66,257; 'Potencia Valle (P2) sin imp.' 54,54195 and 'con imp.' 69,370 EUR/kW al año. The stored values are the ones without taxes.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

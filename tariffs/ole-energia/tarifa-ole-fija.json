@@ -88,7 +88,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "'IVA incluido. Garantizado 6 meses' | 'Precio único las 24h'. 'Revisión cada 6 meses'. 'Sin permanencia'. The access-tariff cards show 'Tarifa 2.0 TD A partir de 0,115 €/kWh' (fixed) and 'A partir de OMIE + 0,015€/kWh' (indexed), which are starting prices, not tariff prices. No household gas offer found on the pages read.",
+  "conditions": "'IVA incluido. Garantizado 6 meses' | 'Precio único las 24h'. 'Revisión cada 6 meses'. 'Sin permanencia'. The access-tariff cards show 'Tarifa 2.0 TD A partir de 0,115 €/kWh' (fixed) and 'A partir de OMIE + 0,015€/kWh' (indexed), which are starting prices, not tariff prices. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

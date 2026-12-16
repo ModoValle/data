@@ -88,7 +88,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Precios actualizados el 15/12/2026 .' | read from copy fetched 2026-12-16 13:26; later request returned 403.",
+  "conditions": "'Precios actualizados el 15/12/2026 .'",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'30 % de descuento incluido'. Discounted price shown: 0,139500 EUR/kWh. Price without discount not published. Page has tabs 'Hasta 5 kW' / 'Más de 5 kW'; static text shows one set of values.",
+      "text": "'30 % de descuento incluido'. Discounted price shown: 0,139500 EUR/kWh. Price without discount not published. Page has tabs 'Hasta 5 kW' / 'Más de 5 kW'; page text shows one set of values.",
       "source_url": "https://www.opcionenergia.com/ofertas-luz"
     }
   ],
@@ -93,7 +93,7 @@
       "mode": "conditional",
       "cost": null,
       "restricted_to_tariffs": null,
-      "condition": "not_published",
+      "condition": "Condition not published.",
       "evidence": null
     },
     {
@@ -104,7 +104,7 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not_published"
+        "text": "not published"
       },
       "restricted_to_tariffs": null,
       "condition": "fibre+mobile contract",
@@ -112,7 +112,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Brand Opción Energía. Tariff name not shown beyond 'Precio fijo por kWh'. Home also mentions an indexed tariff ('coste real de cada hora ... más una cuota fija de gestión') without figures on the pages read.",
+  "conditions": "Brand Opción Energía. Tariff name not shown beyond 'Precio fijo por kWh'. Home also mentions an indexed tariff ('coste real de cada hora ... más una cuota fija de gestión') without figures on the pages.",
   "unusual": true,
   "unusual_reason": "price depends on contracted power (tabs up to 5 kW / more than 5 kW)",
   "valid_from": null,

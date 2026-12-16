@@ -101,12 +101,12 @@
         "text": "-10% energy"
       },
       "restricted_to_tariffs": null,
-      "condition": "not_published",
+      "condition": "Condition not published.",
       "evidence": null
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Links from the homepage to /content/ paths were not followed because robots.txt disallows them. Surplus price published as '0,06€' with no unit on the compensation page.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Surplus price published as '0,06€' with no unit on the compensation page.",
   "unusual": true,
   "unusual_reason": "virtual battery balance returned as loyalty points (PARA TI)",
   "valid_from": null,

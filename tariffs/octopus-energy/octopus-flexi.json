@@ -83,7 +83,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Price page has a 'Con impuestos' toggle; the static page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
+  "conditions": "Price page has a 'Con impuestos' toggle; the page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

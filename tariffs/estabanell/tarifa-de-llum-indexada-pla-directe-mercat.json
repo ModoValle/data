@@ -48,7 +48,7 @@
   "indexed": {
     "index": "OMIE",
     "margin_eur_kwh": null,
-    "formula_text": "margin: 'CG' in the formula; value not identified in the page text read | Formula '[(OMIE + SSCC + PCAP + COM + COS + DSV + GDO) * (1 + P) * (1+0,015) + CG + ATR] * kWh'; reference per period P1 0.249, P2 0.170, P3 0.171 (same with fibre)."
+    "formula_text": "Margin: 'CG' in the formula; value not identified in the page text | Formula '[(OMIE + SSCC + PCAP + COM + COS + DSV + GDO) * (1 + P) * (1+0,015) + CG + ATR] * kWh'; reference per period P1 0.249, P2 0.170, P3 0.171 (same with fibre)."
   },
   "price_notes": [
     {

@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Sin permanencia'. Power labelled 'Punta (P1)' and 'Valle (P3)', '0,99 € Kw/día'. Does not say whether taxes are included. Household gas offered ('Tarifas de Gas'). Tariff page re-read once on 2026-12-16 16:13 CET (robots.txt allows it): still 0,99 EUR/kW/day; value looks ~10x typical, as published.",
+  "conditions": "'Sin permanencia'. Power labelled 'Punta (P1)' and 'Valle (P3)', '0,99 € Kw/día'. Does not say whether taxes are included. Household gas offered ('Tarifas de Gas'). Tariff page still shows 0,99 EUR/kW/day; value looks ~10x typical, as published.",
   "unusual": true,
   "unusual_reason": "Doubtful data: power 0.99 EUR/kW/day is about ten times the usual level.",
   "valid_from": null,

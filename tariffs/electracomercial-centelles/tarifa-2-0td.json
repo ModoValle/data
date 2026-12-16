@@ -89,7 +89,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Aquestes tarifes són vigents des del 01/10/26 i es revisen periòdicament en funció del preu del mercat elèctric. | 'Per a subministraments amb potència contractada inferior a 15 kW'. 'Els preus no inclouen IVA ni IEE.' Surplus options: 'Preu Fix a 0,05 €/kWh' or 'Preu Indexat (variable en funció dels preus del mercat majorista d’energia elèctrica)'. Values taken from the page copy saved earlier on 2026-12-16 at 12:35 CET; a later request at 15:58 CET failed because the TLS connection was closed by the server (unexpected EOF), not retried. URLs omitted until the page can be read again. Energy unit as published.",
+  "conditions": "Aquestes tarifes són vigents des del 01/10/26 i es revisen periòdicament en funció del preu del mercat elèctric. | 'Per a subministraments amb potència contractada inferior a 15 kW'. 'Els preus no inclouen IVA ni IEE.' Surplus options: 'Preu Fix a 0,05 €/kWh' or 'Preu Indexat (variable en funció dels preus del mercat majorista d’energia elèctrica)'. Energy unit as published.",
   "unusual": true,
   "unusual_reason": "energy prices printed with unit € / kW instead of €/kWh; Energy price unit as published (\"EUR/kW (as published)\") is not EUR/kWh; stored as unknown",
   "valid_from": "2026-10-01",

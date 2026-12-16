@@ -118,7 +118,7 @@
         "text": "-30% fee"
       },
       "restricted_to_tariffs": null,
-      "condition": "not_published",
+      "condition": "Condition not published.",
       "evidence": null
     }
   ],

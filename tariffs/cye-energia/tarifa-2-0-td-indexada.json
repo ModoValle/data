@@ -48,13 +48,13 @@
   "indexed": {
     "index": "other",
     "margin_eur_kwh": 0.015,
-    "formula_text": "margin: 0.015 EUR/kWh | 'Paga la energía a precio de mercado'; 'Tarifa con discriminación horaria'. Browser page 'Modalidad indexada': reference values '*Valor promedio de los últimos 12 meses': Punta 0.245814, Llano 0.167524, Valle 0.143827 €/kWh without taxes (0.312643 / 0.213069 / 0.182929 with taxes). 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'."
+    "formula_text": "Margin: 0.015 EUR/kWh | 'Paga la energía a precio de mercado'; 'Tarifa con discriminación horaria'. Page 'Modalidad indexada': reference values '*Valor promedio de los últimos 12 meses': Punta 0.245814, Llano 0.167524, Valle 0.143827 €/kWh without taxes (0.312643 / 0.213069 / 0.182929 with taxes). 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'."
   },
   "price_notes": [
     {
       "field": "/energy_price_eur_kwh",
       "kind": "formula",
-      "text": "'Paga la energía a precio de mercado'; 'Tarifa con discriminación horaria'. Browser page 'Modalidad indexada': reference values '*Valor promedio de los últimos 12 meses': Punta 0.245814, Llano 0.167524, Valle 0.143827 €/kWh without taxes (0.312643 / 0.213069 / 0.182929 with taxes). 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'.",
+      "text": "'Paga la energía a precio de mercado'; 'Tarifa con discriminación horaria'. Page 'Modalidad indexada': reference values '*Valor promedio de los últimos 12 meses': Punta 0.245814, Llano 0.167524, Valle 0.143827 €/kWh without taxes (0.312643 / 0.213069 / 0.182929 with taxes). 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'.",
       "source_url": "https://cye-energia.com/tarifa-electricidad-20td/"
     }
   ],
@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Tariff listed on the home page. Read with a browser 2026-12-16 16:11 on https://cye-energia.com/tarifa-electricidad-20td/, which shows 'Modalidad indexada'; the home page links this tariff both to this page and to https://cye-energia.com/tarifa-electricidad-solar-20td/ (heading link); the page read with the browser is the 2.0TD page, which shows 'Modalidad indexada'. Reference averages, not contracted prices. 'Modalidad de precio indexado: sin compromiso de permanencia ni penalización por terminación anticipada.'",
+  "conditions": "Tariff listed on the home page. The home page links this tariff both to this page and to https://cye-energia.com/tarifa-electricidad-solar-20td/ (heading link). Reference averages, not contracted prices. 'Modalidad de precio indexado: sin compromiso de permanencia ni penalización por terminación anticipada.'",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

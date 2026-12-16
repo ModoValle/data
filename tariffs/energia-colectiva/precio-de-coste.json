@@ -107,7 +107,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Brand Lucera. Monthly fee value read on the electricity+gas page ('Solo una cuota ... La cuota mensual va ligada a la electricidad'). Power with taxes: valle 0.0025, punta 0.0965.",
+  "conditions": "Brand Lucera. Monthly fee value shown on the electricity+gas page ('Solo una cuota ... La cuota mensual va ligada a la electricidad'). Power with taxes: valle 0.0025, punta 0.0965.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

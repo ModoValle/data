@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Fecha de validez de las ofertas: hasta el 30 de abril de 2027. | Service area: mainland Spain only ('España peninsular'). sells_gas=false: no household gas offer found on the pages read. Domain check: activaenergia.es redirects to activaenergia.com; the legal notice on activaenergia.com/terminos-legales names ACTIVA COMERCIALIZADORA DE ENERGÍA SL, NIF B40620742.",
+  "conditions": "Fecha de validez de las ofertas: hasta el 30 de abril de 2027. | Service area: mainland Spain only ('España peninsular'). No household gas offer found on the pages. Activaenergia.es redirects to activaenergia.com; the legal notice on activaenergia.com/terminos-legales names ACTIVA COMERCIALIZADORA DE ENERGÍA SL, NIF B40620742.",
   "unusual": true,
   "unusual_reason": "energy price is a base price excluding regulated tolls and charges, not comparable with all-in prices",
   "valid_from": null,

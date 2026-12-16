@@ -62,7 +62,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Precio fijo las 24 horas'. Power labels on the page: 'P1' with 0,0112 and 'P3' with 0,0767 EUR/KW día. The page does not state whether taxes are included. No household gas offer found on the pages read. Second power figure 0,0767 EUR/kW día is labelled 'P3', not P2; kept in notes as published, power_price_p2 not_published.",
+  "conditions": "'Precio fijo las 24 horas'. Power labels on the page: 'P1' with 0,0112 and 'P3' with 0,0767 EUR/KW día. The page does not state whether taxes are included. No household gas offer found on the pages. Second power figure 0,0767 EUR/kW día is labelled 'P3', not P2; kept here as published, and the P2 power price is not published.",
   "unusual": true,
   "unusual_reason": "doubtful power figures: P1 power 0,0112 EUR/kW day is below the second power period, and the second power period is labelled P3",
   "valid_from": null,

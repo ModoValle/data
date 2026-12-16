@@ -84,7 +84,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Price page has a 'Con impuestos' toggle; the static page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
+  "conditions": "Price page has a 'Con impuestos' toggle; the page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
   "unusual": true,
   "unusual_reason": "own bands for EV charging (solar / non-solar hours), not the regulated periods",
   "valid_from": null,

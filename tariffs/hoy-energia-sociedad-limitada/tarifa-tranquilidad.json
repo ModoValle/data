@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Hoy, una única tarifa'. 'Solo sumamos 3,90 € a tu consumo. Es nuestra tarifa plana hiper-reducida'; the period of the 3,90 € fee is not stated. FAQ: 'en hoy Energía no tenemos permanencia para tarifas indexadas.' Fee published as '3,90 €' with no period; fixed_fee not_published and the figure kept here.",
+  "conditions": "'Hoy, una única tarifa'. 'Solo sumamos 3,90 € a tu consumo. Es nuestra tarifa plana hiper-reducida'; the period of the 3,90 € fee is not stated. FAQ: 'en hoy Energía no tenemos permanencia para tarifas indexadas.' Fee published as '3,90 €' with no period; the billing period of the fee is not published, so the fee is not stored as a fee.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

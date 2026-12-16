@@ -83,7 +83,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Cuota de 4,20 € + IVA al mes'. Power labels on the page: 'P1' with 0,0112 and 'P3' with 0,0767 EUR/KW día. The page does not state whether taxes are included. Second power figure 0,0767 EUR/kW día is labelled 'P3', not P2; kept in notes as published, power_price_p2 not_published.",
+  "conditions": "'Cuota de 4,20 € + IVA al mes'. Power labels on the page: 'P1' with 0,0112 and 'P3' with 0,0767 EUR/KW día. The page does not state whether taxes are included. Second power figure 0,0767 EUR/kW día is labelled 'P3', not P2; kept here as published, and the P2 power price is not published.",
   "unusual": true,
   "unusual_reason": "doubtful figures: P1 reference energy 0,011 EUR/kWh; P1 power 0,0112 EUR/kW day is below the second power period, which is labelled P3",
   "valid_from": null,

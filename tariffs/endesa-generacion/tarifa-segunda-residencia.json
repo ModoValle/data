@@ -115,7 +115,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. P1 = punta-llano, P2 = valle. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Links from the homepage to /content/ paths were not followed because robots.txt disallows them. Power P2 0,849 EUR/kW (month) is as published for 'Término potencia hora valle'; P1 is 'Término potencia hora punta-llano' 2,849.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. P1 = punta-llano, P2 = valle. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Power P2 0,849 EUR/kW (month) is as published for 'Término potencia hora valle'; P1 is 'Término potencia hora punta-llano' 2,849.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

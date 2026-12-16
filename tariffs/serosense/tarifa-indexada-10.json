@@ -37,13 +37,13 @@
   "indexed": {
     "index": "other",
     "margin_eur_kwh": null,
-    "formula_text": "'L’energia que consumeixes es factura segons el que marca el mercat elèctric cada hora'. Average prices are loaded by JavaScript and shown as 0 €/kWh in the static HTML. Browser: 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices)."
+    "formula_text": "'L’energia que consumeixes es factura segons el que marca el mercat elèctric cada hora'. The page shows the average prices as 0 €/kWh. 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices)."
   },
   "price_notes": [
     {
       "field": "/energy_price_eur_kwh",
       "kind": "formula",
-      "text": "'L’energia que consumeixes es factura segons el que marca el mercat elèctric cada hora'. Average prices are loaded by JavaScript and shown as 0 €/kWh in the static HTML. Browser: 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices).",
+      "text": "'L’energia que consumeixes es factura segons el que marca el mercat elèctric cada hora'. The page shows the average prices as 0 €/kWh. 'Energia a preu de cost; mitjana últims 12 mesos': Punta 0,203710, Plana 0,135573, Vall 0,106667 €/kWh (reference averages, not contracted prices).",
       "source_url": "https://serosense.cat/llar-llum-tarifa-indexada-10/"
     }
   ],
@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Per a potències contractades més de 10 kW'; 'Potència contractada: 10-15 kW.' Power: 'Aquest preu està estipulat al BOE'. Management fee amount not shown in the static HTML. 'Precios con impuestos' selector. Read with a browser 2026-12-16 16:16. Price label 'Preus amb impostos'.",
+  "conditions": "'Per a potències contractades més de 10 kW'; 'Potència contractada: 10-15 kW.' Power: 'Aquest preu està estipulat al BOE'. Management fee amount not shown on the page. 'Precios con impuestos' selector. Price label 'Preus amb impostos'.",
   "unusual": true,
   "unusual_reason": "price depends on contracted power: indexed option for contracted power from 10 kW (10-15 kW)",
   "valid_from": null,

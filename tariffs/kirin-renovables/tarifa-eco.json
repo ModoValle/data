@@ -36,8 +36,8 @@
   "flat_fee": null,
   "indexed": {
     "index": "other",
-    "margin_eur_kwh": null,
-    "formula_text": "margin: 0 | 'luz indexada para el hogar'; 'Su término de energía está vinculado al mercado eléctrico'. Formula not published."
+    "margin_eur_kwh": 0,
+    "formula_text": "'luz indexada para el hogar'; 'Su término de energía está vinculado al mercado eléctrico'. Formula not published."
   },
   "price_notes": [
     {
@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Sin márgenes en el kWh: Pagas el consumo a precio de coste real' (margin recorded as 0). 'qué pagas por nuestra gestión, 5.95€': the billing period of the 5,95 EUR fee is not stated. The page also says 'Revisa en tu propuesta el margen de energía y la cuota de gestión'. Battery page: 'Inversión inicial: 0€'. Management fee published as '5.95€' with no billing period; fixed_fee not_published and the figure kept here.",
+  "conditions": "'Sin márgenes en el kWh: Pagas el consumo a precio de coste real' (margin 0). 'qué pagas por nuestra gestión, 5.95€': the billing period of the 5,95 EUR fee is not stated. The page also says 'Revisa en tu propuesta el margen de energía y la cuota de gestión'. Battery page: 'Inversión inicial: 0€'. Management fee published as '5.95€' with no billing period; the billing period of the fee is not published, so the fee is not stored as a fee.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

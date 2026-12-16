@@ -39,7 +39,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'Precio fijo por kWh durante todo el año'; periods Punta (P1), Llano (P2), Valle (P3) listed without values in static HTML.",
+      "text": "'Precio fijo por kWh durante todo el año'; periods Punta (P1), Llano (P2), Valle (P3) listed without values on the page.",
       "source_url": "https://www.barcelonaenergia.cat/es/tarifas-ciudadanas"
     }
   ],
@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Brand Barcelona Energia. 'Sin permanencia ni penalizaciones'. Browser visits on 2026-12-16 16:17 of the tarifas-ciudadanas and tarifa-variable pages showed only 'Tarifa Variable'; prices of this tariff not_published.",
+  "conditions": "Brand Barcelona Energia. 'Sin permanencia ni penalizaciones'. The tarifas-ciudadanas and tarifa-variable pages show only 'Tarifa Variable'. Prices of this tariff not published.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

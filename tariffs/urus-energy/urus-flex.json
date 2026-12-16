@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Under 'Datos técnicos' the card shows 'Energía', '2 tramos', Punta (P1) 27,7035 €/kW año, Valle (P2) 0,73 €/kW año; recorded as power. No energy price in EUR/kWh published. Page label 'Sin IVA'. Figures under the 'Energía' heading are in €/kW año; kept as published.",
+  "conditions": "Under 'Datos técnicos' the card shows 'Energía', '2 tramos', Punta (P1) 27,7035 €/kW año, Valle (P2) 0,73 €/kW año; stored as power. No energy price in EUR/kWh published. Page label 'Sin IVA'. Figures under the 'Energía' heading are in €/kW año; kept as published.",
   "unusual": true,
   "unusual_reason": "doubtful data: the figures under the 'Energía' heading are power-like values in EUR/kW year, labelled '2 tramos'",
   "valid_from": null,

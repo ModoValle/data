@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Power shown as 0,011577 and 0,082752 EUR/kW día (without taxes; 0,014724 / 0,105249 with taxes) but the static text does not label which is P1 or P2.",
+  "conditions": "Power shown as 0,011577 and 0,082752 EUR/kW día (without taxes; 0,014724 / 0,105249 with taxes) but the page text does not label which is P1 or P2.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

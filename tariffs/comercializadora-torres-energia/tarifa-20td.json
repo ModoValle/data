@@ -72,7 +72,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Preus vàlids fins el dia 01/01/2027' | For customers with contracted power from 0 to 15 kW. Power periods: P1 'De dilluns a divendres de 08h a 00h', P2 'De dilluns a divendres de 00h a 08h, caps de setmana i festius nacionals'. Surplus: 'PREU DE COMPENSACIÓ D'EXCEDENTS D'AUTOCONSUM Preu per 4rt TRIMESTRE 2026 : 0,0750 €/kWh'. The page does not state whether taxes are included. No household gas offer found on the pages read.",
+  "conditions": "'Preus vàlids fins el dia 01/01/2027' | For customers with contracted power from 0 to 15 kW. Power periods: P1 'De dilluns a divendres de 08h a 00h', P2 'De dilluns a divendres de 00h a 08h, caps de setmana i festius nacionals'. Surplus: 'PREU DE COMPENSACIÓ D'EXCEDENTS D'AUTOCONSUM Preu per 4rt TRIMESTRE 2026 : 0,0750 €/kWh'. The page does not state whether taxes are included. No household gas offer found on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Household price page ('Tarifas luz hogar'). 'Sin permanencia ni comisiones por cancelación'. The home page says 'Descuentos según tarifa' without amounts or conditions. Power shown as '€/KW día': Punta 0,0869 (with taxes 0,092), Valle 0,0129 (with taxes 0,014). No household gas supply mentioned on the pages read.",
+  "conditions": "Household price page ('Tarifas luz hogar'). 'Sin permanencia ni comisiones por cancelación'. The home page says 'Descuentos según tarifa' without amounts or conditions. Power shown as '€/KW día': Punta 0,0869 (with taxes 0,092), Valle 0,0129 (with taxes 0,014). No household gas supply mentioned on the pages.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

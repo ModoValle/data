@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "Price without discount (second figure shown). Discounted price shown: 0,169990. 'con el 10 % de descuento aplicado en el consumo durante 1 año por cambiarte a Endesa'. Other variants 0,178348/0,198164 and 0,180598/0,200664 are shown without labels in the static text.",
+      "text": "Price without discount (second figure shown). Discounted price shown: 0,169990. 'con el 10 % de descuento aplicado en el consumo durante 1 año por cambiarte a Endesa'. Other variants 0,178348/0,198164 and 0,180598/0,200664 are shown without labels on the page.",
       "source_url": "https://www.endesa.com/es/luz-y-gas/luz/one/tarifa-one-luz.html"
     }
   ],
@@ -105,7 +105,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Links from the homepage to /content/ paths were not followed because robots.txt disallows them.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

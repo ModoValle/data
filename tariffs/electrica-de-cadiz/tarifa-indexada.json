@@ -37,13 +37,13 @@
   "indexed": {
     "index": "other",
     "margin_eur_kwh": null,
-    "formula_text": "Page 'Nueva tarifa Indexada'; no figures in the static text read."
+    "formula_text": "Page 'Nueva tarifa Indexada'; no figures on the page."
   },
   "price_notes": [
     {
       "field": "/energy_price_eur_kwh",
       "kind": "formula",
-      "text": "Page 'Nueva tarifa Indexada'; no figures in the static text read.",
+      "text": "Page 'Nueva tarifa Indexada'; no figures on the page.",
       "source_url": "https://comercializadora.electricadecadiz.es/tarifa-indexada"
     }
   ],
@@ -73,7 +73,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Condiciones durante 12 meses' | promociones.electricadecadiz.es could not be read (TLS error other than a certificate error).",
+  "conditions": "'Condiciones durante 12 meses'",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

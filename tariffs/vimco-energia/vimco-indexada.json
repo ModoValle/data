@@ -108,7 +108,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Estas tarifas son válidas para el peaje de acceso 2.0 TD con una potencia inferior a 10 kW.' 'Los precios aquí mostrados no incluyen ... Impuesto Eléctrico ... IVA'. 'Batería virtual sin coste'. 'Sin permanencia'. No household gas offer found on the pages read. 'Cuota mensual: 0 €/mes' (published as 0).",
+  "conditions": "'Estas tarifas son válidas para el peaje de acceso 2.0 TD con una potencia inferior a 10 kW.' 'Los precios aquí mostrados no incluyen ... Impuesto Eléctrico ... IVA'. 'Batería virtual sin coste'. 'Sin permanencia'. No household gas offer found on the pages. 'Cuota mensual: 0 €/mes' (published as 0).",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

@@ -62,7 +62,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Only one energy price ('T.Energía') is shown per tariff; no power price, taxes, periods or conditions published on the tariffs page. The 'Más información' links of the four tariffs return HTTP 404. The page also offers a personalised tariff after a study of the bill.",
+  "conditions": "Only one energy price ('T.Energía') is shown per tariff; no power price, taxes, periods or conditions published on the tariffs page. The page also offers a personalised tariff after a study of the bill.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
