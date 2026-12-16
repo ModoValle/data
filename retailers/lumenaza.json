@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "lumenaza",
+  "name": "LUMENAZA GMBH",
+  "tax_id": "N0090188D",
+  "census_entries": [
+    {
+      "code": "R2-905",
+      "status": "deregistered",
+      "registered_at": "2021-11-30",
+      "deregistered_at": "2026-04-14"
+    }
+  ],
+  "census_website": "https://www.lumenaza.community/es/home/",
+  "website": null,
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

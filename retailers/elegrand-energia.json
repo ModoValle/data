@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "elegrand-energia",
+  "name": "ELEGRAND ENERGIA SL",
+  "tax_id": "B19300334",
+  "census_entries": [
+    {
+      "code": "R2-587",
+      "status": "deregistered",
+      "registered_at": "2015-07-17",
+      "deregistered_at": "2019-10-26"
+    }
+  ],
+  "census_website": "www.elegrandenergia.com",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "celtica-energia",
+  "name": "CELTICA ENERGIA SL",
+  "tax_id": "B86150315",
+  "census_entries": [
+    {
+      "code": "R2-412",
+      "status": "deregistered",
+      "registered_at": "2011-06-02",
+      "deregistered_at": "2016-10-21"
+    }
+  ],
+  "census_website": "www.celticaenergia.es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

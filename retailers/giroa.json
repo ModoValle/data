@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "giroa",
+  "name": "GIROA S.A.",
+  "tax_id": "A20071429",
+  "census_entries": [
+    {
+      "code": "R2-773",
+      "status": "deregistered",
+      "registered_at": "2019-07-09",
+      "deregistered_at": "2025-03-06"
+    }
+  ],
+  "census_website": "www.veolia.es/giroa-comercializadora",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

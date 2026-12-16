@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "aura-energia",
+  "name": "AURA ENERGÍA S.L",
+  "tax_id": "B65552432",
+  "census_entries": [
+    {
+      "code": "R2-416",
+      "status": "deregistered",
+      "registered_at": "2011-06-25",
+      "deregistered_at": "2022-01-12"
+    }
+  ],
+  "census_website": "www.aura-energia.com",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "carvisa-energia",
+  "name": "CARVISA ENERGIA SL",
+  "tax_id": "B85969491",
+  "census_entries": [
+    {
+      "code": "R2-453",
+      "status": "deregistered",
+      "registered_at": "2012-11-28",
+      "deregistered_at": "2025-11-27"
+    }
+  ],
+  "census_website": "www.carvisaenergia.com",
+  "website": null,
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

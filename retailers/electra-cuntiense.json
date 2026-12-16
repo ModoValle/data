@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electra-cuntiense",
+  "name": "ELECTRA CUNTIENSE, SL",
+  "tax_id": "B36350361",
+  "census_entries": [
+    {
+      "code": "R2-326",
+      "status": "deregistered",
+      "registered_at": null,
+      "deregistered_at": "2016-12-20"
+    }
+  ],
+  "census_website": "www.electracuntiense.com",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

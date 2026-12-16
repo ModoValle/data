@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "olten-llum-compra-electricidad",
+  "name": "OLTEN-LLUM COMPRA ELECTRICIDAD",
+  "tax_id": "B25745696",
+  "census_entries": [
+    {
+      "code": "R2-444",
+      "status": "deregistered",
+      "registered_at": "2012-06-22",
+      "deregistered_at": "2016-05-14"
+    }
+  ],
+  "census_website": "www.oltenllum.com/index.php?idioma=es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "elygas-power",
+  "name": "ELYGAS POWER S.L",
+  "tax_id": "B98683378",
+  "census_entries": [
+    {
+      "code": "R2-561",
+      "status": "deregistered",
+      "registered_at": "2015-03-17",
+      "deregistered_at": "2021-04-30"
+    }
+  ],
+  "census_website": "www.elygas.es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

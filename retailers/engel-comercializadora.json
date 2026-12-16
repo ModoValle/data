@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "engel-comercializadora",
+  "name": "ENGEL COMERCIALIZADORA,S.L.",
+  "tax_id": "B56222961",
+  "census_entries": [
+    {
+      "code": "R2-1006",
+      "status": "deregistered",
+      "registered_at": "2024-03-01",
+      "deregistered_at": "2026-07-17"
+    }
+  ],
+  "census_website": "https://engelenergy.es/es/tarifa-luz",
+  "website": null,
+  "scope": [
+    "P",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "SB",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

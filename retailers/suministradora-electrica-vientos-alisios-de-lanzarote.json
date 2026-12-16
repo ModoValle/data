@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "suministradora-electrica-vientos-alisios-de-lanzarote",
+  "name": "SUMINISTRADORA ELECTRICA VIENTOS ALISIOS DE LANZAROTE SL",
+  "tax_id": "B76200070",
+  "census_entries": [
+    {
+      "code": "R2-577",
+      "status": "deregistered",
+      "registered_at": "2015-03-25",
+      "deregistered_at": "2019-10-26"
+    }
+  ],
+  "census_website": "www.enekaenergia.com",
+  "website": null,
+  "scope": [
+    "P",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

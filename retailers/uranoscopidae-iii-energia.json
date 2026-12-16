@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "uranoscopidae-iii-energia",
+  "name": "URANOSCOPIDAE III ENERGIA, S.L.",
+  "tax_id": "B88630504",
+  "census_entries": [
+    {
+      "code": "R2-870",
+      "status": "deregistered",
+      "registered_at": "2021-05-18",
+      "deregistered_at": "2024-02-16"
+    }
+  ],
+  "census_website": "https//:one-energy.es.",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "lucky-luz-energia",
+  "name": "LUCKY LUZ ENERGIA, S.L.",
+  "tax_id": "B70899075",
+  "census_entries": [
+    {
+      "code": "R2-1092",
+      "status": "deregistered",
+      "registered_at": "2025-05-21",
+      "deregistered_at": "2026-09-01"
+    }
+  ],
+  "census_website": "https://luckyluz.es/",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "enerkia-energia",
+  "name": "ENERKIA ENERGIA SL",
+  "tax_id": "B66589904",
+  "census_entries": [
+    {
+      "code": "R2-633",
+      "status": "deregistered",
+      "registered_at": "2016-07-12",
+      "deregistered_at": "2020-11-21"
+    }
+  ],
+  "census_website": "www.enerkia.com/es",
+  "website": null,
+  "scope": [
+    "P"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

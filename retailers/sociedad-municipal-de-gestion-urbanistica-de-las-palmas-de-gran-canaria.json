@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "sociedad-municipal-de-gestion-urbanistica-de-las-palmas-de-gran-canaria",
+  "name": "SOCIEDAD MUNICIPAL DE GESTION URBANISTICA DE LAS PALMAS DE GRAN CANARIA, S.A.",
+  "tax_id": "A35660844",
+  "census_entries": [
+    {
+      "code": "R2-1020",
+      "status": "deregistered",
+      "registered_at": "2024-05-07",
+      "deregistered_at": "2026-04-14"
+    }
+  ],
+  "census_website": "https://www.geursa.es/comercializadora/",
+  "website": null,
+  "scope": [
+    "GC"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

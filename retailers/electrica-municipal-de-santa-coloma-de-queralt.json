@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-municipal-de-santa-coloma-de-queralt",
+  "name": "ELECTRICA MUNICIPAL DE SANTA COLOMA DE QUERALT, SL",
+  "tax_id": "B43986918",
+  "census_entries": [
+    {
+      "code": "R2-372",
+      "status": "deregistered",
+      "registered_at": "2010-01-29",
+      "deregistered_at": "2017-12-11"
+    }
+  ],
+  "census_website": "www.stacqueralt.altanet.org",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

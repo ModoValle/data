@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "greensunrise-energy",
+  "name": "GREENSUNRISE ENERGY SL",
+  "tax_id": "B56809759",
+  "census_entries": [
+    {
+      "code": "R2-1031",
+      "status": "deregistered",
+      "registered_at": "2024-05-20",
+      "deregistered_at": "2026-09-01"
+    }
+  ],
+  "census_website": "https://greensunriseenergy.com/",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "FL",
+    "PA",
+    "HI",
+    "GC",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "watium",
+  "name": "WATIUM S.L. (EXTINGUIDA)",
+  "tax_id": "B86459260",
+  "census_entries": [
+    {
+      "code": "R2-449",
+      "status": "deregistered",
+      "registered_at": "2012-08-23",
+      "deregistered_at": "2025-01-08"
+    }
+  ],
+  "census_website": "https://watium.es/",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "ML",
+    "CE"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

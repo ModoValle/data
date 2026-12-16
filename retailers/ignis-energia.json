@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "ignis-energia",
+  "name": "IGNIS ENERGÍA S.L",
+  "tax_id": "B87290805",
+  "census_entries": [
+    {
+      "code": "R2-614",
+      "status": "deregistered",
+      "registered_at": "2016-01-12",
+      "deregistered_at": "2026-04-14"
+    }
+  ],
+  "census_website": "ignis.es",
+  "website": null,
+  "scope": [
+    "P",
+    "SB",
+    "ML",
+    "FL",
+    "HI",
+    "GC",
+    "PA",
+    "CE",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

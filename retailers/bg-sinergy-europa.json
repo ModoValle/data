@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "bg-sinergy-europa",
+  "name": "BG SINERGY EUROPA, S.L.",
+  "tax_id": "B55405898",
+  "census_entries": [
+    {
+      "code": "R2-1072",
+      "status": "deregistered",
+      "registered_at": "2024-10-09",
+      "deregistered_at": "2026-09-29"
+    }
+  ],
+  "census_website": "https://sinergye.wordpress.com/",
+  "website": null,
+  "scope": [
+    "FL",
+    "HI",
+    "GC",
+    "PA",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

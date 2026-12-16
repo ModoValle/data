@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "frasead-comercializadora",
+  "name": "FRASEAD COMERCIALIZADORA SL",
+  "tax_id": "B19556299",
+  "census_entries": [
+    {
+      "code": "R2-572",
+      "status": "deregistered",
+      "registered_at": "2015-05-07",
+      "deregistered_at": "2023-08-14"
+    }
+  ],
+  "census_website": "https://www.electiaplus.es/",
+  "website": null,
+  "scope": [
+    "P",
+    "FL",
+    "GC",
+    "HI",
+    "PA",
+    "SB",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

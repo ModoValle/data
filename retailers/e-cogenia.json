@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "e-cogenia",
+  "name": "E-COGENIA, S.L.",
+  "tax_id": "B24418576",
+  "census_entries": [
+    {
+      "code": "R2-099",
+      "status": "deregistered",
+      "registered_at": "2002-11-15",
+      "deregistered_at": "2004-10-25"
+    }
+  ],
+  "census_website": null,
+  "website": null,
+  "scope": [],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

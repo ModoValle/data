@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "electrica-de-moscoso",
+  "name": "ELECTRICA DE MOSCOSO S.L",
+  "tax_id": "B36000180",
+  "census_entries": [
+    {
+      "code": "R2-323",
+      "status": "deregistered",
+      "registered_at": null,
+      "deregistered_at": "2016-03-13"
+    }
+  ],
+  "census_website": "www.emoscoso.com",
+  "website": null,
+  "scope": [
+    "N"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}

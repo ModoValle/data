@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "deepki-espana",
+  "name": "DEEPKI ESPAÑA SL ()",
+  "tax_id": "B88450655",
+  "census_entries": [
+    {
+      "code": "R2-904",
+      "status": "deregistered",
+      "registered_at": "2021-10-04",
+      "deregistered_at": "2025-12-01"
+    }
+  ],
+  "census_website": "https://www.deepki.com/es/",
+  "website": null,
+  "scope": [
+    "P",
+    "ML",
+    "GC",
+    "FL",
+    "PA",
+    "HI",
+    "SB",
+    "CE",
+    "TG"
+  ],
+  "status": "deregistered",
+  "sells_to_households": null,
+  "unclear_reason": null,
+  "segments": null,
+  "prices_url": null,
+  "prices_format": null,
+  "prices_include_taxes": null,
+  "evidence_url": null,
+  "evidence": [],
+  "membership_required": null,
+  "service_area": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "checked_at": null,
+  "requests": 0
+}
