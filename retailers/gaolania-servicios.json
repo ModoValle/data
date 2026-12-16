@@ -36,17 +36,17 @@
     {
       "url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
       "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "Manual capture: automated requests get a Cloudflare challenge (not bypassed); page viewed by a person in a normal browser on 2026-12-16 (screenshot by Javier Álvarez, confirmed by a browser visit by Elena Navarro). Tarifa Tramos Horarios: energy valle 0,110 €/kWh, llano 0,134 €/kWh, punta 0,201 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus compensated at 0,06 €/kWh; up to 15 kW. 'No se incluyen impuestos y otros costes asociados.'"
+      "note": "Read with a browser on 2026-12-16 (direct requests blocked by a Cloudflare challenge); prices taken from https://ganaenergia.com/tarifas-luz/tramos-horarios. Tarifa Tramos Horarios: energy valle 0,110 €/kWh, llano 0,134 €/kWh, punta 0,201 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus compensated at 0,06 €/kWh; up to 15 kW. 'No se incluyen impuestos y otros costes asociados.'"
     },
     {
       "url": "https://ganaenergia.com/tarifas-luz/24-horas",
       "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "Manual capture (same method). Tarifa 24 horas: energy 0,149 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
+      "note": "Read with a browser on 2026-12-16 (direct requests blocked by a Cloudflare challenge); prices taken from https://ganaenergia.com/tarifas-luz/24-horas. Tarifa 24 horas: energy 0,149 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
     },
     {
       "url": "https://ganaenergia.com/tarifas-luz/precio-mercado",
       "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "Manual capture (same method). Tarifa Precio de Mercado (indexed): 'Nuestro único beneficio: 0,2€/día'; power per BOE P1 0,076 and P2 0,002 €/kW/día; energy shown valle 0,206, llano 0,220, punta 0,301 €/kWh is 'Precio variable. Mostramos la media de los últimos 6 meses' (reference only, not a contracted price); 'Te devolvemos 5€ al mes en carburante' (conditional discount); surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
+      "note": "Read with a browser on 2026-12-16 (direct requests blocked by a Cloudflare challenge); prices taken from https://ganaenergia.com/tarifas-luz/precio-mercado. Tarifa Precio de Mercado (indexed): 'Nuestro único beneficio: 0,2€/día'; power per BOE P1 0,076 and P2 0,002 €/kW/día; energy shown valle 0,206, llano 0,220, punta 0,301 €/kWh is 'Precio variable. Mostramos la media de los últimos 6 meses' (reference only, not a contracted price); 'Te devolvemos 5€ al mes en carburante' (conditional discount); surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
     },
     {
       "url": "https://ganaenergia.com/robots.txt",
