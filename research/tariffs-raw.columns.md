@@ -19,7 +19,7 @@ General encoding rules:
 | sells_gas_evidence_url | Page of the retailer's own site that shows it (or the page checked when false/unknown). | URL |  |
 | tariff_name | Household 2.0TD tariff name exactly as published (Spanish/Catalan/etc. as written). | text |  |
 | tariff_url | Page where the tariff is published. | URL |  |
-| status | Whether the tariff is offered today, based only on the pages read. | active (appears on the retailer's site today) / discontinued (site says it is no longer sold) / unknown (doubt, or no tariff identified) / blocked_by_robots (robots.txt disallows the site, or robots.txt could not be read because the connection failed; not read) / pending (left for another day, e.g. robots.txt returned HTTP 403; not read, no retry) | |
+| status | Whether the tariff is offered today, based only on the pages read. When the site was not read or there is doubt, the status is unknown and the reason goes in notes. | active (appears on the retailer's site today) / discontinued (site says it is no longer sold) / unknown (doubt, the page does not show the tariff is current, new contracts not accepted, or site not read: robots.txt disallows it, robots.txt could not be read, robots.txt returned HTTP 403, or the connection failed) | |
 | tariff_type | Price model of the energy term. | fixed (one price all hours) / time_of_use (different price by period or own bands) / indexed (formula over a market price) / flat_fee (fixed monthly amount for an energy allowance) / not_published |  |
 | pack | Whether this row is a bundle variant of a tariff. | none / electricity_gas / electricity_service / electricity_ev / other |  |
 | pack_base_tariff | For pack rows: tariff_name of the standalone tariff this bundle modifies; empty otherwise. | text |  |
@@ -32,11 +32,11 @@ General encoding rules:
 | energy_price_notes | Indexed formula, own band hours, consumption-dependent prices, ranges. Verbatim fragments in quotes. | text |  |
 | power_price_p1 | Power term P1 (punta) as published. | number / regulated_passthrough (power billed at the regulated price, e.g. 'según BOE', 'Potencia BOE') / not_published | see power_price_unit |
 | power_price_p2 | Power term P2 (valle) as published. | number / regulated_passthrough / not_published | see power_price_unit |
-| power_price_unit | Unit of the power term exactly as published; no conversion. | exactly as published: EUR/kW/day / EUR/kW/year / EUR/kW/month / EUR/kW (no period shown) / not_published |  |
+| power_price_unit | Unit of the power term exactly as published; no conversion. | exactly as published: EUR/kW/day / EUR/kW/year / EUR/kW/month / EUR/kW (no period shown) / not_published. A power figure published in EUR/kW with no time unit, recorded in notes, is marked eur_kw_no_period |  |
 | power_price_period | Time period of the power price as published. Never assumed: when the site shows only EUR/kW, this is not_published. | day / month / year / not_published / empty (no power price) | |
 | taxes_included | Whether the published prices include taxes (IVA and/or electricity tax). | true / false / both (both shown; the numbers in this row are without taxes) / selectable (the page has a tax toggle, e.g. 'Con impuestos' / 'Sin impuestos'; the numbers in this row are the ones shown by default) / not_published |  |
-| fixed_fee | Any fixed fee, monthly quota or management fee on top of energy and power (or the flat_fee amount). Numeric only: when the fee depends on consumption or is personalised, the value is not_published and the published wording goes in notes. | number / none / not_published | see fixed_fee_unit |
-| fixed_fee_unit | Unit of fixed_fee. | EUR/month / EUR/day / EUR/year / empty |  |
+| fixed_fee | Any fixed fee, monthly quota or management fee on top of energy and power (or the flat_fee amount). Never empty: use not_published when no fee is published, or none when the page says there is no fee. Numeric only: when the fee depends on consumption or is personalised, the value is not_published and the published wording goes in notes. | number / none / not_published | see fixed_fee_unit |
+| fixed_fee_unit | Unit of fixed_fee. | EUR/month / EUR/day / EUR/year / not_published (a fee is published but its period is not stated) / empty |  |
 | margin | Retailer margin or fee for indexed tariffs as published. | text with unit (e.g. '0.012 EUR/kWh') / not_published / empty (not indexed) |  |
 | lock_in | Permanence. | none (page says no permanence) / '<N> months' / not_published |  |
 | lock_in_penalty | Early termination penalty as published. | text / not_published / empty |  |
@@ -77,3 +77,9 @@ General encoding rules:
   - extras: conditional always carries a condition, or conditional:not_published.
   - field_evidence: only 'column=URL' pairs.
   - fixed_fee and surplus_price: numeric only (surplus_price may also be 'indexed: <text>').
+- 2026-12-16 16:20 CET: review fixes after the three parallel groups. No columns added or removed.
+  - status: only active / discontinued / unknown. blocked_by_robots and pending are no longer used; a site blocked by robots.txt, whose robots.txt could not be read or returned HTTP 403, or whose connection failed, is status unknown with the reason in notes.
+  - robots.txt: a redirect chain of robots.txt that ends at a login page, or that takes more than 5 hops, means the site is disallowed.
+  - eur_kw_no_period: marker, in notes, for a power figure published in EUR/kW with no time unit (no period inferred).
+  - fixed_fee: never empty (not_published, or none when the page says there is no fee). A fee published without its billing period is not stored as a number: fixed_fee not_published, fixed_fee_unit not_published, and the literal figure in notes.
+  - Conditional variants of a numeric value (for example a margin that depends on membership or contracted power): the numeric column holds the base value, the one without the condition, or not_published if no base value is published; each variant goes in extras as a conditional item with its condition verbatim.
