@@ -25,11 +25,11 @@ jobs:
       - name: Check for the GitHub App credentials
         id: creds
         env:
-          APP_ID: ${{ vars.VATIOS_APP_ID }}
+          APP_ID: ${{ secrets.VATIOS_APP_ID }}
           APP_PRIVATE_KEY: ${{ secrets.VATIOS_APP_PRIVATE_KEY }}
         run: |
           if [ -z "$APP_ID" ] || [ -z "$APP_PRIVATE_KEY" ]; then
-            echo "::warning title=Notification skipped::VATIOS_APP_ID (variable) and/or VATIOS_APP_PRIVATE_KEY (secret) are not set; skipping the notification. The daily backup deploy in ModoValle/modovalle will pick up the data."
+            echo "::warning title=Notification skipped::VATIOS_APP_ID and/or VATIOS_APP_PRIVATE_KEY (secrets) are not set; skipping the notification. The daily backup deploy in ModoValle/modovalle will pick up the data."
             echo "available=false" >> "$GITHUB_OUTPUT"
           else
             echo "available=true" >> "$GITHUB_OUTPUT"
@@ -40,7 +40,7 @@ jobs:
         if: steps.creds.outputs.available == 'true'
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ vars.VATIOS_APP_ID }}
+          app-id: ${{ secrets.VATIOS_APP_ID }}
           private-key: ${{ secrets.VATIOS_APP_PRIVATE_KEY }}
           owner: ModoValle
           repositories: modovalle
