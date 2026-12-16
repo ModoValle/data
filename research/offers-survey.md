@@ -88,3 +88,16 @@ Parallel pass over 26 retailers of the remaining list (group 3 of work/batches/p
 - Prices depending on consumption or contracted power, flagged unusual: Movier "Tarifa Pepino" / "Tarifa Pepino Max" (annual consumption up to or above 5000 kWh), Quasar "2.0 TD Fija" (power between 4 and 6 kW, annual consumption below 5,000 kWh).
 - Elected Energy: the "Más información" links of its four tariffs return HTTP 404; only the energy price is published on the tariffs page.
 - Gas + electricity: Catgas shows the same electricity prices on its combo pages, so no pack row was added.
+
+## Group 2
+Parallel pass over 27 retailers of the remaining list (group 2 of work/batches/plan.json, outside this PR). Same rules as the corrected batch 1, plus: status only active / discontinued / unknown (a site blocked by robots.txt or left pending is recorded as unknown, with the reason in notes).
+
+- Retailers with rows: 27; rows: 64; rows flagged unusual: 20.
+- Tariff type: indexed 24, fixed 18, time_of_use 17, not_published 5.
+- Status unknown, nothing read: Eléctrica de Guadassuar (robots.txt returned HTTP 403; pending for another day, no browser visit), Quantum Lux 6.4 (robots.txt disallows all pages for automated agents other than named search engines), La Vall Comercializadora Eléctrica (robots.txt redirects repeatedly with HTTP 302 to a login page, so it could not be read; treated as disallowed). URLs omitted for these three.
+- Electracomercial Centelles: values from the copy of its tariffs page saved earlier on 2026-12-16 (12:35 CET); a later request at 15:58 CET failed because the TLS connection was closed by the server (unexpected EOF), not retried. URLs omitted until the page can be read again. Energy prices are printed with the unit "€ / kW".
+- Shared site: electricadealginet.com is the census website of both Comercializadora Suministros Especiales Alginetenses, S.L and Suministros Especiales Alginetenses S.Coop V.; the same three tariffs are recorded for both.
+- Needs a browser visit: CYE Energía (tariff pages Tarifa Confianza, Tarifa 2.0 TD, Tarifa 2.0 TD solar/indexed returned HTTP 202 with no content; names recorded from the home page), Energía Nufri (Universal con horarios, Universal sin horarios, Solar: detailed prices behind a "Ver precios" control), Serosense (tariff prices shown as 0 in the static HTML and loaded by JavaScript).
+- Indexed tariffs whose pages show only reference averages have the energy price columns as not_published and the averages quoted in energy_price_notes: Xenera "A vaquiña contigo" and "A vaquiña contigo única" (last month, month not named), Voltiva "TARIFA DINÁMICA" and "TARIFA VALOR" (November 2026), Enérgya-VM "Fórmula Variable Cristal Luz" (Nov'26).
+- Base price stored with the discount in extras: Enérgya-VM "Fórmula Fija 24h Asistencia Luz" (0,147000 base, 0,124950 with the 15% promotion).
+- Prices depending on consumption, consumption profile or contracted power, flagged unusual: Axeo Calma and Ritmo (annual consumption caps), Church Energy fixed 2.0TD (up to 3,000 kWh/year), Energía Nufri "Con horarios" and "Sin horarios" (800 kWh per kW), Enérgya-VM fixed formulas (up to 5,000 kWh/year), Helia Online (below 4,000 kWh/year), Serosense "Tarifa Indexada + 10" (10-15 kW).
