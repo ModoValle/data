@@ -30,7 +30,7 @@
   "segments": [
     "households"
   ],
-  "prices_url": "https://ekiluzenergia.com/",
+  "prices_url": "https://ekiluzenergia.com/precio-justo/",
   "prices_format": "html",
   "prices_include_taxes": false,
   "evidence_url": "https://ekiluzenergia.com/",
@@ -43,6 +43,11 @@
       "url": "https://ekiluzenergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 2.0TD tariff with published supply fee."
+    },
+    {
+      "url": "https://ekiluzenergia.com/precio-justo/",
+      "checked_at": "2026-12-16T14:57:29+01:00",
+      "note": "Price page 'Precio justo': 'Tarifa 2.0TD', 'Tarifa de comercialización fija 0.177534 €/día (sin impuestos)', 'Tarifa de comercialización fija 0.0255 €/kWh (sin impuestos)'."
     }
   ],
   "membership_required": null,

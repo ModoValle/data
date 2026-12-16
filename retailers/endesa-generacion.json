@@ -23,7 +23,7 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://www.endesa.com/",
+  "prices_url": "https://www.endesa.com/es/luz-y-gas/luz",
   "prices_format": "html",
   "prices_include_taxes": false,
   "evidence_url": "https://www.endesa.com/",
@@ -36,6 +36,11 @@
       "url": "https://www.endesa.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
       "note": "segments: menu 'Hogares | Empresas y Autónomos'."
+    },
+    {
+      "url": "https://www.endesa.com/es/luz-y-gas/luz",
+      "checked_at": "2026-12-16T14:54:49+01:00",
+      "note": "Household tariff list 'Tarifas de Luz: Encuentra tu oferta de luz | Endesa': 'Tarifas de luz con precio estable', 'Tarifa Conecta Luz', 'Tarifa Luz 24h Online', 'Tarifa Única Luz'. Site shared with Endesa Energía."
     }
   ],
   "membership_required": null,

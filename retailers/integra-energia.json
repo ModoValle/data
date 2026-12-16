@@ -46,6 +46,11 @@
       "url": "https://www.integraenergia.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
       "note": "segments: 'para empresa y hogar'; Hogares, Negocios, Empresas."
+    },
+    {
+      "url": "https://integraenergia.es/tarifa-fija-luz-2-0td-lineal",
+      "checked_at": "2026-12-16T16:27:46+01:00",
+      "note": "'Condiciones de la Tarifa Fija Luz 2.0TD Lineal', 'Precios sin impuestos'. The page embeds the price table image https://www.integraenergia.es/system/images/images/000/000/877/original/03_2026_Fija_LUZ_20TD_LINEAL_Lineal.png: 'Tarifas Fijo de Electricidad', 'Válidas hasta el 31 de marzo del 2026', '2.0TD Lineal', 'Precio Término Variable' 0,489312 in P1, P2 and P3, 'Precio Venta Final' 0,146794 €. Only published prices expired 2026-03-31."
     }
   ],
   "membership_required": null,

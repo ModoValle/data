@@ -25,11 +25,11 @@
   "prices_url": "https://www.activaenergia.com/",
   "prices_format": "html",
   "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.activaenergia.es/",
+  "evidence_url": "https://www.activaenergia.com/",
   "evidence": [
     {
-      "url": "https://www.activaenergia.es/",
-      "note": "Redirects to activaenergia.com. 'HOGAR' section. 'Tarifas de luz Activa PFijo 2.0TD 0,179200 €/kWh de energía base'. Does not say whether taxes are included."
+      "url": "https://www.activaenergia.com/",
+      "note": "https://www.activaenergia.es/ redirects to https://www.activaenergia.com/. 'HOGAR' section. 'Tarifas de luz Activa PFijo 2.0TD 0,179200 €/kWh de energía base'. Does not say whether taxes are included."
     },
     {
       "url": "https://www.activaenergia.com/",
@@ -37,9 +37,14 @@
       "note": "service_area: 'El servicio de suministro eléctrico solo puede contratarse para suministros ubicados en la España peninsular, que es el área de servicio de Activa Energía.'"
     },
     {
-      "url": "https://www.activaenergia.es/",
+      "url": "https://www.activaenergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 'HOGAR' section; 2.0TD."
+    },
+    {
+      "url": "https://www.activaenergia.com/terminos-legales/",
+      "checked_at": "2026-12-16T15:34:49+01:00",
+      "note": "Legal notice: the site is 'la página web accesible en la dirección URL https://www.activaenergia.com', owner 'ACTIVA COMERCIALIZADORA DE ENERGÍA SL', 'N.I.F.: B40620742', 'código R2-785'; same NIF and census code as the census entry. Evidence URLs previously on activaenergia.es, which redirects to activaenergia.com, now point to activaenergia.com."
     }
   ],
   "membership_required": null,

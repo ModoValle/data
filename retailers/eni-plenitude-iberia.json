@@ -22,7 +22,7 @@
   "segments": [
     "households"
   ],
-  "prices_url": "https://eniplenitude.es/",
+  "prices_url": "https://eniplenitude.es/hogar/tarifas-luz/",
   "prices_format": "html",
   "prices_include_taxes": "both",
   "evidence_url": "https://eniplenitude.es/",
@@ -35,6 +35,11 @@
       "url": "https://eniplenitude.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
       "note": "segments: HOGAR menu; 'para tu hogar'."
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-luz/",
+      "checked_at": "2026-12-16T15:08:54+01:00",
+      "note": "Household electricity tariff list 'Tarifas de Luz y Ofertas de Electricidad para tu Hogar': 'Tarifa Fija Luz | Fácil Plus 36 meses', 'Tarifa Fija Luz | Plus 3 periodos', 'Tarifa Indexada Luz | Tendencia', 'Tarifa Luz Segundo Hogar'."
     }
   ],
   "membership_required": null,

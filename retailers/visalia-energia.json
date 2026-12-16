@@ -29,7 +29,7 @@
   ],
   "prices_url": "https://visalia.es/luz/fijo24horas/",
   "prices_format": "html",
-  "prices_include_taxes": true,
+  "prices_include_taxes": "selectable",
   "evidence_url": "https://www.nace-energia.com",
   "evidence": [
     {
@@ -46,7 +46,8 @@
     },
     {
       "url": "https://visalia.es/luz/fijo24horas/",
-      "note": "'Luz Fijo 24 horas' 'Precios con impuestos': energy 0,144757 €/kWh; 'Esta tarifa es para mí si… Tu hogar ideal'."
+      "note": "'Luz Fijo 24 horas': energy 0,144757 €/kWh. The page has a tax toggle labelled 'Precios con impuestos' and a footnote 'Los precios sin impuestos incluyen todos los costes regulados...'; the price shown by default (0,144757 €/kWh) is the value without taxes, so the prices can be shown with or without taxes. 'Esta tarifa es para mí si… Tu hogar ideal'.",
+      "checked_at": "2026-12-16T13:29:37+01:00"
     },
     {
       "url": "https://www.nace-energia.com",

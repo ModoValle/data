@@ -23,7 +23,7 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://imaginaenergia.com/",
+  "prices_url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
   "prices_format": "html",
   "prices_include_taxes": false,
   "evidence_url": "https://imaginaenergia.com/",
@@ -36,6 +36,11 @@
       "url": "https://imaginaenergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: menu Hogar, Empresa."
+    },
+    {
+      "url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
+      "checked_at": "2026-12-16T15:09:34+01:00",
+      "note": "Household price page 'Tarifa de luz Sin Horas': 'Antes: 0,162 €/kWh', 'Ahora 20%: 0,129 €/kWh'; power 'Valle: 0,086 €/kW', 'Punta: 0,142 €/kW'."
     }
   ],
   "membership_required": null,
