@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "church-energy",
+  "tariff_id": "tarifa-2-0td-precio-fijo",
+  "name": "Tarifa 2.0TD · Precio fijo",
+  "url": "https://www.churchenergia.com/tarifa-20-td/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.129,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.116998,
+    "p2": 0.116998
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.129,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.116998,
+        "p2": 0.116998
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Mismo precio las 24 horas'; 'En punta, llano y valle.'",
+      "source_url": "https://www.churchenergia.com/tarifa-20-td/"
+    },
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: precio de mercado",
+      "source_url": "https://www.churchenergia.com/tarifa-20-td/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "batería virtual",
+      "cost": null,
+      "expiry": "'Sin caducidad: tu saldo no caduca mes a mes'",
+      "conditions": "Balance in euros; can offset energy and power terms; 'Multivivienda: usa el saldo de una vivienda en otra'.",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Precios de la tarifa 2.0TD revisados el 20 de noviembre de 2026. | 'Los precios de la tarifa 2.0TD de Church Energy no incluyen el impuesto eléctrico (5,1127 %), el IVA (21 %) ni el alquiler del contador.' 'El precio fijo de 0,129 €/kWh se aplica a suministros con un consumo de hasta 3.000 kWh al año; si tu consumo es mayor, pide tu precio.' 'Sin permanencia ni servicios obligatorios'. Solar page: surplus compensated at market price. Second-home page repeats the same 2.0TD prices and mentions 'una pequeña cuota de gestión' for the indexed option, without an amount.",
+  "unusual": true,
+  "unusual_reason": "price limited by annual consumption: the fixed price applies to supplies with consumption up to 3,000 kWh/year",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:44:35+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.churchenergia.com/tarifa-20-td/",
+      "checked_at": "2026-12-16T15:44:35+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.churchenergia.com/tarifa-solar/",
+      "checked_at": "2026-12-16T15:44:35+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price"
+      ]
+    },
+    {
+      "url": "https://www.churchenergia.com/tarifa-bateria-virtual/",
+      "checked_at": "2026-12-16T15:44:35+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/expiry"
+      ]
+    }
+  ]
+}

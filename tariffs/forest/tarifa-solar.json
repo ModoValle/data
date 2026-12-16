@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "forest",
+  "tariff_id": "tarifa-solar",
+  "name": "Tarifa Solar",
+  "url": "https://www.safe-forest.es/solar",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.259,
+    "p2": 0.186,
+    "p3": 0.168
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_month",
+    "p1": 4.12,
+    "p2": 4.12
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Solo para casas con placas · Precio fijo 12 meses'. With taxes 0,329 / 0,237 / 0,214 €/kWh.",
+      "source_url": "https://www.safe-forest.es/solar"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.082,
+      "includes_taxes": null
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Hucha solar",
+      "cost": null,
+      "expiry": "'No caduca'",
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Sin cuota mensual'. 'Lo que te sobra, a 0,082 €/kWh, fijo en tu contrato'. Power 'P1 y P2 (se cobran las dos, como en todas)' 4,12 €/kW al mes; with taxes 5,24 €/kW al mes. 'Sin impuestos: IVA (21 %) e impuesto eléctrico aparte.' Page has a 'Con impuestos' selector.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:00:12+01:00",
+  "not_published": [
+    "/extras",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/conditions",
+    "/surplus_compensation/virtual_battery/cost",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.safe-forest.es/solar",
+      "checked_at": "2026-12-16T16:00:12+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

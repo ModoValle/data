@@ -1,0 +1,143 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "gaolania-servicios",
+  "tariff_id": "tarifa-precio-de-mercado",
+  "name": "Tarifa Precio de Mercado",
+  "url": "https://ganaenergia.com/tarifas-luz/precio-mercado",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.076,
+    "p2": 0.002
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.076,
+        "p2": 0.002
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 0.2,
+      "unit": "eur_day",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: fixed fee 'Nuestro único beneficio: 0,2€/día' | Energy shown valle 0,206, llano 0,220, punta 0,301 EUR/kWh is 'Precio variable. Mostramos la media de los últimos 6 meses' (reference only, not a contracted price). Power 'per BOE'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Energy shown valle 0,206, llano 0,220, punta 0,301 EUR/kWh is 'Precio variable. Mostramos la media de los últimos 6 meses' (reference only, not a contracted price). Power 'per BOE'.",
+      "source_url": "https://ganaenergia.com/tarifas-luz/precio-mercado"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "5 EUR/month in fuel",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 5,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "5 EUR/month"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Condition not published.",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Up to 15 kW.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:20:00+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/lock_in/exit_penalty",
+    "/lock_in/permanence",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://ganaenergia.com/tarifas-luz/precio-mercado",
+      "checked_at": "2026-12-16T14:20:00+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

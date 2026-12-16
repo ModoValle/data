@@ -1,0 +1,112 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "activa-comercializadora-de-energia",
+  "tariff_id": "activa-pfijo-2-0td",
+  "name": "Activa PFijo 2.0TD",
+  "url": "https://www.activaenergia.com/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1792,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.092254,
+    "p2": 0.012121
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.1792,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.092254,
+        "p2": 0.012121
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'0,179200 €/kWh de energía base'; 'El precio base de la energía no incluye los peajes y cargos'. With taxes 0,227918 (base). 'PFijo: precio base de la energía garantizado durante 12 meses'.",
+      "source_url": "https://www.activaenergia.com/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "5% of the value of the annual energy volume still to be billed until the end of the contract",
+      "source_url": "https://www.activaenergia.com/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fecha de validez de las ofertas: hasta el 30 de abril de 2027. | Service area: mainland Spain only ('España peninsular'). No household gas offer found on the pages. Activaenergia.es redirects to activaenergia.com; the legal notice on activaenergia.com/terminos-legales names ACTIVA COMERCIALIZADORA DE ENERGÍA SL, NIF B40620742.",
+  "unusual": true,
+  "unusual_reason": "energy price is a base price excluding regulated tolls and charges, not comparable with all-in prices",
+  "valid_from": null,
+  "valid_to": "2027-04-30",
+  "checked_at": "2026-12-16T15:34:03+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.activaenergia.com/",
+      "checked_at": "2026-12-16T15:34:03+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

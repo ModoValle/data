@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "bassols-energia",
+  "tariff_id": "pla-mobilitat",
+  "name": "Pla mobilitat",
+  "url": "https://bassolsenergia.com/tarifes/vehicle-electric/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.262,
+    "p2": 0.191,
+    "p3": 0.157
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.126,
+    "p2": 0.066
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.262,
+        "p2": 0.191,
+        "p3": 0.157
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.126,
+        "p2": 0.066
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://bassolsenergia.com/tarifes/vehicle-electric/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.064,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Plan Movilidad",
+      "kind": "ev",
+      "mode": "included",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": null,
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:37:46+01:00",
+  "not_published": [
+    "/fees",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://bassolsenergia.com/tarifes/vehicle-electric/",
+      "checked_at": "2026-12-16T15:37:46+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "cebin-energy",
+  "tariff_id": "hogar-24h",
+  "name": "Hogar 24h",
+  "url": "https://www.cebinenergy.es/tarifas/hogar/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.18,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.117,
+    "p2": 0.07
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: precio OMI",
+      "source_url": "https://www.cebinenergy.es/tarifas/hogar/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://www.cebinenergy.es/tarifas/hogar/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "referral reward 30 EUR for the referrer and 30 EUR for the invited customer",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 30,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "30 EUR"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "cuando la persona invitada formaliza su contrato",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Price calculator with tax toggle; default position 'Sin impuestos', so the stored figures are the ones without taxes: energy 0,180, power 0,117 / 0,070. With taxes the page shows 0,229 EUR/kWh and 0,149 / 0,090 EUR/kW/day. Figures shown are for 'Menos de 15 kW' (2.0). 'Sin coste de alta ni permanencia'; FAQ: 'No, puedes darte de baja o cambiar de tarifa cuando quieras, sin penalización.' Surplus: 'la energía excedente que viertes a la red se te paga a precio OMI, con cualquiera de nuestras tarifas'. FAQ '¿Puedo contratar solo luz o solo gas? Sí'. The page does not state clearly whether the displayed figures include taxes.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:13:34+01:00",
+  "not_published": [
+    "/fees",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.cebinenergy.es/tarifas/hogar/",
+      "checked_at": "2026-12-16T16:13:34+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.cebinenergy.es/faqs/",
+      "checked_at": "2026-12-16T16:13:34+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence",
+        "/extras"
+      ]
+    }
+  ]
+}

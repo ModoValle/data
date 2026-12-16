@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "naturgy",
+  "tariff_id": "tarifa-plana-luz",
+  "name": "Tarifa Plana Luz",
+  "url": "https://www.naturgy.es/hogar/luz/tarifa_plana_zen_luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "flat_fee",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": null,
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": {
+    "monthly_fee": null,
+    "includes_taxes": false,
+    "included": null
+  },
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'cuota fija durante 12 mensualidades' calculated from estimated annual consumption; 'consumo máximo anual pactado'. Monthly fee includes power, energy, bono social, meter rental and electricity tax.",
+      "source_url": "https://www.naturgy.es/hogar/luz/tarifa_plana_zen_luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": false,
+    "type": "none",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Surplus page: 'Modalidad no compatible con Tarifa Plana'. Personalised flat monthly fee, amount not published.",
+  "unusual": true,
+  "unusual_reason": "personalised flat monthly fee with annual consumption cap",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:55:45+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/fees",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar/luz/tarifa_plana_zen_luz",
+      "checked_at": "2026-12-16T14:55:45+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/solar",
+      "checked_at": "2026-12-16T14:55:45+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/offered"
+      ]
+    }
+  ]
+}

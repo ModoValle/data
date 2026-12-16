@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "axeo-energia",
+  "tariff_id": "axeo-calma",
+  "name": "AXEO Calma",
+  "url": "https://axeoenergia.es/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1824,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.12,
+    "p2": 0.12
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.1824,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.12,
+        "p2": 0.12
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Mismo precio de energía las 24 horas; precios fijos durante 12 meses.'",
+      "source_url": "https://axeoenergia.es/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "Permanence limited to the first year; early termination indemnity is the lowest of the accredited direct net loss, 5% of the net value of the energy still to be supplied until the end of the first year, and any lower legal limit.",
+      "source_url": "https://axeoenergia.es/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Contratación hasta el 31/12/2026. | Conditions: 'Cuota de gestión: 0 €.' Separate monthly charge for social-bonus financing: 'Financiación del bono social: 0,750927 €/mes', 'en línea de factura aparte'. 'Importes sin impuestos.' Conditions page also shows power as 43,80 €/kW/año in both periods. 'Consumo máximo: 5.000 kWh/año'. 'Oferta de suministro eléctrico a precio fijo para personas físicas con peaje 2.0TD.'",
+  "unusual": true,
+  "unusual_reason": "annual consumption cap: the offer is limited to a maximum consumption of 5,000 kWh/year",
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-16T15:43:09+01:00",
+  "not_published": [
+    "/extras",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://axeoenergia.es/",
+      "checked_at": "2026-12-16T15:43:09+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://axeoenergia.es/condiciones-calma-ritmo",
+      "checked_at": "2026-12-16T15:43:09+01:00",
+      "quote": null,
+      "fields": [
+        "/power_price/p1",
+        "/lock_in/permanence",
+        "/lock_in/exit_penalty"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "geo-alternativa",
+  "tariff_id": "tarifa-solar-con-bateria-virtual",
+  "name": "Tarifa solar con Batería Virtual",
+  "url": "https://www.mipodo.com/autoconsumo-solar",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.226,
+    "p2": 0.153,
+    "p3": 0.132
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.226,
+        "p2": 0.153,
+        "p3": 0.132
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.041,
+      "includes_taxes": false
+    },
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": {
+      "mode": "only_certain_tariffs",
+      "cost_text": null,
+      "tariffs": [
+        "Tarifa solar con Batería Virtual"
+      ]
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free ('Almacena tus excedentes solares Gratis')"
+      },
+      "expiry": null,
+      "conditions": "Surplus beyond what is compensated is stored as euros ('hucha') and the balance is credited on later bills",
+      "availability": {
+        "mode": "only_certain_tariffs",
+        "cost_text": null,
+        "tariffs": [
+          "Tarifa solar con Batería Virtual"
+        ]
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Tariff name not shown as a product name on the page; power values not visible on the page.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:11:29+01:00",
+  "not_published": [
+    "/power_price/p1",
+    "/power_price/p2",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.mipodo.com/autoconsumo-solar",
+      "checked_at": "2026-12-16T15:11:29+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

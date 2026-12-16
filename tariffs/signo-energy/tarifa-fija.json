@@ -1,0 +1,95 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "signo-energy",
+  "tariff_id": "tarifa-fija",
+  "name": "Tarifa Fija",
+  "url": "https://www.signoenergy.com/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1599,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099726,
+    "p2": 0.099726
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Precio único 24 horas'. 'Potencia punta y valle: 0,099726 €/kW/día'. Page has a 'Sin impuestos' / 'Con impuestos' selector; values shown are 'Sin impuestos'. FAQ: 'No. Todos nuestros contratos son sin permanencia.' Virtual battery FAQ: 'compensamos los excedentes vertidos a red acumulando el saldo para futuras facturas.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:59:15+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.signoenergy.com/",
+      "checked_at": "2026-12-16T15:59:15+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

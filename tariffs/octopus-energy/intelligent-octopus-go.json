@@ -1,0 +1,130 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "octopus-energy",
+  "tariff_id": "intelligent-octopus-go",
+  "name": "Intelligent Octopus Go",
+  "url": "https://octopusenergy.es/tarifa-intelligent-go",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "own_bands",
+  "energy_price_eur_kwh": {
+    "p1": 0.07,
+    "p2": 0.13,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "EV charging own bands: p1 = 0.07 EUR/kWh 'horas solares (12:00-17:00h)', p2 = 0.13 EUR/kWh 'horas no solares (17:00-12:00h)'; also 'paga solo 0,068€/kWh al cargar tu coche' for customers. 'Sin afectar al precio del consumo de tu casa'. Household consumption price not on this page.",
+      "source_url": "https://octopusenergy.es/tarifa-intelligent-go"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Octopus EV charger from 1690 EUR",
+      "kind": "ev",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 1690,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "1690 EUR"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Price page has a 'Con impuestos' toggle; the page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
+  "unusual": true,
+  "unusual_reason": "own bands for EV charging (solar / non-solar hours), not the regulated periods",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:57:57+01:00",
+  "not_published": [
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://octopusenergy.es/tarifa-intelligent-go",
+      "checked_at": "2026-12-16T14:57:57+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://octopusenergy.es/cargador-coche-electrico",
+      "checked_at": "2026-12-16T14:57:57+01:00",
+      "quote": null,
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://octopusenergy.es/tarifas-coche-electrico",
+      "checked_at": "2026-12-16T14:57:57+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "epac-soluciones-energeticas",
+  "tariff_id": "tarifa-fija",
+  "name": "TARIFA FIJA",
+  "url": "https://epacenergia.es/particulares/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.323823,
+    "p2": 0.228968,
+    "p3": 0.253866
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_no_period",
+    "p1": 0.075903,
+    "p2": 0.001987
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Energy prices published in cents (\"c.EUR/kWh\"); divided by 100 and stored in EUR/kWh.",
+      "source_url": "https://epacenergia.es/particulares/"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Precios de referencia'. 'Estos son los precios base de nuestra tarifa fija 2.0 TD. Son un punto de partida'. Columns labelled 'Precio EP', 'Precio ELL', 'Precio EV' (c.€/kWh), stored as P1, P2, P3. 'Sin franjas horarias.'",
+      "source_url": "https://epacenergia.es/particulares/"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power prices published in cents (\"c.EUR/kW\"); divided by 100 and stored in EUR.",
+      "source_url": "https://epacenergia.es/particulares/"
+    },
+    {
+      "field": "/pricing_type",
+      "kind": "other",
+      "text": "Published as \"fixed\", meaning not indexed, but it lists per-period (P1/P2/P3) energy prices; stored as time_of_use.",
+      "source_url": "https://epacenergia.es/particulares/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Tarifas personalizadas.' 'contacte con uno de nuestros gestores y estudiaremos su caso para ofrecerle una propuesta personalizada que mejore estos precios.'",
+  "unusual": true,
+  "unusual_reason": "personalised price after a study; reference prices only; power in c.EUR/kW with no period; tariff described as without time bands but lists three energy prices",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:00:04+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://epacenergia.es/particulares/",
+      "checked_at": "2026-12-16T16:00:04+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

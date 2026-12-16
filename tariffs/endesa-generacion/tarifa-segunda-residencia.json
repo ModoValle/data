@@ -1,0 +1,144 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "endesa-generacion",
+  "tariff_id": "tarifa-segunda-residencia",
+  "name": "Tarifa Segunda Residencia",
+  "url": "https://www.endesa.com/es/luz-y-gas/luz/tarifa-segunda-residencia.html",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.28,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_month",
+    "p1": 2.849,
+    "p2": 0.849
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.28,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_month",
+        "p1": 2.849,
+        "p2": 0.849
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Price without discount (0,280000). Discounted price shown: 0,252000. 'El precio incluye 30% dto. consumo en los primeros 123 kWh, cada mes. Además, 10% dto. en el consumo el 1º año.'",
+      "source_url": "https://www.endesa.com/es/luz-y-gas/luz/tarifa-segunda-residencia.html"
+    }
+  ],
+  "intro_offer": {
+    "months": 12,
+    "discount_percent": 20,
+    "energy_price_eur_kwh": null,
+    "applies_to": null,
+    "conditions": "10% dto. durante 1 año por cambiarte a Endesa y 10% dto. indefinido"
+  },
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "20% on consumption (10% for 1 year switching + 10% indefinite)",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-20% energy"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "10% dto. durante 1 año por cambiarte a Endesa y 10% dto. indefinido",
+      "evidence": null
+    },
+    {
+      "name": "30% on consumption in the first 123 kWh each month",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-30% energy"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "primeros 123 kWh, cada mes",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. P1 = punta-llano, P2 = valle. Site endesa.com is shared with retailer endesa (Endesa Energía); these household tariffs are sold by Endesa Energía. Power P2 0,849 EUR/kW (month) is as published for 'Término potencia hora valle'; P1 is 'Término potencia hora punta-llano' 2,849.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:28:24+01:00",
+  "not_published": [
+    "/lock_in/exit_penalty",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.endesa.com/es/luz-y-gas/luz/tarifa-segunda-residencia.html",
+      "checked_at": "2026-12-16T15:28:24+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

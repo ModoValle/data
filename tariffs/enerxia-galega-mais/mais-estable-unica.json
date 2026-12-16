@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "enerxia-galega-mais",
+  "tariff_id": "mais-estable-unica",
+  "name": "Máis Estable Única",
+  "url": "https://maisenerxia.com/luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.149,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099,
+    "p2": 0.099
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.149,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099,
+        "p2": 0.099
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Wallet",
+      "cost": null,
+      "expiry": null,
+      "conditions": "Stores uncompensated surplus in euros; can be applied to all supplies or a chosen one.",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "web contracting only",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Exclusivo para contratación web",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Detail page: 'Precios antes de impuestos y otros cargos'. Surplus cap: 'la compensación de excedentes se limita al importe de la energía facturada'. 'Luz a precio fijo todo el día'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:57:59+01:00",
+  "not_published": [
+    "/fees",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://maisenerxia.com/luz/",
+      "checked_at": "2026-12-16T15:57:59+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://maisenerxia.com/luz/mais-estable-unica/",
+      "checked_at": "2026-12-16T15:57:59+01:00",
+      "quote": null,
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://maisenerxia.com/autoconsumo/",
+      "checked_at": "2026-12-16T15:57:59+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/cap",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

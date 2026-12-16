@@ -1,0 +1,124 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "hanwha-energy-retail-spain",
+  "tariff_id": "tarifa-sin-horas",
+  "name": "Tarifa Sin Horas",
+  "url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.162,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_no_period",
+    "p1": 0.142,
+    "p2": 0.086
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.162,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_no_period",
+        "p1": 0.142,
+        "p2": 0.086
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Price without discount: 'Antes: 0,162 €/kWh'. Discounted: 'Ahora 20%: 0,129 €/kWh'. 'Descuento de 20% durante el primer año'.",
+      "source_url": "https://imaginaenergia.com/tarifa-luz-sin-horas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.04,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "20% on energy first year",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": null,
+      "restricted_to_tariffs": null,
+      "condition": "durante el primer año",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Brand Imagina Energía. Home page lists a 'Batería virtual' menu item.",
+  "unusual": true,
+  "unusual_reason": "power in EUR/kW with no period published",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:09:34+01:00",
+  "not_published": [
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
+      "checked_at": "2026-12-16T15:09:34+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

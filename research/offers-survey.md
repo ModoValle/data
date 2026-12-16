@@ -1,6 +1,6 @@
 # Household 2.0TD offers survey — batch 1 (40 retailers)
 
-Source: each retailer's own website only, read on 2026-12-16 with an honest User-Agent, robots.txt (RFC 9309) respected, no browser, no retries after 403/429. Main data: `research/tariffs-raw.csv` (one row per tariff; columns in `research/tariffs-raw.columns.md`). Values not shown on the page are `not_published`; nothing is inferred.
+Source: each retailer's own website only, read on 2026-12-16 with an honest User-Agent, robots.txt (RFC 9309) respected, no browser, no retries after 403/429. Main data: the tariff JSON files in `tariffs/` (`tariffs/<retailer_id>/<tariff_id>.json`, one file per tariff), which are now the source. The original CSV lives in git history at commit [d95b149](https://github.com/ModoValle/data/commit/d95b149): [research/tariffs-raw.csv](https://github.com/ModoValle/data/blob/d95b149/research/tariffs-raw.csv) (one row per tariff; columns in [research/tariffs-raw.columns.md](https://github.com/ModoValle/data/blob/d95b149/research/tariffs-raw.columns.md)). Values not shown on the page are `not_published`; nothing is inferred.
 
 ## Counts (batch 1, after review fixes)
 - Retailers: 40; tariff rows: 118; rows flagged `unusual`: 26 (was 77 before the tighter definition).
@@ -50,10 +50,10 @@ Source: each retailer's own website only, read on 2026-12-16 with an honest User
 
 ## URLs that need a browser (not read)
 - https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones — overview without prices; its two subpages were read with plain HTTP.
-- Retailers whose prices are rendered by JavaScript, listed per retailer in the CSV notes.
+- Retailers whose prices are rendered by JavaScript, listed per retailer in the notes of the original CSV.
 
 ## Blocked or pending (not read)
-- Iberdrola (iberdrola.es) and Lumisa (lumisa.es): pending for another day. robots.txt returned HTTP 403 on 2026-12-16; no retry and no browser visit that day. URLs omitted from the CSV.
+- Iberdrola (iberdrola.es) and Lumisa (lumisa.es): pending for another day. robots.txt returned HTTP 403 on 2026-12-16; no retry and no browser visit that day. URLs omitted from the original CSV.
 - Corenergético (corenergetico.es): blocked by robots.txt (Disallow: / for all agents). URLs omitted.
 - Esfera Luz (esferaluz.es, retailer the-yellow-energy): blocked, the connection was closed and the site never loaded; no further requests that day.
 - Gana Energía (gaolania-servicios): the site returned HTTP 403 to plain HTTP; its values come from the retailer file evidence, read with a browser on 2026-12-16.

@@ -1,0 +1,114 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "libresoy",
+  "tariff_id": "hogar-24h",
+  "name": "Hogar 24h",
+  "url": "https://libresoy.es/ofertas?tipo=hogar",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.145,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: según el mercado",
+      "source_url": "https://libresoy.es/ofertas?tipo=hogar"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Solar Wallet",
+      "cost": null,
+      "expiry": "'Tu saldo no caduca.'",
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Precio fijo todo el día', 'Sin permanencia'. Labelled 'Energía Verde para tu Hogar'. No power price published. Does not say whether taxes are included. Solar Wallet page: surplus valued 'según el mercado'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:58:19+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://libresoy.es/ofertas?tipo=hogar",
+      "checked_at": "2026-12-16T15:58:19+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://libresoy.es/autoconsumo/solar-wallet",
+      "checked_at": "2026-12-16T15:58:19+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/expiry"
+      ]
+    }
+  ]
+}

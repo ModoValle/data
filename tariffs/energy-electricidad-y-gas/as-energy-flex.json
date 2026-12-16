@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "energy-electricidad-y-gas",
+  "tariff_id": "as-energy-flex",
+  "name": "AS Energy Flex",
+  "url": "https://www.asenergy.es/tarifas-de-luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.99,
+    "p2": 0.99
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'Energía a precio de mercado', 'Precio según mercado', 'Precios variables cada día'. Formula and margin not published."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Energía a precio de mercado', 'Precio según mercado', 'Precios variables cada día'. Formula and margin not published.",
+      "source_url": "https://www.asenergy.es/tarifas-de-luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Sin permanencia'. Power labelled 'Punta (P1)' and 'Valle (P3)', '0,99 € Kw/día'. Does not say whether taxes are included. Household gas offered ('Tarifas de Gas'). Tariff page still shows 0,99 EUR/kW/day; value looks ~10x typical, as published.",
+  "unusual": true,
+  "unusual_reason": "Doubtful data: power 0.99 EUR/kW/day is about ten times the usual level.",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:57:28+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.asenergy.es/tarifas-de-luz",
+      "checked_at": "2026-12-16T15:57:28+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

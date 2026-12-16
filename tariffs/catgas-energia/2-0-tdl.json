@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "catgas-energia",
+  "tariff_id": "2-0-tdl",
+  "name": "2.0 TDL",
+  "url": "https://catgas.cat/tarifes-catllum-llar/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.2099,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 34.21,
+    "p2": 10.23
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.2099,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 34.21,
+        "p2": 10.23
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Lineal' 0,2099 EUR/kWh (with 21% IVA 0,2540). 'et dóna la possibilitat de pagar un preu fix d'energia'.",
+      "source_url": "https://catgas.cat/tarifes-catllum-llar/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.04,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Bateria Virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": "'La bateria virtual és exclusiva de cada punt de subministrament.'",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Domestic contracts. Power labelled 'Cost potència anual', shown as '€/kW' (with 21% IVA 41,39 / 12,38). Surplus: 'Catgas Energia et paga els teus excedents a un preu únic de 0,0484 €/kWh (0,040 €/kWh + 21% IVA)'. The 'Gas + Llum' combo pages show the same electricity prices. 'Des de l'1 de juny de 2026, l'IVA torna al 21%'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:43:34+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://catgas.cat/tarifes-catllum-llar/",
+      "checked_at": "2026-12-16T15:43:34+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "som-energia",
+  "tariff_id": "generation-kwh",
+  "name": "Generation kWh",
+  "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-generationkwh",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.202,
+    "p2": 0.13,
+    "p3": 0.106
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 30.496,
+    "p2": 3.517
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.202,
+        "p2": 0.13,
+        "p3": 0.106
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 30.496,
+        "p2": 3.517
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Add-on: 'Primero debes tener contratada una tarifa Indexada o Períodos con Som Energia y luego podrás contratar Generation kWh. Es como si fuera un complemento a tu tarifa actual'. Adjustment services on top.",
+      "source_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-generationkwh"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.03,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Generation kWh complement",
+      "kind": "other",
+      "mode": "restricted_to_tariffs",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": [
+        "Tarifa Periodos",
+        "Tarifa Indexada"
+      ],
+      "condition": null,
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": null,
+  "unusual": true,
+  "unusual_reason": "add-on that requires a base tariff",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:01:22+01:00",
+  "not_published": [
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-generationkwh",
+      "checked_at": "2026-12-16T15:01:22+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.somenergia.coop/es/contrata-la-luz-domestico",
+      "checked_at": "2026-12-16T15:01:22+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

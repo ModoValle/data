@@ -1,0 +1,151 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "energia-colectiva",
+  "tariff_id": "precio-de-coste",
+  "name": "Precio de coste",
+  "url": "https://lucera.es/tarifas-luz/precio-coste",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.0759,
+    "p2": 0.002
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.0759,
+        "p2": 0.002
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 9.5,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: monthly fee 9.50 EUR (11.50 EUR with VAT) | 'Energía y potencia a precio de coste, más una pequeña cuota'; 'Precio medio de la luz en Noviembre 2026: 0,278 €/kWh' (0,354 with taxes)."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Energía y potencia a precio de coste, más una pequeña cuota'; 'Precio medio de la luz en Noviembre 2026: 0,278 €/kWh' (0,354 with taxes).",
+      "source_url": "https://lucera.es/tarifas-luz/precio-coste"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.07,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "50 EUR of electricity per referred customer",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": null,
+      "restricted_to_tariffs": null,
+      "condition": "referral",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Brand Lucera. Monthly fee value shown on the electricity+gas page ('Solo una cuota ... La cuota mensual va ligada a la electricidad'). Power with taxes: valle 0.0025, punta 0.0965.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:04:32+01:00",
+  "not_published": [
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://lucera.es/tarifas-luz/precio-coste",
+      "checked_at": "2026-12-16T15:04:32+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz-gas",
+      "checked_at": "2026-12-16T15:04:32+01:00",
+      "quote": null,
+      "fields": [
+        "/fees"
+      ]
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz",
+      "checked_at": "2026-12-16T15:04:32+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price"
+      ]
+    }
+  ]
+}

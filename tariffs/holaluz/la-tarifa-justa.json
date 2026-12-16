@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "holaluz",
+  "tariff_id": "la-tarifa-justa",
+  "name": "La Tarifa Justa",
+  "url": "https://www.holaluz.com/luz/tarifas-luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "flat_fee",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": {
+    "monthly_fee": null,
+    "includes_taxes": null,
+    "included": null
+  },
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Page links 'Ver precios con impuestos'; whether the shown figures exclude taxes is not stated in page text. Fixed monthly bill, amount not published.",
+  "unusual": true,
+  "unusual_reason": "flat monthly bill",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T14:58:26+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.holaluz.com/luz/tarifas-luz",
+      "checked_at": "2026-12-16T14:58:26+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.holaluz.com/placas-solares/bateria-virtual",
+      "checked_at": "2026-12-16T14:58:26+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}
