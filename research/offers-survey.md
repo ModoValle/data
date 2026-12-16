@@ -2,14 +2,29 @@
 
 Source: each retailer's own website only, read on 2026-12-16 with an honest User-Agent, robots.txt (RFC 9309) respected, no browser, no retries after 403/429. Main data: `research/tariffs-raw.csv` (one row per tariff; columns in `research/tariffs-raw.columns.md`). Values not shown on the page are `not_published`; nothing is inferred.
 
-## Counts (batch 1)
-- Retailers: 40; tariff rows: 115; rows flagged `unusual`: 77.
-- Tariff type: time_of_use 37, fixed 34, indexed 29, flat_fee 4, not_published 11.
-- Retailers offering surplus compensation on their site: 23. Retailers with a virtual battery / wallet: 14.
-- Power price unit as published: EUR/kW/day 58 rows, EUR/kW/year 10, EUR/kW/month 8, EUR/kW with month in the text 5, EUR/kW with no time unit 5, not_published 20.
-- Taxes: both shown 42, without taxes 36, not stated 36, with taxes only 1.
-- Lock-in: none stated 62 rows, not_published 50, 12 months 2.
+## Counts (batch 1, after review fixes)
+- Retailers: 40; tariff rows: 118; rows flagged `unusual`: 26 (was 77 before the tighter definition).
+- Tariff type: time_of_use 38, fixed 36, indexed 31, flat_fee 4, not_published 9.
+- Retailers offering surplus compensation on their site: 24. Retailers with a virtual battery / wallet: 14.
+- Power price unit as published: EUR/kW/day 62 rows, EUR/kW/year 10, EUR/kW 10 (no time unit, or month stated in the text; see power_price_period), EUR/kW/month 8, EUR/kWh/day 2 (unit printed that way on the page), not_published 26.
+- Taxes: without taxes 45, both shown 44, not stated 15, tax toggle (selectable) 13, with taxes only 1.
+- Lock-in: none stated 64 rows, not_published 52, 12 months 2.
+- Status: active 109, unknown 6, pending 2, blocked_by_robots 1.
 - Retailers selling household gas on their own site: 21 (19 unknown).
+- The TotalEnergies row "Plan Trimestral 4 Estaciones" was replaced by the two tariffs named on its subpages, "4 Estaciones Luz Siempre" and "4 Estaciones Luz Programa tu Ahorro".
+
+## Review fixes applied to batch 1
+- Prices are stored without discounts; discounts are in extras. Endesa Conecta Luz 0.144433, Luz 24h Online 0.188878, Conecta Luz 3 Periodos 0.224900/0.148900/0.122900, Recarga en Casa 0.188878, Segunda Residencia 0.280000; Hanwha Sin Horas 0.162, Noche y Findes 0.244/0.168/0.138; Eléctrica de Cádiz Tranquilidad 0.1537. Factor Energía (Respira, Única) and Energy Strom show only prices "con descuentos aplicados" / "30 % de descuento incluido"; the price without discount is not published, so the price columns are not_published and the discounted figures are quoted in energy_price_notes. The second figures on the Factor page (0,3598/0,3079/0,2329 and 0,1908) are the discounted prices with taxes, not prices without discount.
+- Conditional extras now carry the published condition, or conditional:not_published.
+- Eni Plenitude "Segundo Hogar" is an indexed tariff: the page says "Tu energía a precio de mercado", labels energy "Según Precio de Mercado", publishes the formula "Precio Energía = [(PPC + CM) x (1+Cperd)] x 1,015 + Fee + ATRe" and a fee of 3,5 €/mes. tariff_type is indexed, the energy columns are not_published, and the displayed 0,348343/0,270843/0,240047 EUR/kWh (no reference period stated) are quoted in energy_price_notes. fixed_fee 3.5 EUR/month.
+- Guissona "Variable": the page calls the figures "Precios orientativos según el precio de mercado del último mes"; moved to energy_price_notes as last-month reference values.
+- Podo "Luz Mercado": per-period energy values are reference values, moved to notes; the power figures match the particular conditions after converting EUR/kW/year to EUR/kW/day.
+- Visalia: the toggle is labelled "Precios con impuestos" and the footnote describes "Los precios sin impuestos", so the default figures are without taxes; taxes_included is selectable because of the toggle. Same for the retailers that share visalia.es.
+- Galapago (papernest): the power columns are labelled "sin imp." and "con imp."; the values without taxes (57,305 and 54,54195 EUR/kW/year) are recorded.
+- Nordy "Tarifa 3 Periodos": 0,259/0,239/0,209 EUR/kWh sin IVA as published, all above the 24h price.
+- Goiener fixed tariff: P1 0,344871 EUR/kWh matches the published breakdown (free price + tolls + charges); "Válido desde: 01/10/2026".
+- Octopus Intelligent Go: EV band prices 0.07 (solar hours) and 0.13 (non-solar hours) moved into the energy columns.
+- Power billed at the regulated price ("según BOE", "Potencia BOE") is recorded as regulated_passthrough; text removed from fixed_fee; enum and field_evidence format fixes; checked_at added for molaluz; placeholder rows use not_published consistently.
 
 ## Patterns relevant to the schema
 1. **Power unit varies** (day/month/year, and sometimes EUR/kW with no period). Keep the unit as published plus an explicit period field; never normalise silently.
@@ -34,12 +49,14 @@ Source: each retailer's own website only, read on 2026-12-16 with an honest User
 - status: active | discontinued | unknown
 
 ## URLs that need a browser (not read)
-- https://www.iberdrola.es/luz — robots.txt returned HTTP 403
-- https://ganaenergia.com/tarifas-luz/tramos-horarios — HTTP 403
-- https://lumisa.es/es/tarifa-fija — robots.txt returned HTTP 403
-- https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones — prices rendered by JavaScript
-- https://www.esferaluz.es/ — content rendered by JavaScript
-- https://www.corenergetico.es/ — disallowed by robots.txt (not a browser case; listed for completeness)
+- https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones — overview without prices; its two subpages were read with plain HTTP.
+- Retailers whose prices are rendered by JavaScript, listed per retailer in the CSV notes.
+
+## Blocked or pending (not read)
+- Iberdrola (iberdrola.es) and Lumisa (lumisa.es): pending for another day. robots.txt returned HTTP 403 on 2026-12-16; no retry and no browser visit that day. URLs omitted from the CSV.
+- Corenergético (corenergetico.es): blocked by robots.txt (Disallow: / for all agents). URLs omitted.
+- Esfera Luz (esferaluz.es, retailer the-yellow-energy): blocked, the connection was closed and the site never loaded; no further requests that day.
+- Gana Energía (gaolania-servicios): the site returned HTTP 403 to plain HTTP; its values come from the retailer file evidence, read with a browser on 2026-12-16.
 
 ## Notes
 - Pages fetched earlier that a stricter robots.txt reading (RFC 9309, all matching groups) disallows were discarded and not used.
