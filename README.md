@@ -1,0 +1,26 @@
+# Modo Valle data
+
+Open data on Spanish household electricity tariffs and retailers, kept fresh by the community and a few bots who never sleep.
+
+> Work in progress. The data is being collected and is not complete yet.
+
+## What is here
+
+- `retailers/<slug>.json`: one file per electricity retailer in the CNMC census, with its website, whether it sells to households, where it publishes its prices, and the evidence for each answer.
+- `tariffs/<retailer_id>/<tariff_id>.json`: one file per household tariff (coming soon).
+- `schemas/`: JSON Schemas that every file is validated against.
+
+Every file links to the public source it was taken from and the date it was checked.
+
+## Sources
+
+- Retailer list: the public census of electricity retailers published by the CNMC.
+- Tariffs: each retailer's own public website.
+
+## Contributing
+
+Found a wrong or outdated value? Open an issue or a pull request with the correct value and a link to the source on the retailer's website. Every change is reviewed and merged by a person.
+
+## License
+
+The data in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit "Modo Valle" when you use it.
