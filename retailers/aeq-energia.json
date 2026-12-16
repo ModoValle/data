@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://www.aeqenergia.com/",
-      "note": "Menú 'Pymes y Autónomos | Gran Empresa | Comunidades | Generadores de Energía'; 'Comunidad de Propietarios'. Sin oferta para hogares."
+      "note": "Menu 'Pymes y Autónomos | Gran Empresa | Comunidades | Generadores de Energía'; 'Comunidad de Propietarios'. No offer for households."
     },
     {
       "url": "https://www.aeqenergia.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Pymes y Autónomos | Gran Empresa | Comunidades'; 'Comunidad de Propietarios'."
+      "note": "segments: menu 'Pymes y Autónomos | Gran Empresa | Comunidades'; 'Comunidad de Propietarios'."
     },
     {
       "url": "https://www.aeqenergia.com/",
@@ -49,8 +49,8 @@
       "note": "service_area: 'Trabajamos en todo el territorio nacional (*excepto Ceuta y Melilla).'"
     }
   ],
-  "conditions": "Sin oferta para hogares.",
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "conditions": "No offer for households.",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": [

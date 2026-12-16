@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.plan.es/",
-      "note": "La web del censo (plan.es) es la del Ayuntamiento de Plan (Huesca), no la de la comercializadora. La búsqueda solo devuelve directorios de empresas."
+      "note": "The census website (plan.es) belongs to the Plan Town Council (Huesca), not to the retailer. Search only returns business directories."
     },
     {
       "url": "https://www.plan.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no se encontró web de la comercializadora."
+      "note": "segments: no retailer website found."
     }
   ],
   "membership_required": null,

@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.cooperativaelectricacatral.es",
-  "website": null,
+  "website": "http://www.cooperativaelectricacatral.es",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.cooperativaelectricacatral.es/",
-      "note": "La web del censo no responde (curl, navegador y lector web); la búsqueda solo encuentra el mismo dominio."
+      "note": "The census website does not respond (curl, browser and web reader); search only finds the same domain."
     },
     {
       "url": "https://www.cooperativaelectricacatral.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: web no disponible."
+      "note": "segments: website unavailable."
     }
   ],
   "membership_required": null,

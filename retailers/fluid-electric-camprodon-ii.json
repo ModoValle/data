@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": null,
-      "note": "Sin web en el censo. fluidelectric.com es una página aparcada (redirige a /lander); fluidelectric.cat no responde. Búsqueda por nombre: solo directorios de empresas."
+      "note": "No website in the census. fluidelectric.com is a parked page (redirects to /lander); fluidelectric.cat does not respond. Search by name: business directories only."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: sin web."
+      "note": "segments: no website."
     }
   ],
   "membership_required": null,

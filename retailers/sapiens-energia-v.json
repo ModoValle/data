@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://sapiensenergia.es/",
-      "note": "La web del censo no respondía por curl; el lector web sí la leyó. Comunidades energéticas y autoconsumo colectivo. 'Suministro eléctrico PRÓXIMAMENTE. La luz de Sapiens Energía está en camino.'"
+      "note": "The census website did not respond to curl; the web reader did read it. Energy communities and collective self-consumption. 'Suministro eléctrico PRÓXIMAMENTE. La luz de Sapiens Energía está en camino.'"
     },
     {
       "url": "https://sapiensenergia.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: el suministro eléctrico aún no ha empezado."
+      "note": "segments: electricity supply has not started yet."
     }
   ],
   "membership_required": null,

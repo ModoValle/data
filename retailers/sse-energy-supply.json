@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.sse.com/",
-      "note": "Web corporativa de SSE plc (Reino Unido/Irlanda): renovables, redes, mercados de energía. Sin oferta minorista en España."
+      "note": "SSE plc corporate website (UK/Ireland): renewables, networks, energy markets. No retail offer in Spain."
     },
     {
       "url": "https://www.sse.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; web corporativa sin oferta minorista en España."
+      "note": "segments: nothing found; corporate website with no retail offer in Spain."
     }
   ],
   "conditions": null,

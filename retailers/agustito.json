@@ -30,15 +30,15 @@
   "evidence": [
     {
       "url": "https://agustitogrupo.com/agustito-energia/",
-      "note": "'Tarifas de luz y gas claras, para casa y negocio'; precio energía 0,174 €/kWh, potencia 0,111 €/kW día; selector 'Sin impuestos | Con impuestos'."
+      "note": "'Tarifas de luz y gas claras, para casa y negocio'; energy price 0,174 €/kWh, power 0,111 €/kW día; selector 'Sin impuestos | Con impuestos'."
     },
     {
       "url": "https://agustitogrupo.com/agustito-energia/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'para casa y negocio'; 'Tarifas hogar' y 'Tarifas negocio'."
+      "note": "segments: 'para casa y negocio'; 'Tarifas hogar' and 'Tarifas negocio'."
     }
   ],
-  "conditions": "Marca Agustito (Ecothermic XXI, S.L.).",
+  "conditions": "Brand Agustito (Ecothermic XXI, S.L.).",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

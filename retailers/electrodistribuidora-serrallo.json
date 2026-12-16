@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": null,
-      "note": "El censo no da web y la búsqueda por nombre solo devuelve directorios de empresas."
+      "note": "The census gives no website and search by name only returns business directories."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: no se encontró web oficial."
+      "note": "segments: no official website found."
     }
   ],
   "membership_required": null,

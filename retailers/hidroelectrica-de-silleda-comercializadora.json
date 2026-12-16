@@ -30,12 +30,12 @@
   "evidence": [
     {
       "url": "https://www.hscomercializadora.com/tarifas_precios",
-      "note": "'Tarifas y Precios ¿Para que necesitas energía? Hogar | Empresas'; la página no muestra precios."
+      "note": "'Tarifas y Precios ¿Para que necesitas energía? Hogar | Empresas'; the page shows no prices."
     },
     {
       "url": "https://www.hscomercializadora.com/tarifas_precios",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: Hogar y Empresas."
+      "note": "segments: Hogar and Empresas."
     }
   ],
   "membership_required": null,

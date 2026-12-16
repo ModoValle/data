@@ -30,12 +30,12 @@
   "evidence": [
     {
       "url": "https://pandoraenergia.com/",
-      "note": "'Somos una comercializadora de luz'; 'Hogar: Una tarifa honesta para tu casa'; 'Empresa'. Sin precios. curl devolvió casi nada; leída con el lector web."
+      "note": "'Somos una comercializadora de luz'; 'Hogar: Una tarifa honesta para tu casa'; 'Empresa'. No prices. curl returned almost nothing; read with the web reader."
     },
     {
       "url": "https://pandoraenergia.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: 'Hogar' y 'Empresa'."
+      "note": "segments: 'Hogar' and 'Empresa'."
     }
   ],
   "conditions": null,

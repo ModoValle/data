@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://nurevia.es/",
-      "note": "curl 403; leída con el lector web. 'Soluciones avanzadas para la comercialización de energía'; no dice a quién vende ni publica precios."
+      "note": "curl 403; read with the web reader. 'Soluciones avanzadas para la comercialización de energía'; does not say who it sells to or publish prices."
     },
     {
       "url": "https://nurevia.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la web no dice a quién vende."
+      "note": "segments: the website does not say who it sells to."
     }
   ],
   "conditions": null,

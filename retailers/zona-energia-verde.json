@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "https://www.zonaenergia.es",
-  "website": null,
+  "website": "https://www.zonaenergia.es",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.zonaenergia.es/",
-      "note": "Wix 'ConnectYourDomain Error' (404) en www y sin www. Búsqueda por nombre: solo directorios de empresas; no se encontró otra web oficial."
+      "note": "Wix 'ConnectYourDomain Error' (404) on www and without www. Search by name: business directories only; no other official website found."
     },
     {
       "url": "https://www.zonaenergia.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: sin web utilizable."
+      "note": "segments: no usable website."
     }
   ],
   "conditions": null,

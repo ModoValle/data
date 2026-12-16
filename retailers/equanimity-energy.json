@@ -37,7 +37,7 @@
       "note": "segments: 'cliente empresarial', 'demanda B2B'."
     }
   ],
-  "conditions": "Solo empresas de logística y flotas.",
+  "conditions": "Logistics and fleet companies only.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

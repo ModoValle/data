@@ -38,15 +38,15 @@
   "evidence": [
     {
       "url": "https://www.electricaguixes.com/",
-      "note": "La web del censo no responde (curl, navegador y lector web)."
+      "note": "The census website does not respond (curl, browser and web reader)."
     },
     {
       "url": "https://www.guixes.com/es/aviso-legal/",
-      "note": "Web encontrada por búsqueda: el aviso legal dice 'razón social del Responsable del tratamiento es ELÈCTRICA DE GUIXÉS ENERGIA SL', misma razón social que el censo (ELECTRICA DE GUIXES ENERGIA, SL; solo cambian acentos y la coma). No muestra NIF."
+      "note": "Website found by search: the legal notice says 'razón social del Responsable del tratamiento es ELÈCTRICA DE GUIXÉS ENERGIA SL', same legal name as the census (ELECTRICA DE GUIXES ENERGIA, SL; only accents and the comma differ). Does not show a NIF."
     },
     {
       "url": "https://www.guixes.com/es/configurador-servicios-guixes/",
-      "note": "Menú 'Particulares | Empresas'; el configurador muestra la tarifa de luz 'Tarifa plana 24 h' con P.V.P. 0,00 €/kWh (marcador, no un precio)."
+      "note": "Menu 'Particulares | Empresas'; the configurator shows the electricity tariff 'Tarifa plana 24 h' with P.V.P. 0,00 €/kWh (placeholder, not a price)."
     },
     {
       "url": "https://www.electricaguixes.com/",

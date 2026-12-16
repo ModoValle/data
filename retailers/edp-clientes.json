@@ -37,11 +37,11 @@
   "evidence": [
     {
       "url": "https://www.edpenergia.es/empresas/",
-      "note": "La web del censo redirige a /empresas/: 'Electricidad y Energía Solar para su empresa'. /es/ y /es/hogares/ también redirigen a /empresas/."
+      "note": "The census website redirects to /empresas/: 'Electricidad y Energía Solar para su empresa'. /es/ and /es/hogares/ also redirect to /empresas/."
     },
     {
       "url": "https://www.edpenergia.es/empresas/contacta-con-edp/hogares/",
-      "note": "Página 'Contacta con EDP para hogares': solo contacto y 'EDP CLIENTES S.A.U. está adherida al Sistema Arbitral de Consumo'. Sin tarifas ni oferta para hogares."
+      "note": "'Contacta con EDP para hogares' page: contact only and 'EDP CLIENTES S.A.U. está adherida al Sistema Arbitral de Consumo'. No tariffs or household offer."
     },
     {
       "url": "https://www.edpenergia.es/empresas/",
@@ -52,7 +52,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Solo empresas en la web actual. Caso límite: EDP tuvo clientes domésticos; la web solo muestra empresas.",
+  "conditions": "Businesses only on the current website. Borderline case: EDP used to have domestic customers; the website only shows businesses.",
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 6
 }

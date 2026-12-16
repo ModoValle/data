@@ -40,10 +40,10 @@
     {
       "url": "https://polarysenergia.com/tarifas-hogar/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'Energía para hogar y empresa'; menú 'Hogar | Empresa'."
+      "note": "segments: 'Energía para hogar y empresa'; menu 'Hogar | Empresa'."
     }
   ],
-  "conditions": "Marca Polarys Energía (Triclinium Inversiones, S.L.). Segunda revisión 2026-12-16.",
+  "conditions": "Brand Polarys Energía (Triclinium Inversiones, S.L.). Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

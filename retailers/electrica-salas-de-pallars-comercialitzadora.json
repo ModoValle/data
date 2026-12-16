@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
-  "website": null,
+  "website": "http://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
-      "note": "El PDF del censo no responde (curl, navegador y lector web); la búsqueda solo devuelve directorios."
+      "note": "The census PDF does not respond (curl, browser and web reader); search only returns directories."
     },
     {
       "url": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: web no disponible."
+      "note": "segments: website unavailable."
     }
   ],
   "membership_required": null,

@@ -37,7 +37,7 @@
       "note": "segments: 'Comercializadora B2B', 'PYMEs y comercios'."
     }
   ],
-  "conditions": "Solo empresas.",
+  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

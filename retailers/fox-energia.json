@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://www.foxenergia.com/tarifa-hogar/",
-      "note": "'Tarifa HOGAR': energía al precio de mercado 'Y por nuestro servicio 3,99€/mes'."
+      "note": "'Tarifa HOGAR': energy at market price 'Y por nuestro servicio 3,99€/mes'."
     },
     {
       "url": "https://www.foxenergia.com/tarifa-hogar/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'Tarifa Hogar | Tarifa Negocio | Tarifa Empresa'."
+      "note": "segments: menu 'Tarifa Hogar | Tarifa Negocio | Tarifa Empresa'."
     }
   ],
   "membership_required": null,

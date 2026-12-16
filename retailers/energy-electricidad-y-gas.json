@@ -35,7 +35,7 @@
   "evidence": [
     {
       "url": "https://www.asenergy.es/tarifas-de-luz",
-      "note": "'AS Energy 24': energía '0,153 € Kw/h'; 'Con AS Energy 24 la energía que consumes cuesta siempre lo mismo: 0,153 € por kWh'; potencia 0,99 €/kW/día. 'Es la tarifa para ti si en casa se consume a cualquier hora'. No dice si incluye impuestos."
+      "note": "'AS Energy 24': energy '0,153 € Kw/h'; 'Con AS Energy 24 la energía que consumes cuesta siempre lo mismo: 0,153 € por kWh'; power 0,99 €/kW/día. 'Es la tarifa para ti si en casa se consume a cualquier hora'. Does not say whether taxes are included."
     },
     {
       "url": "https://www.asenergy.es/tarifas-de-luz",

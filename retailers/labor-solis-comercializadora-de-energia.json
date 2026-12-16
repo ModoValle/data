@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://enerai.es/",
-      "note": "curl devolvió 403; el lector web sí la leyó. 'Soluciones para tu negocio'; 'Somos una comercializadora B2B'."
+      "note": "curl returned 403; the web reader did read it. 'Soluciones para tu negocio'; 'Somos una comercializadora B2B'."
     },
     {
       "url": "https://enerai.es/",

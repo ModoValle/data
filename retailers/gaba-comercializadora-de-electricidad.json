@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://gabaenergia.com/",
-      "note": "'Gaba, la corriente alternativa'; 'Te ofrecemos una tarifa 100% personalizada con el mejor precio'. Sin precios publicados."
+      "note": "'Gaba, la corriente alternativa'; 'Te ofrecemos una tarifa 100% personalizada con el mejor precio'. No published prices."
     },
     {
       "url": "https://gabaenergia.com/condiciones-de-uso/",
-      "note": "Titular 'GABA COMERCIALIZADORA DE ELECTRICIDAD S.L.U.', C.I.F. B-27517119."
+      "note": "Owner 'GABA COMERCIALIZADORA DE ELECTRICIDAD S.L.U.', C.I.F. B-27517119."
     },
     {
       "url": "https://gabaenergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no dice a qué tipo de cliente vende."
+      "note": "segments: does not say which type of customer it sells to."
     }
   ],
   "membership_required": null,

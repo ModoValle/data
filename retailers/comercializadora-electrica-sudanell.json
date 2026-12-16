@@ -29,15 +29,15 @@
   "evidence": [
     {
       "url": "https://sudanell.ddl.net",
-      "note": "La web del censo no responde."
+      "note": "The census website does not respond."
     },
     {
       "url": "https://electricasudanell.com/avis-legal/",
-      "note": "Web encontrada por búsqueda: el aviso legal dice 'Denominación Social: COMERCIALITZADORA ELÈCTRICA SUDANELL, SL' y 'NIF: B25818733', mismo NIF que el censo (B25818733)."
+      "note": "Website found by search: the legal notice says 'Denominación Social: COMERCIALITZADORA ELÈCTRICA SUDANELL, SL' and 'NIF: B25818733', same NIF as the census (B25818733)."
     },
     {
       "url": "https://electricasudanell.com/es/tarifas/",
-      "note": "'Tarifas NOVIEMBRE 2026 Tarifa 2.0 TD TÉRMINO POTENCIA Potencia menor a 15kW'; energía P1 0,373675 / P2 0,294703 / P3 0,265231 €/kWh. No dice si incluyen impuestos."
+      "note": "'Tarifas NOVIEMBRE 2026 Tarifa 2.0 TD TÉRMINO POTENCIA Potencia menor a 15kW'; energy P1 0,373675 / P2 0,294703 / P3 0,265231 €/kWh. Does not say whether taxes are included."
     },
     {
       "url": "https://electricasudanell.com/es/tarifas/",
@@ -47,7 +47,7 @@
     {
       "url": "https://sudanell.ddl.net",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: Tarifa 2.0 TD para potencia menor a 15 kW; vecinos del municipio."
+      "note": "segments: Tarifa 2.0 TD for power below 15 kW; residents of the municipality."
     }
   ],
   "membership_required": null,

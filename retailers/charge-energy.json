@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://chargeenergy.es/",
-      "note": "curl falla; el lector web por http muestra la página por defecto de OVH 'Site en construction'."
+      "note": "curl fails; the web reader over http shows the default OVH page 'Site en construction'."
     },
     {
       "url": "https://chargeenergy.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; web en construcción."
+      "note": "segments: nothing found; website under construction."
     }
   ],
   "conditions": null,

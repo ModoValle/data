@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://dyneff.es/",
-      "note": "Web de distribución de carburantes: 'Gasoil para particulares | Gasoil para profesionales | Carburantes para estaciones de servicio'. No ofrece electricidad."
+      "note": "Fuel distribution website: 'Gasoil para particulares | Gasoil para profesionales | Carburantes para estaciones de servicio'. Does not offer electricity."
     },
     {
       "url": "https://dyneff.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: distribuidora de carburantes."
+      "note": "segments: fuel distributor."
     }
   ],
   "membership_required": null,

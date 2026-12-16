@@ -32,16 +32,16 @@
   "evidence": [
     {
       "url": "https://visalia.es/",
-      "note": "La web del censo (domesticaenergia.es) redirige a visalia.es (redirección, no búsqueda). Menú 'Hogar | Empresas | Comunidades'."
+      "note": "The census website (domesticaenergia.es) redirects to visalia.es (redirect, not search). Menu 'Hogar | Empresas | Comunidades'."
     },
     {
       "url": "https://visalia.es/luz/",
-      "note": "Mismas tarifas que Visalia: 'Solo para particulares'; Luz fijo 24h 0,144757 €/kWh; Luz 3 Periodos ('Precios con impuestos')."
+      "note": "Same tariffs as Visalia: 'Solo para particulares'; Luz fijo 24h 0,144757 €/kWh; Luz 3 Periodos ('Precios con impuestos')."
     },
     {
       "url": "https://visalia.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menú 'Hogar | Empresas | Comunidades'."
+      "note": "segments: menu 'Hogar | Empresas | Comunidades'."
     }
   ],
   "membership_required": null,

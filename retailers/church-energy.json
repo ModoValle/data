@@ -31,7 +31,7 @@
   "evidence": [
     {
       "url": "https://www.churchenergia.com/tarifa-20-td/",
-      "note": "'La tarifa 2.0TD de Church Energy cuesta 0,129 €/kWh a cualquier hora del día'; potencia 0,116998 €/kW·día; 'Los precios de la tarifa 2.0TD de Church Energy no incluyen el impuesto eléctrico... ni el IVA'."
+      "note": "'La tarifa 2.0TD de Church Energy cuesta 0,129 €/kWh a cualquier hora del día'; power 0,116998 €/kW·día; 'Los precios de la tarifa 2.0TD de Church Energy no incluyen el impuesto eléctrico... ni el IVA'."
     },
     {
       "url": "https://www.churchenergia.com/",
@@ -40,7 +40,7 @@
     {
       "url": "https://www.churchenergia.com/tarifa-20-td/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Hogar | Tarifa Hogar 2.0 TD' y 'Empresas'; 'Comunidades de propietarios | Ascensores, garaje y zonas comunes'."
+      "note": "segments: menu 'Hogar | Tarifa Hogar 2.0 TD' and 'Empresas'; 'Comunidades de propietarios | Ascensores, garaje y zonas comunes'."
     }
   ],
   "conditions": null,

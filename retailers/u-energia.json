@@ -34,20 +34,20 @@
   "evidence": [
     {
       "url": "https://www.uenergia.es/es/luz/",
-      "note": "Tabla 'Tarifas' con potencia €/kW día y energía €/kWh, sin y con impuestos; p. ej. Luz Dinámica potencia 0,094146/0,013480 sin impuestos, indexada + 4 € cuota."
+      "note": "'Tarifas' table with power in €/kW día and energy in €/kWh, without and with taxes; e.g. Luz Dinámica power 0,094146/0,013480 without taxes, indexed + 4 € fee."
     },
     {
       "url": "https://www.uenergia.es/es/",
-      "note": "La web del censo (electricasollerense.es) redirige a uenergia.es (marca U energia); luz, móvil y fibra."
+      "note": "The census website (electricasollerense.es) redirects to uenergia.es (brand U energia); electricity, mobile and fibre."
     },
     {
       "url": "https://www.uenergia.es/es/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'adecuar el gasto mínimo a las necesidades reales de cada vivienda'; menú 'Para empresas' / '¿Eres empresa o autónomo?'."
+      "note": "segments: 'adecuar el gasto mínimo a las necesidades reales de cada vivienda'; menu 'Para empresas' / '¿Eres empresa o autónomo?'."
     }
   ],
-  "conditions": "Marca comercial: U energia. Muestra precios sin y con impuestos. El censo lista dos webs (electricasollerense.es y el-gas.es).",
-  "checked_at": "2026-12-16T11:49:04+01:00",
+  "conditions": "Brand: U energia. Shows prices without and with taxes. The census lists two websites (electricasollerense.es and el-gas.es).",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

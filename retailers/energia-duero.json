@@ -33,23 +33,23 @@
   "evidence": [
     {
       "url": "https://energiaduero.com/",
-      "note": "'Expertos en instalación y comercialización de sistemas fotovoltáicos'; hogares = 'Instalación de sistemas solares en viviendas'."
+      "note": "'Expertos en instalación y comercialización de sistemas fotovoltáicos'; households = 'Instalación de sistemas solares en viviendas'."
     },
     {
       "url": "https://energiaduero.com/servicios/",
-      "note": "Industrias: 'Condiciones exclusivas en comercialización'; hogares solo autoconsumo."
+      "note": "Industries: 'Condiciones exclusivas en comercialización'; households only self-consumption."
     },
     {
       "url": "https://energiaduero.com/nosotros/",
-      "note": "Segunda revisión: empresa fotovoltaica; sin tarifas de suministro."
+      "note": "Second review: photovoltaic company; no supply tariffs."
     },
     {
       "url": "https://energiaduero.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró suministro a hogares; 'hogares' solo aparece en instalación solar, y la comercialización solo se menciona para industrias."
+      "note": "segments: no supply to households found; 'hogares' only appears for solar installation, and supply is only mentioned for industries."
     }
   ],
-  "conditions": "Marca Energia Duero (Don Beltran Market, S.L.). Segunda revisión 2026-12-16.",
+  "conditions": "Brand Energia Duero (Don Beltran Market, S.L.). Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

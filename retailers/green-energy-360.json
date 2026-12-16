@@ -31,19 +31,19 @@
   "evidence": [
     {
       "url": "https://www.greenenergygroup.es/",
-      "note": "'Tu Comercializadora de Luz y Gas'; 'tarifas de luz y gas para empresas y particulares'; sin precios."
+      "note": "'Tu Comercializadora de Luz y Gas'; 'tarifas de luz y gas para empresas y particulares'; no prices."
     },
     {
       "url": "https://www.greenenergygroup.es/soluciones-energeticas-viviendas-luz-gas/",
-      "note": "Segunda revisión: 'Soluciones energéticas para viviendas y particulares'; sin precios."
+      "note": "Second review: 'Soluciones energéticas para viviendas y particulares'; no prices."
     },
     {
       "url": "https://www.greenenergygroup.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'tarifas de luz y gas para empresas y particulares'; sectores 'Comunidades de propietarios' y 'Viviendas y particulares'."
+      "note": "segments: 'tarifas de luz y gas para empresas y particulares'; sectors 'Comunidades de propietarios' and 'Viviendas y particulares'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

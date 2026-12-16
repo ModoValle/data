@@ -27,18 +27,18 @@
   "evidence": [
     {
       "url": "https://www.shell.us/",
-      "note": "La web del censo es Shell USA, sin contenido sobre comercialización en España."
+      "note": "The census website is Shell USA, with no content about supply in Spain."
     },
     {
       "url": "https://www.shell.us/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: la web no dice nada."
+      "note": "segments: the website says nothing."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Web del censo no informativa.",
+  "conditions": "Census website not informative.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 2
 }

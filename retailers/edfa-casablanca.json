@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://edfacasablanca.com/",
-      "note": "curl: 202 vacío o sin conexión. Lector web: cooperativa con trámites de alta de socio y cambio de comercializador; no dice a quién vende electricidad ni publica tarifas."
+      "note": "curl: 202 empty or no connection. Web reader: cooperative with procedures for joining as a member and switching supplier; does not say who it sells electricity to or publish tariffs."
     },
     {
       "url": "https://edfacasablanca.com/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no dice a qué tipo de cliente vende."
+      "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
   "membership_required": null,

@@ -27,11 +27,11 @@
   "evidence": [
     {
       "url": "https://happyluz.es/",
-      "note": "Marca Happy Luz de Reciclajes Ecológicos Chanduy, S.L. 'Conoce nuestra tarifa'; 'tu factura de la luz'. Sin precios."
+      "note": "Brand Happy Luz of Reciclajes Ecológicos Chanduy, S.L. 'Conoce nuestra tarifa'; 'tu factura de la luz'. No prices."
     },
     {
       "url": "https://happyluz.es/conocenos/",
-      "note": "Sin precios; el enlace 'Tarifas' apunta a la propia portada y /tarifas/ da 404."
+      "note": "No prices; the 'Tarifas' link points to the home page itself and /tarifas/ returns 404."
     },
     {
       "url": "https://happyluz.es/faqs/",
@@ -45,7 +45,7 @@
     {
       "url": "https://happyluz.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: habla de 'tu factura de la luz' sin decir el tipo de cliente."
+      "note": "segments: talks about 'tu factura de la luz' without stating the customer type."
     }
   ],
   "membership_required": null,

@@ -30,11 +30,11 @@
   "evidence": [
     {
       "url": "https://goufone.com/energia",
-      "note": "La web del censo redirige a somvera.cat/energia/."
+      "note": "The census website redirects to somvera.cat/energia/."
     },
     {
       "url": "https://somvera.cat/energia/",
-      "note": "Menú 'Particulars' / 'Empreses'; 'La teva llar'; energía 'a preu de mercat', 'Exclusiva per a clients de Vera'. Sin precio de electricidad."
+      "note": "Menu 'Particulars' / 'Empreses'; 'La teva llar'; energy 'a preu de mercat', 'Exclusiva per a clients de Vera'. No electricity price."
     },
     {
       "url": "https://goufone.com/energia",

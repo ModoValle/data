@@ -37,7 +37,7 @@
   "evidence": [
     {
       "url": "https://amienergia.com/es/",
-      "note": "curl devuelve 429; el lector web lee amienergia.com: 'Comercializadora de luz y gas para hogares, empresas y comunidades'; 'Adaptamos la tarifa a tu hogar o negocio'. Sin precios publicados."
+      "note": "curl returns 429; the web reader reads amienergia.com: 'Comercializadora de luz y gas para hogares, empresas y comunidades'; 'Adaptamos la tarifa a tu hogar o negocio'. No published prices."
     },
     {
       "url": "https://amienergia.com/es/",

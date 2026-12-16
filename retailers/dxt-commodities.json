@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://dxt.com/",
-      "note": "Sin web en el censo. Web encontrada por búsqueda: el pie de dxt.com dice '© 2026 DXT Commodities S.A.', misma razón social que el censo (DXT COMMODITIES, S.A.; solo cambian mayúsculas y la coma). Via Trevano 2a, Lugano (Suiza)."
+      "note": "No website in the census. Website found by search: the footer of dxt.com says '© 2026 DXT Commodities S.A.', same legal name as the census (DXT COMMODITIES, S.A.; only capitals and the comma differ). Via Trevano 2a, Lugano (Switzerland)."
     },
     {
       "url": "https://dxt.com/",
-      "note": "Empresa de trading de energía y certificados renovables ('We are an energy trading company'); sin oferta minorista para hogares."
+      "note": "Energy and renewable certificate trading company ('We are an energy trading company'); no retail offer for households."
     },
     {
       "url": "https://dxt.com/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: trading; sin mención a hogares."
+      "note": "segments: trading; no mention of households."
     }
   ],
   "membership_required": null,

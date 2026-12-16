@@ -27,19 +27,19 @@
   "evidence": [
     {
       "url": "https://energylight.es/",
-      "note": "'ENERGY LIGHT | Tu Compañía Eléctrica de Confianza'; 'Te ofrecemos las mejores tarifas del mercado'. No dice a quién vende ni publica precios."
+      "note": "'ENERGY LIGHT | Tu Compañía Eléctrica de Confianza'; 'Te ofrecemos las mejores tarifas del mercado'. Does not say who it sells to or publish prices."
     },
     {
       "url": "https://energylight.es/tarifas",
-      "note": "Título 'Fin Advisory'; 'Analizamos tu factura, comparamos con el mercado y te ofrecemos un plan más barato'. Sin tipo de cliente ni precios. /servicio da 404."
+      "note": "Title 'Fin Advisory'; 'Analizamos tu factura, comparamos con el mercado y te ofrecemos un plan más barato'. No customer type or prices. /servicio returns 404."
     },
     {
       "url": "https://energylight.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: la web no dice a quién vende."
+      "note": "segments: the website does not say who it sells to."
     }
   ],
-  "conditions": "Segunda revisión dentro del lote.",
+  "conditions": "Second review within the batch.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 3,
   "membership_required": null,

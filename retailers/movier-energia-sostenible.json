@@ -31,11 +31,11 @@
   "evidence": [
     {
       "url": "https://www.movierenergia.es/tarifas-de-energia",
-      "note": "'Tarifa Pepino 0,1299 €/kWh', potencia 0,082176 €/kW/día, 'Exclusivo para 2.0TD'; 'Tarifa Pepino Max 0,1349 €/kWh'. No dice si incluye impuestos."
+      "note": "'Tarifa Pepino 0,1299 €/kWh', power 0,082176 €/kW/día, 'Exclusivo para 2.0TD'; 'Tarifa Pepino Max 0,1349 €/kWh'. Does not say whether taxes are included."
     },
     {
       "url": "https://www.movierenergia.es/",
-      "note": "'Hogares', 'Comunidades de Madrid', 'Pymes'. Pie: MOVIER ENERGÍA SOSTENIBLE S.L B44959914."
+      "note": "'Hogares', 'Comunidades de Madrid', 'Pymes'. Footer: MOVIER ENERGÍA SOSTENIBLE S.L B44959914."
     },
     {
       "url": "https://www.movierenergia.es/tarifas-de-energia",

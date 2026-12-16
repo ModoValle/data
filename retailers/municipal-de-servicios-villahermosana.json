@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": null,
-      "note": "Sin web en el censo. Búsqueda por nombre: solo BOE y directorios de empresas."
+      "note": "No website in the census. Search by name: only BOE and business directories."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: sin web."
+      "note": "segments: no website."
     }
   ],
   "membership_required": null,

@@ -30,12 +30,12 @@
   "evidence": [
     {
       "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
-      "note": "'Descubre nuestras tarifas de luz para tu hogar'; 'Precio energía PUNTA 0,2107 €/kWh con impuestos 0,2680€/kWh' (ambos mostrados)."
+      "note": "'Descubre nuestras tarifas de luz para tu hogar'; 'Precio energía PUNTA 0,2107 €/kWh con impuestos 0,2680€/kWh' (both shown)."
     },
     {
       "url": "https://www.nexusenergia.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menú 'Hogar | Pymes | Empresas'."
+      "note": "segments: menu 'Hogar | Pymes | Empresas'."
     }
   ],
   "membership_required": null,

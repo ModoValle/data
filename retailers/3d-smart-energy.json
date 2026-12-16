@@ -30,12 +30,12 @@
   "evidence": [
     {
       "url": "https://3denergia.com/",
-      "note": "'Para tu hogar: Cuéntanos tus necesidades y nuestro equipo estudiará que tarifa te conviene.'; también negocio. Sin precios."
+      "note": "'Para tu hogar: Cuéntanos tus necesidades y nuestro equipo estudiará que tarifa te conviene.'; also businesses. No prices."
     },
     {
       "url": "https://3denergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: 'Para tu hogar' y negocio."
+      "note": "segments: 'Para tu hogar' and businesses."
     }
   ],
   "membership_required": null,

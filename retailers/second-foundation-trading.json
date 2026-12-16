@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://second-foundation.ch/",
-      "note": "'Reshaping the world of commodity trading'; trading en mercados energéticos. Leída con el lector web (curl devolvió 429)."
+      "note": "'Reshaping the world of commodity trading'; trading in energy markets. Read with the web reader (curl returned 429)."
     },
     {
       "url": "https://second-foundation.ch/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; comercio de materias primas sin oferta minorista."
+      "note": "segments: nothing found; commodity trading with no retail offer."
     }
   ],
-  "conditions": "Trader; sin oferta minorista.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Trader; no retail offer.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

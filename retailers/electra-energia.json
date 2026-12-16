@@ -29,20 +29,20 @@
   "evidence": [
     {
       "url": "https://www.electraenergia.es/tarifas",
-      "note": "Página TARIFAS: describe tarifa indexada (OMIE + costes + 'una constante por kWh equivalente a los costes de gestión') sin ningún valor numérico."
+      "note": "TARIFAS page: describes an indexed tariff (OMIE + costs + 'una constante por kWh equivalente a los costes de gestión') without any numeric value."
     },
     {
       "url": "https://www.electraenergia.es/",
-      "note": "La portada menciona hogar."
+      "note": "The home page mentions households."
     },
     {
       "url": "https://www.electraenergia.es/tarifas",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'Tarifa Electra Energía Hogar'. 'EMPRESA' es solo el menú corporativo."
+      "note": "segments: 'Tarifa Electra Energía Hogar'. 'EMPRESA' is only the corporate menu."
     }
   ],
-  "conditions": "Solo publica la fórmula de la indexada, sin valores (ni margen ni precios). Segunda revisión 2026-12-16: la fórmula de la indexada no incluye ningún valor propio (margen/fee), así que sigue como no_public_prices.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Only publishes the indexed formula, without values (neither margin nor prices). Second review 2026-12-16: the indexed formula includes no value of its own (margin/fee), so it remains no_public_prices.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

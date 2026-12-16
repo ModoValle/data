@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://www.adxenergia.es/",
-      "note": "curl devolvió la página vacía; el lector web sí la leyó. 'Más de 6.400 hogares y empresas ya confían en Adx Energía'; 'Luz hogar', 'Luz para empresas'. Sin precios."
+      "note": "curl returned an empty page; the web reader did read it. 'Más de 6.400 hogares y empresas ya confían en Adx Energía'; 'Luz hogar', 'Luz para empresas'. No prices."
     },
     {
       "url": "https://www.adxenergia.es/",

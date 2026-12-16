@@ -30,28 +30,28 @@
   "evidence": [
     {
       "url": "https://inerenergia.es/",
-      "note": "Web JS sin texto en HTML; descripción: 'ofrece placas solares y luz siempre con el mejor precio'. Lector web: página vacía (JS)."
+      "note": "JS website with no text in the HTML; description: 'ofrece placas solares y luz siempre con el mejor precio'. Web reader: empty page (JS)."
     },
     {
       "url": "https://inerenergia.es/sitemap.xml",
-      "note": "Segunda revisión: el sitemap incluye /luz/hogar, /luz/empresas y /tarifas/luz-y-gas."
+      "note": "Second review: the sitemap includes /luz/hogar, /luz/empresas and /tarifas/luz-y-gas."
     },
     {
       "url": "https://inerenergia.es/static/js/app.001b247afc860c1f9b7a.js",
-      "note": "Segunda revisión: el código público de la web carga los precios de la luz desde datos dinámicos (no están en el HTML ni en el código); solo aparecen precios de tarifas de gas. Descripción de /luz/hogar: 'Tarifas de Luz a Precio de Coste desde tan solo 3,65€ al mes cuota fija mensual' ('desde', no precio concreto)."
+      "note": "Second review: the website's public code loads the electricity prices from dynamic data (they are not in the HTML or the code); only gas tariff prices appear. Description of /luz/hogar: 'Tarifas de Luz a Precio de Coste desde tan solo 3,65€ al mes cuota fija mensual' ('desde', not a specific price)."
     },
     {
       "url": "https://inerenergia.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: rutas del sitemap 'luz/hogar', 'gas/hogar', 'luz/empresas', 'empresas'."
+      "note": "segments: sitemap routes 'luz/hogar', 'gas/hogar', 'luz/empresas', 'empresas'."
     },
     {
       "url": "https://inerenergia.es/luz/hogar",
       "checked_at": "2026-12-16T12:58:32+01:00",
-      "note": "Revisión con navegador sin interfaz (1 petición): Tarifa 2.0 TD 'TRANQUILIDAD' energía 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Opción 'Ver precios con impuestos y descuentos'. Misma web que iner-energia-castilla-la-mancha (R2-459)."
+      "note": "Review with a headless browser (1 request): Tarifa 2.0 TD 'TRANQUILIDAD' energy 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Option 'Ver precios con impuestos y descuentos'. Same website as iner-energia-castilla-la-mancha (R2-459)."
     }
   ],
-  "conditions": "Revisado 2026-12-16 con navegador sin interfaz: los precios de luz para el hogar sí aparecen al renderizar la web; pasa de no_public_prices a yes.",
+  "conditions": "Reviewed 2026-12-16 with a headless browser: household electricity prices do appear when the website is rendered; changes from no_public_prices to yes.",
   "checked_at": "2026-12-16T12:58:32+01:00",
   "requests": 8,
   "membership_required": null,

@@ -30,11 +30,11 @@
   "evidence": [
     {
       "url": "https://www.wekiwi.es/",
-      "note": "curl no conectó; el navegador sin interfaz sí cargó la web: 'Wekiwi: Somos la mejor compañía de luz para ti'; 'Wekiwi ahora forma parte de Eni Plenitude'. Sin tarifas ni precios."
+      "note": "curl did not connect; the headless browser did load the website: 'Wekiwi: Somos la mejor compañía de luz para ti'; 'Wekiwi ahora forma parte de Eni Plenitude'. No tariffs or prices."
     },
     {
       "url": "https://wekiwi.es/te-ayudamos-plenitude/",
-      "note": "'los contratos de Wekiwi pasarán a ser gestionados por Plenitude'; 'Plenitude ha adquirido la cartera de clientes de energía de Wekiwi.' No dice si sigue aceptando nuevos clientes."
+      "note": "'los contratos de Wekiwi pasarán a ser gestionados por Plenitude'; 'Plenitude ha adquirido la cartera de clientes de energía de Wekiwi.' Does not say whether it still accepts new customers."
     },
     {
       "url": "https://www.wekiwi.es/",

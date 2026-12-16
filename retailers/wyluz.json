@@ -36,15 +36,15 @@
   "evidence": [
     {
       "url": "https://wyluz.es/hogar",
-      "note": "'Energía para tu Hogar ... ofrecemos tarifas transparentes'. Sin precios."
+      "note": "'Energía para tu Hogar ... ofrecemos tarifas transparentes'. No prices."
     },
     {
       "url": "https://wyluz.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: menú 'Empresas y Autónomos | Hogar'."
+      "note": "segments: menu 'Empresas y Autónomos | Hogar'."
     }
   ],
-  "conditions": "La razón social menciona comunidades energéticas, pero la web ofrece suministro a hogar y empresas.",
+  "conditions": "The legal name mentions energy communities, but the website offers supply to homes and businesses.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

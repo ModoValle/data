@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://atenco.es/",
-      "note": "La web solo muestra 'Elegir tu energía nunca fue tan fácil' y '¡Avísame!'. Sin tarifas."
+      "note": "The website only shows 'Elegir tu energía nunca fue tan fácil' and '¡Avísame!'. No tariffs."
     },
     {
       "url": "https://atenco.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: web en lanzamiento."
+      "note": "segments: website launching."
     }
   ],
   "membership_required": null,

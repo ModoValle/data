@@ -35,19 +35,19 @@
   "evidence": [
     {
       "url": "https://geoluzygas.com/tarifas-luz-hogar/",
-      "note": "'Tarifas Luz – Hogar... Aprovecha nuestras tarifas súper competitivas'; sin precios, remite a correo."
+      "note": "'Tarifas Luz – Hogar... Aprovecha nuestras tarifas súper competitivas'; no prices, refers to email."
     },
     {
       "url": "https://geoluzygas.com/nosotros/",
-      "note": "Segunda revisión: sin precios."
+      "note": "Second review: no prices."
     },
     {
       "url": "https://geoluzygas.com/tarifas-luz-hogar/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Tarifas Luz | Hogar | Empresa'."
+      "note": "segments: menu 'Tarifas Luz | Hogar | Empresa'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

@@ -36,16 +36,16 @@
   "evidence": [
     {
       "url": "https://www.factorenergia.com/es/tarifas-de-luz/",
-      "note": "Tarifas de luz para hogares: precio fijo 24h 0,1500 €/kWh (0,1908 con impuestos); tarifa por tramos 0,1831/0,2421/0,2829 €/kWh; variable 'A precio de coste + 0,0080 €/kWh'. 'Ver precios con impuestos' / 'Ver Precios sin impuestos'."
+      "note": "Electricity tariffs for households: fixed 24h price 0,1500 €/kWh (0,1908 with taxes); tiered tariff 0,1831/0,2421/0,2829 €/kWh; variable 'A precio de coste + 0,0080 €/kWh'. 'Ver precios con impuestos' / 'Ver Precios sin impuestos'."
     },
     {
       "url": "https://www.factorenergia.com/es/",
-      "note": "Menú 'Hogares | Negocios | Empresas'."
+      "note": "Menu 'Hogares | Negocios | Empresas'."
     },
     {
       "url": "https://www.factorenergia.com/es/tarifas-de-luz/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Hogares | Negocios | Empresas'. 'Comunidades Solares' es autoconsumo compartido."
+      "note": "segments: menu 'Hogares | Negocios | Empresas'. 'Comunidades Solares' is shared self-consumption."
     }
   ],
   "conditions": null,

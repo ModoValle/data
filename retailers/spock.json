@@ -41,24 +41,24 @@
   "evidence": [
     {
       "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
-      "note": "'Compras colectivas de luz y gas... miles de personas sumamos fuerzas para negociar las tarifas'; sin precios propios."
+      "note": "'Compras colectivas de luz y gas... miles de personas sumamos fuerzas para negociar las tarifas'; no prices of its own."
     },
     {
       "url": "https://spock.es/informacion-sobre-spock-p2p-sl",
-      "note": "Página de información de Spock P2P S.L. (URL del censo)."
+      "note": "Information page of Spock P2P S.L. (census URL)."
     },
     {
       "url": "https://spock.es/sobre-nosotros",
-      "note": "\"Por cierto, no somos una comercializadora energética, somos totalmente independientes\"; organiza compras colectivas."
+      "note": "\"Por cierto, no somos una comercializadora energética, somos totalmente independientes\"; organises collective purchases."
     },
     {
       "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock dice que no es comercializadora (compras colectivas). segments queda [] por la regla de la CTO (2026-12-16): segments solo describe a quién vende una comercializadora real, y Spock dice que no es comercializadora."
+      "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock says it is not a retailer (collective purchases). segments stays [] under the CTO rule (2026-12-16): segments only describes who a real retailer sells to, and Spock says it is not a retailer."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: Spock declara que no es comercializadora; no vende suministro directamente. Aunque esté en el censo como comercializadora, no vende a hogares como tal.",
-  "checked_at": "2026-12-16T11:49:14+01:00",
+  "conditions": "Second review 2026-12-16: Spock states it is not a retailer; it does not sell supply directly. Although listed in the census as a retailer, it does not sell to households as such.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

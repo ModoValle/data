@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://www.oppidumenergia.com/tarifa-luz-hogar/",
-      "note": "'Tarifa de luz para hogar': Tarifa Simple, energía a precio OMIE 'y una cuota fija de 0,15 €/día, sin permanencia'."
+      "note": "'Tarifa de luz para hogar': Tarifa Simple, energy at OMIE price 'y una cuota fija de 0,15 €/día, sin permanencia'."
     },
     {
       "url": "https://www.oppidumenergia.com/tarifa-luz-hogar/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'HOGARES | EMPRESAS | COMUNIDADES ENERGÉTICAS'."
+      "note": "segments: menu 'HOGARES | EMPRESAS | COMUNIDADES ENERGÉTICAS'."
     }
   ],
   "membership_required": null,

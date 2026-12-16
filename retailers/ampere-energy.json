@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "https://ampere-energy.es/es-es/comercializadora",
-  "website": null,
+  "website": "http://ampere-energy.es/es-es/comercializadora",
   "scope": [
     "P",
     "SB",
@@ -33,30 +33,30 @@
   "evidence": [
     {
       "url": "https://ampere-energy.es/es-es/comercializadora",
-      "note": "curl falla (conexión cortada) y el lector web devuelve 500."
+      "note": "curl fails (connection dropped) and the web reader returns 500."
     },
     {
       "url": "https://ampere-energy.com/comercializadora/",
-      "note": "Búsqueda por nombre: ampere-energy.com/comercializadora identifica \"Ampere Energy Comercializadora y Servicios Energéticos, S.L. ... Código de comercializadora: R2-1041\". \"Estamos dando los últimos pasos para lanzar un servicio...\"; sin tarifas ni precios."
+      "note": "Search by name: ampere-energy.com/comercializadora identifies \"Ampere Energy Comercializadora y Servicios Energéticos, S.L. ... Código de comercializadora: R2-1041\". \"Estamos dando los últimos pasos para lanzar un servicio...\"; no tariffs or prices."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; la web está en lanzamiento o no carga."
+      "note": "segments: nothing found; the website is launching or does not load."
     },
     {
       "url": "https://ampere-energy.com/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de ampere-energy.com dice 'la empresa titular del Portal Web AMPERE ENERGY ... es AMPERE POWER ENERGY, S.L. ... C.I.F.: B98771116'; el censo es AMPERE ENERGY COMERCIALIZADORA Y SERVICIOS ENERGETICOS, S.R.L. (B70963020). No coincide: web de grupo, no cuenta."
+      "note": "CTO rule for websites found by search: the legal notice of ampere-energy.com says 'la empresa titular del Portal Web AMPERE ENERGY ... es AMPERE POWER ENERGY, S.L. ... C.I.F.: B98771116'; the census entry is AMPERE ENERGY COMERCIALIZADORA Y SERVICIOS ENERGETICOS, S.R.L. (B70963020). No match: group website, does not count."
     },
     {
       "url": "https://ampere-energy.com/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+      "note": "segments: website found by search with no legal match to the census company."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: la web del censo (ampere-energy.es) no conecta; la comercializadora está en ampere-energy.com. Aún no publica oferta ni precios; no se sabe si venderá a hogares.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Second review 2026-12-16: the census website (ampere-energy.es) does not connect; the retailer is at ampere-energy.com. It does not publish an offer or prices yet; unknown whether it will sell to households.",
+  "checked_at": "2026-12-16T13:19:11+01:00",
   "requests": 10,
   "membership_required": null,
   "service_area": null,

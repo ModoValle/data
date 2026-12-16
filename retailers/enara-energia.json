@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://www.enara-energia.es/",
-      "note": "'Comercializadora especializada en servicios auxiliares de instalaciones renovables'; gestiona el suministro de servicios auxiliares de plantas de generación."
+      "note": "'Comercializadora especializada en servicios auxiliares de instalaciones renovables'; manages the auxiliary supply of generation plants."
     },
     {
       "url": "https://www.enara-energia.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: clientes: instalaciones de generación renovable (empresas)."
+      "note": "segments: customers: renewable generation plants (businesses)."
     }
   ],
   "membership_required": null,

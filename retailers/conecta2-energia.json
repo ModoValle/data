@@ -38,16 +38,16 @@
   "evidence": [
     {
       "url": "https://www.conecta2energia.com/como-contratar/",
-      "note": "Formularios 'LA LUZ A LA MEDIDA DE TU EMPRESA', '... DE PYMES Y AUTÓNOMOS' y 'LA LUZ A LA MEDIDA DEL USO DOMÉSTICO'; sin precios de tarifa."
+      "note": "Forms 'LA LUZ A LA MEDIDA DE TU EMPRESA', '... DE PYMES Y AUTÓNOMOS' and 'LA LUZ A LA MEDIDA DEL USO DOMÉSTICO'; no tariff prices."
     },
     {
       "url": "https://www.conecta2energia.com/",
-      "note": "Publica el 'PRECIO DE LA ENERGÍA' mensual en €/MWh (precio de mercado, p. ej. noviembre 2026: 167,89 €/MWh), no un precio de tarifa con su margen."
+      "note": "Publishes the monthly 'PRECIO DE LA ENERGÍA' in €/MWh (market price, e.g. November 2026: 167,89 €/MWh), not a tariff price with its margin."
     },
     {
       "url": "https://www.conecta2energia.com/como-contratar/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: 'uso doméstico', pymes y autónomos, empresa e industria."
+      "note": "segments: 'uso doméstico', SMEs and self-employed, business and industry."
     }
   ],
   "membership_required": null,

@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.peusa.es",
-  "website": null,
+  "website": "http://www.peusa.es",
   "scope": [
     "P"
   ],
@@ -27,11 +27,11 @@
   "evidence": [
     {
       "url": "https://www.peusa.es/",
-      "note": "La web del censo no responde (timeout con curl y con el lector web)."
+      "note": "The census website does not respond (timeout with curl and with the web reader)."
     },
     {
       "url": "https://www.peusa.org/",
-      "note": "Búsqueda por nombre (PEUSA): la web del censo (peusa.es) no responde; peusa.org es la web de PEUSA, La Seu d'Urgell, que agrupa los servicios energéticos del grupo."
+      "note": "Search by name (PEUSA): the census website (peusa.es) does not respond; peusa.org is the website of PEUSA, La Seu d'Urgell, which groups the energy services of the group."
     },
     {
       "url": "https://www.peusa.org/energia/llum",
@@ -40,21 +40,21 @@
     {
       "url": "https://www.peusa.org/energia/llum",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: tarifas 'Sense permanència, adreçat a particulars i petits negocis'."
+      "note": "segments: tariffs 'Sense permanència, adreçat a particulars i petits negocis'."
     },
     {
       "url": "https://www.peusa.org/avis-legal",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de peusa.org dice 'El titular del Lloc Web www.peusa.org és l’entitat mercantil PRODUCTORA ELÈCTRICA URGELLENCA, S.A. ... NIF número A-25000217'; el censo es HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180). No coincide: web de grupo, no cuenta."
+      "note": "CTO rule for websites found by search: the legal notice of peusa.org says 'El titular del Lloc Web www.peusa.org és l’entitat mercantil PRODUCTORA ELÈCTRICA URGELLENCA, S.A. ... NIF número A-25000217'; the census entry is HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180). No match: group website, does not count."
     },
     {
       "url": "https://www.peusa.org/avis-legal",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "segments: web encontrada por búsqueda sin coincidencia legal con la empresa del censo."
+      "note": "segments: website found by search with no legal match to the census company."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: web real peusa.org (la del censo, peusa.es, no responde). No indica si los precios incluyen impuestos.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Second review 2026-12-16: real website peusa.org (the census one, peusa.es, does not respond). Does not state whether prices include taxes.",
+  "checked_at": "2026-12-16T13:19:11+01:00",
   "requests": 11,
   "membership_required": null,
   "service_area": null,

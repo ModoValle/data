@@ -29,22 +29,22 @@
   "evidence": [
     {
       "url": "https://www.eviso.es/",
-      "note": "'Nuestras ofertas de luz: eVISO Ultreia'. No indica tipo de cliente ni precios. La web se sirve desde eviso.it (dominio enlazado)."
+      "note": "'Nuestras ofertas de luz: eVISO Ultreia'. Does not state customer type or prices. The website is served from eviso.it (linked domain)."
     },
     {
       "url": "https://eviso.it/documents/2026/12/condiciones-particulares-solicitud.pdf/",
-      "note": "Condiciones particulares: 'Uso del suministro: Vivienda habitual / Otro uso doméstico / Uso profesional'; precios en un Anexo de Condiciones Económicas no publicado en la web."
+      "note": "Specific conditions: 'Uso del suministro: Vivienda habitual / Otro uso doméstico / Uso profesional'; prices in an annex of economic conditions not published on the website."
     },
     {
       "url": "https://eviso.it/documents/2026/12/condiciones-particulares-solicitud.pdf/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: condiciones particulares con uso 'Vivienda habitual / Otro uso doméstico'."
+      "note": "segments: specific conditions with use 'Vivienda habitual / Otro uso doméstico'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Segunda revisión dentro del lote: oferta y condiciones revisadas; sin precios publicados.",
+  "conditions": "Second review within the batch: offer and conditions reviewed; no published prices.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

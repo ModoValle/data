@@ -35,7 +35,7 @@
   "evidence": [
     {
       "url": "https://www.tatankaenergia.com/",
-      "note": "'En Tatanka Energía ayudamos a comunidades de propietarios a tomar el control de su energía'; 'Optimización de contratos: Ajustamos potencia y tarifas'; 'Nos ocupamos del cambio'. No menciona hogares particulares."
+      "note": "'En Tatanka Energía ayudamos a comunidades de propietarios a tomar el control de su energía'; 'Optimización de contratos: Ajustamos potencia y tarifas'; 'Nos ocupamos del cambio'. Does not mention private households."
     },
     {
       "url": "https://www.tatankaenergia.com/",
@@ -43,7 +43,7 @@
       "note": "segments: 'ayudamos a comunidades de propietarios'."
     }
   ],
-  "conditions": "Solo comunidades de propietarios; la web parece en parte asesoría ('optimización de contratos'), caso límite. Segunda revisión dentro del lote.",
+  "conditions": "Homeowners' associations only; the website looks partly advisory ('optimización de contratos'), borderline case. Second review within the batch.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

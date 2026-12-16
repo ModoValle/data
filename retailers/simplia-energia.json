@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.simpliaenergia.com",
-  "website": null,
+  "website": "http://www.simpliaenergia.com",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.simpliaenergia.com/",
-      "note": "La web del censo no carga: curl falla (https/http, con y sin www) y el lector web devuelve 500/503. Búsqueda por nombre solo devuelve directorios de empresas."
+      "note": "The census website does not load: curl fails (https/http, with and without www) and the web reader returns 500/503. Search by name only returns business directories."
     },
     {
       "url": "https://www.simpliaenergia.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; la web no carga."
+      "note": "segments: nothing found; the website does not load."
     }
   ],
   "conditions": null,

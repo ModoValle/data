@@ -30,15 +30,15 @@
   "evidence": [
     {
       "url": "https://primevolt.es/luz-para-hogares/",
-      "note": "Muestra el precio del mercado mayorista en directo ('Precio spot sin peajes ni impuestos · Fuente: Red Eléctrica'), no el precio de su tarifa. 'Te decimos exactamente cuánto pagarías con Primevolt' tras analizar la factura."
+      "note": "Shows the live wholesale market price ('Precio spot sin peajes ni impuestos · Fuente: Red Eléctrica'), not its tariff price. 'Te decimos exactamente cuánto pagarías con Primevolt' after analysing the bill."
     },
     {
       "url": "https://primevolt.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: menú Luz: 'Hogares | Negocios'."
+      "note": "segments: Luz menu: 'Hogares | Negocios'."
     }
   ],
-  "conditions": "Los precios visibles son del mercado, no de la tarifa.",
+  "conditions": "The visible prices are market prices, not tariff prices.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

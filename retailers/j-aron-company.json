@@ -25,12 +25,12 @@
   "evidence": [
     {
       "url": null,
-      "note": "Sin web en el censo. Búsqueda por nombre: sin web oficial encontrada."
+      "note": "No website in the census. Search by name: no official website found."
     },
     {
       "url": null,
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: sin web."
+      "note": "segments: no website."
     }
   ],
   "membership_required": null,

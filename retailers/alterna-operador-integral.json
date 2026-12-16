@@ -35,16 +35,16 @@
   "evidence": [
     {
       "url": "https://alternaonline.es/",
-      "note": "La web solo muestra 'Presentación | Gestionamos tus CAEs'; no ofrece suministro ni dice a quién vende."
+      "note": "The website only shows 'Presentación | Gestionamos tus CAEs'; it does not offer supply or say who it sells to."
     },
     {
       "url": "https://alternaonline.es/aviso_legal.pdf",
-      "note": "Aviso legal: 'Titular: Alterna Operador Integral, S.L. ... NIF: B87075982', misma empresa que el censo."
+      "note": "Legal notice: 'Titular: Alterna Operador Integral, S.L. ... NIF: B87075982', same company as the census."
     },
     {
       "url": "https://alternaonline.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: gestión de CAEs; sin oferta de suministro visible."
+      "note": "segments: CAE management; no visible supply offer."
     }
   ],
   "membership_required": null,

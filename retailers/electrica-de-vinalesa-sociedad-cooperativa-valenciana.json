@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://coop-vinalesa.com/",
-      "note": "curl no conecta; el lector web sí: cooperativa eléctrica de Vinalesa, 'te ofrecemos tarifas competitivas'; 'Llevamos la luz a tu hogar'. Sin precios publicados. No se dice si hay que ser socio."
+      "note": "curl does not connect; the web reader does: Vinalesa electricity cooperative, 'te ofrecemos tarifas competitivas'; 'Llevamos la luz a tu hogar'. No published prices. Does not say whether membership is required."
     },
     {
       "url": "https://coop-vinalesa.com/",

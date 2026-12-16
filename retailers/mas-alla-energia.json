@@ -36,11 +36,11 @@
   "evidence": [
     {
       "url": "https://www.masalla-energia.com/precios/",
-      "note": "'MAS ALLA 2.0TD ELECTRICIDAD P1 – 0,236402 €/kWh | P2 – 0,157387 €/kWh | P3 – 0,138923 €/kWh'; potencia P1 0,080903 €/kW día. No dice si incluye impuestos."
+      "note": "'MAS ALLA 2.0TD ELECTRICIDAD P1 – 0,236402 €/kWh | P2 – 0,157387 €/kWh | P3 – 0,138923 €/kWh'; power P1 0,080903 €/kW día. Does not say whether taxes are included."
     },
     {
       "url": "https://www.masalla-energia.com/",
-      "note": "Sin www la conexión falla; con www carga."
+      "note": "Without www the connection fails; with www it loads."
     },
     {
       "url": "https://www.masalla-energia.com/precios/",
@@ -48,7 +48,7 @@
       "note": "segments: 'asesoramiento sobre el mejor plan para tu hogar o empresa'."
     }
   ],
-  "conditions": "La web del censo sin www no responde; www.masalla-energia.com sí.",
+  "conditions": "The census website without www does not respond; www.masalla-energia.com does.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 4,
   "membership_required": null,

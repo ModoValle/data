@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.iberdrolaespana.com/iberdrola-energia-espana/informacion-legal",
-      "note": "Sin web en el censo. Web encontrada por búsqueda: la información legal dice 'página web corporativa de IBERDROLA ENERGÍA ESPAÑA, S.A.U. ... con NIF número ESA-95758371 ... Listado de Comercializadores de Energía Eléctrica con el número ... R2516', mismo nombre y NIF que el censo (A95758371)."
+      "note": "No website in the census. Website found by search: the legal information says 'página web corporativa de IBERDROLA ENERGÍA ESPAÑA, S.A.U. ... con NIF número ESA-95758371 ... Listado de Comercializadores de Energía Eléctrica con el número ... R2516', same name and NIF as the census (A95758371)."
     },
     {
       "url": "https://www.iberdrolaespana.com/iberdrola-energia-espana",
-      "note": "Página corporativa: 'comercialización y suministro de electricidad y gas natural al usuario final'; no indica si vende a hogares ni publica tarifas. Distinta de Iberdrola Clientes (R2-515)."
+      "note": "Corporate page: 'comercialización y suministro de electricidad y gas natural al usuario final'; does not state whether it sells to households or publish tariffs. Different from Iberdrola Clientes (R2-515)."
     },
     {
       "url": "https://www.iberdrolaespana.com/iberdrola-energia-espana/informacion-legal",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: 'usuario final' sin especificar hogares."
+      "note": "segments: 'usuario final' without specifying households."
     }
   ],
   "membership_required": null,

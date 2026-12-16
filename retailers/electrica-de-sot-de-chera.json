@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://electricasot.es/",
-      "note": "Cooperativa; sin tarifas publicadas ni tipo de cliente indicado."
+      "note": "Cooperative; no published tariffs or customer type stated."
     },
     {
       "url": "https://electricasot.es/2023/10/01/vuelta-de-socios/",
-      "note": "Carta de 2023 que pide a los socios volver a 'nuestra comercializadora'; precio aproximado de entonces ('sobre 0,14 € el Kw'), no una tarifa actual. 'los estatutos dicen que se tiene que estar en nuestra comercializadora para ser socio' (no dice lo contrario)."
+      "note": "2023 letter asking members to return to 'nuestra comercializadora'; approximate price from then ('sobre 0,14 € el Kw'), not a current tariff. 'los estatutos dicen que se tiene que estar en nuestra comercializadora para ser socio' (does not say the reverse)."
     },
     {
       "url": "https://electricasot.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web habla de socios, sin decir si son hogares."
+      "note": "segments: the website talks about members, without saying whether they are households."
     }
   ],
   "membership_required": null,

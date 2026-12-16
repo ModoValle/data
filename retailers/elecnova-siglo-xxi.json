@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.elecnova.es/",
-      "note": "Presenta la comercializadora ('opera en todo el territorio español', 'Un precio justo de la energía') sin precios y sin decir si vende a hogares."
+      "note": "Presents the retailer ('opera en todo el territorio español', 'Un precio justo de la energía') without prices and without saying whether it sells to households."
     },
     {
       "url": "https://www.elecnova.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: 'el mundo de la empresa y de los ciudadanos', sin oferta concreta."
+      "note": "segments: 'el mundo de la empresa y de los ciudadanos', no specific offer."
     }
   ],
   "membership_required": null,

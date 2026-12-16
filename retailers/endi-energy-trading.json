@@ -28,12 +28,12 @@
   "evidence": [
     {
       "url": "https://www.endienergia.com/",
-      "note": "'te vendemos la luz al precio que nos cuesta cada día, más una cuota de 4,95€ cada mes'. Publica la cuota, pero no dice a qué clientes vende (solo menciona 'tu propio hogar' al hablar de puntos de recarga)."
+      "note": "'te vendemos la luz al precio que nos cuesta cada día, más una cuota de 4,95€ cada mes'. Publishes its fee, but does not say which customers it sells to (only mentions 'tu propio hogar' when talking about charging points)."
     },
     {
       "url": "https://www.endienergia.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: no se dice a qué clientes vende."
+      "note": "segments: does not say which customers it sells to."
     }
   ],
   "membership_required": null,

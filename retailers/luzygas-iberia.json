@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://luzygasiberia.es/",
-      "note": "'Luz para hogares y empresas'; 'Tarifa 2.0TD Hogares'; 'precio fijo o indexado'; la información precontractual describe el precio pero la web no muestra cifras. Enlaza al comparador de la CNMC (no usado)."
+      "note": "'Luz para hogares y empresas'; 'Tarifa 2.0TD Hogares'; 'precio fijo o indexado'; the pre-contractual information describes the price but the website shows no figures. Links to the CNMC comparator (not used)."
     },
     {
       "url": "https://luzygasiberia.es/",
@@ -38,7 +38,7 @@
       "note": "segments: 'Luz para hogares y empresas'; 'Comercialización de energía eléctrica a consumidores domésticos y a empresas'."
     }
   ],
-  "conditions": "Marca Luzygas Iberia (LG Iberia Energy, S.L.). Segunda revisión 2026-12-16.",
+  "conditions": "Brand Luzygas Iberia (LG Iberia Energy, S.L.). Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

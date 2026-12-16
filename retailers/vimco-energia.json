@@ -37,16 +37,16 @@
   "evidence": [
     {
       "url": "https://www.vimcoenergia.es/tarifas/",
-      "note": "'Sin permanencia... y para todo el mundo': VIMCO Indexada potencia Punta 0,08624 €/kW/día; ejemplo 2.0TD P1 0,203 €/kWh; 'no incluyen... Impuesto Eléctrico... IVA'."
+      "note": "'Sin permanencia... y para todo el mundo': VIMCO Indexada power Punta 0,08624 €/kW/día; example 2.0TD P1 0,203 €/kWh; 'no incluyen... Impuesto Eléctrico... IVA'."
     },
     {
       "url": "https://www.vimcoenergia.es/empresas/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: tarifas 'para todo el mundo' (ejemplo 2.0TD) en /tarifas/; página 'Empresas': 'Por que hay tantas empresas como tarifas'."
+      "note": "segments: tariffs 'para todo el mundo' (2.0TD example) on /tarifas/; 'Empresas' page: 'Por que hay tantas empresas como tarifas'."
     }
   ],
-  "conditions": "Precios sin impuestos.",
-  "checked_at": "2026-12-16T11:49:13+01:00",
+  "conditions": "Prices without taxes.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

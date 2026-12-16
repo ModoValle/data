@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.emaya.es/es",
-      "note": "Web municipal de EMAYA (agua y recogida de residuos de Palma). No habla de comercialización de electricidad ni de a qué clientes vendería."
+      "note": "Municipal website of EMAYA (water and waste collection in Palma). Does not talk about electricity supply or which customers it would sell to."
     },
     {
       "url": "https://www.emaya.es/es",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: la web no habla de venta de electricidad."
+      "note": "segments: the website does not talk about selling electricity."
     }
   ],
   "membership_required": null,

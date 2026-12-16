@@ -37,7 +37,7 @@
   "evidence": [
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
-      "note": "'Precio de 0.210513/kWh fijo todo el año (más IVA).' 'Estos precios no incluyen impuestos.' Indexado: 'Coste de Gestión 0,0175 €/kWh'. 'Precios válidos para 12 meses en territorio Peninsular.' Batería virtual: 'Si dispones de instalación fotovoltaica en tu domicilio'."
+      "note": "'Precio de 0.210513/kWh fijo todo el año (más IVA).' 'Estos precios no incluyen impuestos.' Indexed: 'Coste de Gestión 0,0175 €/kWh'. 'Precios válidos para 12 meses en territorio Peninsular.' Virtual battery: 'Si dispones de instalación fotovoltaica en tu domicilio'."
     },
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
@@ -47,7 +47,7 @@
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: tarifa 2.0TD (P1-P3, P1-P2) y 'instalación fotovoltaica en tu domicilio'; dudoso."
+      "note": "segments: 2.0TD tariff (P1-P3, P1-P2) and 'instalación fotovoltaica en tu domicilio'; doubtful."
     }
   ],
   "membership_required": null,

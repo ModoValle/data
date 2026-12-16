@@ -36,15 +36,15 @@
   "evidence": [
     {
       "url": "https://enucaenergia.es/tarifas-luz/",
-      "note": "'Tarifas de luz 100% verde para particulares'; tarifas Zurita/Barros/Lebeña/Lombera Infinita e indexada, sin cifras de precio."
+      "note": "'Tarifas de luz 100% verde para particulares'; Zurita/Barros/Lebeña/Lombera Infinita and indexed tariffs, without price figures."
     },
     {
       "url": "https://enucaenergia.es/tarifas-luz/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'Tarifas para hogares y para empresas'; 'Tarifas de luz para tu hogar'. 'Comunidades +CLARAS' son servicios de urgencias, no suministro."
+      "note": "segments: 'Tarifas para hogares y para empresas'; 'Tarifas de luz para tu hogar'. 'Comunidades +CLARAS' are emergency services, not supply."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

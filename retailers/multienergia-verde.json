@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://www.multienergia.es/luz/",
-      "note": "'Tarifas de Luz para Hogares y Comunidades'; 'modalidades de contratación eléctrica para hogares, empresas y comunidades de propietarios'; sin precios."
+      "note": "'Tarifas de Luz para Hogares y Comunidades'; 'modalidades de contratación eléctrica para hogares, empresas y comunidades de propietarios'; no prices."
     },
     {
       "url": "https://www.multienergia.es/luz/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: hogares, empresas y comunidades de propietarios."
+      "note": "segments: households, businesses and homeowners' associations."
     }
   ],
   "membership_required": null,

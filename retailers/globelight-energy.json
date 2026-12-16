@@ -36,12 +36,12 @@
   "evidence": [
     {
       "url": "https://globeenergy.es/hogares/",
-      "note": "'Hogares': 'iluminando tu hogar'. Menú Hogares y Empresas. Sin precios publicados."
+      "note": "'Hogares': 'iluminando tu hogar'. Hogares and Empresas menu. No published prices."
     },
     {
       "url": "https://globeenergy.es/hogares/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: menú Hogares, Empresas."
+      "note": "segments: menu Hogares, Empresas."
     }
   ],
   "membership_required": null,

@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://www.enerver.es/",
-      "note": "Autoconsumo, fotovoltaica, LED; 'viviendas' solo al hablar de batería virtual."
+      "note": "Self-consumption, photovoltaic, LED; 'viviendas' only when talking about virtual battery."
     },
     {
       "url": "https://www.enerver.es/electricidad/",
-      "note": "'Tarifa Mercado ... podemos ofrecer un precio justo'. No dice a qué clientes vende ni publica precios."
+      "note": "'Tarifa Mercado ... podemos ofrecer un precio justo'. Does not say which customers it sells to or publish prices."
     },
     {
       "url": "https://www.enerver.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: no se dice a qué clientes vende."
+      "note": "segments: does not say which customers it sells to."
     }
   ],
   "membership_required": null,

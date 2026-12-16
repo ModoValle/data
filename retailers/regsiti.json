@@ -33,18 +33,23 @@
     },
     {
       "url": "https://www.regsiti.com/pvpc/",
-      "note": "PVPC publicado diariamente por Red Eléctrica; sin importes en la web. 'puede contratarla cualquier consumidor con potencia contratada menor o igual a 10 kW'."
+      "note": "PVPC published daily by Red Eléctrica; no amounts on the website. 'puede contratarla cualquier consumidor con potencia contratada menor o igual a 10 kW'."
     },
     {
       "url": "https://www.regsiti.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: comercializadora de referencia (PVPC); la web no nombra el tipo de cliente."
+      "note": "segments: reference retailer (PVPC); the website does not name the customer type."
+    },
+    {
+      "url": "https://www.regsiti.com/pvpc/",
+      "checked_at": "2026-12-16T14:14:30+01:00",
+      "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts and links only to the ESIOS home page (https://www.esios.ree.es/es), not to the public PVPC values page, so it stays no_public_prices. Borderline: reviewers may count the ESIOS link as an official link to the public values."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Comercializadora de referencia.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Reference retailer.",
+  "checked_at": "2026-12-16T14:14:30+01:00",
   "requests": 2
 }

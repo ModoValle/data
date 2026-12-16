@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://aletteoenergy.com/",
-      "note": "'Más que una comercializadora'; 'Quiero ser distribuidor' / 'Quiero ser cliente'; sin tarifas. La web del censo (aletteo.net) redirige a aletteoenergy.com."
+      "note": "'Más que una comercializadora'; 'Quiero ser distribuidor' / 'Quiero ser cliente'; no tariffs. The census website (aletteo.net) redirects to aletteoenergy.com."
     },
     {
       "url": "https://aletteoenergy.com/clientes/",
@@ -44,7 +44,7 @@
     },
     {
       "url": "https://aletteoenergy.com/tarifa-fija/",
-      "note": "Tarifa Fija descrita sin ningún precio."
+      "note": "Tarifa Fija described without any price."
     },
     {
       "url": "https://aletteoenergy.com/",
@@ -52,8 +52,8 @@
       "note": "segments: 'que se adaptan a la realidad de cada hogar y empresa'; 'Desde hogares hasta grandes empresas'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: /clientes, /tarifas y /tarifa-fija describen tarifas fijas e indexadas \"para muchas familias y empresas\" sin precios. Vende a hogares pero sin precios -> veredicto no_public_prices.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Second review 2026-12-16: /clientes, /tarifas and /tarifa-fija describe fixed and indexed tariffs \"para muchas familias y empresas\" without prices. Sells to households but without prices -> verdict no_public_prices.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 6,
   "membership_required": null,
   "service_area": null,

@@ -25,12 +25,12 @@
   "evidence": [
     {
       "url": "https://www.onee.ma/",
-      "note": "one.org.ma redirige a onee.ma. Web corporativa en francés de la empresa pública marroquí de electricidad y agua; sin oferta minorista en España."
+      "note": "one.org.ma redirects to onee.ma. Corporate website in French of the Moroccan public electricity and water company; no retail offer in Spain."
     },
     {
       "url": "https://www.onee.ma/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: sin venta minorista en España visible; segments []."
+      "note": "segments: no retail sales in Spain visible; segments []."
     }
   ],
   "membership_required": null,

@@ -35,16 +35,16 @@
   "evidence": [
     {
       "url": "https://powersolarsl.com/",
-      "note": "'Tarifa Hogar: La potencia al precio oficial del Estado. La energía con una tarifa ligada al precio real de la luz'; sin margen ni precios. Leída con el lector web (HTML casi vacío, JS)."
+      "note": "'Tarifa Hogar: La potencia al precio oficial del Estado. La energía con una tarifa ligada al precio real de la luz'; no margin or prices. Read with the web reader (almost empty HTML, JS)."
     },
     {
       "url": "https://powersolarsl.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'Tarifa Hogar' y 'Tarifa Empresa'."
+      "note": "segments: 'Tarifa Hogar' and 'Tarifa Empresa'."
     }
   ],
-  "conditions": "Vende a hogares con indexada sin publicar margen.",
-  "checked_at": "2026-12-16T11:49:20+01:00",
+  "conditions": "Sells to households with an indexed tariff without publishing the margin.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 6,
   "membership_required": null,
   "service_area": null,

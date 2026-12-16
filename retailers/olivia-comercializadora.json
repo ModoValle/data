@@ -38,12 +38,12 @@
   "evidence": [
     {
       "url": "https://oliviacomercializadora.es/",
-      "note": "'ofrece electricidad a pequeñas y medianas empresas'; 'FAMILIAS: Queremos que en los hogares españoles ... ahorrar en su factura de la luz.' Sin precios publicados."
+      "note": "'ofrece electricidad a pequeñas y medianas empresas'; 'FAMILIAS: Queremos que en los hogares españoles ... ahorrar en su factura de la luz.' No published prices."
     },
     {
       "url": "https://oliviacomercializadora.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: 'PYMES' y 'FAMILIAS ... hogares españoles'."
+      "note": "segments: 'PYMES' and 'FAMILIAS ... hogares españoles'."
     }
   ],
   "membership_required": null,

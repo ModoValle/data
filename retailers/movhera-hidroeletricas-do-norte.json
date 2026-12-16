@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.movhera.pt/",
-      "note": "'Movhera is the second largest hydropower player in Portugal'. Productora hidroeléctrica; no ofrece tarifas a consumidores."
+      "note": "'Movhera is the second largest hydropower player in Portugal'. Hydroelectric producer; does not offer tariffs to consumers."
     },
     {
       "url": "https://www.movhera.pt/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: productora hidroeléctrica."
+      "note": "segments: hydroelectric producer."
     }
   ],
   "membership_required": null,

@@ -27,20 +27,20 @@
   "evidence": [
     {
       "url": "https://ecardener.com/",
-      "note": "Web en catalán con Qui som, Tràmits, Autoconsum, Serveis, Oficina virtual; no muestra tarifas ni oferta explícita para hogares."
+      "note": "Website in Catalan with Qui som, Tràmits, Autoconsum, Serveis, Oficina virtual; shows no tariffs or explicit household offer."
     },
     {
       "url": "https://ecardener.com/serveis/",
-      "note": "Serveis: punt de recàrrega, assessorament energètic; sin tarifas."
+      "note": "Serveis: charging point, energy advice; no tariffs."
     },
     {
       "url": "https://ecardener.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró a qué tipo de clientes vende; solo mención incidental 'domicili particular o empresa' sobre averías."
+      "note": "segments: could not find which type of customers it sells to; only an incidental mention 'domicili particular o empresa' about faults."
     }
   ],
-  "conditions": "No se ve oferta de luz para hogares ni precios; podría vender localmente (Solsona). Revisar a mano. Segunda revisión 2026-12-16: revisadas Tràmits i gestions y Preguntes freqüents; sin tarifas ni precios. Sigue unclear.",
-  "checked_at": "2026-12-16T11:49:05+01:00",
+  "conditions": "No electricity offer for households or prices visible; it might sell locally (Solsona). Review by hand. Second review 2026-12-16: Tràmits i gestions and Preguntes freqüents reviewed; no tariffs or prices. Still unclear.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 6,
   "membership_required": null,
   "service_area": null,

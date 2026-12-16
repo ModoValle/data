@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://aracanenergia.es/tarifas.php",
-      "note": "2.0TDA término de energía: Punta 0,370782, Llano 0,280573, Valle 0,240654 €/kWh. 'Estos precios no incluyen descuentos, ni IVA, ni impuesto eléctrico'."
+      "note": "2.0TDA energy term: Punta 0,370782, Llano 0,280573, Valle 0,240654 €/kWh. 'Estos precios no incluyen descuentos, ni IVA, ni impuesto eléctrico'."
     },
     {
       "url": "https://aracanenergia.es/",

@@ -34,7 +34,7 @@
     },
     {
       "url": "https://www.claruxenergia.com/tarifas",
-      "note": "Página Tarifas: 'Estamos en construcción'. Sin precios."
+      "note": "Tariffs page: 'Estamos en construcción'. No prices."
     },
     {
       "url": "https://www.claruxenergia.com/",
@@ -45,7 +45,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Segunda revisión dentro del lote: página de tarifas en construcción.",
+  "conditions": "Second review within the batch: tariffs page under construction.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 2
 }

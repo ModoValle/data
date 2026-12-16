@@ -34,12 +34,12 @@
     },
     {
       "url": "https://solabria.es/2-0td/",
-      "note": "2.0 TD energía P1 0,406944 / P2 0,313266 / P3 0,257919 €/kWh; 'No incluye alquiler de contador, financiación del bono social, impuesto eléctrico ni IVA'. Hay 'Área cooperativista'; no se dice que haya que ser socio para contratar."
+      "note": "2.0 TD energy P1 0,406944 / P2 0,313266 / P3 0,257919 €/kWh; 'No incluye alquiler de contador, financiación del bono social, impuesto eléctrico ni IVA'. There is an 'Área cooperativista'; does not say membership is required to sign up."
     },
     {
       "url": "https://solabria.es/tarifas/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: Hogares y pequeños negocios."
+      "note": "segments: households and small businesses."
     }
   ],
   "membership_required": null,

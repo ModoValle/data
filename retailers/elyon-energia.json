@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://elyonenergia.es/",
-      "note": "Menú 'Hogares | Negocios'; 'la electricidad de tu hogar o negocio'. Sin precios."
+      "note": "Menu 'Hogares | Negocios'; 'la electricidad de tu hogar o negocio'. No prices."
     },
     {
       "url": "https://elyonenergia.es/tarifas-de-luz",
-      "note": "Precio fijo 24 h, por periodos, variable; solo 'Solicitar información', sin importes."
+      "note": "Fixed 24 h price, by periods, variable; only 'Solicitar información', no amounts."
     },
     {
       "url": "https://elyonenergia.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: menú 'Hogares | Negocios'."
+      "note": "segments: menu 'Hogares | Negocios'."
     }
   ],
   "conditions": null,

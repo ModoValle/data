@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.eneryes.es",
-  "website": null,
+  "website": "http://www.eneryes.es",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.eneryes.es",
-      "note": "La web del censo no responde (curl, navegador y lector web)."
+      "note": "The census website does not respond (curl, browser and web reader)."
     },
     {
       "url": "https://www.eneryes.es",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: no se encontró nada; la web no responde."
+      "note": "segments: nothing found; the website does not respond."
     }
   ],
   "membership_required": null,

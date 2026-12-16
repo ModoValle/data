@@ -31,12 +31,12 @@
   "evidence": [
     {
       "url": "https://www.canariasluz.net/",
-      "note": "'CANARIAS LUZ ENERGIA RENOVABLE. Te ofrecemos los mejores precios del mercado Eléctrico.' No dice a qué clientes vende ni publica precios."
+      "note": "'CANARIAS LUZ ENERGIA RENOVABLE. Te ofrecemos los mejores precios del mercado Eléctrico.' Does not say which customers it sells to or publish prices."
     },
     {
       "url": "https://www.canariasluz.net/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no se dice a qué clientes vende."
+      "note": "segments: does not say which customers it sells to."
     }
   ],
   "membership_required": null,

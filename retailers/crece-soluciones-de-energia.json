@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://creceenergia.com/",
-      "note": "'crece energia – Una compañía eléctrica honesta y transparente'; secciones hogar y negocios."
+      "note": "'crece energia – Una compañía eléctrica honesta y transparente'; household and business sections."
     },
     {
       "url": "https://creceenergia.com/tarifas/",
-      "note": "Página de tarifas sin precios en €/kWh."
+      "note": "Tariffs page without prices in €/kWh."
     },
     {
       "url": "https://creceenergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: secciones hogar y negocios."
+      "note": "segments: household and business sections."
     }
   ],
   "membership_required": null,

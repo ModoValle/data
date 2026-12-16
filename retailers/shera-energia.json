@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://www.sheraenergia.es/",
-      "note": "'100% digital para particulares y comunidades'; formulario 'Tipo de cliente: Particular | Comunidad'; 'Déjanos tus datos y nos pondremos en contacto'. Sin precios."
+      "note": "'100% digital para particulares y comunidades'; form 'Tipo de cliente: Particular | Comunidad'; 'Déjanos tus datos y nos pondremos en contacto'. No prices."
     },
     {
       "url": "https://www.sheraenergia.es/",
@@ -38,7 +38,7 @@
       "note": "segments: 'para particulares y comunidades'."
     }
   ],
-  "conditions": "Segunda revisión dentro del lote: /soluciones 404.",
+  "conditions": "Second review within the batch: /soluciones 404.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 2,
   "membership_required": null,

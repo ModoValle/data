@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://uk.smartestenergy.com/",
-      "note": "'SmartestEnergy UK'; 'Buying energy ... for your large business'; 'Large business | Small business'. Sin oferta para hogares."
+      "note": "'SmartestEnergy UK'; 'Buying energy ... for your large business'; 'Large business | Small business'. No household offer."
     },
     {
       "url": "https://uk.smartestenergy.com/",
@@ -37,7 +37,7 @@
       "note": "segments: 'Large business | Small business'."
     }
   ],
-  "conditions": "Suministrador británico para empresas.",
+  "conditions": "British supplier for businesses.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 1,
   "membership_required": null,

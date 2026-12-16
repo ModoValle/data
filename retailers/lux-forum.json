@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://luxforum.es/",
-      "note": "'una única tarifa para todos. Tarifa 2.0TD': energía 'Precio de coste' por periodos y margen '0.15€/día ... Sin impuestos' (0.165€/día)."
+      "note": "'una única tarifa para todos. Tarifa 2.0TD': energy 'Precio de coste' by periods and margin '0.15€/día ... Sin impuestos' (0.165€/día)."
     },
     {
       "url": "https://luxforum.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: 'una única tarifa para todos'; no especifica tipo de cliente."
+      "note": "segments: 'una única tarifa para todos'; does not specify customer type."
     }
   ],
   "membership_required": null,

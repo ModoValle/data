@@ -29,12 +29,12 @@
   "evidence": [
     {
       "url": "https://www.signoenergy.com/",
-      "note": "'Tarifa Fija El mismo precio todo el día Precio único 24 horas · Sin impuestos 0,159900€ /kWh'; selector 'Sin impuestos / Con impuestos'. Comercializadora digital con cuota de 3,50 €/mes; no se dice a qué clientes vende, pero publica tarifa doméstica de precio único."
+      "note": "'Tarifa Fija El mismo precio todo el día Precio único 24 horas · Sin impuestos 0,159900€ /kWh'; selector 'Sin impuestos / Con impuestos'. Digital retailer with a fee of 3,50 €/mes; does not say which customers it sells to, but publishes a single-price domestic tariff."
     },
     {
       "url": "https://www.signoenergy.com/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: tarifa doméstica de precio único; tipo de cliente no indicado explícitamente."
+      "note": "segments: single-price domestic tariff; customer type not explicitly stated."
     }
   ],
   "membership_required": null,

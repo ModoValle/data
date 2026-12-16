@@ -30,12 +30,12 @@
   "evidence": [
     {
       "url": "https://www.odararenovables.com/",
-      "note": "'Energía eléctrica renovable para tu hogar y empresa'; factura de ejemplo sin precios unitarios. Sin precios."
+      "note": "'Energía eléctrica renovable para tu hogar y empresa'; sample bill without unit prices. No prices."
     },
     {
       "url": "https://www.odararenovables.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: 'para tu hogar y empresa'; formulario 'Tipo de suministro: Hogar | Empresa'."
+      "note": "segments: 'para tu hogar y empresa'; form 'Tipo de suministro: Hogar | Empresa'."
     }
   ],
   "membership_required": null,

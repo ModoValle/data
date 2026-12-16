@@ -30,11 +30,11 @@
   "evidence": [
     {
       "url": "https://www.disagrupo.es/electricidad/",
-      "note": "Menú 'Hogares | Pymes | Gran empresa'; 'Llegamos a todo tipo de hogares y empresas'."
+      "note": "Menu 'Hogares | Pymes | Gran empresa'; 'Llegamos a todo tipo de hogares y empresas'."
     },
     {
       "url": "https://www.disagrupo.es/electricidad/tarifa-disa-alisios/",
-      "note": "'Tarifa DISA alisios - Pensada para tu hogar'; precios energía P1/P2/P3 0,16826 €/kWh sin dto (0,100956 con dto); potencia P1 0,090247 €/kW/día. No dice si incluyen impuestos. 'Oferta limitada a suministros de Canarias.'"
+      "note": "'Tarifa DISA alisios - Pensada para tu hogar'; energy prices P1/P2/P3 0,16826 €/kWh without discount (0,100956 with discount); power P1 0,090247 €/kW/día. Does not say whether taxes are included. 'Oferta limitada a suministros de Canarias.'"
     },
     {
       "url": "https://www.disagrupo.es/electricidad/tarifa-disa-alisios/",
@@ -44,7 +44,7 @@
     {
       "url": "https://www.disagrupo.es/electricidad/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: menú Hogares, Pymes, Gran empresa."
+      "note": "segments: menu Hogares, Pymes, Gran empresa."
     }
   ],
   "membership_required": null,

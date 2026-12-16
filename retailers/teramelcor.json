@@ -29,18 +29,23 @@
   "evidence": [
     {
       "url": "https://teramelcor.es/pvpc/",
-      "note": "Comercializadora de referencia: PVPC 'la tarifa regulada de la luz' y bono social; sin precios propios."
+      "note": "Reference retailer: PVPC 'la tarifa regulada de la luz' and social bonus; no prices of its own."
     },
     {
       "url": "https://teramelcor.es/pvpc/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: comercializadora de referencia (PVPC, bono social)."
+      "note": "segments: reference retailer (PVPC, social bonus)."
+    },
+    {
+      "url": "https://teramelcor.es/pvpc/",
+      "checked_at": "2026-12-16T14:14:39+01:00",
+      "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page explains that REE calculates the price daily but shows no amounts and does not link to REE or ESIOS, so it stays no_public_prices."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "checked_at": "2026-12-16T14:14:39+01:00",
   "requests": 2
 }

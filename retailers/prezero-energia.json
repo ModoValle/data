@@ -27,18 +27,18 @@
   "evidence": [
     {
       "url": "https://prezero.com/es/prezero-energia",
-      "note": "'comercializadora de mercado libre orientada al cliente interno de PreZero, no contratamos con clientes externos a PreZero.' Tarifa indexada con fórmula sobre OMIE."
+      "note": "'comercializadora de mercado libre orientada al cliente interno de PreZero, no contratamos con clientes externos a PreZero.' Indexed tariff with a formula based on OMIE."
     },
     {
       "url": "https://prezero.com/es/prezero-energia",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: solo cliente interno de PreZero; no vende a clientes externos. segments []."
+      "note": "segments: PreZero internal customer only; does not contract with external customers. segments []."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Comercializadora interna del grupo; no contrata con clientes externos.",
+  "conditions": "Internal retailer of the group; does not contract with external customers.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 1
 }

@@ -30,20 +30,20 @@
   "evidence": [
     {
       "url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
-      "note": "La URL del censo da 404."
+      "note": "The census URL returns 404."
     },
     {
       "url": "https://www.tersa.cat/ca-es/energia-renovable/barcelona-energia/",
-      "note": "tersa.cat enlaza Barcelona Energia: 'Barcelona Energia, gestionada per TERSA, comercialitza energia 100% d'origen renovable'; 'tarifes i potències adequades a les característiques de consum de cada llar'."
+      "note": "tersa.cat links to Barcelona Energia: 'Barcelona Energia, gestionada per TERSA, comercialitza energia 100% d'origen renovable'; 'tarifes i potències adequades a les característiques de consum de cada llar'."
     },
     {
       "url": "https://www.barcelonaenergia.cat/es/tarifas-ciudadanas",
-      "note": "'Tarifas ciudadanas': Tarifa Fija Clásica energía Punta 0,222166 / Llano 0,146315 / Valle 0,126367 €/kWh; opción 'Incluir impuestos (IE 5,1127% - IVA 21%)'."
+      "note": "'Tarifas ciudadanas': Tarifa Fija Clásica energy Punta 0,222166 / Llano 0,146315 / Valle 0,126367 €/kWh; option 'Incluir impuestos (IE 5,1127% - IVA 21%)'."
     },
     {
       "url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: 'Tarifas ciudadanas' y 'Tarifas empresas'."
+      "note": "segments: 'Tarifas ciudadanas' and 'Tarifas empresas'."
     }
   ],
   "membership_required": null,

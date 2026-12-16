@@ -31,12 +31,12 @@
     },
     {
       "url": "https://lenergetica.cat/activitat/subministrament/",
-      "note": "'Subministrem energia d'origen 100% renovable al sector públic' (centros sanitarios, escuelas, comisarías...)."
+      "note": "'Subministrem energia d'origen 100% renovable al sector públic' (health centres, schools, police stations...)."
     },
     {
       "url": "https://lenergetica.cat/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: solo sector público."
+      "note": "segments: public sector only."
     }
   ],
   "membership_required": null,

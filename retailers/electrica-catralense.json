@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.cooperativaelectricacatral.es",
-  "website": null,
+  "website": "http://www.cooperativaelectricacatral.es",
   "scope": [
     "N"
   ],
@@ -27,18 +27,18 @@
   "evidence": [
     {
       "url": "https://www.cooperativaelectricacatral.es/",
-      "note": "curl sin respuesta (000) en variantes; el lector web muestra la página por defecto de Plesk ('Web Server's Default Page'). Sin contenido de la comercializadora."
+      "note": "curl no response (000) on variants; the web reader shows the default Plesk page ('Web Server's Default Page'). No retailer content."
     },
     {
       "url": "https://www.cooperativaelectricacatral.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: sin web con contenido."
+      "note": "segments: no website with content."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Segunda revisión dentro del lote.",
+  "conditions": "Second review within the batch.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 8
 }

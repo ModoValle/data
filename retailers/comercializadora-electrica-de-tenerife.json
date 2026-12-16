@@ -35,16 +35,16 @@
   "evidence": [
     {
       "url": "https://comercializadoraelectricadetenerife.es/tarifa-hogar",
-      "note": "'Luz 2.0TD para tu hogar'; 'Solicita una oferta personalizada. Te mostraremos por escrito el precio de energía y potencia'; sin precios publicados."
+      "note": "'Luz 2.0TD para tu hogar'; 'Solicita una oferta personalizada. Te mostraremos por escrito el precio de energía y potencia'; no published prices."
     },
     {
       "url": "https://comercializadoraelectricadetenerife.es/documentacion-de-contratacion/",
-      "note": "Segunda revisión: 'PDF aún no disponibles'; sin precios."
+      "note": "Second review: 'PDF aún no disponibles'; no prices."
     },
     {
       "url": "https://comercializadoraelectricadetenerife.es/tarifa-hogar",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: menú 'Tarifa Hogar | Tarifa Empresas'."
+      "note": "segments: menu 'Tarifa Hogar | Tarifa Empresas'."
     },
     {
       "url": "https://comercializadoraelectricadetenerife.es/faqs",
@@ -52,8 +52,8 @@
       "note": "service_area: '¿Puedo contratar CET en toda España? Atendemos solicitudes de hogares y empresas en las Islas Canarias.'"
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "conditions": "Second review 2026-12-16.",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 5,
   "membership_required": null,
   "service_area": [

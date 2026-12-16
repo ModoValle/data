@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://nextenergia21.com/home/",
-      "note": "La web del censo no respondía por curl; el lector web sí la leyó. 'Soluciones para Hogar', 'Soluciones para Negocios'; 'La SOLUCIÓN para PARTICULARES'. Sin precios."
+      "note": "The census website did not respond to curl; the web reader did read it. 'Soluciones para Hogar', 'Soluciones para Negocios'; 'La SOLUCIÓN para PARTICULARES'. No prices."
     },
     {
       "url": "https://nextenergia21.com/home/",

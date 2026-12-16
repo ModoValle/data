@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.opcionenergia.com/ofertas-luz",
-      "note": "Tarifa fija 24 horas: Energía 0,139500 €/kWh; selector 'Mostrar precios con impuestos'."
+      "note": "Fixed 24-hour tariff: Energía 0,139500 €/kWh; selector 'Mostrar precios con impuestos'."
     },
     {
       "url": "https://www.opcionenergia.com/",
@@ -45,7 +45,7 @@
     {
       "url": "https://www.opcionenergia.com/ofertas-luz",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'Hogares | Empresas'."
+      "note": "segments: menu 'Hogares | Empresas'."
     }
   ],
   "membership_required": null,

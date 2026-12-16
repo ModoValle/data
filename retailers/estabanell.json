@@ -34,16 +34,16 @@
     },
     {
       "url": "https://estabanell.com/",
-      "note": "Sección 'Particulars'; tarifas de luz para la llar."
+      "note": "'Particulars' section; electricity tariffs for the home (llar)."
     },
     {
       "url": "https://estabanell.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú 'Particulars | Empreses'."
+      "note": "segments: menu 'Particulars | Empreses'."
     }
   ],
-  "conditions": "Web en catalán. La página no indica claramente si los precios incluyen impuestos. También venden fibra y móvil.",
-  "checked_at": "2026-12-16T11:40:26+01:00",
+  "conditions": "Website in Catalan. The page does not clearly state whether prices include taxes. They also sell fibre and mobile.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

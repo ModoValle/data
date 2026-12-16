@@ -29,16 +29,16 @@
   "evidence": [
     {
       "url": "https://adurizenergia.es/electricidad/tarifas/",
-      "note": "Tarifas para 'Menos de 15 kW y baja tensión – 2.0TD': precio coste + cuota fija (3,72 €/mes ... con equivalentes 'impuestos incluidos'); precios por periodo en €/kWh (p. ej. 0,345714 €/kWh)."
+      "note": "Tariffs for 'Menos de 15 kW y baja tensión – 2.0TD': cost price + fixed fee (3,72 €/mes ... with equivalents 'impuestos incluidos'); prices per period in €/kWh (e.g. 0,345714 €/kWh)."
     },
     {
       "url": "https://adurizenergia.es/electricidad/tarifas/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: tarifas 'Menos de 15 KW y baja tensión – 2.0TD'. Negocio y comunidades solo aparecen de forma incidental (recarga 'en casa o en tu negocio'; noticia de blog)."
+      "note": "segments: tariffs 'Menos de 15 KW y baja tensión – 2.0TD'. Businesses and communities only appear incidentally (charging 'en casa o en tu negocio'; blog news item)."
     }
   ],
-  "conditions": "Muestra importes con y sin impuestos. También vende fibra, móvil y alarmas.",
-  "checked_at": "2026-12-16T11:49:06+01:00",
+  "conditions": "Shows amounts with and without taxes. Also sells fibre, mobile and alarms.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

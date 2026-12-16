@@ -27,20 +27,20 @@
   "evidence": [
     {
       "url": "https://www.ponts.cat/ca/administracio/ajuntamentponts/comercialitzadora/64248.html",
-      "note": "La URL del censo da 404; ponts.cat es la web del ayuntamiento."
+      "note": "The census URL returns 404; ponts.cat is the town council's website."
     },
     {
       "url": "https://www.ponts.cat/electriques/comercialitzadora-1",
-      "note": "Redirige a http://www.pontsllum.cat/."
+      "note": "Redirects to http://www.pontsllum.cat/."
     },
     {
       "url": "http://www.pontsllum.cat/",
-      "note": "Solo muestra 'Ponts Comercialitzadora Municipal d'Energia Elèctrica, SLU - Ponts Llum'. Sin tarifas ni clientes."
+      "note": "Only shows 'Ponts Comercialitzadora Municipal d'Energia Elèctrica, SLU - Ponts Llum'. No tariffs or customers."
     },
     {
       "url": "https://www.ponts.cat/ca/administracio/ajuntamentponts/comercialitzadora/64248.html",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: página casi vacía."
+      "note": "segments: almost empty page."
     }
   ],
   "membership_required": null,

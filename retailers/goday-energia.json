@@ -27,16 +27,16 @@
   "evidence": [
     {
       "url": "https://ceslgoday.com/",
-      "note": "La web del censo (godayenergia.com) redirige a ceslgoday.com."
+      "note": "The census website (godayenergia.com) redirects to ceslgoday.com."
     },
     {
       "url": "https://ceslgoday.com/precios/",
-      "note": "Fórmula 'PFinal = P_OMIP + M_Comerc. + ...' sin valor del margen; no dice a quién vende."
+      "note": "Formula 'PFinal = P_OMIP + M_Comerc. + ...' without the margin value; does not say who it sells to."
     },
     {
       "url": "https://ceslgoday.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: sin información de clientes."
+      "note": "segments: no customer information."
     }
   ],
   "membership_required": null,

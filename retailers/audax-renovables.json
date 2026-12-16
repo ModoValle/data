@@ -30,31 +30,31 @@
   "evidence": [
     {
       "url": "https://www.audaxenergia.com/",
-      "note": "La web del censo no responde; la web real es audaxenergy.es / audaxrenovables.es (encontrada por búsqueda)."
+      "note": "The census website does not respond; the real website is audaxenergy.es / audaxrenovables.es (found by search)."
     },
     {
       "url": "https://www.audaxenergy.es/es/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de audaxenergy.es dice 'el titular del sitio web es: AUDAX RENOVABLES, S.A. ... CIF: A-62338827', mismo NIF que el censo (A62338827)."
+      "note": "CTO rule for websites found by search: the legal notice of audaxenergy.es says 'el titular del sitio web es: AUDAX RENOVABLES, S.A. ... CIF: A-62338827', same NIF as the census (A62338827)."
     },
     {
       "url": "https://www.audaxenergy.es/es/tarifas/hogar/",
-      "note": "'Nuestras tarifas para particulares': Tarifa Indexada Luz; sin precios."
+      "note": "'Nuestras tarifas para particulares': Tarifa Indexada Luz; no prices."
     },
     {
       "url": "https://www.audaxenergy.es/tarifas/hogar/hogar-tarifa-indexada/",
-      "note": "'paga la energía consumida al precio de coste establecido en el mercado mayorista más un pequeño margen de gestión', sin importe del margen."
+      "note": "'paga la energía consumida al precio de coste establecido en el mercado mayorista más un pequeño margen de gestión', without the margin amount."
     },
     {
       "url": "https://www.audaxenergy.es/es/tarifas/hogar/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: menú Luz: 'Hogares', 'Locales y negocios', 'Empresas'."
+      "note": "segments: Luz menu: 'Hogares', 'Locales y negocios', 'Empresas'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Web real audaxenergy.es (el dominio del censo audaxenergia.com no responde).",
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "conditions": "Real website audaxenergy.es (the census domain audaxenergia.com does not respond).",
+  "checked_at": "2026-12-16T13:19:11+01:00",
   "requests": 12
 }

@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://energiaunica.com/tarifas-hogar/",
-      "note": "Tarifas Hogar: energía P1 0,17877 €/kWh, P2 0,1787, P3 0,17877; potencia P1 0,084034, P2 0,003902 €/kW día."
+      "note": "Tarifas Hogar: energy P1 0,17877 €/kWh, P2 0,1787, P3 0,17877; power P1 0,084034, P2 0,003902 €/kW día."
     },
     {
       "url": "https://energiaunica.com/tarifas-hogar/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú 'Tarifas Hogar | Tarifas Empresa'."
+      "note": "segments: menu 'Tarifas Hogar | Tarifas Empresa'."
     }
   ],
-  "conditions": "No se indica claramente si incluyen impuestos.",
-  "checked_at": "2026-12-16T11:49:18+01:00",
+  "conditions": "Does not clearly state whether taxes are included.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

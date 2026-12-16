@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://luzrural.com/",
-      "note": "curl devuelve 429; el lector web: 'Luzrural | Energía 100% renovable para tu negocio'; 'Generamos y comercializamos energía 100% renovable para adaptarnos a las necesidades reales de tu negocio.' Oferta personalizada, sin precios."
+      "note": "curl returns 429; the web reader: 'Luzrural | Energía 100% renovable para tu negocio'; 'Generamos y comercializamos energía 100% renovable para adaptarnos a las necesidades reales de tu negocio.' Custom offer, no prices."
     },
     {
       "url": "https://luzrural.com/",

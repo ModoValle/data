@@ -34,16 +34,16 @@
     },
     {
       "url": "https://www.torresenergia.cat/tramits/preus-de-tarifa/",
-      "note": "Precios publicados: energía 2.0TD por periodos 0,287615 / 0,259317 / 0,186224 €/kWh y precio fijo 0,22376 €/kWh; 'Preus vàlids fins el dia 01/01/2027'. No se indica si incluyen impuestos. Leída con el lector web."
+      "note": "Published prices: 2.0TD energy by periods 0,287615 / 0,259317 / 0,186224 €/kWh and fixed price 0,22376 €/kWh; 'Preus vàlids fins el dia 01/01/2027'. Does not state whether taxes are included. Read with the web reader."
     },
     {
       "url": "https://www.torresenergia.cat/qui-som/",
-      "note": "Comercializadora de capital público del Ajuntament de Torres de Segre; la web no limita el ámbito a un municipio."
+      "note": "Publicly owned retailer of the Torres de Segre Town Council; the website does not limit the area to one municipality."
     },
     {
       "url": "https://www.torresenergia.cat/assesorament-energetic/tarifes/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: usuario doméstico e industrial."
+      "note": "segments: domestic and industrial user."
     }
   ],
   "membership_required": null,

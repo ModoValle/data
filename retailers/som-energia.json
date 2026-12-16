@@ -36,11 +36,11 @@
   "evidence": [
     {
       "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
-      "note": "Tarifa 2.0 TD periodos, 'Sin impuestos': Punta 0,288, Llano 0,196, Valle 0,175 euros/kWh. Precios válidos desde el 1 de enero de 2027."
+      "note": "Tarifa 2.0 TD periods, 'Sin impuestos': Punta 0,288, Llano 0,196, Valle 0,175 euros/kWh. Prices valid from 1 January 2027."
     },
     {
       "url": "https://www.somenergia.coop/es/cooperativa/asociarse",
-      "note": "Aportación única al capital social de 100 euros. Menciona apadrinar personas 'para que contraten la luz con Som Energia sin necesidad de asociarse', lo que indica que normalmente hay que asociarse."
+      "note": "One-off contribution of 100 euros to the share capital. Mentions sponsoring people 'para que contraten la luz con Som Energia sin necesidad de asociarse', which indicates that membership is normally required."
     },
     {
       "url": "https://www.somenergia.coop/es/cooperativa/asociarse",
@@ -50,13 +50,13 @@
     {
       "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: tarifas 'Doméstico' y 'Entidades y empresas'."
+      "note": "segments: 'Doméstico' and 'Entidades y empresas' tariffs."
     }
   ],
   "membership_required": {
     "required": true,
     "fee": 100,
-    "notes": "Cooperativa: para contratar normalmente hay que ser socio (aportación de 100 €); la web contempla que personas apadrinadas contraten sin asociarse. Dudoso."
+    "notes": "Cooperative: to sign up you normally have to be a member (contribution of €100); the website allows sponsored people to sign up without becoming members. Doubtful."
   },
   "service_area": null,
   "accepting_new_customers": null,

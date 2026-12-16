@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.centralaraia.com/",
-      "note": "'Central Hidroeléctrica San Pedro de Araia ... Productores y comercializadores de energía 100% renovable'. Historia de la central y proyectos (biomasa, fotovoltaica). No dice a qué clientes vende ni publica tarifas."
+      "note": "'Central Hidroeléctrica San Pedro de Araia ... Productores y comercializadores de energía 100% renovable'. History of the plant and projects (biomass, photovoltaic). Does not say which customers it sells to or publish tariffs."
     },
     {
       "url": "https://www.centralaraia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no se dice a qué clientes vende."
+      "note": "segments: does not say which customers it sells to."
     }
   ],
   "membership_required": null,

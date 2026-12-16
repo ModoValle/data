@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://www.amperiosenergia.com/",
-      "note": "'Amperios | Energía para profesionales': 'dedicado exclusivamente a los profesionales del sector energético'; 'Al convertirte en socio de nuestra empresa, accederás a una estructura de comisiones ilimitadas'. Web para colaboradores comerciales, no para consumidores."
+      "note": "'Amperios | Energía para profesionales': 'dedicado exclusivamente a los profesionales del sector energético'; 'Al convertirte en socio de nuestra empresa, accederás a una estructura de comisiones ilimitadas'. Website for sales partners, not for consumers."
     },
     {
       "url": "https://www.amperiosenergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: dirigida a profesionales/colaboradores del sector."
+      "note": "segments: aimed at professionals/partners in the sector."
     }
   ],
   "membership_required": null,

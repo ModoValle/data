@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://gwenergia.com/",
-      "note": "'Tarifa 2.0 TD Desde 0,12€/kWh Ideal para hogares y pequeños negocios'; 'Tarifa 3.0 TD Desde 0,10€/kWh'. Solo precios 'desde', sin precio concreto."
+      "note": "'Tarifa 2.0 TD Desde 0,12€/kWh Ideal para hogares y pequeños negocios'; 'Tarifa 3.0 TD Desde 0,10€/kWh'. Only 'desde' prices, no specific price."
     },
     {
       "url": "https://gwenergia.com/",
@@ -38,7 +38,7 @@
       "note": "segments: 'hogares y pequeños negocios'; 'empresas'."
     }
   ],
-  "conditions": "Solo 'desde'.",
+  "conditions": "Only 'desde' prices.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

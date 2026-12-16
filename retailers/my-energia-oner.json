@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://voltiva.energy/tarifas-luz-hogar/",
-      "note": "'Contrata la tarifa de luz para tu hogar'; tarifa indexada: 'Coste del servicio: 0,01 €/kWh'."
+      "note": "'Contrata la tarifa de luz para tu hogar'; indexed tariff: 'Coste del servicio: 0,01 €/kWh'."
     },
     {
       "url": "https://voltiva.energy/tarifas-luz-hogar/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: 'Tarifas Luz Hogar' y 'Tarifas Luz Empresas'."
+      "note": "segments: 'Tarifas Luz Hogar' and 'Tarifas Luz Empresas'."
     }
   ],
   "membership_required": null,

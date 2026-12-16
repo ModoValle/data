@@ -32,16 +32,16 @@
   "evidence": [
     {
       "url": "https://astralcadenergia.com/",
-      "note": "'TARIFA HOGAR: Tipo de tarifa 2.0TD orientada a diferentes tipologías de viviendas: casas unifamiliares, pisos, locales, comunidades'; 'PIDE PRESUPUESTO'. Tarifas Negocios y Grandes empresas."
+      "note": "'TARIFA HOGAR: Tipo de tarifa 2.0TD orientada a diferentes tipologías de viviendas: casas unifamiliares, pisos, locales, comunidades'; 'PIDE PRESUPUESTO'. Business and large-company tariffs."
     },
     {
       "url": "https://astralcadenergia.com/tarifas-energia-verde/",
-      "note": "Sin precios en €/kWh."
+      "note": "No prices in €/kWh."
     },
     {
       "url": "https://astralcadenergia.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: Tarifa Hogar (viviendas, comunidades), Negocios, Grandes empresas."
+      "note": "segments: Tarifa Hogar (homes, communities), businesses, large companies."
     }
   ],
   "membership_required": null,

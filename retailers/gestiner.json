@@ -34,7 +34,7 @@
   "evidence": [
     {
       "url": "https://gestiner.es/",
-      "note": "Secciones Corporaciones, Empresas, Hogar ('tarifas de luz y gas')."
+      "note": "Sections Corporaciones, Empresas, Hogar ('tarifas de luz y gas')."
     },
     {
       "url": "https://gestiner.es/tarifas-hogar/",
@@ -42,12 +42,12 @@
     },
     {
       "url": "https://gestiner.es/contratar-tarifa/",
-      "note": "Formulario con tipo de cliente Empresa, Hogar, Comunidad de Propietarios, Instituciones; pide enviar la factura para recibir oferta, sin precios publicados."
+      "note": "Form with customer type Empresa, Hogar, Comunidad de Propietarios, Instituciones; asks to send the bill to receive an offer, no published prices."
     },
     {
       "url": "https://gestiner.es/contratar-tarifa/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: formulario: 'Empresa | Hogar | Comunidad de Propietarios | Instituciones'."
+      "note": "segments: form: 'Empresa | Hogar | Comunidad de Propietarios | Instituciones'."
     }
   ],
   "membership_required": null,

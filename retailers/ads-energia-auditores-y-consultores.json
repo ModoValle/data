@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://solutionsads.es/",
-      "note": "'Consultoría, Correduría y Eficiencia Energética'; gestiona contratos de luz y gas de sus clientes."
+      "note": "'Consultoría, Correduría y Eficiencia Energética'; manages its clients' electricity and gas contracts."
     },
     {
       "url": "https://solutionsads.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: consultoría y correduría."
+      "note": "segments: consultancy and brokerage."
     }
   ],
   "membership_required": null,

@@ -29,16 +29,16 @@
   "evidence": [
     {
       "url": "https://new.siestaenergy.es/",
-      "note": "www.siestaenergy.es redirige a new.siestaenergy.es. 'Tarifas Actuales | Tarifa 2.0 TD'; 'Rellena tu solicitud ... y un agente especializado te contactará'; sin precios en el HTML."
+      "note": "www.siestaenergy.es redirects to new.siestaenergy.es. 'Tarifas Actuales | Tarifa 2.0 TD'; 'Rellena tu solicitud ... y un agente especializado te contactará'; no prices in the HTML."
     },
     {
       "url": "https://new.siestaenergy.es/wp-content/uploads/2025/02/1.png",
-      "note": "La imagen de la Tarifa 2.0 TD es un diagrama de periodos horarios, sin precios."
+      "note": "The Tarifa 2.0 TD image is a diagram of hourly periods, without prices."
     },
     {
       "url": "https://new.siestaenergy.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: Tarifa 2.0 TD (doméstica); atención en inglés, español y alemán."
+      "note": "segments: Tarifa 2.0 TD (domestic); service in English, Spanish and German."
     }
   ],
   "membership_required": null,

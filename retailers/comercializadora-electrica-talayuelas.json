@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://comercializadora-electrica-talayuelas-s-l.webnode.es/sobre-nosotros/",
-      "note": "Identifica la comercializadora (R2-619); sin oferta, clientes ni precios."
+      "note": "Identifies the retailer (R2-619); no offer, customers or prices."
     },
     {
       "url": "https://comercializadora-electrica-talayuelas-s-l.webnode.es/sobre-nosotros/",
       "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: sin información de clientes."
+      "note": "segments: no customer information."
     }
   ],
   "membership_required": null,

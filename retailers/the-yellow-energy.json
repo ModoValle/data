@@ -30,20 +30,20 @@
   "evidence": [
     {
       "url": "https://www.esferaluz.es/",
-      "note": "La web del censo (esferaluz.es) no responde (curl, navegador y lector web)."
+      "note": "The census website (esferaluz.es) does not respond (curl, browser and web reader)."
     },
     {
       "url": "https://www.nexusenergia.com/legal/",
-      "note": "Web encontrada por búsqueda: el aviso legal de nexusenergia.com incluye 'Denominación Social: THE YELLOW ENERGY, S.L.U. ... NIF: B-66.027.731', mismo NIF que el censo (B66027731). 'Esfera Luz ahora es Nexus Energía'."
+      "note": "Website found by search: the legal notice of nexusenergia.com includes 'Denominación Social: THE YELLOW ENERGY, S.L.U. ... NIF: B-66.027.731', same NIF as the census (B66027731). 'Esfera Luz ahora es Nexus Energía'."
     },
     {
       "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
-      "note": "Tarifas de luz Hogar: 'Precio energía PUNTA 0,2107 €/kWh con impuestos 0,2680€/kWh; LLANO 0,1129 €/kWh; VALLE 0,0828 €/kWh' (leída con el lector web)."
+      "note": "Household electricity tariffs: 'Precio energía PUNTA 0,2107 €/kWh con impuestos 0,2680€/kWh; LLANO 0,1129 €/kWh; VALLE 0,0828 €/kWh' (read with the web reader)."
     },
     {
       "url": "https://www.esferaluz.es/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menú 'Hogar | Pymes | Empresas | Productores'."
+      "note": "segments: menu 'Hogar | Pymes | Empresas | Productores'."
     }
   ],
   "membership_required": null,

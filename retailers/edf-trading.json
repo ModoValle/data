@@ -27,20 +27,20 @@
   "evidence": [
     {
       "url": "https://www.edftrading.com/",
-      "note": "'EDF Trading - The wholesale energy market specialist'; mercados mayoristas (Power, Gas, LNG, PPAs...). Sin oferta minorista."
+      "note": "'EDF Trading - The wholesale energy market specialist'; wholesale markets (Power, Gas, LNG, PPAs...). No retail offer."
     },
     {
       "url": "https://www.edftrading.com/contact",
-      "note": "Oficinas en Londres, París, Singapur, Houston, Tokio y Dublín; ninguna en España ni atención a clientes domésticos."
+      "note": "Offices in London, Paris, Singapore, Houston, Tokyo and Dublin; none in Spain and no service to domestic customers."
     },
     {
       "url": "https://www.edftrading.com/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; 'The wholesale energy market specialist', sin oferta minorista."
+      "note": "segments: nothing found; 'The wholesale energy market specialist', no retail offer."
     }
   ],
-  "conditions": "Comercializadora mayorista; no se ha visto ninguna oferta para hogares.",
-  "checked_at": "2026-12-16T11:42:05+01:00",
+  "conditions": "Wholesale retailer; no offer for households seen.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,
   "service_area": null,

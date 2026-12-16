@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://onaro.eus/argindarra/tarifak/2-0td/",
-      "note": "Tarifa 'Etxebizitzen 2.0TD': energía P1 0,261551, P2 0,183313, P3 0,147705 €/kWh; 'no se incluyen ... los impuestos ... Impuesto Especial sobre la Electricidad y el IVA' (traducido del euskera). www.onaro.eus falló; onaro.eus funcionó."
+      "note": "'Etxebizitzen 2.0TD' tariff: energy P1 0,261551, P2 0,183313, P3 0,147705 €/kWh; 'no se incluyen ... los impuestos ... Impuesto Especial sobre la Electricidad y el IVA' (translated from Basque). www.onaro.eus failed; onaro.eus worked."
     },
     {
       "url": "https://onaro.eus/argindarra/",
@@ -39,7 +39,7 @@
     {
       "url": "https://onaro.eus/argindarra/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: 'Etxebizitzak 2.0TD' (viviendas), 'Denda eta enpresa txikiak 3.0TD' (comercios y pequeñas empresas)."
+      "note": "segments: 'Etxebizitzak 2.0TD' (homes), 'Denda eta enpresa txikiak 3.0TD' (shops and small businesses)."
     },
     {
       "url": "https://onaro.eus/es/",
@@ -48,7 +48,7 @@
     }
   ],
   "conditions": null,
-  "checked_at": "2026-12-16T12:32:09+01:00",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 6,
   "membership_required": null,
   "service_area": [

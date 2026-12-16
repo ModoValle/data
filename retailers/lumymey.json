@@ -31,16 +31,16 @@
   "evidence": [
     {
       "url": "https://hidroelectricalumymey.es/",
-      "note": "lumymey.es del censo no responde; la web real es hidroelectricalumymey.es. 'cada hogar y cada empresa es diferente'."
+      "note": "The census lumymey.es does not respond; the real website is hidroelectricalumymey.es. 'cada hogar y cada empresa es diferente'."
     },
     {
       "url": "https://hidroelectricalumymey.es/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Regla CTO de webs encontradas por búsqueda: el aviso legal de hidroelectricalumymey.es dice 'Denominación Social HIDROELÉCTRICA LUMYMEY, S.L. NIF B15552060', mismo NIF que el censo (B15552060)."
+      "note": "CTO rule for websites found by search: the legal notice of hidroelectricalumymey.es says 'Denominación Social HIDROELÉCTRICA LUMYMEY, S.L. NIF B15552060', same NIF as the census (B15552060)."
     },
     {
       "url": "https://hidroelectricalumymey.es/planes/",
-      "note": "Plan dinámico, fijo horarios, fijo 24 horas; sin importes. Leída con el lector web."
+      "note": "Dynamic plan, fixed time bands, fixed 24 hours; no amounts. Read with the web reader."
     },
     {
       "url": "https://hidroelectricalumymey.es/",
@@ -59,6 +59,6 @@
   ],
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 9
 }

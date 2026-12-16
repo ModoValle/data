@@ -36,11 +36,11 @@
   "evidence": [
     {
       "url": "https://www.imperiumlumen.com/",
-      "note": "La web del censo devuelve una redirección (meta refresh) a https://www.lumenenergy.es."
+      "note": "The census website returns a redirect (meta refresh) to https://www.lumenenergy.es."
     },
     {
       "url": "https://www.lumenenergy.es/",
-      "note": "'Lumen Energy - Pymes, Residenciales y grandes cuentas'; 'Tarifas de Luz: Particulares | Pymes y Autónomos | Grandes Consumidores'; '¿Eres particular? Podemos ayudarte con nuestras tarifas adecuadas para residenciales.' Sin precios publicados."
+      "note": "'Lumen Energy - Pymes, Residenciales y grandes cuentas'; 'Tarifas de Luz: Particulares | Pymes y Autónomos | Grandes Consumidores'; '¿Eres particular? Podemos ayudarte con nuestras tarifas adecuadas para residenciales.' No published prices."
     },
     {
       "url": "https://www.imperiumlumen.com/",

@@ -36,16 +36,16 @@
   "evidence": [
     {
       "url": "https://evolveenergia.es/",
-      "note": "Menú Hogar, PYME."
+      "note": "Menu Hogar, PYME."
     },
     {
       "url": "https://evolveenergia.es/tarifas/",
-      "note": "'Tarifa de la luz'; pide enviar la factura para una oferta. Sin precios publicados."
+      "note": "'Tarifa de la luz'; asks to send the bill for an offer. No published prices."
     },
     {
       "url": "https://evolveenergia.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: menú Hogar, PYME."
+      "note": "segments: menu Hogar, PYME."
     }
   ],
   "membership_required": null,

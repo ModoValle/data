@@ -37,12 +37,12 @@
   "evidence": [
     {
       "url": "https://buala.es/",
-      "note": "Marca bualá de Energy Plus Iberia. 'Tarifa anti-cabreo 0,1699€/kWh'; precio de mercado 'Valle 0,12€/kWh | Llano 0,16€/kWh | Punta 0,23€/kWh'. No dice si incluye impuestos. FAQ sobre 'cambiar de titular el contrato de luz de una vivienda'."
+      "note": "Brand bualá of Energy Plus Iberia. 'Tarifa anti-cabreo 0,1699€/kWh'; market price 'Valle 0,12€/kWh | Llano 0,16€/kWh | Punta 0,23€/kWh'. Does not say whether taxes are included. FAQ about 'cambiar de titular el contrato de luz de una vivienda'."
     },
     {
       "url": "https://buala.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: habla de viviendas y del hogar; dudoso."
+      "note": "segments: talks about homes and the household; doubtful."
     }
   ],
   "membership_required": null,

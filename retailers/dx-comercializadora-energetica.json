@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "dxenergia.com",
-  "website": null,
+  "website": "http://dxenergia.com",
   "scope": [
     "P",
     "GC",
@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://dxenergia.com",
-      "note": "La web del censo no responde (curl, navegador y lector web)."
+      "note": "The census website does not respond (curl, browser and web reader)."
     },
     {
       "url": "https://dxenergia.com",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: no se encontró nada; la web no responde."
+      "note": "segments: nothing found; the website does not respond."
     }
   ],
   "membership_required": null,

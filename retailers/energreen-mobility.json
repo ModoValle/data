@@ -41,7 +41,7 @@
     },
     {
       "url": "https://www.energreenmobi.com/servicios/",
-      "note": "Servicios de movilidad, gas natural para flotas y estaciones de servicio."
+      "note": "Mobility services, natural gas for fleets and service stations."
     },
     {
       "url": "https://www.energreenmobi.com/",
@@ -49,7 +49,7 @@
       "note": "segments: 'Gas y electricidad para empresas'."
     }
   ],
-  "conditions": "Solo empresas.",
+  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

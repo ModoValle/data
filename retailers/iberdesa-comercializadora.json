@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "http://iberdesacomercializadora.es/",
-  "website": null,
+  "website": "http://iberdesacomercializadora.es/",
   "scope": [
     "P",
     "SB",
@@ -35,16 +35,16 @@
   "evidence": [
     {
       "url": "http://iberdesacomercializadora.es/",
-      "note": "La web del censo no responde (curl, navegador y lector web)."
+      "note": "The census website does not respond (curl, browser and web reader)."
     },
     {
       "url": "https://iberdesa.com/aviso-legal/",
-      "note": "Web encontrada por búsqueda: el aviso legal dice 'UNION IBERDESA SL · NIF B90316597'. El censo es IBERDESA COMERCIALIZADORA SL, B90393497: otro NIF y otro nombre legal, no cuenta."
+      "note": "Website found by search: the legal notice says 'UNION IBERDESA SL · NIF B90316597'. The census entry is IBERDESA COMERCIALIZADORA SL, B90393497: different NIF and legal name, does not count."
     },
     {
       "url": "http://iberdesacomercializadora.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: no se encontró nada; la web no responde."
+      "note": "segments: nothing found; the website does not respond."
     }
   ],
   "membership_required": null,

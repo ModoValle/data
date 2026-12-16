@@ -27,20 +27,20 @@
   "evidence": [
     {
       "url": "https://www.konery.org",
-      "note": "La web del censo no responde."
+      "note": "The census website does not respond."
     },
     {
       "url": "https://konery.com/aviso-legal/",
-      "note": "Web encontrada por búsqueda: el aviso legal dice 'Denominación social : KONERY ENERGY S.L.U.' y 'CIF : B73704405', mismo NIF que el censo (B73704405)."
+      "note": "Website found by search: the legal notice says 'Denominación social : KONERY ENERGY S.L.U.' and 'CIF : B73704405', same NIF as the census (B73704405)."
     },
     {
       "url": "https://konery.com/",
-      "note": "'Somos una ingeniería especializada en energías renovables y consultora experta en eficiencia energética'; 'Ayudamos a tu empresa'. No hay oferta de suministro."
+      "note": "'Somos una ingeniería especializada en energías renovables y consultora experta en eficiencia energética'; 'Ayudamos a tu empresa'. No supply offer."
     },
     {
       "url": "https://www.konery.org",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: ingeniería y consultoría para empresas; sin venta minorista visible."
+      "note": "segments: engineering and consultancy for businesses; no retail sales visible."
     }
   ],
   "membership_required": null,

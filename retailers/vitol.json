@@ -27,24 +27,24 @@
   "evidence": [
     {
       "url": "https://www.vitol.com/contact/",
-      "note": "Web corporativa del grupo trader Vitol (petróleo, gas, power trading); sin oferta de tarifas ni mención a España."
+      "note": "Corporate website of the Vitol trading group (oil, gas, power trading); no tariff offer or mention of Spain."
     },
     {
       "url": "https://www.vitol.com/solutions/power/",
-      "note": "'A strong and experienced power trading team in the world's largest markets'; sin tarifas para clientes finales."
+      "note": "'A strong and experienced power trading team in the world's largest markets'; no tariffs for end customers."
     },
     {
       "url": "https://www.vitol.com/sitemap/",
-      "note": "El mapa del sitio no contiene ninguna página sobre España ni de comercialización minorista."
+      "note": "The site map contains no page about Spain or retail supply."
     },
     {
       "url": "https://www.vitol.com/contact/",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: no se encontró nada; web corporativa de trading sin oferta minorista."
+      "note": "segments: nothing found; corporate trading website with no retail offer."
     }
   ],
-  "conditions": "No se ha encontrado web propia con oferta de comercialización en España; no se puede determinar si vende a hogares. La web del censo apunta a la página de contacto corporativa del grupo.",
-  "checked_at": "2026-12-16T11:42:01+01:00",
+  "conditions": "No website of its own with a supply offer in Spain found; cannot determine whether it sells to households. The census website points to the group's corporate contact page.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 4,
   "membership_required": null,
   "service_area": null,

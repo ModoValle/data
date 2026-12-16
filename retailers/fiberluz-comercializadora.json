@@ -33,12 +33,12 @@
   "evidence": [
     {
       "url": "https://www.fiberluz.com/",
-      "note": "El lector web muestra: '¿Quieres vender luz con tu propia marca?' 'Con nuestro modelo de marca blanca, podrás ofrecer luz a tus clientes bajo tu nombre'. Servicio de marca blanca para otras empresas."
+      "note": "The web reader shows: '¿Quieres vender luz con tu propia marca?' 'Con nuestro modelo de marca blanca, podrás ofrecer luz a tus clientes bajo tu nombre'. White-label service for other companies."
     },
     {
       "url": "https://www.fiberluz.com/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: marca blanca para otras empresas."
+      "note": "segments: white label for other companies."
     }
   ],
   "membership_required": null,

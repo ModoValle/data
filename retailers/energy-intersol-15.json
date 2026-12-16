@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://energyintersol.com/tarifas-de-la-luz/",
-      "note": "Lista 'TARIFA PLANA PARA 2.0 TD', tarifas a precio fijo por periodo para 2.0TD, 3.0TD y 6.XTD y 'TARIFA INDEXADA', sin precios; pide rellenar un formulario para que contacte un asesor."
+      "note": "Lists 'TARIFA PLANA PARA 2.0 TD', fixed price per period tariffs for 2.0TD, 3.0TD and 6.XTD, and 'TARIFA INDEXADA', without prices; asks to fill in a form so an advisor gets in touch."
     },
     {
       "url": "https://energyintersol.com/tarifas-de-la-luz/",
       "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: no dice a qué tipo de cliente vende."
+      "note": "segments: does not say which type of customer it sells to."
     }
   ],
   "membership_required": null,

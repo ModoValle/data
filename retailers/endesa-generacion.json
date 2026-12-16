@@ -30,18 +30,18 @@
   "evidence": [
     {
       "url": "https://www.endesa.com/",
-      "note": "Tarifas de luz para hogares: '0,169990 ... €/kWh'; 'Precios sin impuestos incluidos'. Entidad distinta de Endesa Energía (endesa, R2-001)."
+      "note": "Electricity tariffs for households: '0,169990 ... €/kWh'; 'Precios sin impuestos incluidos'. Different entity from Endesa Energía (endesa, R2-001)."
     },
     {
       "url": "https://www.endesa.com/",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menú 'Hogares | Empresas y Autónomos'."
+      "note": "segments: menu 'Hogares | Empresas y Autónomos'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Razón social Endesa Generación; la web es la comercial de Endesa.",
+  "conditions": "Legal name Endesa Generación; the website is Endesa's commercial site.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 1
 }

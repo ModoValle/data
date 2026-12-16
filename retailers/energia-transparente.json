@@ -36,15 +36,15 @@
   "evidence": [
     {
       "url": "https://energiatransparente.eu/tarifas/",
-      "note": "'Precio de luz dinámico | El precio real de la energía, hora a hora. 0,122 €/kWh | Te ofrecemos una luz indexada a mercado con una comisión por nuestra gestión'; la comisión no se publica y 0,122 €/kWh es el precio de mercado mostrado, sin valor propio."
+      "note": "'Precio de luz dinámico | El precio real de la energía, hora a hora. 0,122 €/kWh | Te ofrecemos una luz indexada a mercado con una comisión por nuestra gestión'; the commission is not published and 0,122 €/kWh is the market price shown, with no value of its own."
     },
     {
       "url": "https://energiatransparente.eu/tarifas/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'Luz para hogares' y 'Luz para negocios'."
+      "note": "segments: 'Luz para hogares' and 'Luz para negocios'."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16: caso límite; indexada sin comisión publicada.",
+  "conditions": "Second review 2026-12-16: borderline case; indexed without a published commission.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

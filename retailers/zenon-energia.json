@@ -30,19 +30,19 @@
   "evidence": [
     {
       "url": "https://zenonenergia.com/soluciones/luz-hogar",
-      "note": "'Luz Hogar ... elegimos por ti la tarifa de precio dinámico que más te conviene'; sin precios publicados."
+      "note": "'Luz Hogar ... elegimos por ti la tarifa de precio dinámico que más te conviene'; no published prices."
     },
     {
       "url": "https://zenonenergia.com/preguntas-frecuentes",
-      "note": "Segunda revisión: sin precios."
+      "note": "Second review: no prices."
     },
     {
       "url": "https://zenonenergia.com/soluciones/luz-hogar",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: 'Comercializadora eléctrica para empresas y hogares'. 'Comunidades | Autoconsumo compartido' es autoconsumo."
+      "note": "segments: 'Comercializadora eléctrica para empresas y hogares'. 'Comunidades | Autoconsumo compartido' is self-consumption."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

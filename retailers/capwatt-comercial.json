@@ -35,7 +35,7 @@
   "evidence": [
     {
       "url": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
-      "note": "'Ofrecemos productos y servicios energéticos a medida para industrias y empresas'; precio fijo o fórmula indexada, sin precios publicados."
+      "note": "'Ofrecemos productos y servicios energéticos a medida para industrias y empresas'; fixed price or indexed formula, no published prices."
     },
     {
       "url": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
@@ -43,7 +43,7 @@
       "note": "segments: 'productos y servicios energéticos a medida para industrias y empresas'."
     }
   ],
-  "conditions": "Solo industrias y empresas.",
+  "conditions": "Industries and businesses only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

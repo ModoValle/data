@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://comunidadsolar.es/comercializadora-y-tarifas",
-      "note": "'Comercializadora eléctrica para comuneros'. Tarifa Megapark: 'Cuota Comunidad: 4 € + IVA al mes'; 'Energía de red sin margen comercial añadido'. Tarifa Megahome: '5 € + IVA al mes', contratable 'si Comunidad Solar realizó tu instalación fotovoltaica o si te invita un comunero'. Publica sus cuotas."
+      "note": "'Comercializadora eléctrica para comuneros'. Megapark tariff: 'Cuota Comunidad: 4 € + IVA al mes'; 'Energía de red sin margen comercial añadido'. Megahome tariff: '5 € + IVA al mes', available 'si Comunidad Solar realizó tu instalación fotovoltaica o si te invita un comunero'. Publishes its fees."
     },
     {
       "url": "https://comunidadsolar.es/comercializadora-y-tarifas",
@@ -49,7 +49,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Megahome solo si Comunidad Solar hizo tu instalación o si un comunero te invita; Megapark va con el Autoconsumo Remoto o las comunidades energéticas.",
+  "conditions": "Megahome only if Comunidad Solar did your installation or if a community member invites you; Megapark goes with remote self-consumption or energy communities.",
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 4
 }

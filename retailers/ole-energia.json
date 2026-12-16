@@ -38,7 +38,7 @@
   "evidence": [
     {
       "url": "https://oleenergia.eu/luz/",
-      "note": "'Tarifa Olé Fija ... 0,1780 €/kWh IVA incluido'; Tarifa Valle indexada 'OMIE +4 €/mes cuota de gestión'. Las tarifas por acceso muestran 'A partir de 0,115 €/kWh', pero la tarifa fija sí da precio concreto."
+      "note": "'Tarifa Olé Fija ... 0,1780 €/kWh IVA incluido'; indexed Tarifa Valle 'OMIE +4 €/mes cuota de gestión'. The tariffs by access tariff show 'A partir de 0,115 €/kWh', but the fixed tariff does give a specific price."
     },
     {
       "url": "https://oleenergia.eu/luz/",
@@ -46,7 +46,7 @@
       "note": "segments: 'Para familias | Para empresas | Para industrias'; 'Cliente particular, Pequeños negocios y autónomos'."
     }
   ],
-  "conditions": "Marca Olé energía (Nukik Energy, S.L.).",
+  "conditions": "Brand Olé energía (Nukik Energy, S.L.).",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 2,
   "membership_required": null,

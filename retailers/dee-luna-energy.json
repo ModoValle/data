@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "http://www.deelunaenergy.es/",
-  "website": null,
+  "website": "http://www.deelunaenergy.es/",
   "scope": [
     "P",
     "CE",
@@ -35,12 +35,12 @@
   "evidence": [
     {
       "url": "https://www.deelunaenergy.es/",
-      "note": "Sin respuesta (curl 000) en https, http y sin www; lector web error 500. Búsqueda por nombre: solo directorios de empresas."
+      "note": "No response (curl 000) over https, http and without www; web reader error 500. Search by name: business directories only."
     },
     {
       "url": "https://www.deelunaenergy.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: web caída."
+      "note": "segments: website down."
     }
   ],
   "conditions": null,

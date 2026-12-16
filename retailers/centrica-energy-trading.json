@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://centricaenergy.com/",
-      "note": "neasenergy.com redirige a centricaenergy.com: 'We're a global energy trading company'; trading, PPAs."
+      "note": "neasenergy.com redirects to centricaenergy.com: 'We're a global energy trading company'; trading, PPAs."
     },
     {
       "url": "https://centricaenergy.com/",
       "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: trading y PPAs; sin oferta a hogares."
+      "note": "segments: trading and PPAs; no offer to households."
     }
   ],
   "membership_required": null,

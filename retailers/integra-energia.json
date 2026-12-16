@@ -36,7 +36,7 @@
   "evidence": [
     {
       "url": "https://www.integraenergia.es/tarifa-vigente-hogar",
-      "note": "'Tarifas Vigentes - Luz y Gas', 'Precios sin impuestos': solo condiciones y costes de gestión por factura (1,50 €/factura); el plan de precios no aparece en el HTML ni en el lector web."
+      "note": "'Tarifas Vigentes - Luz y Gas', 'Precios sin impuestos': only conditions and per-bill management costs (1,50 €/factura); the price plan does not appear in the HTML or in the web reader."
     },
     {
       "url": "https://www.integraenergia.es/",

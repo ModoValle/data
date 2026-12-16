@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://desma.es/hogar-fijo",
-      "note": "'Luz a precio fijo ... Precio fijo las 24 horas'; '0,149 €/KWh'. No indica si incluye impuestos."
+      "note": "'Luz a precio fijo ... Precio fijo las 24 horas'; '0,149 €/KWh'. Does not state whether taxes are included."
     },
     {
       "url": "https://desma.es/luz-hogar",
@@ -39,7 +39,7 @@
     {
       "url": "https://desma.es/luz-hogar",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: menú 'Luz Hogar | Luz Empresas'."
+      "note": "segments: menu 'Luz Hogar | Luz Empresas'."
     }
   ],
   "conditions": null,

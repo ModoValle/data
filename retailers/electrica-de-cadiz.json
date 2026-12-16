@@ -29,24 +29,24 @@
   "evidence": [
     {
       "url": "https://promociones.electricadecadiz.es/",
-      "note": "Tarifas de hogar 24 horas (0,1199 €/kWh), Tranquilidad y 3 Periodos, con energía, potencia, fee de gestión y condiciones; 'Precios sin impuestos'."
+      "note": "Household tariffs 24 horas (0,1199 €/kWh), Tranquilidad and 3 Periodos, with energy, power, management fee and conditions; 'Precios sin impuestos'."
     },
     {
       "url": "https://comercializadora.electricadecadiz.es/",
-      "note": "La web del censo (www.electricadecadiz.es) redirige a comercializadora.electricadecadiz.es."
+      "note": "The census website (www.electricadecadiz.es) redirects to comercializadora.electricadecadiz.es."
     },
     {
       "url": "https://comercializadora.electricadecadiz.es/tarifas",
-      "note": "'Descubre nuestras tarifas. Tres tarifas de hogar, sin permanencia y con el precio a la vista', con enlace 'Más información' a promociones.electricadecadiz.es/#tarifas; esta página no muestra los precios en el HTML."
+      "note": "'Descubre nuestras tarifas. Tres tarifas de hogar, sin permanencia y con el precio a la vista', with a 'Más información' link to promociones.electricadecadiz.es/#tarifas; this page does not show the prices in the HTML."
     },
     {
       "url": "https://comercializadora.electricadecadiz.es/tarifas",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: 'Tres tarifas de hogar, sin permanencia'; sin oferta para empresas en las páginas guardadas."
+      "note": "segments: 'Tres tarifas de hogar, sin permanencia'; no offer for businesses in the saved pages."
     }
   ],
-  "conditions": "Los precios están en el subdominio promociones.electricadecadiz.es, no en /tarifas. Precios sin impuestos y sin servicios de ajuste ni FNEE. Solo suministros de hasta 10 kW. Sin permanencia.",
-  "checked_at": "2026-12-16T11:40:51+01:00",
+  "conditions": "The prices are on the subdomain promociones.electricadecadiz.es, not on /tarifas. Prices without taxes and without adjustment services or FNEE. Only supplies of up to 10 kW. No lock-in.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 3,
   "membership_required": null,
   "service_area": null,

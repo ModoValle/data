@@ -27,22 +27,22 @@
   "evidence": [
     {
       "url": "https://www.moeveglobal.com/es",
-      "note": "cepsa.com redirige al portal corporativo de Moeve; sin oferta de suministro eléctrico visible."
+      "note": "cepsa.com redirects to the Moeve corporate portal; no visible electricity supply offer."
     },
     {
       "url": "https://www.moeve.es/",
-      "note": "Web comercial de Moeve (enlazada desde el portal) centrada en carburantes, club y recarga de vehículo eléctrico; no se ve venta de luz. Leída con el lector web."
+      "note": "Moeve commercial website (linked from the portal) focused on fuels, loyalty club and electric vehicle charging; no electricity sales visible. Read with the web reader."
     },
     {
       "url": "https://www.moeveglobal.com/es",
       "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: no se ve a quién vende suministro eléctrico."
+      "note": "segments: cannot see who it sells electricity supply to."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Segunda revisión dentro del lote.",
+  "conditions": "Second review within the batch.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

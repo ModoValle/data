@@ -27,19 +27,19 @@
   "evidence": [
     {
       "url": "https://rdgcomercializadora.gal/",
-      "note": "'Somos a comercializadora de electricidade de RDG'; solo datos de contacto, sin tarifas ni tipo de cliente."
+      "note": "'Somos a comercializadora de electricidade de RDG'; contact details only, no tariffs or customer type."
     },
     {
       "url": "https://rdgcomercializadora.gal/consultas-e-reclamacions/",
-      "note": "Segunda revisión: página de consultas y reclamaciones; sin tarifas ni tipo de cliente."
+      "note": "Second review: enquiries and complaints page; no tariffs or customer type."
     },
     {
       "url": "https://rdgcomercializadora.gal/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró a qué tipo de clientes vende."
+      "note": "segments: could not find which type of customers it sells to."
     }
   ],
-  "conditions": "Segunda revisión 2026-12-16.",
+  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

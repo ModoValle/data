@@ -27,15 +27,15 @@
   "evidence": [
     {
       "url": "https://tornadizosenergy.com/",
-      "note": "'Tornadizos Energy – Energy & Trading'; 'Gestionamos tus activos energéticos'; 'expertise técnico y comercial en trading energético'. Sin oferta minorista."
+      "note": "'Tornadizos Energy – Energy & Trading'; 'Gestionamos tus activos energéticos'; 'expertise técnico y comercial en trading energético'. No retail offer."
     },
     {
       "url": "https://tornadizosenergy.com/",
       "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: no se encontró nada; web de trading y gestión de activos."
+      "note": "segments: nothing found; trading and asset management website."
     }
   ],
-  "conditions": "Trading, sin venta minorista.",
+  "conditions": "Trading, no retail sales.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 1,
   "membership_required": null,

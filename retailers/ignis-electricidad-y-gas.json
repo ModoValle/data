@@ -29,7 +29,7 @@
   "evidence": [
     {
       "url": "https://ignis.es/Comercializadora",
-      "note": "La web del censo (grandesconsumidores.ignisenergia.es) redirige a ignis.es/Comercializadora. 'entendemos que la energía es un pilar crítico para la rentabilidad y operatividad de los grandes consumidores de energía'; 'adaptándonos a las exigencias técnicas y financieras de tu empresa'. Leída con el lector web."
+      "note": "The census website (grandesconsumidores.ignisenergia.es) redirects to ignis.es/Comercializadora. 'entendemos que la energía es un pilar crítico para la rentabilidad y operatividad de los grandes consumidores de energía'; 'adaptándonos a las exigencias técnicas y financieras de tu empresa'. Read with the web reader."
     },
     {
       "url": "https://ignis.es/Comercializadora",
@@ -37,7 +37,7 @@
       "note": "segments: 'grandes consumidores de energía'; 'tu empresa'."
     }
   ],
-  "conditions": "Solo grandes consumidores/empresas.",
+  "conditions": "Large consumers/businesses only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
   "requests": 3,
   "membership_required": null,

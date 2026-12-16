@@ -38,15 +38,15 @@
   "evidence": [
     {
       "url": "https://www.3solima.com/",
-      "note": "'te ofrecemos una tarifa de luz a precio de mercado más un coste de gestión'; importe de la cuota de gestión no publicado. FAQ: '¿La tarifa es válida para un/una (X)?' con ejemplos 'negocio', 'industria', 'hogar'."
+      "note": "'te ofrecemos una tarifa de luz a precio de mercado más un coste de gestión'; amount of the management fee not published. FAQ: '¿La tarifa es válida para un/una (X)?' with examples 'negocio', 'industria', 'hogar'."
     },
     {
       "url": "https://www.3solima.com/",
       "checked_at": "2026-12-16T12:32:09+01:00",
-      "note": "segments: FAQ de validez de la tarifa cita 'negocio', 'industria', 'hogar'."
+      "note": "segments: the FAQ on tariff eligibility cites 'negocio', 'industria', 'hogar'."
     }
   ],
-  "conditions": "Indexada; la cuota propia no está publicada. Segunda revisión dentro del lote: FAQ revisada.",
+  "conditions": "Indexed; its own fee is not published. Second review within the batch: FAQ reviewed.",
   "checked_at": "2026-12-16T12:32:09+01:00",
   "requests": 1,
   "membership_required": null,

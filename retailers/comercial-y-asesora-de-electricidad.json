@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.cyade.es",
-  "website": null,
+  "website": "http://www.cyade.es",
   "scope": [
     "P"
   ],
@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://www.cyade.es/",
-      "note": "La web del censo no responde por https ni por http; el lector web da error. La búsqueda solo da directorios de empresas."
+      "note": "The census website does not respond over https or http; the web reader gives an error. Search only returns business directories."
     },
     {
       "url": "https://www.cyade.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: la web no carga."
+      "note": "segments: the website does not load."
     }
   ],
   "membership_required": null,

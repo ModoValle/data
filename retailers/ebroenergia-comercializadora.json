@@ -27,12 +27,12 @@
   "evidence": [
     {
       "url": "https://ebroenergia.es/",
-      "note": "Web dirigida a colaboradores electricistas: 'ganas una comisión mensual y recurrente por cada cliente activo'. No dice a qué clientes vende ni publica tarifas."
+      "note": "Website aimed at electrician partners: 'ganas una comisión mensual y recurrente por cada cliente activo'. Does not say which customers it sells to or publish tariffs."
     },
     {
       "url": "https://ebroenergia.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
-      "note": "segments: web de colaboradores."
+      "note": "segments: partners' website."
     }
   ],
   "membership_required": null,

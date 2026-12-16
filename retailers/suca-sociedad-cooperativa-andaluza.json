@@ -30,7 +30,7 @@
   "evidence": [
     {
       "url": "https://energia.gruposuca.com/",
-      "note": "curl no conecta; el lector web sí: 'Te ayudamos a optimizar el consumo de tu hogar, negocio o empresa'. Sin precios publicados."
+      "note": "curl does not connect; the web reader does: 'Te ayudamos a optimizar el consumo de tu hogar, negocio o empresa'. No published prices."
     },
     {
       "url": "https://energia.gruposuca.com/",

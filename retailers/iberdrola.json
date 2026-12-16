@@ -30,20 +30,20 @@
   "evidence": [
     {
       "url": "https://www.iberdrola.es/luz",
-      "note": "'Tarifas y Planes de Luz Iberdrola': Plan Online, Plan Súper Tranquilidad, Plan Online 3 Periodos, Plan Volver...; p. ej. 'Precio de energía: Las 24 horas del día · Precio sin descuento (sin impuestos): 0.219867 €/kWh'."
+      "note": "'Tarifas y Planes de Luz Iberdrola': Plan Online, Plan Súper Tranquilidad, Plan Online 3 Periodos, Plan Volver...; e.g. 'Precio de energía: Las 24 horas del día · Precio sin descuento (sin impuestos): 0.219867 €/kWh'."
     },
     {
       "url": "https://www.iberdrola.es/",
-      "note": "Portada 'Tarifas y ofertas de luz, gas y electricidad - Iberdrola', 'Planes de luz que se adaptan al ritmo de tu hogar'. Con curl desde el box devuelve 403 (Akamai 'Access Denied'); leída con el lector web."
+      "note": "Home page 'Tarifas y ofertas de luz, gas y electricidad - Iberdrola', 'Planes de luz que se adaptan al ritmo de tu hogar'. With curl from the box it returns 403 (Akamai 'Access Denied'); read with the web reader."
     },
     {
       "url": "https://www.iberdrola.es/empresas",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: portada 'La compañía energética líder para hogares'; /empresas 'Ofertas de luz, electricidad y gas para empresas'. Leído con el lector web el 2026-12-16 (la página guardada era un 403)."
+      "note": "segments: home page 'La compañía energética líder para hogares'; /empresas 'Ofertas de luz, electricidad y gas para empresas'. Read with the web reader on 2026-12-16 (the saved page was a 403)."
     }
   ],
-  "conditions": "Precios mostrados sin y con impuestos (selector). La web bloquea peticiones curl (403) pero es legible con otros lectores.",
-  "checked_at": "2026-12-16T11:41:10+01:00",
+  "conditions": "Prices shown without and with taxes (selector). The website blocks curl requests (403) but is readable with other readers.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 8,
   "membership_required": null,
   "service_area": null,

@@ -31,16 +31,16 @@
   "evidence": [
     {
       "url": "https://www.isaecomercializacion.es/tarifa-hogares.html",
-      "note": "'INFORMACIÓN TARIFAS RESIDENCIAL - HOGARES 2.0TD': Fija26 1 periodo, por franjas...; sin precios ('Pregúntanos y te asesoramos'). Leída con el lector web (curl falló)."
+      "note": "'INFORMACIÓN TARIFAS RESIDENCIAL - HOGARES 2.0TD': Fija26 1 periodo, by time bands...; no prices ('Pregúntanos y te asesoramos'). Read with the web reader (curl failed)."
     },
     {
       "url": "https://www.isaecomercializacion.es/tarifa-hogares.html",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: menú Tarifas 'Hogares | Negocios | Comunidades'; 'ahorro real para hogares, negocios y comunidades'."
+      "note": "segments: Tarifas menu 'Hogares | Negocios | Comunidades'; 'ahorro real para hogares, negocios y comunidades'."
     }
   ],
-  "conditions": "Vende a hogares sin precios publicados.",
-  "checked_at": "2026-12-16T11:50:23+01:00",
+  "conditions": "Sells to households without published prices.",
+  "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 5,
   "membership_required": null,
   "service_area": null,

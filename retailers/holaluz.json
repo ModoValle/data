@@ -30,16 +30,16 @@
   "evidence": [
     {
       "url": "https://www.holaluz.com/luz/tarifas-luz",
-      "note": "Tarifa Clásica: 'Precio 24 horas 0,189 €/kWh', 'Si contratas online: 0,179 €/kWh'; Tarifa 3: Punta 0,286, Llano 0,206, Valle 0,186 €/kWh. Enlace 'Ver precios con impuestos'."
+      "note": "Tarifa Clásica: 'Precio 24 horas 0,189 €/kWh', 'Si contratas online: 0,179 €/kWh'; Tarifa 3: Punta 0,286, Llano 0,206, Valle 0,186 €/kWh. Link 'Ver precios con impuestos'."
     },
     {
       "url": "https://www.holaluz.com/",
-      "note": "Tarifas de luz; sección Empresas."
+      "note": "Electricity tariffs; Empresas section."
     },
     {
       "url": "https://www.holaluz.com/luz/tarifas-luz",
       "checked_at": "2026-12-16T12:56:39+01:00",
-      "note": "segments: tarifas de luz para particulares y sección 'Empresas'."
+      "note": "segments: electricity tariffs for private customers and 'Empresas' section."
     }
   ],
   "membership_required": null,
