@@ -39,11 +39,16 @@
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
       "note": "segments: nothing found; the website does not load."
+    },
+    {
+      "url": "https://www.enermia.es",
+      "checked_at": "2026-12-16T14:24:33+01:00",
+      "note": "Recheck 2026-12-16 (2026-12-16T14:24:33+01:00): http_403_robots. robots.txt returned HTTP 403 (Apache) after the certificate check failed. TLS certificate not valid: wrong host: certificate CN=*.srv.cat (SAN *.srv.cat, srv.cat), does not cover www.enermia.es; robots.txt was read without certificate verification; the homepage was not requested because robots.txt returned 403."
     }
   ],
   "conditions": "Website unreachable on 2026-12-16. Second review 2026-12-16: retries (https with -k returns 403, certificate of another domain; web reader 500/rejected). Search found no clear alternative website.",
-  "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 9,
+  "checked_at": "2026-12-16T14:24:33+01:00",
+  "requests": 11,
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null

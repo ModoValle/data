@@ -33,11 +33,16 @@
       "url": "https://www.sonestaluz.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
       "note": "segments: nothing found; the website does not load."
+    },
+    {
+      "url": "https://www.sonestaluz.es",
+      "checked_at": "2026-12-16T14:26:47+01:00",
+      "note": "Recheck 2026-12-16 (2026-12-16T14:26:47+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
   "conditions": null,
-  "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 5,
+  "checked_at": "2026-12-16T14:26:47+01:00",
+  "requests": 7,
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null

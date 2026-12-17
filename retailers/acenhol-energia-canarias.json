@@ -37,11 +37,16 @@
       "url": null,
       "checked_at": "2026-12-16T12:16:26+01:00",
       "note": "segments: nothing found; the website does not respond."
+    },
+    {
+      "url": "https://www.on510.es",
+      "checked_at": "2026-12-16T14:21:35+01:00",
+      "note": "Recheck 2026-12-16 (2026-12-16T14:21:35+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
   "conditions": "Website unreachable on 2026-12-16. Second review 2026-12-16: on510.es connects but does not respond (timeout) over http/https; web reader too. Still unreachable.",
-  "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 11,
+  "checked_at": "2026-12-16T14:21:35+01:00",
+  "requests": 14,
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null

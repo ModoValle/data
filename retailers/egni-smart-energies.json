@@ -26,7 +26,7 @@
   ],
   "status": "active",
   "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
+  "unclear_reason": "not_stated",
   "segments": [],
   "prices_url": null,
   "prices_format": "none",
@@ -41,11 +41,21 @@
       "url": "https://www.egni.es/",
       "checked_at": "2026-12-16T12:32:09+01:00",
       "note": "segments: website down."
+    },
+    {
+      "url": "https://www.egni.es",
+      "checked_at": "2026-12-16T14:23:28+01:00",
+      "note": "Recheck 2026-12-16 (2026-12-16T14:23:28+01:00): ok. HTTP 200, retailer homepage loads. Footer: 'Egni Smart Energies SL - CIF B27524354' (matches census NIF). TLS certificate not valid: expired: certificate CN=egni.es expired on 2026-08-12; the public page was read without certificate verification."
+    },
+    {
+      "url": "https://www.egni.es/",
+      "checked_at": "2026-12-16T14:23:28+01:00",
+      "note": "Recheck 2026-12-16: single-page site offering electricity supply: 'Luz y más', 'Sin permanencias', 'Si deseas más información acerca de las tarifas que ofrecemos, por favor ponte en contacto con nosotros'. No prices published and no statement of whether it sells to households, businesses or both; no tariff page linked. 'Egni Smart Energies SL - CIF B27524354' matches the census NIF."
     }
   ],
   "conditions": null,
-  "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 5,
+  "checked_at": "2026-12-16T14:23:28+01:00",
+  "requests": 9,
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null

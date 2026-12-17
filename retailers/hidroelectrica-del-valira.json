@@ -51,11 +51,16 @@
       "url": "https://www.peusa.org/avis-legal",
       "checked_at": "2026-12-16T13:19:11+01:00",
       "note": "segments: website found by search with no legal match to the census company."
+    },
+    {
+      "url": "https://www.peusa.es",
+      "checked_at": "2026-12-16T14:25:05+01:00",
+      "note": "Recheck 2026-12-16 (2026-12-16T14:25:05+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
   "conditions": "Second review 2026-12-16: real website peusa.org (the census one, peusa.es, does not respond). Does not state whether prices include taxes.",
-  "checked_at": "2026-12-16T13:19:11+01:00",
-  "requests": 11,
+  "checked_at": "2026-12-16T14:25:05+01:00",
+  "requests": 13,
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null
