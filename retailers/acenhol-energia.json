@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "http://www.on510.es/",
-  "website": "http://www.on510.es/",
+  "website": "https://onenergia.es/",
   "scope": [
     "P",
     "GC",
@@ -23,33 +23,47 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
   "prices_url": null,
   "prices_format": "none",
   "prices_include_taxes": "unknown",
-  "evidence_url": "http://www.on510.es/",
+  "evidence_url": "https://onenergia.es/consumo",
   "evidence": [
     {
-      "url": "http://www.on510.es/",
-      "note": "The census website does not respond (curl, web reader and headless browser). Search only returns business directories."
+      "url": "https://onenergia.es/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "The census website on510.es does not respond. The current website onenergia.es states in its footer: 'ON Energía es una marca de ACENHOL ENERGÍA, S.L. NIF B71438634'."
     },
     {
-      "url": "http://www.on510.es/",
-      "checked_at": "2026-12-16T13:53:40+01:00",
-      "note": "segments: website down."
+      "url": "https://onenergia.es/aviso-legal",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "Legal notice: the website is owned by 'ACENHOL ENERGÍA S.L.' ('C.I.F. número B71438634') and CICER (B13714035), 'conocida comercialmente bajo la marca ON510'."
     },
     {
-      "url": "http://www.on510.es/",
-      "checked_at": "2026-12-16T14:21:45+01:00",
-      "note": "Website check on 2026-12-16 (2026-12-16T14:21:45+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response. robots.txt on https://www.on510.es failed with a TLS handshake failure (curl 35 broken pipe); robots rules unknown."
+      "url": "https://onenergia.es/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "'Energía 100% renovable y un equipo que la gestiona contigo: para tu casa, tu negocio o tu instalación.'"
+    },
+    {
+      "url": "https://onenergia.es/consumo",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "Supply solutions for 'Industria', 'Pymes', 'Autoconsumidores' and 'Hogares' ('Una tarifa sencilla, sin sorpresas...'), with fixed, indexed and mixed price models. Prices are offered on request ('Solicita tu propuesta', 'Solicita tu precio'); no prices are published."
+    },
+    {
+      "url": "https://onenergia.es/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "segments: 'para tu casa, tu negocio o tu instalación'; 'Seas un hogar, una empresa o un productor'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T14:21:45+01:00",
+  "conditions": "The census website on510.es does not respond. ACENHOL ENERGÍA, S.L. currently operates under the brand ON Energía at onenergia.es, which offers supply to households ('Hogares') with fixed, indexed and mixed price models, with prices provided on request and no published prices.",
+  "checked_at": "2026-12-18T12:27:40+01:00",
   "requests": 6
 }

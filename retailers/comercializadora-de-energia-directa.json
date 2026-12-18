@@ -23,9 +23,11 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
   "prices_url": null,
   "prices_format": "none",
   "prices_include_taxes": "unknown",
@@ -33,23 +35,19 @@
   "evidence": [
     {
       "url": "https://www.edirecta.es/",
-      "note": "The website returns 403 to curl and to the browser, and could not be read with the web reader; search provides no official content."
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "'BRP: representación en el mercado eléctrico | Grupo Renovae'. 'EDirecta es nuestra comercializadora especializada en servicios B2B para el mercado eléctrico. Actuamos como Balance Responsible Party (BRP), representando a otras comercializadoras y productores ante REE y OMIE.' Services listed: PPAs, GDOs, direct consumer advice for large consumers, producer representation and back-office for retailers. No household offer."
     },
     {
-      "url": "https://www.edirecta.es/",
-      "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: website not accessible."
-    },
-    {
-      "url": "https://www.edirecta.es",
-      "checked_at": "2026-12-16T14:22:50+01:00",
-      "note": "Website check on 2026-12-16 (2026-12-16T14:22:50+01:00): http_403. HTTP 403 Forbidden ('You don't have permission to access this resource.'); robots.txt returned 500. No retry."
+      "url": "https://grupo-renovae.com/sectores/energia/luz/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "The group menu links 'Edirecta' to the BRP page and 'Renovae Energy' to the electricity supply page 'Tarifas de luz para tu hogar y tu empresa', which belongs to Renovae's supply business (renovae-consulting)."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T14:22:50+01:00",
+  "conditions": "Comercializadora de Energia Directa (EDirecta, Grupo Renovae) presents itself as a B2B retailer acting as balance responsible party for other retailers and producers, and serving producers and large direct consumers. Household supply in the group is offered by Renovae Energy (renovae-consulting).",
+  "checked_at": "2026-12-18T12:27:40+01:00",
   "requests": 8
 }
