@@ -22,22 +22,30 @@
   "segments": [
     "households"
   ],
-  "prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "prices_url": "https://molaluzenergia.es/tarifas/",
+  "prices_format": "none",
+  "prices_include_taxes": null,
+  "evidence_url": "https://molaluzenergia.es/tarifas/",
   "evidence": [
     {
       "url": "https://molaluzenergia.es/tarifas/",
-      "note": "Tariffs: fixed 24h price (no figure) and 'Potencia y energía a precio de coste. Nuestro único beneficio: 0,15€/día'. The 'Ver tarifa' buttons link to lucera.es."
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Lists a fixed-price tariff ('Precio del kWh fijo. Sin permanencia.') and a cost-price tariff ('Potencia y energía a precio de coste. Nuestro único beneficio: 0,15€/día. Te devolvemos 5€ al mes en carburante.'), without any energy price in EUR/kWh. Both 'Ver tarifa' buttons point to '#'."
     },
     {
       "url": "https://molaluzenergia.es/",
-      "note": "The Molaluz home page links \"Tarifas de luz\" and \"Tarifa de luz a precio fijo\" to lucera.es/tarifas-luz and lucera.es/tarifas-luz/precio-fijo."
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "The home page links 'Tarifas de luz' and the fixed-price tariff to lucera.es/tarifas-luz and lucera.es/tarifas-luz/precio-fijo."
     },
     {
-      "url": "https://lucera.es/tarifas-luz/precio-fijo",
-      "note": "Fixed-price tariff: 0,125 €/kWh without taxes / 0,159 €/kWh with taxes; power Valle 0,0880 €/kW día without taxes."
+      "url": "https://molaluzenergia.es/tarifas/aviso-legal/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Legal notice identifies MOLALUZ ENERGIA, S.L., 'NIF: B16351314'."
+    },
+    {
+      "url": "https://lucera.es/legal/contrato",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Lucera's supply contract identifies the supplier as 'Energía Colectiva S.L. (en adelante LUCERA)', a different legal entity (energia-colectiva, R2-542)."
     },
     {
       "url": "https://molaluzenergia.es/",
@@ -45,8 +53,8 @@
       "note": "segments: 'Energía Verde: Beneficios para tu Hogar y el Medio Ambiente'."
     }
   ],
-  "conditions": "Second review 2026-12-16: Molaluz links its tariffs to lucera.es (external domain linked from the official website; the Molaluz–Lucera relationship is not explained on the website). The prices are on lucera.es, shown both without and with taxes.",
-  "checked_at": "2026-12-16T12:16:26+01:00",
+  "conditions": "Molaluz's own tariffs page describes a fixed-price tariff and a cost-price tariff (0,15 EUR/day, 5 EUR/month fuel refund) without published EUR/kWh prices, and its 'Ver tarifa' buttons have no destination. The home page links its tariff pages to lucera.es, whose supplier is Energía Colectiva S.L., a different legal entity; Lucera prices are therefore not recorded under molaluz.",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 9,
   "membership_required": null,
   "service_area": null,

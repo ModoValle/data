@@ -17,32 +17,39 @@
     "N"
   ],
   "status": "active",
-  "sells_to_households": "yes",
+  "sells_to_households": "no",
   "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://www.naturgy.es/hogar",
+  "segments": [],
+  "prices_url": "https://www.naturgy.es/empresas",
   "prices_format": "html",
   "prices_include_taxes": false,
   "evidence_url": "https://www.naturgy.es/hogar",
   "evidence": [
     {
-      "url": "https://www.naturgy.es/hogar",
-      "note": "www.naturgy.es (census website) leads to /hogar. 'Tu precio de luz fijo a 0,148000 €/kWh'; 'Precio sin impuestos'. Different entity from Naturgy Clientes (R2-911), with a different NIF."
+      "url": "https://www.naturgy.es/legal/es/aviso_legal",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Legal notice of www.naturgy.es: the portal is made available by 'NATURGY CLIENTES S.A.U' (NIF A67760876)."
     },
     {
-      "url": "https://www.naturgy.es/hogar",
-      "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menu 'Hogar | Empresas y autónomos | Comunidades | Grandes Clientes'."
+      "url": "https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Household tariff page: the contact consent names 'Naturgy Clientes, S.A.U.' as the data controller."
+    },
+    {
+      "url": "https://www.naturgy.es/empresas",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Large-clients section ('Grandes Clientes', 'Solicita Tarifas de luz y gas para grandes clientes'), footer 'NATURGY CLIENTES EMPRESAS, S.A.U. Avenida de América 38, 28028 Madrid'."
+    },
+    {
+      "url": "https://www.naturgy.es/legal/escision_gncom",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Corporate notice naming 'NATURGY CLIENTES EMPRESAS, S.A.U.' (formerly Naturgy Iberia)."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "The website is Naturgy's general site (households); the legal name is Naturgy Clientes Empresas.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "NATURGY CLIENTES EMPRESAS, S.A.U. (R2-142) is Naturgy's subsidiary for business and large clients. The household 2.0TD tariffs published on www.naturgy.es are offered by NATURGY CLIENTES, S.A.U. (naturgy), which the legal notice of the portal and the household tariff pages name, so they are recorded under naturgy and not under this entry.",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 1
 }
