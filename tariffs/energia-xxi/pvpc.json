@@ -17,20 +17,31 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_year",
-    "p1": 39.19555,
-    "p2": 0.92264
+    "p1": 30.817416,
+    "p2": 0.725424
   },
   "power_pass_through": null,
   "taxes": {
-    "prices_include_taxes": true,
-    "includes_vat": true,
-    "includes_electricity_tax": true,
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
     "vat_rate_percent": 21,
     "electricity_tax_rate_percent": 5.11269632,
     "tax_territory": null,
-    "ex_tax": null,
-    "derived": false,
-    "rates_version": null
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 30.817416,
+        "p2": 0.725424
+      }
+    },
+    "derived": true,
+    "rates_version": "2026-06"
   },
   "fees": [],
   "flat_fee": null,
@@ -49,7 +60,7 @@
     {
       "field": "/power_price",
       "kind": "other",
-      "text": "Power term in EUR/kW per year: 39,195550 for 'Punta-llano' (P1) and 0,922640 for the second power period, labelled 'Llano' on the price sheet (P2, valle). Prices include 21% VAT and the electricity tax (5.11269632%). Price sheet edited on 30/09/2026, valid for contracts between 01/10/2026 and 31/12/2026.",
+      "text": "The price sheet publishes the power term including taxes: 39,195550 EUR/kW/year for 'Punta-llano' (P1) and 0,922640 EUR/kW/year for the second power period, labelled 'Llano' on the price sheet (P2, valle), including 21% VAT and the electricity tax (5.11269632%). The stored ex-tax values (30.817416 and 0.725424 EUR/kW/year) are derived from those figures by dividing by 1.21 x 1.0511269632. Price sheet edited on 30/09/2026, valid for contracts between 01/10/2026 and 31/12/2026.",
       "source_url": "https://www.energiaxxi.com/content/dam/energiaxxi-com/condiciones-contratacion/PVPC.pdf"
     }
   ],
