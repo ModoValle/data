@@ -17,17 +17,22 @@
     "N"
   ],
   "status": "active",
-  "sells_to_households": "no_public_prices",
+  "sells_to_households": "yes",
   "unclear_reason": null,
   "segments": [
     "households",
     "businesses"
   ],
-  "prices_url": "https://www.audaxenergy.es/es/tarifas/hogar/",
+  "prices_url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
   "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.audaxenergia.com/",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
   "evidence": [
+    {
+      "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "note": "Household electricity subscription 'Suscríbete a la energía a precio de coste por solo 5,95€/mes*': fixed monthly subscription fee 'Cuota: 4,92 € (5,95 € IVA incluido)', energy at the wholesale market cost price and power at the regulated cost, without published EUR/kWh or EUR/kW figures; no lock-in ('Sin permanencia'). Offered to supplies with contracted power up to 10 kW and annual consumption up to 10 MWh/year."
+    },
     {
       "url": "https://www.audaxenergia.com/",
       "note": "The census website does not respond; the real website is audaxenergy.es / audaxrenovables.es (found by search)."
@@ -43,7 +48,7 @@
     },
     {
       "url": "https://www.audaxenergy.es/tarifas/hogar/hogar-tarifa-indexada/",
-      "note": "'paga la energía consumida al precio de coste establecido en el mercado mayorista más un pequeño margen de gestión', without the margin amount."
+      "note": "'Tarifa Indexada Luz': energy 'al precio de coste establecido en el mercado mayorista más un pequeño margen de gestión'; the margin 'estará especificado en tu contrato'. 12-month lock-in ('La duración del contrato es de 12 meses.'). No prices or margin amount published."
     },
     {
       "url": "https://www.audaxenergy.es/es/tarifas/hogar/",
@@ -54,7 +59,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Real website audaxenergy.es (the census domain audaxenergia.com does not respond).",
-  "checked_at": "2026-12-16T13:19:11+01:00",
+  "conditions": "Real website audaxenergy.es (the census domain audaxenergia.com does not respond). The household offer with a published price is the electricity subscription at https://www.audaxenergy.es/es/contratar-luz-suscripcion/ (fixed monthly fee 4,92 € without VAT, 5,95 € with VAT). The household 'Tarifa Indexada Luz' publishes no prices or margin, has a 12-month lock-in, and is contracted through an offer request.",
+  "checked_at": "2026-12-18T11:36:00+01:00",
   "requests": 12
 }
