@@ -1,0 +1,186 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "chc-energia",
+  "tariff_id": "plan-vehiculo-electrico",
+  "name": "Plan Vehículo Eléctrico",
+  "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.248745,
+    "p2": 0.248745,
+    "p3": 0.084081
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.119589,
+    "p2": 0.111958
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": 21,
+    "electricity_tax_rate_percent": 5.11,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.248745,
+        "p2": 0.248745,
+        "p3": 0.084081
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.119589,
+        "p2": 0.111958
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The page shows three energy periods: Punta (P1) 0,248745, Llano (P2) 0,248745 and Valle (P3) 0,084081 EUR/kWh. Punta and Llano have the same price.",
+      "source_url": "https://chcenergia.es/luz/plan-vehiculo-electrico"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Electric vehicle tariff with three energy periods ('tres periodos de energía'), with a lower price in the night (Valle, P3) hours; Punta and Llano have the same price. Contracted power range 0-15 kW ('Rango de potencia 0-15 kW'). The page does not state a surplus compensation price. No lock-in ('ninguna de las tarifas de CHC Energía tiene permanencia'). The general conditions of the electricity contract (V2.4/2026) set a contract duration of at most one year, renewed automatically for periods of the same length, and a price revision by the CPI after twelve months from the contract start. Prices are shown without taxes by default; each tariff page has a switch 'Mostrar precios con IVA incluido', off by default, which shows the prices with the electricity tax (5.11%) and VAT (21%). Prices do not include the bono social financing cost (9,011295 €/CUPS) or the FNEE contribution (0,002871 €/kWh), which are billed separately.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:50:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Plan Vehículo Eléctrico ... Ahorro nocturno ... Para potencias de 0 - 15 kW ... Rango de potencia 0-15 kW",
+      "fields": [
+        "/name",
+        "/segment",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Con esta tarifa 2.0TD de hasta 15 kW te ofrecemos tres periodos de energía",
+      "fields": [
+        "/access_tariff",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Energía ... Valle 0,084081 €/kWh ... Punta 0,248745 €/kWh ... Llano 0,248745 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Adapta tu consumo a las horas Valle (P3) para aumentar tu ahorro en tu factura.",
+      "fields": [
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Potencia ... Punta 0,119589 €/kW día ... Valle 0,111958 €/kW día",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Para visualizar los precios con impuestos, es necesario activar la opción «Mostrar precios con IVA incluido». Los precios mostrados incluyen el Impuesto Eléctrico (5,11 %) y el IVA (21 %), así como los peajes, cargos y demás conceptos regulados vigentes.",
+      "fields": [
+        "/taxes/prices_include_taxes",
+        "/taxes/includes_vat",
+        "/taxes/includes_electricity_tax",
+        "/taxes/vat_rate_percent",
+        "/taxes/electricity_tax_rate_percent"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Los precios indicados no incluyen el coste de financiación del bono social, que, de conformidad con lo establecido en la Orden TED/634/2026, de 17 de junio, asciende a 9,011295 €/CUPS, ni la aportación al Fondo Nacional de Eficiencia Energética (FNEE), correspondiente al Sistema Nacional de Obligaciones de Eficiencia Energética (SNOEE), que se facturará como un concepto independiente en la factura eléctrica. El importe aplicable al FNEE es de 0,002871 €/kWh",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-vehiculo-electrico",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "No. Así de sencillo, ninguna de las tarifas de CHC Energía tiene permanencia.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://media-pro.chcenergia.es/chc-app/public/2026-09/ccgge_v2.4.2026.pdf",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Con carácter general, la duración del contrato será como máximo de un (1) año, salvo que se especifique otra duración en las Condiciones Específicas. [...] Una vez llegado su vencimiento, se entenderá prorrogado por periodos de igual duración al contratado, salvo que cualquiera de las partes manifieste por escrito su voluntad de darlo por concluido, con al menos veinte (20) días de antelación.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://media-pro.chcenergia.es/chc-app/public/2026-09/ccgge_v2.4.2026.pdf",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "La revisión de precios por variación del Índice de Precios al Consumo (IPC), o del índice que lo sustituya, se realizará una vez transcurridos doce (12) meses desde la fecha de inicio del Contrato, salvo que CHC decida posponer dicha revisión.",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}
