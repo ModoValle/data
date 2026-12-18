@@ -26,7 +26,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://dxt.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "509",
+        "status": "active",
+        "registered_at": "2013-07-01",
+        "deregistered_at": null,
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -44,8 +64,13 @@
       "url": "https://dxt.com/",
       "checked_at": "2026-12-16T13:18:56+01:00",
       "note": "segments: trading; no mention of households."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 509, 'DXT COMMODITIES, S.A. / (Sucursal en Portugal 980627320)', NIF CHE105222146; Estado blank (active); Ámbito actuación 'Mayorista' (wholesale); activity start '01/07/2013 // (01/11/2019)': the first date is recorded as registered_at; the date in parentheses is the start of the listed branch."
     }
   ],
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 6
 }

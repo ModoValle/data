@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "edison-next-gas-360",
+  "name": "EDISON NEXT GAS 360, S.L.U.",
+  "tax_id": "B86799590",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "869",
+        "status": "active",
+        "registered_at": "2027-01-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 70 10 94"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "launching",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 869, 'EDISON NEXT GAS 360, S.L.U.', NIF B86799590; Estado blank (active); activity start date 01/01/2027, later than the census date."
+    }
+  ],
+  "checked_at": "2026-12-18T16:54:00+01:00",
+  "requests": 0
+}

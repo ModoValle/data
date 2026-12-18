@@ -37,7 +37,27 @@
     "prices_include_taxes": "selectable",
     "evidence_url": "https://niba.es/luz-y-gas"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "850",
+        "status": "active",
+        "registered_at": "2025-07-25",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900926161"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": [
     "la Península Ibérica"
   ],
@@ -58,8 +78,13 @@
       "url": "https://niba.es/luz-y-gas",
       "checked_at": "2026-12-16T14:01:36+01:00",
       "note": "service_area: '¿Qué cobertura tiene niba? ... Actualmente ofrecemos nuestro servicio en la Península Ibérica y muy pronto estaremos presentes en todo el territorio nacional.'"
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 850, 'FASTLIGHT, S.L.', NIF B19766799; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T14:01:36+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "audax-energia",
+  "name": "AUDAX ENERGÍA, S.A.",
+  "tax_id": "A85258549",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "503",
+        "status": "deregistered",
+        "registered_at": "2013-03-01",
+        "deregistered_at": "2019-12-31",
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 503, 'AUDAX ENERGÍA, S.A.', NIF A85258549; Estado 'Baja', delisted on 31/12/2019."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

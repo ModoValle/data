@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "orlen-lng-trading",
+  "name": "ORLEN LNG TRADING LIMITED.",
+  "tax_id": "GB431490612",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "896",
+        "status": "active",
+        "registered_at": "2027-02-01",
+        "deregistered_at": null,
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 896, 'ORLEN LNG TRADING LIMITED.', NIF GB431490612; Estado blank (active); Ámbito actuación 'Mayorista' (wholesale); activity start date 01/02/2027, later than the census date."
+    }
+  ],
+  "checked_at": "2026-12-18T16:54:00+01:00",
+  "requests": 0
+}

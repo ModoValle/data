@@ -37,7 +37,27 @@
     "prices_include_taxes": "selectable",
     "evidence_url": "https://www.eleiaenergia.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "710",
+        "status": "active",
+        "registered_at": "2020-11-03",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 103 333"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": [
     "todo el territorio nacional excepto Ceuta y Melilla"
   ],
@@ -63,8 +83,13 @@
       "url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
       "checked_at": "2026-12-16T15:34:27+01:00",
       "note": "Household price page 'Contrata luz y gas para tu hogar': 'Precio único 24 h'; 'Precios sin impuestos · Válidas en todo el territorio nacional excepto Ceuta y Melilla'; 'Con impuestos' option."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 710, 'ELECTRICIDAD ELEIA S.L.U', NIF B88181441; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T13:40:19+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

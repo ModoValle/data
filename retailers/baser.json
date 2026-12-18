@@ -28,7 +28,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.basercor.es/es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "60",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 902 947"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -51,8 +71,13 @@
       "url": "https://www.basercor.es/es/luz/pvpc/",
       "checked_at": "2026-12-16T14:14:27+01:00",
       "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts and links only to the general REE home page (https://www.ree.es/es), not to the public PVPC values page, so it stays no_public_prices. Borderline: the REE link could be read as an official link to the public values."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 60, 'BASER COMERCIALIZADORA DE REFERENCIA, S.A', NIF A74251836; Estado blank (active); no activity start date published."
     }
   ],
-  "checked_at": "2026-12-16T14:14:27+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

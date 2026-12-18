@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "mitsui-bussan-gas-power-solutions",
+  "name": "MITSUI BUSSAN GAS & POWER SOLUTIONS B.V.",
+  "tax_id": "NL863162642B01",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "838",
+        "status": "deregistered",
+        "registered_at": "2025-06-01",
+        "deregistered_at": "2026-05-18",
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 838, 'MITSUI BUSSAN GAS & POWER SOLUTIONS B.V.', NIF NL863162642B01; Estado 'Baja', delisted on 18/05/2026; Ámbito actuación 'Mayorista' (wholesale)."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

@@ -36,7 +36,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://juanenergy.org/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "705",
+        "status": "deregistered",
+        "registered_at": "2020-07-10",
+        "deregistered_at": "2022-06-13",
+        "scope_text": null,
+        "customer_service_phone": "900 926 950"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -50,8 +70,13 @@
       "url": "https://juanenergy.org/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 'para tu empresa'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 705, 'JUAN ENERGY S.L.', NIF B88591466; Estado 'Baja', delisted on 13/06/2022."
     }
   ],
-  "checked_at": "2026-12-16T13:40:19+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

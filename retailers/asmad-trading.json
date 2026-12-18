@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "asmad-trading",
+  "name": "ASMAD TRADING, S.L.U",
+  "tax_id": "B56806342",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "813",
+        "status": "deregistered",
+        "registered_at": "2024-03-25",
+        "deregistered_at": "2025-12-01",
+        "scope_text": null,
+        "customer_service_phone": "900834955"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 813, 'ASMAD TRADING, S.L.U', NIF B56806342; Estado 'Baja', delisted on 01/12/2025."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

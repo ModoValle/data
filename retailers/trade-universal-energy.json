@@ -32,12 +32,38 @@
     "prices_include_taxes": null,
     "evidence_url": null
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "739",
+        "status": "deregistered",
+        "registered_at": "2021-06-01",
+        "deregistered_at": "2021-10-16",
+        "scope_text": null,
+        "customer_service_phone": "900 920 099"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "evidence": [],
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 739, 'TRADE UNIVERSAL ENERGY, S.A.', NIF A66531013; Estado 'Baja', delisted on 16/10/2021."
+    }
+  ],
   "checked_at": null,
   "requests": 0
 }

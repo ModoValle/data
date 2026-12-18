@@ -26,7 +26,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://grupocox.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "618",
+        "status": "deregistered",
+        "registered_at": "2017-05-01",
+        "deregistered_at": "2022-01-31",
+        "scope_text": null,
+        "customer_service_phone": "900 555 800"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -44,8 +64,13 @@
       "url": "https://grupocox.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
       "note": "segments: group corporate website, no retail offer."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 618, 'COX ENERGIA COMERCIALIZADORA ESPAÑA, S.L.U', NIF B87166435; Estado 'Baja', delisted on 31/01/2022."
     }
   ],
-  "checked_at": "2026-12-16T13:19:00+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 3
 }

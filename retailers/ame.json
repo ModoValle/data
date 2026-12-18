@@ -29,7 +29,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.ame-sa.net/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "558",
+        "status": "active",
+        "registered_at": "2015-07-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -43,8 +63,13 @@
       "url": "https://www.ame-sa.net/",
       "checked_at": "2026-12-16T12:41:49+01:00",
       "note": "segments: 'Grandes empresas', 'Negocios y Pymes'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 558, 'FACTOR ENERGIA ESPAÑA, S.A.', NIF A62943600; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

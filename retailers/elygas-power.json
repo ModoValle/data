@@ -32,12 +32,38 @@
     "prices_include_taxes": null,
     "evidence_url": null
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "571",
+        "status": "deregistered",
+        "registered_at": "2015-11-01",
+        "deregistered_at": "2018-10-08",
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "evidence": [],
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 571, 'ELYGAS POWER S.L', NIF B98683378; Estado 'Baja', delisted on 08/10/2018."
+    }
+  ],
   "checked_at": null,
   "requests": 0
 }

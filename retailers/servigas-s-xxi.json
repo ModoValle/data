@@ -31,7 +31,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://visalia.es/comunidades/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "61",
+        "status": "active",
+        "registered_at": "2010-01-19",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 102 045"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -51,8 +71,13 @@
       "url": "https://visalia.es/wp-content/uploads/2025/11/CG-Electricidad-Gas_VISALIA_290525DCOMPDO126.pdf",
       "checked_at": "2026-12-18T13:06:29+01:00",
       "note": "General conditions of the electricity and natural gas supply contract linked from visalia.es: the supplier is 'DOMÉSTICA GAS Y ELECTRICIDAD S.L.U., que operará bajo la marca comercial VISALIA', 'CIF B99340564'. SERVIGAS S XXI SA is not named."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 61, 'SERVIGAS S. XXI, S.A.', NIF A99262610; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T13:06:29+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 3
 }

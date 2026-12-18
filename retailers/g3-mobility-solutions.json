@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "g3-mobility-solutions",
+  "name": "G3 MOBILITY SOLUTIONS S.A.",
+  "tax_id": "PT509828698",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "897",
+        "status": "deregistered",
+        "registered_at": "2027-02-01",
+        "deregistered_at": "2026-11-06",
+        "scope_text": null,
+        "customer_service_phone": "+351939163328"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 897, 'G3 MOBILITY SOLUTIONS S.A.', NIF PT509828698; Estado 'Baja', delisted on 06/11/2026; activity start date 01/02/2027, later than the census date."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

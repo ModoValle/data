@@ -29,7 +29,27 @@
     "prices_include_taxes": false,
     "evidence_url": "https://imaginaenergia.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "688",
+        "status": "active",
+        "registered_at": "2020-03-31",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 202 900"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -48,8 +68,13 @@
       "url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
       "checked_at": "2026-12-16T15:09:34+01:00",
       "note": "Household price page 'Tarifa de luz Sin Horas': 'Antes: 0,162 €/kWh', 'Ahora 20%: 0,129 €/kWh'; power 'Valle: 0,086 €/kW', 'Punta: 0,142 €/kW'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 688, 'HANWHA ENERGY RETAIL SPAIN S.L.U.', NIF B88480330; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T13:40:19+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

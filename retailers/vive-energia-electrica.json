@@ -32,12 +32,38 @@
     "prices_include_taxes": null,
     "evidence_url": null
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "614",
+        "status": "active",
+        "registered_at": "2017-05-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "evidence": [],
-  "checked_at": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 614, 'VIVE ENERGIA ELÉCTRICA, S.A.', NIF A87705471; Estado blank (active)."
+    }
+  ],
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 0
 }

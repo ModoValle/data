@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "bb-energy-trading",
+  "name": "BB ENERGY TRADING LIMITED",
+  "tax_id": "GB805688210",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "669",
+        "status": "deregistered",
+        "registered_at": "2020-12-01",
+        "deregistered_at": "2021-04-03",
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 669, 'BB ENERGY TRADING LIMITED', NIF GB805688210; Estado 'Baja', delisted on 03/04/2021; Ámbito actuación 'Mayorista' (wholesale)."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

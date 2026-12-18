@@ -30,7 +30,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.energiaxxi.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "59",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "800 760 333"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -49,8 +69,13 @@
       "url": "https://www.energiaxxi.com/es/facturas/como-saber-cual-es-el-precio-de-la-luz",
       "checked_at": "2026-12-16T14:15:01+01:00",
       "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its own page 'Precio luz hoy' publishes the hourly PVPC prices (e.g. 00:00 to 01:00 0,22375 €/kWh), says they are calculated daily by Red Eléctrica de España (REE), and links to the public PVPC page of ESIOS, REE's information system (https://www.esios.ree.es/es/pvpc). Rule: indexed tariff with published values = yes."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 59, 'ENERGÍA XXI COMERCIALIZADORA DE REFERENCIA, S.L.', NIF B82846825; Estado blank (active); no activity start date published."
     }
   ],
-  "checked_at": "2026-12-16T14:15:01+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 5
 }

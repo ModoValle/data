@@ -32,7 +32,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.bp.com/es_es/spain/home/productos-y-servicios/para-su-negocio/gas-natural.html"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "5",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 100 520"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -60,8 +80,13 @@
       "url": "https://www.bp.com/es_es/spain/home/aviso-legal.html",
       "checked_at": "2026-12-16T13:19:11+01:00",
       "note": "segments: website found by search with no legal match to the census company."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 5, 'BP GAS&POWER IBERÍA, S.A.U.', NIF A82422031; Estado blank (active); no activity start date published."
     }
   ],
-  "checked_at": "2026-12-16T13:19:11+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 6
 }

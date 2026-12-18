@@ -26,7 +26,27 @@
     "prices_include_taxes": false,
     "evidence_url": "https://www.naturgy.es/hogar"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "33",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 100 251"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -51,8 +71,13 @@
       "url": "https://www.naturgy.es/legal/escision_gncom",
       "checked_at": "2026-12-18T12:10:00+01:00",
       "note": "Corporate notice naming 'NATURGY CLIENTES EMPRESAS, S.A.U.' (formerly Naturgy Iberia)."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 33, 'NATURGY CLIENTES EMPRESAS, S.A.U', NIF A08431090; Estado blank (active); no activity start date published."
     }
   ],
-  "checked_at": "2026-12-18T12:10:00+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

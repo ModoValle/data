@@ -28,7 +28,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.clarityenergy.es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "750",
+        "status": "deregistered",
+        "registered_at": "2021-09-01",
+        "deregistered_at": "2026-08-20",
+        "scope_text": null,
+        "customer_service_phone": "900 423 239"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": [
     "la Península"
   ],
@@ -53,8 +73,13 @@
       "url": "https://www.clarityenergy.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
       "note": "segments: 'Luz Hogar'; 'clientes particulares de la Península'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 750, 'CLEARVIEW ENERGY S.L.', NIF B88578901; Estado 'Baja', delisted on 20/08/2026."
     }
   ],
-  "checked_at": "2026-12-16T13:53:40+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

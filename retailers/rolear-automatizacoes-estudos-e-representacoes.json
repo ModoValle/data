@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "rolear-automatizacoes-estudos-e-representacoes",
+  "name": "ROLEAR - AUTOMATIZAÇOES, ESTUDOS E REPRESENTAÇOES, S.A.",
+  "tax_id": "500883750",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "574",
+        "status": "deregistered",
+        "registered_at": "2015-12-01",
+        "deregistered_at": "2022-06-30",
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 574, 'ROLEAR - AUTOMATIZAÇOES, ESTUDOS E REPRESENTAÇOES, S.A.', NIF 500883750; Estado 'Baja', delisted on 30/06/2022; Ámbito actuación 'Mayorista' (wholesale)."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

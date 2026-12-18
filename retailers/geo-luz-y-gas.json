@@ -34,7 +34,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://geoluzygas.com/tarifas-luz-hogar/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "802",
+        "status": "deregistered",
+        "registered_at": "2024-01-01",
+        "deregistered_at": "2024-10-01",
+        "scope_text": null,
+        "customer_service_phone": "900 693 358"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -52,8 +72,13 @@
       "url": "https://geoluzygas.com/tarifas-luz-hogar/",
       "checked_at": "2026-12-16T12:25:49+01:00",
       "note": "segments: menu 'Tarifas Luz | Hogar | Empresa'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 802, 'GEO LUZ Y GAS SLU', NIF B56193790; Estado 'Baja', delisted on 01/10/2024."
     }
   ],
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 3
 }
