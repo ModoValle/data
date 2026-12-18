@@ -12,7 +12,7 @@
     }
   ],
   "census_website": "www.masnorte.es",
-  "website": "https://www.masnorte.es",
+  "website": "https://www.masnorte.es/",
   "scope": [
     "P",
     "SB",
@@ -23,31 +23,45 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.masnorte.es/",
+  "sells_to_households": "yes",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
+  "prices_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+  "prices_format": "html",
+  "prices_include_taxes": "both",
+  "evidence_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
   "evidence": [
     {
-      "url": "https://www.masnorte.es/",
-      "note": "The census website does not respond: curl fails/times out (https/http, with and without www) and the web reader times out, also on /nosotros/. A search engine shows the title 'Comercializadora eléctrica honesta y cercana | Masnorte', but it could not be read."
+      "url": "https://www.masnorte.es/aviso-legal/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "Legal notice: the website masnorte.es belongs to 'Masnorte Global Power, S.L.', 'CIF: B75616243'."
     },
     {
       "url": "https://www.masnorte.es/",
-      "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: nothing found; the website does not respond."
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "Home page: 'Contratar luz 100% renovable nunca fue tan fácil'; 'tu luz a precio de coste'; '¡Sin permanencia ni penalizaciones!'; sections 'Tarifas para hogares' and 'Tarifas para negocios y empresas'."
     },
     {
-      "url": "https://www.masnorte.es",
-      "checked_at": "2026-12-16T14:25:37+01:00",
-      "note": "Website check on 2026-12-16 (2026-12-16T14:25:37+01:00): http_403_robots. robots.txt returned HTTP 403 (LiteSpeed/Plesk); homepage not requested, no retry."
+      "url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "Household tariff page: 'Pagas la luz al precio real del mercado eléctrico. Le sumamos 0,20 €/día por nuestro servicio de gestión (con impuestos, 0,25 €/día). Y nada más.'"
+    },
+    {
+      "url": "https://www.masnorte.es/preguntas-frecuentes/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "'En Masnorte te cobramos por la potencia contratada exactamente lo que marca el BOE, sin márgenes añadidos'; 'En Masnorte no aplicamos permanencia a los clientes con planes de hogar'."
+    },
+    {
+      "url": "https://www.masnorte.es/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "segments: 'para hogares, negocios e industrias'; 'Tarifas para hogares' and 'Tarifas para empresas'."
     }
   ],
   "conditions": null,
-  "checked_at": "2026-12-16T14:25:37+01:00",
+  "checked_at": "2026-12-18T12:27:40+01:00",
   "requests": 6,
   "membership_required": null,
   "service_area": null,
