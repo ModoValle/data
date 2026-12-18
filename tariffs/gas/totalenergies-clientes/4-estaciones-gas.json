@@ -1,0 +1,177 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "totalenergies-clientes",
+  "tariff_id": "4-estaciones-gas",
+  "name": "4 Estaciones Gas",
+  "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 4.87,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.103478,
+      "ex_tax": {
+        "fixed_term": 4.87,
+        "variable_term_eur_kwh": 0.103478
+      }
+    },
+    "rl2": {
+      "fixed_term": 10.15,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.100395,
+      "ex_tax": {
+        "fixed_term": 10.15,
+        "variable_term_eur_kwh": 0.100395
+      }
+    },
+    "rl3": {
+      "fixed_term": 23.64,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.096421,
+      "ex_tax": {
+        "fixed_term": 23.64,
+        "variable_term_eur_kwh": 0.096421
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published without taxes and without discounts ('Precios de gas sin impuestos (sin descuentos)'). Page also publishes a tax-included table (RL.1 5.36 EUR/month, 0.115014 EUR/kWh; RL.2 11.17 EUR/month, 0.111623 EUR/kWh; RL.3 26.01 EUR/month, 0.107251 EUR/kWh) while stating 21% VAT and 0.00234 EUR/kWh IEH."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Quarterly fixed price updated every 3 months ('Precios válidos para este trimestre'). The ex-tax table also lists daily fixed-term equivalents: RL.1 0.16011 EUR/day, RL.2 0.333699 EUR/day, RL.3 0.777205 EUR/day.",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "2% discount on gas consumption",
+      "kind": "discount",
+      "mode": "included",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+        "quote": "2% dto en el consumo de gas. Al contratar 4 Estaciones Gas."
+      }
+    },
+    {
+      "name": "4% discount on gas consumption (dual or maintenance)",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Al contratar 4 Estaciones Gas + FACILITA o 4 Estaciones Gas + Luz",
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+        "quote": "4% dto en el consumo de gas. Al contratar 4 Estaciones Gas + FACILITA o 4 Estaciones Gas + Luz."
+      }
+    },
+    {
+      "name": "6% discount on gas consumption (dual + maintenance)",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Al contratar 4 Estaciones Gas + Luz + FACILITA",
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+        "quote": "6% dto en el consumo de gas. Al contratar 4 Estaciones Gas + Luz + FACILITA."
+      }
+    },
+    {
+      "name": "FACILITA Plus",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 13.16,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "13.16 EUR/month ex-tax (15.92 EUR/month with taxes); 25% discount for 25 months on first contract (9.87 EUR/month ex-tax)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+        "quote": "FACILITA Plus: 13.16 €/mes sin impuestos (15.92 €/mes con impuestos); 25% dto. durante 25 meses en la primera contratación (9.87 €/mes sin impuestos)."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Quarterly-priced 24h residential gas tariff (prices updated every 3 months). 12-month contract with automatic annual renewal; no lock-in or cancellation penalty.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Precios de gas sin impuestos (sin descuentos): RL1 0.16011 €/día, 4.87 €/mes, 0.103478 €/kWh; RL2 0.333699 €/día, 10.15 €/mes, 0.100395 €/kWh; RL3 0.777205 €/día, 23.64 €/mes, 0.096421 €/kWh. * Precios válidos para este trimestre.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/trimestrales-4-estaciones",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "No, no hay permanencia. Puedes cancelar tu contrato en cualquier momento sin penalización.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

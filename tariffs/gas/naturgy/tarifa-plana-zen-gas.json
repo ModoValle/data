@@ -1,0 +1,124 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "naturgy",
+  "tariff_id": "tarifa-plana-zen-gas",
+  "name": "Tarifa Plana Gas",
+  "url": "https://www.naturgy.es/hogar/gas/tarifa_plana_zen_gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "flat_fee",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": null,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": null
+    },
+    "rl2": {
+      "fixed_term": null,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": null
+    },
+    "rl3": {
+      "fixed_term": null,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": null
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": true,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Personalized monthly quota includes fixed term, variable term, meter rental, IRC fee, and hydrocarbon tax (IEH, 0.00234 EUR/kWh); 21% VAT is applied on the bill."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": {
+    "monthly_fee": null,
+    "includes_taxes": false,
+    "included": "Personalized fixed monthly quota for 12 months based on prior 12-month consumption (+50% annual cap, no year-end regularization), covering fixed term, variable term, meter rental, IRC fee, and IEH."
+  },
+  "price_notes": [
+    {
+      "field": "/flat_fee/monthly_fee",
+      "kind": "other",
+      "text": "No fixed public monthly quota is published; the monthly quota is personalized per supply via the on-page calculator based on historical consumption.",
+      "source_url": "https://www.naturgy.es/hogar/gas/tarifa_plana_zen_gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Moeve / Cepsa saldo gow fuel rebate",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Contrata tu luz o gas con Naturgy y acumula de 15 a 35 cts./l en saldo gow con cada repostaje en Moeve o Cepsa hasta el 31 de diciembre.",
+      "evidence": {
+        "url": "https://www.naturgy.es/hogar/gas/tarifa_plana_zen_gas",
+        "quote": "Contrata tu luz o gas con Naturgy y acumula de 15 a 35 cts./l en saldo gow con cada repostaje en Moeve o Cepsa hasta el 31 de diciembre."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Valid for individuals on RL.1, RL.2 and RL.3 until 31 December 2026. 12-month contract with automatic annual renewal; no exit penalty (cancelling early bills only the proportional part of the current month's quota based on 30-day months). Annual consumption cap is prior 12-month consumption +50%.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/flat_fee/monthly_fee",
+    "/tolls/rl1/fixed_term",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/fixed_term",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/tolls/rl3/fixed_term",
+    "/tolls/rl3/variable_term_eur_kwh",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar/gas/tarifa_plana_zen_gas",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "La Tarifa Plana Gas consiste en la facturación de una cuota fija durante 12 mensualidades en función del consumo de gas anual estimado. No existirá ninguna regularización a la finalización de la vigencia. El consumo máximo anual pactado se calcula a partir del consumo de los 12 meses anteriores, incrementado en un 50% en el caso del gas.",
+      "fields": [
+        "/pricing_type",
+        "/flat_fee",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/gas/tarifa_plana_zen_gas",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Válido para contrataciones de gas con tarifa de acceso RL.1, RL.2 y RL.3 para persona física. Tarifa sin penalización por permanencia. Oferta válida hasta el 31/12/2026.",
+      "fields": [
+        "/lock_in/permanence",
+        "/valid_to"
+      ]
+    }
+  ]
+}

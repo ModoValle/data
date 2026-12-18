@@ -1,0 +1,152 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "repsol-luz-y-gas",
+  "tariff_id": "tarifa-gas-rl1",
+  "name": "Tarifa Gas (RL1)",
+  "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.9,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1099,
+      "ex_tax": {
+        "fixed_term": 6.9,
+        "variable_term_eur_kwh": 0.1099
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Default displayed prices exclude taxes ('Estos precios no incluyen impuestos'); page includes a 'Ver precios con impuestos' toggle. Peninsula and Balearics only."
+  },
+  "fees": [
+    {
+      "name": "SNOEE (Sistema Nacional de Obligaciones de Eficiencia Energética)",
+      "kind": "other",
+      "amount": 0.00239,
+      "unit": "eur_kwh",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls/rl1/variable_term_eur_kwh",
+      "kind": "other",
+      "text": "Stored price is the standalone gas rate without Asistente Gas (0.109900 EUR/kWh ex-tax). Adding the optional Asistente Gas maintenance service (10.99 EUR/month) lowers the variable term to 0.099900 EUR/kWh ex-tax.",
+      "source_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Asistente Gas",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 10.99,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "10.99 EUR/month"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/",
+        "quote": "Asistente Gas 10,99 €/mes: Revisión bienal obligatoria de la caldera, asistencia urgente en menos de 3h laborables, 300 € en materiales o piezas. Con Asistente Gas el término variable es 0,099900 €/kWh y el regalo en saldo Waylet pasa de 40 € a 60 €."
+      }
+    },
+    {
+      "name": "40 EUR Waylet welcome credit",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Recíbelo al finalizar la contratación y úsalo en tus facturas y repostajes (40 € sin asistente; 60 € contratando gas + Asistente Gas).",
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/",
+        "quote": "40 € de regalo en saldo Waylet. Recíbelo al finalizar la contratación y úsalo en tus facturas y repostajes."
+      }
+    },
+    {
+      "name": "20 cts./l Waylet fuel rebate",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Paga tus repostajes con Waylet y consigue 20 céntimos en saldo por cada litro.",
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/",
+        "quote": "Consigue 20 cts./l en saldo Waylet. Paga tus repostajes con Waylet y consigue 20 céntimos en saldo por cada litro."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff for consumption below 5,000 kWh/year (RL.1), valid for supply points in Peninsula and Balearics. Non-regulated energy price fixed for 12 months; no lock-in. Repsol does not perform new gas supply activations (altas nuevas). Regulated SNOEE cost (0.00239 EUR/kWh) is billed on a separate line.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Término variable 0,109900 €/kWh, Término fijo 6,900000 €/mes (sin asistente; con Asistente Gas 10,99 €/mes: 0,099900 €/kWh). Estos precios no incluyen impuestos. No incluyen el coste regulado del SNOEE (0,00239 €/kWh), que se facturará en línea aparte.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/fees",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-gas-y-mas/",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Sin permanencia. Los precios de nuestras tarifas tienen una vigencia de 12 meses tras la contratación. Repsol no realiza altas nuevas ni puestas en servicio de nuevos suministros de gas.",
+      "fields": [
+        "/lock_in/permanence",
+        "/conditions"
+      ]
+    }
+  ]
+}

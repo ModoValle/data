@@ -50,13 +50,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://octopusenergy.es/tarifas-gas",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://octopusenergy.es/tarifas-gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -80,8 +82,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 666, 'OCTOPUS ENERGY ESPAÑA, S.L.', NIF B40563082; Estado blank (active)."
+    },
+    {
+      "url": "https://octopusenergy.es/tarifas-gas",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "note": "Gas: sells free-market household natural gas under Octopus Gas (RL.1, RL.2, RL.3, catalog codes OCTOGAS1/2/3-2026-W50) with both ex-tax and tax-included prices published (ex-tax: RL.1 0.18 EUR/day, 0.097 EUR/kWh; RL.2 0.428 EUR/day, 0.096 EUR/kWh; RL.3 0.996 EUR/day, 0.094 EUR/kWh)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:20:00+01:00",
   "requests": 2
 }

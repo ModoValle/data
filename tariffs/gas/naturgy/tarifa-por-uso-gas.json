@@ -1,0 +1,127 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "naturgy",
+  "tariff_id": "tarifa-por-uso-gas",
+  "name": "Tarifa Por Uso Gas",
+  "url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.321655,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.101,
+      "ex_tax": {
+        "fixed_term": 5.321655,
+        "variable_term_eur_kwh": 0.101
+      }
+    },
+    "rl2": {
+      "fixed_term": 9.53773,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.098902,
+      "ex_tax": {
+        "fixed_term": 9.53773,
+        "variable_term_eur_kwh": 0.098902
+      }
+    },
+    "rl3": {
+      "fixed_term": 20.613666,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.095462,
+      "ex_tax": {
+        "fixed_term": 20.613666,
+        "variable_term_eur_kwh": 0.095462
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Prices published without taxes ('*Precios sin impuestos'). Page notes 21% VAT from 1 June 2026 and 0.00234 EUR/kWh special hydrocarbon tax (IEH) from 1 October 2026."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Fixed 12-month prices for RL.1, RL.2 and RL.3 include access tolls and regulated charges, subject to legal, fiscal or regulated updates.",
+      "source_url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Moeve / Cepsa saldo gow fuel rebate",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Contrata tu luz o gas con Naturgy y acumula de 15 a 35 cts./l en saldo gow con cada repostaje en Moeve o Cepsa hasta el 31 de diciembre.",
+      "evidence": {
+        "url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas",
+        "quote": "Contrata tu luz o gas con Naturgy y acumula de 15 a 35 cts./l en saldo gow con cada repostaje en Moeve o Cepsa hasta el 31 de diciembre."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Offer for new residential natural gas contracts (RL.1, RL.2, RL.3) for individuals, valid until 31 December 2026 and not combinable with other promotions. 12-month contract with automatic annual renewal, no lock-in or exit penalty, no mandatory add-ons, online billing.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "RL.1 ≤ 5.000 kWh año: Término fijo 5,321655 €/mes, Término variable 0,101000 €/kWh; RL.2 > 5.000kWh año - ≤ 15.000 kWh año: Término fijo 9,537730 €/mes, Término variable 0,098902 €/kWh; RL.3 > 15.000 kWh año - ≤ 50.000 kWh año: Término fijo 20,613666 €/mes, Término variable 0,095462 €/kWh. *Precios sin impuestos.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Oferta para nuevas contrataciones de gas con tarifas ATR RL1, RL2 y RL3 para persona física. Tarifa sin permanencia. Oferta vigente hasta el 31/12/2026 y no acumulable a otras promociones.",
+      "fields": [
+        "/lock_in/permanence",
+        "/valid_to",
+        "/conditions"
+      ]
+    }
+  ]
+}

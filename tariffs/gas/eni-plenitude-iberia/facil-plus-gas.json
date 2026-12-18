@@ -1,0 +1,127 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "eni-plenitude-iberia",
+  "tariff_id": "facil-plus-gas",
+  "name": "Fácil Plus Gas",
+  "url": "https://eniplenitude.es/hogar/tarifas-gas/facil/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.1787,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.089911,
+      "ex_tax": {
+        "fixed_term": 5.1787,
+        "variable_term_eur_kwh": 0.089911
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.9124,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.087843,
+      "ex_tax": {
+        "fixed_term": 8.9124,
+        "variable_term_eur_kwh": 0.087843
+      }
+    },
+    "rl3": {
+      "fixed_term": 18.8812,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.089528,
+      "ex_tax": {
+        "fixed_term": 18.8812,
+        "variable_term_eur_kwh": 0.089528
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published without taxes ('Sin impuestos'). Page also publishes a tax-included table (RL.1 6.2662 EUR/month, 0.111624 EUR/kWh; RL.2 10.7840 EUR/month, 0.109121 EUR/kWh; RL.3 22.8463 EUR/month, 0.111160 EUR/kWh) using 21% VAT and 0.00234 EUR/kWh IEH."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Ex-tax variable term breakdown published on the page (Peajes Energía + Precios Energía = Término Energía): RL.1 0.015240 + 0.074671 = 0.089911 EUR/kWh; RL.2 0.013172 + 0.074671 = 0.087843 EUR/kWh; RL.3 0.009782 + 0.079746 = 0.089528 EUR/kWh.",
+      "source_url": "https://eniplenitude.es/hogar/tarifas-gas/facil/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "40 EUR online welcome cashback",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "40 € directos a tu cuenta al contratar online hasta el 11/01/2027 a las 10:00h.",
+      "evidence": {
+        "url": "https://eniplenitude.es/hogar/tarifas-gas/facil/",
+        "quote": "40 € directos a tu cuenta al contratar online. ¡Ampliamos hasta el 11/01/2027 a las 10:00h!"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff (RL.1, RL.2, RL.3) with price per kWh stable for 12 months and no lock-in. Online cashback promotion extended until 11 January 2027 at 10:00.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2027-01-11",
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-gas/facil/",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Fácil Plus Gas Hogar Sin impuestos: RL.1 Término Fijo 5,1787 €/mes, Término Energía 0,089911 €/kWh; RL.2 8,9124 €/mes, 0,087843 €/kWh; RL.3 18,8812 €/mes, 0,089528 €/kWh.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-gas/facil/",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Precio por kWh estable, sin subidas 12 meses. Sin permanencia en tu tarifa. ¡Ampliamos hasta el 11/01/2027 a las 10:00h!",
+      "fields": [
+        "/lock_in/permanence",
+        "/valid_to",
+        "/conditions"
+      ]
+    }
+  ]
+}

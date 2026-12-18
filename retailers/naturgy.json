@@ -51,13 +51,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.naturgy.es/hogar/gas",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -81,8 +83,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 762, 'NATURGY CLIENTES, S.A.U.', NIF A67760876; Estado blank (active)."
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "note": "Gas: sells free-market household natural gas tariffs (RL.1 to RL.3) under Tarifa Por Uso Gas (fixed 12-month ex-tax prices: RL.1 5.321655 EUR/month, 0.101000 EUR/kWh; RL.2 9.537730 EUR/month, 0.098902 EUR/kWh; RL.3 20.613666 EUR/month, 0.095462 EUR/kWh) and Tarifa Plana Gas (personalized monthly flat fee)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:20:00+01:00",
   "requests": 2
 }
