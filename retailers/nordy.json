@@ -32,6 +32,18 @@
     "businesses"
   ],
   "prices_url": "https://nordy.es/tarifas",
+  "brands": [
+    {
+      "name": "Nordy",
+      "website": "https://nordy.es/",
+      "prices_url": "https://nordy.es/tarifas"
+    },
+    {
+      "name": "Chippio",
+      "website": "https://chippio.es/",
+      "prices_url": "https://chippio.es/tarifas-de-luz"
+    }
+  ],
   "prices_format": "html",
   "prices_include_taxes": "selectable",
   "evidence_url": "https://nordy.es/tarifas",
@@ -44,12 +56,22 @@
       "url": "https://nordy.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
       "note": "segments: menu 'Hogares | Negocios | Empresas e industria'."
+    },
+    {
+      "url": "https://chippio.es/aviso-legal",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "note": "Chippio is a brand of the same company: 'Chippio es una marca de Escandinava de Electricidad'; 'CIF: B85551273'; 'acreditada por Red Eléctrica con el código R2-288'."
+    },
+    {
+      "url": "https://chippio.es/tarifas-de-luz",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "note": "Chippio household tariffs: 'Tarifa Constante', 'Tarifa Transparente', 'Tarifa Presente'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Brand Nordy.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Brands Nordy and Chippio. 'Chippio es una marca de Escandinava de Electricidad, S.L.U.' (Chippio contracting conditions).",
+  "checked_at": "2026-12-18T12:30:00+01:00",
   "requests": 2
 }

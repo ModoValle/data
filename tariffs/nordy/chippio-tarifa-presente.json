@@ -1,0 +1,167 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "nordy",
+  "tariff_id": "chippio-tarifa-presente",
+  "brand": "Chippio",
+  "name": "Tarifa Presente",
+  "url": "https://chippio.es/tarifa-presente",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.179,
+    "p2": 0.159,
+    "p3": 0.139
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099,
+    "p2": 0.099
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.179,
+        "p2": 0.159,
+        "p3": 0.139
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099,
+        "p2": 0.099
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Regulated 2.0TD periods: P3 (Valle) 00-08 h on weekdays and all day on weekends and national holidays; P2 (Llano) 08-10 h, 14-18 h and 22-24 h; P1 (Punta) 10-14 h and 18-22 h.",
+      "source_url": "https://chippio.es/tarifa-presente"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The prices displayed on the page come from the retailer's own price list published within the page (without-taxes values, plus the Peninsula values with taxes); some older figures in the page before it loads are replaced by the current price-list values when the page loads. The stored values are the current price-list values without taxes. Current values without taxes: P1 0,179, P2 0,159, P3 0,139 EUR/kWh; power 0,099 EUR/kW/day.",
+      "source_url": "https://chippio.es/tarifa-presente"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": "Surpluses are paid at market price minus deviations: 'nosotros compraremos ese excedente a precio de mercado (menos desvíos)'. The contracting conditions use the formula 'MDI (Precios del Mercado Diario) menos DSV (Desvíos)'. Compensation is available to Chippio customers with self-consumption ('para usar nuestra funcionalidad de autoconsumo deberás ser cliente Chippio').",
+    "evidence_url": "https://chippio.es/autoconsumo-solar"
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Three-period tariff with a fixed price per period, fixed per quarter ('tarifa de tres periodos con precio fijo por trimestre'). No lock-in ('No tienes permanencia'). No monthly fee is stated for this tariff.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:30:00+01:00",
+  "not_published": [
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://chippio.es/tarifa-presente",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Tarifa Presente es nuestra tarifa de tres periodos con precio fijo por trimestre. ... Los precios de la energía en Tarifa Presente se fijan por períodos (Punta, Llano y Valle)",
+      "fields": [
+        "/name",
+        "/pricing_type",
+        "/energy_periods",
+        "/energy_price_eur_kwh",
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://chippio.es/tarifa-presente",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "¿Tengo permanencia? No tienes permanencia, y tú decides qué extras te interesa añadir.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://chippio.es/tarifa-presente",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "P3 (Valle): De 00:00 a 08:00 h. P2 (Llano): De 08:00 a 10:00 h, de 14:00 a 18:00 h y de 22:00 a 24:00 h. P1 (Punta): De 10:00 a 14:00 h y de 18:00 a 22:00 h.",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://chippio.es/condiciones-de-contratacion",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Chippio es una marca de Escandinava de Electricidad, S.L.U..",
+      "fields": [
+        "/brand",
+        "/retailer_id"
+      ]
+    },
+    {
+      "url": "https://chippio.es/autoconsumo-solar",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Pagamos tus excedentes a precio de mercado. ... nosotros compraremos ese excedente a precio de mercado (menos desvíos).",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/type"
+      ]
+    },
+    {
+      "url": "https://chippio.es/condiciones-de-contratacion",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "la compensación por los excedentes se calculará mediante la fórmula MDI (Precios del Mercado Diario) menos DSV (Desvíos).",
+      "fields": [
+        "/surplus_compensation/conditions"
+      ]
+    },
+    {
+      "url": "https://chippio.es/",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Ver precios con impuestos",
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

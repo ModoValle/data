@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
   "retailer_id": "nordy",
   "tariff_id": "tarifa-24-horas",
+  "brand": "Nordy",
   "name": "Tarifa 24 Horas",
   "url": "https://nordy.es/tarifas",
   "segment": "households",
