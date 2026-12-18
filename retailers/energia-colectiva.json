@@ -39,6 +39,36 @@
       "name": "Pepeenergy",
       "website": "https://www.pepeenergy.com/",
       "prices_url": "https://www.pepeenergy.com/tarifas-luz"
+    },
+    {
+      "name": "Yoigo LUZ y GAS",
+      "website": "https://www.yoigoluzygas.com/",
+      "prices_url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo"
+    },
+    {
+      "name": "MASMOVIL LUZ y GAS",
+      "website": "https://www.masmovilluzygas.es/",
+      "prices_url": "https://www.masmovilluzygas.es/tarifas-luz"
+    },
+    {
+      "name": "Orange Energía",
+      "website": "https://www.orangeenergia.es/",
+      "prices_url": "https://www.orangeenergia.es/tarifas-luz"
+    },
+    {
+      "name": "Jazztel LUZ y GAS",
+      "website": "https://www.jazztelluzygas.com/",
+      "prices_url": "https://www.jazztelluzygas.com/tarifas-luz"
+    },
+    {
+      "name": "Euskaltel LUZ y GAS",
+      "website": "https://euskaltelluzygas.com/",
+      "prices_url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel"
+    },
+    {
+      "name": "luz e gas R",
+      "website": "https://luzegasr.gal/",
+      "prices_url": "https://luzegasr.gal/es/tarifas-luz-gas"
     }
   ],
   "prices_format": "html",
@@ -63,12 +93,132 @@
       "url": "https://www.pepeenergy.com/tarifas-luz",
       "checked_at": "2026-12-18T12:35:00+01:00",
       "note": "Pepeenergy household tariffs: 'Tarifa Estable de Luz', 'Tarifa Potencia a precio de coste', 'Tarifa Variable de Luz'."
+    },
+    {
+      "url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Yoigo LUZ y GAS is a brand of the same company: 'Servicio Yoigo LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Yoigo LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.masmovilluzygas.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "MASMOVIL LUZ y GAS is a brand of the same company: 'Servicio MASMOVIL LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante MASMOVIL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.orangeenergia.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Orange Energía is a brand of the same company: 'Servicio Orange Energía prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante ORANGE ENERGIA o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.jazztelluzygas.com/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Jazztel LUZ y GAS is a brand of the same company: 'Servicio Jazztel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Jazztel luz y gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Euskaltel LUZ y GAS is a brand of the same company: 'Servicio Euskaltel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante EUSKALTEL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://luzegasr.gal/es/tarifas-luz-gas",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "luz e gas R is a brand of the same company: 'Servicio luz e gas R prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante R luz e gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Yoigo LUZ y GAS is a brand of the same company: 'Servicio Yoigo LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Yoigo LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.masmovilluzygas.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "MASMOVIL LUZ y GAS is a brand of the same company: 'Servicio MASMOVIL LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante MASMOVIL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.orangeenergia.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Orange Energía is a brand of the same company: 'Servicio Orange Energía prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante ORANGE ENERGIA o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.jazztelluzygas.com/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Jazztel LUZ y GAS is a brand of the same company: 'Servicio Jazztel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Jazztel luz y gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Euskaltel LUZ y GAS is a brand of the same company: 'Servicio Euskaltel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante EUSKALTEL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://luzegasr.gal/es/tarifas-luz-gas",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "luz e gas R is a brand of the same company: 'Servicio luz e gas R prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante R luz e gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Yoigo LUZ y GAS is a brand of the same company: 'Servicio Yoigo LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Yoigo LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.masmovilluzygas.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "MASMOVIL LUZ y GAS is a brand of the same company: 'Servicio MASMOVIL LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante MASMOVIL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.orangeenergia.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Orange Energía is a brand of the same company: 'Servicio Orange Energía prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante ORANGE ENERGIA o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.jazztelluzygas.com/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Jazztel LUZ y GAS is a brand of the same company: 'Servicio Jazztel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Jazztel luz y gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Euskaltel LUZ y GAS is a brand of the same company: 'Servicio Euskaltel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante EUSKALTEL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://luzegasr.gal/es/tarifas-luz-gas",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "luz e gas R is a brand of the same company: 'Servicio luz e gas R prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante R luz e gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Yoigo LUZ y GAS is a brand of the same company: 'Servicio Yoigo LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Yoigo LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.masmovilluzygas.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "MASMOVIL LUZ y GAS is a brand of the same company: 'Servicio MASMOVIL LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante MASMOVIL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.orangeenergia.es/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Orange Energía is a brand of the same company: 'Servicio Orange Energía prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante ORANGE ENERGIA o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
+    },
+    {
+      "url": "https://www.jazztelluzygas.com/tarifas-luz",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Jazztel LUZ y GAS is a brand of the same company: 'Servicio Jazztel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural del Grupo Endesa, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante Jazztel luz y gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Euskaltel LUZ y GAS is a brand of the same company: 'Servicio Euskaltel LUZ y GAS prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante EUSKALTEL LUZ Y GAS o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de LUZ'."
+    },
+    {
+      "url": "https://luzegasr.gal/es/tarifas-luz-gas",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "luz e gas R is a brand of the same company: 'Servicio luz e gas R prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante R luz e gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Brands Lucera and Pepeenergy. Pepeenergy: 'Servicio Pepeenergy prestado por Energía Colectiva, S.L. ... con CIF B98670003'.",
-  "checked_at": "2026-12-18T12:35:00+01:00",
+  "conditions": "Brands Lucera, Pepeenergy, Yoigo LUZ y GAS, MASMOVIL LUZ y GAS, Orange Energía, Jazztel LUZ y GAS, Euskaltel LUZ y GAS and luz e gas R. Each brand's website states that its service is provided by Energía Colectiva, S.L., CIF B98670003.",
+  "checked_at": "2026-12-18T12:55:00+01:00",
   "requests": 3
 }
