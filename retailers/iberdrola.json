@@ -23,27 +23,32 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://www.iberdrola.es/luz",
+  "prices_url": "https://www.iberdrola.es/luz/tarifas",
   "prices_format": "html",
   "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.iberdrola.es/luz",
+  "evidence_url": "https://www.iberdrola.es/luz/tarifas",
   "evidence": [
     {
-      "url": "https://www.iberdrola.es/luz",
-      "note": "'Tarifas y Planes de Luz Iberdrola': Plan Online, Plan Súper Tranquilidad, Plan Online 3 Periodos, Plan Volver...; e.g. 'Precio de energía: Las 24 horas del día · Precio sin descuento (sin impuestos): 0.219867 €/kWh'."
+      "url": "https://www.iberdrola.es/luz/tarifas",
+      "note": "'Tarifas y Planes de Luz Iberdrola': Plan Online, Plan Online 3 Periodos, Plan Estable, Plan Estable Mi Iberdrola, Plan Súper Tranquilidad, Plan Más Ahorro, Plan Ahorro Inteligente, Plan Solar, Plan Recarga Inteligente, Plan Volver. https://www.iberdrola.es/luz redirects to this catalogue."
+    },
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-online",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "note": "Household plan page: 'con el precio de la energía en €/kWh (precio sin impuestos)'; prices shown without and with taxes."
     },
     {
       "url": "https://www.iberdrola.es/",
-      "note": "Home page 'Tarifas y ofertas de luz, gas y electricidad - Iberdrola', 'Planes de luz que se adaptan al ritmo de tu hogar'. With curl from the box it returns 403 (Akamai 'Access Denied'); read with the web reader."
+      "note": "Home page 'Tarifas y ofertas de luz, gas y electricidad - Iberdrola', 'Planes de luz que se adaptan al ritmo de tu hogar'."
     },
     {
       "url": "https://www.iberdrola.es/empresas",
       "checked_at": "2026-12-16T12:16:26+01:00",
-      "note": "segments: home page 'La compañía energética líder para hogares'; /empresas 'Ofertas de luz, electricidad y gas para empresas'. Read with the web reader on 2026-12-16 (the saved page was a 403)."
+      "note": "segments: home page 'La compañía energética líder para hogares'; /empresas 'Ofertas de luz, electricidad y gas para empresas'."
     }
   ],
-  "conditions": "Prices shown without and with taxes (selector). The website blocks curl requests (403) but is readable with other readers.",
-  "checked_at": "2026-12-16T12:16:26+01:00",
+  "conditions": "Prices shown without and with taxes ('Incluir impuestos' switch, off by default). Household tariffs are published on https://www.iberdrola.es/luz/tarifas.",
+  "checked_at": "2026-12-18T10:45:00+01:00",
   "requests": 8,
   "membership_required": null,
   "service_area": null,
