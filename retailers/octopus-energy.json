@@ -50,7 +50,7 @@
       "note": "segments: 'Tarifas de Luz: Ofertas para tu hogar'; menu 'Empresas | Tarifas de luz para empresas'."
     }
   ],
-  "conditions": "The page shows 'Con impuestos' in the default view; there is an option to toggle with/without VAT. 1-year lock-in on Octopus Relax Dúo.",
+  "conditions": "The page has a 'Con impuestos' toggle that is off by default (default displayed prices exclude taxes). 1-year lock-in on Octopus Relax Dúo.",
   "checked_at": "2026-12-16T12:16:26+01:00",
   "requests": 2,
   "membership_required": null,

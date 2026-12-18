@@ -23,12 +23,23 @@
   "power_pass_through": null,
   "taxes": {
     "prices_include_taxes": "selectable",
-    "includes_vat": null,
-    "includes_electricity_tax": null,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
     "vat_rate_percent": null,
     "electricity_tax_rate_percent": null,
     "tax_territory": null,
-    "ex_tax": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_month",
+        "p1": 2.28,
+        "p2": 0.06
+      }
+    },
     "derived": false,
     "rates_version": null
   },
@@ -38,7 +49,7 @@
       "kind": "management_fee",
       "amount": 0.123,
       "unit": "eur_day",
-      "includes_taxes": null,
+      "includes_taxes": false,
       "optional": null,
       "condition": null
     }
@@ -81,9 +92,27 @@
     "conditions": null,
     "evidence_url": null
   },
-  "extras": [],
+  "extras": [
+    {
+      "name": "Intelligent Octopus Go",
+      "kind": "ev",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": false,
+        "text": "EV charging add-on: 0.07 EUR/kWh solar hours (12:00-17:00), 0.13 EUR/kWh non-solar hours (17:00-12:00)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://octopusenergy.es/tarifa-intelligent-go",
+        "quote": "Requires a compatible electric vehicle and charger; applies to EV charging without changing the household consumption tariff ('Sin afectar al precio del consumo de tu casa')."
+      }
+    }
+  ],
   "bundle": null,
-  "conditions": "Price page has a 'Con impuestos' toggle; the page does not state whether the values shown include taxes. Power '*Precio calculado para 30 días'.",
+  "conditions": "Price page has a 'Con impuestos' toggle that is off by default; stored prices exclude taxes. Power '*Precio calculado para 30 días'.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
@@ -105,6 +134,14 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://octopusenergy.es/tarifa-intelligent-go",
+      "checked_at": "2026-12-16T14:52:20+01:00",
+      "quote": "'Sin afectar al precio del consumo de tu casa'",
+      "fields": [
+        "/extras"
       ]
     }
   ]
