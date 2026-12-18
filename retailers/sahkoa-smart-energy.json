@@ -25,50 +25,38 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
+  "sells_to_households": "no",
+  "unclear_reason": null,
+  "segments": [
+    "businesses"
+  ],
   "prices_url": null,
   "prices_format": "none",
   "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.sahkoa.es/",
+  "evidence_url": "https://es.met.com/es/about-us/about-our-company/",
   "evidence": [
     {
       "url": "https://www.sahkoa.es/",
-      "note": "The census website does not load: curl fails (https/http, with and without www) and the web reader returns 500/502. Search by name only returns business directories."
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "The census website sahkoa.es does not respond."
+    },
+    {
+      "url": "https://es.met.com/es/about-us/about-our-company/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "MET Group Spain company page: 'MET SERVICIOS ENERGÉTICOS, S.L es una sociedad dedicada a la comercialización de energía eléctrica en el mercado español, cuya actividad principal consiste en el suministro de electricidad a clientes empresariales e industriales.' 'CIF: B75475038'."
+    },
+    {
+      "url": "https://metservicios.com/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "note": "metservicios.com, the email domain of MET SERVICIOS ENERGÉTICOS, S.L., redirects to the MET Energía España website es.met.com/es."
     },
     {
       "url": "https://www.sahkoa.es/",
-      "checked_at": "2026-12-16T12:25:49+01:00",
-      "note": "segments: nothing found; the website does not load."
-    },
-    {
-      "url": "http://www.sahkoa.es/",
-      "checked_at": "2026-12-16T14:25:56+01:00",
-      "note": "Website check on 2026-12-16 (2026-12-16T14:25:56+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response."
-    },
-    {
-      "url": "http://www.sahkoa.es/",
       "checked_at": "2026-12-18T06:33:12+01:00",
-      "note": "Census 2026-12-18: company name changed from 'SAHKOA SMART ENERGY, S.L.' to 'MET SERVICIOS ENERGETICOS, S.L.'; NIF B75475038 and census website http://www.sahkoa.es/ unchanged. robots.txt of the census website: the server closed the connection without sending a response (robots unreachable), so the site is treated as disallowed today and the homepage was not requested."
-    },
-    {
-      "url": "https://www.sahkoa.es/",
-      "checked_at": "2026-12-18T06:33:19+01:00",
-      "note": "robots.txt over HTTPS: TLS connection closed during the handshake (EOF occurred in violation of protocol); not a certificate validation error. robots unreachable, site treated as disallowed today."
-    },
-    {
-      "url": "http://sahkoa.es/",
-      "checked_at": "2026-12-18T06:33:28+01:00",
-      "note": "robots.txt of the apex domain: the server closed the connection without sending a response (robots unreachable), site treated as disallowed today."
-    },
-    {
-      "url": "https://sahkoa.es/",
-      "checked_at": "2026-12-18T06:33:32+01:00",
-      "note": "robots.txt of the apex domain over HTTPS: TLS connection closed during the handshake (EOF occurred in violation of protocol); not a certificate validation error. robots unreachable, site treated as disallowed today. The new name could not be checked on the website or in a legal notice."
+      "note": "Census 2026-12-18: company name changed from 'SAHKOA SMART ENERGY, S.L.' to 'MET SERVICIOS ENERGETICOS, S.L.'; NIF B75475038 and census website http://www.sahkoa.es/ unchanged."
     }
   ],
-  "conditions": null,
+  "conditions": "Formerly SAHKOA SMART ENERGY, S.L.; renamed MET SERVICIOS ENERGETICOS, S.L. (B75475038), part of MET Group. The census website sahkoa.es does not respond. MET Group's Spain company page describes MET SERVICIOS ENERGÉTICOS, S.L. as supplying electricity mainly to business and industrial customers.",
   "checked_at": "2026-12-18T06:33:32+01:00",
   "requests": 11,
   "membership_required": null,
