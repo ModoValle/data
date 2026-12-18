@@ -30,7 +30,8 @@ const here = dirname(fileURLToPath(import.meta.url));
 export const PROCESS_PATTERNS = [
   ["daily check", /\bdaily[- ]checks?\b/i],
   ["recheck", /\bre-?check(ed|s|ing)?\b/i],
-  ["browser", /\bbrowsers?\b/i],
+  // "read with a browser" is allowed as a neutral description; other browser mentions are process text.
+  ["browser", /(?<!\bread with a )\bbrowsers?\b/i],
   ["team-internal", /\bteam[- ]internal\b/i],
   ["internal note", /\binternal notes?\b/i],
   ["curl", /\bcurl\b/i],
@@ -47,9 +48,15 @@ export const PROCESS_PATTERNS = [
   ["robots.txt", /\brobots\.txt\b/i],
   ["Cloudflare", /\bcloudflare\b/i],
   ["JavaScript", /\bjavascript\b/i],
-  ["TLS", /\bTLS\b/],
+  [
+    "TLS",
+    /\bTLS[\s_-]+(errors?|handshake|certificates?|connections?|failures?|alerts?)\b|\btls_(handshake|error|certificate)/i,
+  ],
   ["static HTML", /\bstatic (HTML|page|text)\b/i],
-  ["static HTML", /\bHTML\b/],
+  [
+    "HTML",
+    /(?<!\bembedded in the )\bHTML\b(?!\s+of\b)|\bstatic (HTML|page|text)\b/,
+  ],
   ["to be checked", /\bto be checked\b/i],
   ["page copy", /\bpage cop(y|ies)\b/i],
   ["CSV", /\bCSV\b/i],

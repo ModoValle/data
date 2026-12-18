@@ -249,6 +249,53 @@ describe("checked_at ordering and process text", () => {
     for (const p of phrases) assert.ok(findProcessText({ note: p }).length > 0, p);
   });
 
+  it("allows 'read with a browser' but blocks other browser mentions", () => {
+    for (const p of ["Page read with a browser 2026-12-18.", "Read with a browser on 2026-12-16."]) {
+      assert.deepEqual(findProcessText({ conditions: p }), [], p);
+    }
+    for (const p of [
+      "Browser visit",
+      "headless browser",
+      "The census website does not respond (curl, browser and web reader).",
+      "The website returns 403 to curl and to the browser.",
+      "rendered with a browser",
+      "Reviewed with a headless browser",
+    ]) {
+      assert.ok(findProcessText({ note: p }).some((f) => f.label === "browser" || f.label === "headless"), p);
+    }
+  });
+
+  it("allows descriptions of embedded page data but blocks diagnostic HTML and TLS wording", () => {
+    for (const p of [
+      "Period prices are in the price data embedded in the HTML of https://www.energianufri.com/es/tarifas-luz.",
+      "Prices embedded in the HTML of the tariff page.",
+    ]) {
+      assert.deepEqual(findProcessText({ conditions: p }), [], p);
+    }
+    assert.deepEqual(findProcessText({ prices_format: "html" }), []);
+    for (const p of [
+      "not in the static HTML",
+      "without any price in the HTML (0 symbols)",
+      "no text in the HTML",
+      "raw HTML",
+      "HTML body",
+      "HTML source",
+      "in the HTML response",
+    ]) {
+      assert.ok(findProcessText({ note: p }).some((f) => f.label === "HTML" || f.label === "static HTML"), p);
+    }
+    assert.deepEqual(findProcessText({ note: "TLS is mentioned" }), []);
+    for (const p of [
+      "TLS error",
+      "TLS handshake failed",
+      "TLS certificate not valid",
+      "TLS connection closed",
+      "tls_handshake_failure",
+    ]) {
+      assert.ok(findProcessText({ note: p }).some((f) => f.label === "TLS"), p);
+    }
+  });
+
   it("does not flag Spanish words or schema values", () => {
     assert.deepEqual(findProcessText({ note: "una retribución estable en forma de cuota fija" }), []);
     assert.deepEqual(findProcessText({ type: "not_published" }), []);
@@ -278,6 +325,6 @@ describe("changed files from git", () => {
 
 function legacyOf(id) {
   return retailer(id, {
-    evidence: [{ url: "https://example.com/", checked_at: "2026-12-16T15:00:00+01:00", note: "Read with a browser." }],
+    evidence: [{ url: "https://example.com/", checked_at: "2026-12-16T15:00:00+01:00", note: "Browser visit." }],
   });
 }
