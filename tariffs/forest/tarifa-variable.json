@@ -10,9 +10,9 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.28,
-    "p2": 0.25,
-    "p3": 0.23
+    "p1": 0.19,
+    "p2": 0.18,
+    "p3": 0.155
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -32,17 +32,7 @@
     "derived": false,
     "rates_version": null
   },
-  "fees": [
-    {
-      "name": "fixed fee",
-      "kind": "service_fee",
-      "amount": 8.99,
-      "unit": "eur_month",
-      "includes_taxes": null,
-      "optional": null,
-      "condition": null
-    }
-  ],
+  "fees": [],
   "flat_fee": null,
   "indexed": null,
   "price_notes": [
@@ -79,14 +69,15 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Cuota de gestión 8,99 €/mes'. 'Peajes y cargos incluidos. Impuestos aparte.' 'Sin permanencia'. Page has 'Sin impuestos / Con IVA 21 %' selector.",
+  "conditions": "'Cuota de gestión Sin cuota' (previously 'Cuota de gestión 8,99 €/mes'). 'Peajes y cargos incluidos. Impuestos aparte.' 'Sin permanencia'. Page has 'Sin impuestos / Con IVA 21 %' selector. Daily check 2026-12-18: energy prices changed from P1 0,280 / P2 0,250 / P3 0,230 €/kWh; power prices unchanged.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T16:00:09+01:00",
+  "checked_at": "2026-12-18T06:35:32+01:00",
   "not_published": [
     "/extras",
+    "/fees",
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
     "/valid_from",
@@ -101,6 +92,15 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.safe-forest.es/precios-1",
+      "checked_at": "2026-12-18T06:35:32+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/fees"
       ]
     }
   ]

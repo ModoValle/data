@@ -10,9 +10,9 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.250912,
-    "p2": 0.165234,
-    "p3": 0.130031
+    "p1": 0.242814,
+    "p2": 0.157962,
+    "p3": 0.123033
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -39,7 +39,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'Para puntos con una relación de consumo de 800 kWh por cada kW de potencia'. Listing shows 'desde 0,130 €/kWh'.",
+      "text": "'Para puntos con una relación de consumo de 800 kWh por cada kW de potencia'. Listing shows 'desde 0,123 €/kWh'.",
       "source_url": "https://www.energianufri.com/es/tarifas-luz"
     }
   ],
@@ -72,12 +72,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Period prices are on the home page https://www.energianufri.com/es, which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. 'Excedente solar + 0,04 €/kWh'.",
+  "conditions": "Period prices are on the home page https://www.energianufri.com/es, which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. 'Excedente solar + 0,04 €/kWh'. Daily check 2026-12-18: energy prices changed on https://www.energianufri.com/es. Previous stored values: p1 0.250912, p2 0.165234, p3 0.130031 €/kWh. Power prices unchanged.",
   "unusual": true,
   "unusual_reason": "price depends on the consumption profile: only for supplies with a consumption ratio of 800 kWh per kW of power",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T13:02:38+01:00",
+  "checked_at": "2026-12-18T06:34:55+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -107,6 +107,14 @@
         "/power_price/p1",
         "/surplus_compensation/price",
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.energianufri.com/es",
+      "checked_at": "2026-12-18T06:34:55+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh"
       ]
     }
   ]
