@@ -90,13 +90,14 @@
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
-  "valid_to": "2027-01-11",
+  "valid_to": null,
   "checked_at": "2026-12-18T18:20:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
     "/fees",
-    "/valid_from"
+    "/valid_from",
+    "/valid_to"
   ],
   "evidence": [
     {
@@ -119,7 +120,6 @@
       "quote": "Precio por kWh estable, sin subidas 12 meses. Sin permanencia en tu tarifa. ¡Ampliamos hasta el 11/01/2027 a las 10:00h!",
       "fields": [
         "/lock_in/permanence",
-        "/valid_to",
         "/conditions"
       ]
     }

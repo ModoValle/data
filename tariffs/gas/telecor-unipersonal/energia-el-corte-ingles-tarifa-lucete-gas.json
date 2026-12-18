@@ -1,0 +1,149 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "telecor-unipersonal",
+  "tariff_id": "energia-el-corte-ingles-tarifa-lucete-gas",
+  "brand": "Energía El Corte Inglés",
+  "name": "Tarifa Lúcete Gas",
+  "url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 0.070148,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 0.070148,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 0.192901,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 0.192901,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": {
+      "fixed_term": 0.520643,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 0.520643,
+        "variable_term_eur_kwh": null
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored fixed-term and service-fee numbers are published ex-tax; page includes an 'Incluir impuestos' toggle (RL.1 0.084879 EUR/day + 4.78 EUR/month; RL.2 0.233410 EUR/day + 5.99 EUR/month; RL.3 0.629978 EUR/day + 7.20 EUR/month)."
+  },
+  "fees": [
+    {
+      "name": "Cuota de servicio (RL.1)",
+      "kind": "management_fee",
+      "amount": 3.95,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Applies to RL.1 (< 5,000 kWh/year).",
+      "tax_regime": "vat_only"
+    },
+    {
+      "name": "Cuota de servicio (RL.2)",
+      "kind": "management_fee",
+      "amount": 4.95,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Applies to RL.2 (5,000 to 15,000 kWh/year).",
+      "tax_regime": "vat_only"
+    },
+    {
+      "name": "Cuota de servicio (RL.3)",
+      "kind": "management_fee",
+      "amount": 5.95,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Applies to RL.3 (15,000 to 50,000 kWh/year).",
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": 0,
+    "formula_text": "Gas supplied at wholesale market cost ('Precio de suministro de gas a coste') plus regulated fixed term and monthly service fee (3.95 EUR/month RL.1, 4.95 EUR/month RL.2, 5.95 EUR/month RL.3 ex-tax)."
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Tarjeta Regalo El Corte Inglés",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Welcome El Corte Inglés gift card per eligible energy contract according to published promotion terms.",
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/",
+        "quote": "Llévate una TARJETA REGALO por cada contrato."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff (RL.1, RL.2, RL.3) under the Energía El Corte Inglés brand (Telecor S.A. Unipersonal) at wholesale cost plus monthly service fee, with no lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/tolls/rl3/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Tarifa Lúcete Gas: Término fijo 0,070148 €/día (RL.1), 0,192901 €/día (RL.2), 0,520643 €/día (RL.3); Cuota de servicio 3,95 €/mes (RL.1), 4,95 €/mes (RL.2), 5,95 €/mes (RL.3) sin impuestos. Precio de suministro de gas a coste. Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl3/fixed_term",
+        "/fees",
+        "/indexed/formula_text",
+        "/lock_in/permanence",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

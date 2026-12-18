@@ -42,13 +42,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.audaxenergy.es/es/tarifas/hogar/gas-natural/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.audaxenergy.es/es/tarifas/hogar/gas-natural/"
   },
   "service_area": null,
   "membership_required": null,
@@ -86,8 +89,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 654, 'AUDAX RENOVABLES, S.A.', NIF A62338827; Estado blank (active)."
+    },
+    {
+      "url": "https://www.audaxenergy.es/es/tarifas/hogar/gas-natural/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "note": "Markets household natural gas tariffs (RL.1–RL.3) on https://www.audaxenergy.es/es/gas/gas-hogar/ and https://www.audaxenergy.es/es/tarifas/hogar/gas-natural/, but publishes no public rates; quotes require submitting a bill or contact form."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:45:00+01:00",
   "requests": 12
 }

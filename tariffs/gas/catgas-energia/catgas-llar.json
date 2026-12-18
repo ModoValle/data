@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "catgas-energia",
+  "tariff_id": "catgas-llar",
+  "name": "Tarifes Catgas Llar",
+  "url": "https://catgas.cat/tarifes-catgas-llar/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.95,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1329,
+      "ex_tax": {
+        "fixed_term": 5.95,
+        "variable_term_eur_kwh": 0.1329
+      }
+    },
+    "rl2": {
+      "fixed_term": 11.33,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1308,
+      "ex_tax": {
+        "fixed_term": 11.33,
+        "variable_term_eur_kwh": 0.1308
+      }
+    },
+    "rl3": {
+      "fixed_term": 26.8,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1274,
+      "ex_tax": {
+        "fixed_term": 26.8,
+        "variable_term_eur_kwh": 0.1274
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published ex-tax; page also displays '+IVA 21%' figures (RL.1 7.20 EUR/month, 0.1609 EUR/kWh; RL.2 13.71 EUR/month, 0.1583 EUR/kWh; RL.3 32.43 EUR/month, 0.1542 EUR/kWh)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff (RL.1, RL.2, RL.3) published by Catgas Energia.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/lock_in/permanence",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://catgas.cat/tarifes-catgas-llar/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "RL.1: 5,95 € terme fix mensual (+IVA 21%: 7,20 €), 0,1329 € per kWh (+IVA 21%: 0,1609 €/kWh); RL.2: 11,33 € terme fix mensual, 0,1308 € per kWh; RL.3: 26,80 € terme fix mensual, 0,1274 € per kWh.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

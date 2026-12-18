@@ -1,0 +1,115 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "geo-alternativa",
+  "tariff_id": "tarifa-gas-mercado",
+  "name": "Tarifa Gas Mercado",
+  "url": "https://www.mipodo.com/tarifas-gas/mercado",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 8.13,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 8.13,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 11.87,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 11.87,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": {
+      "fixed_term": 21.84,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 21.84,
+        "variable_term_eur_kwh": null
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Prices published ex-tax ('Precios sin impuestos')."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Monthly-updated indexed formula: Coste Energía = PMG x (1 + PE + TM + 2%); Término Variable = PA x (1 + PE) + AL + (CCG + PD) x (1 + TM) + CPS + FNE. Published retail margin (Margen de comercialización / CCG, ex-tax): RL.1 0.035 EUR/kWh, RL.2 0.015 EUR/kWh, RL.3 0.007 EUR/kWh."
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/indexed/margin_eur_kwh",
+      "kind": "other",
+      "text": "Retail commercialization margin (ex-tax) varies by access toll: RL.1 0.035 EUR/kWh, RL.2 0.015 EUR/kWh, RL.3 0.007 EUR/kWh.",
+      "source_url": "https://www.mipodo.com/tarifas-gas/mercado"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff (RL.1, RL.2, RL.3) with monthly-updated wholesale formula, tiered retail margins, and no lock-in for online contracts.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/tolls/rl3/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.mipodo.com/tarifas-gas/mercado",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Tarifa Gas Mercado: RL.1 Término Fijo 8.13 €/mes, Margen de comercialización 0.035 €/kWh; RL.2 11.87 €/mes, 0.015 €/kWh; RL.3 21.84 €/mes, 0.007 €/kWh. Precios sin impuestos.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl3/fixed_term",
+        "/indexed/formula_text",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.mipodo.com/condiciones-particulares-de-los-productos/tarifa-a-precio-variable-de-mercado-gas",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Coste Energía = PMG x (1+ PE +TM + 2%); Término Variable = PA x (1+PE) + AL + (CCG+PD) x (1+TM) + CPS +FNE. Las tarifas contratadas online no están sujetas a un periodo de permanencia.",
+      "fields": [
+        "/indexed/formula_text",
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}
