@@ -41,13 +41,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "communities"
+    ],
+    "prices_url": "https://www.basercor.es/es/gas/tur-gas/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.basercor.es/es/gas/tur-gas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -76,8 +79,18 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 60, 'BASER COMERCIALIZADORA DE REFERENCIA, S.A', NIF A74251836; Estado blank (active); no activity start date published."
+    },
+    {
+      "url": "https://www.basercor.es/es/gas/tur-gas/",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas: reference retailer (comercializadora de referencia) offering the regulated gas TUR. 'Baser: Comercializadora regulada de luz y gas'; gas TUR page 'TUR': 'Los precios de la TUR para hogares (RL.1 a RL.3), se renuevan trimestralmente y se publican en el BOE, las tarifas vigentes desde el 1 de octubre de 2026 son:' RL.1 3,83 €/mes, 0,05252590 €/kWh; RL.2 8,17 €/mes, 0,05042762 €/kWh; RL.3 19,32 €/mes, 0,04698799 €/kWh, without taxes."
+    },
+    {
+      "url": "https://www.basercor.es/es/gas/tur-gas/",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas segments: households (TUR for homes, RL.1 to RL.3) and communities of owners ('Se permite contratar la tarifa TUR de gas para comunidades , también conocida como TUR de Ahorro vecinal', RL.4 to RL.8)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T17:56:00+01:00",
   "requests": 2
 }

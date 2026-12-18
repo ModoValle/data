@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energia-xxi",
+  "tariff_id": "tur",
+  "name": "TUR",
+  "url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "regulated_tur",
+  "effective_from": "2026-10-01",
+  "effective_until": "2026-12-31",
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.83,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0525259,
+      "ex_tax": {
+        "fixed_term": 3.83,
+        "variable_term_eur_kwh": 0.0525259
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.17,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.05042762,
+      "ex_tax": {
+        "fixed_term": 8.17,
+        "variable_term_eur_kwh": 0.05042762
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.32,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.04698799,
+      "ex_tax": {
+        "fixed_term": 19.32,
+        "variable_term_eur_kwh": 0.04698799
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": null,
+    "derived": false,
+    "rates_version": null,
+    "note": "The TUR gas page publishes prices with taxes included ('Precios con impuestos incluidos (IVA 21% e impuesto de hidrocarburos)'); the TUR Vecinal page publishes the same TUR.1 to TUR.3 prices without taxes. Stored numbers are the prices without taxes."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Prices with taxes published on the TUR gas page: TUR1 4,634300 €/mes and 0,066387 €/kWh; TUR2 9,885700 €/mes and 0,063848 €/kWh; TUR3 23,377200 €/mes and 0,059686 €/kWh. The TUR Vecinal (communities of owners) page publishes prices without taxes for TUR.1 to TUR.11, 'Precios aplicables a partir del 30/09/2026': TUR.1 3,83 (€/cliente)/mes and 5,252590 cts/kWh; TUR.2 8,17 and 5,042762; TUR.3 19,32 and 4,698799; TUR.4 54,82 and 5,013845.",
+      "source_url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas/tur-de-gas-comunidades-propietarios"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Regulated last resort tariff (TUR), offered as TUR1, TUR2 and TUR3. 'La tarifa TUR de gas no tiene permanencia. Si bien la duración del contrato es de 1 año, y este se prorroga automáticamente por periodos de 1 año, puedes cambiar de tarifa y de compañía cuando quieras, sin ninguna penalización.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T17:56:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Modalidades de la tarifa TUR': 'TUR1', 'TUR2', 'TUR3', 'TUR Vecinal'; 'Precios de la tarifa TUR ... En la siguiente tabla puedes ver los precios vigentes:' TUR1 'Menor o igual a 5.000 kWh/año' 4,634300 €/mes, 0,066387 €/kWh; TUR2 'Mayor a 5.000 y menor o igual a 15.000 kWh/año' 9,885700, 0,063848; TUR3 'Mayor a 15.000 y menor o igual a 50.000 kWh/año' 23,377200, 0,059686; 'Precios con impuestos incluidos (IVA 21% e impuesto de hidrocarburos).'",
+      "fields": [
+        "/name",
+        "/url",
+        "/segment",
+        "/status",
+        "/pricing_type",
+        "/tolls/rl1",
+        "/tolls/rl2",
+        "/tolls/rl3",
+        "/taxes/prices_include_taxes",
+        "/taxes/includes_vat",
+        "/taxes/includes_hydrocarbon_tax",
+        "/taxes/vat_rate_percent"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'La tarifa TUR de gas no tiene permanencia. Si bien la duración del contrato es de 1 año, y este se prorroga automáticamente por periodos de 1 año, puedes cambiar de tarifa y de compañía cuando quieras, sin ninguna penalización.'",
+      "fields": [
+        "/lock_in/permanence",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas/tur-de-gas-comunidades-propietarios",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Precios aplicables a partir del 30/09/2026 publicados en la Resolución de 30 de septiembre, de la Dirección General de Política Energética y Minas'; 'Tarifas y precios (no incluyen impuestos)': TUR.1 'consumo ≤ 5.000 kWh/año' 3,83, 5,252590; TUR.2 '5.000 kWh/año < consumo ≤ 15.000 kWh/año' 8,17, 5,042762; TUR.3 '15.000 kWh/año < consumo ≤ 50.000 kWh/año' 19,32, 4,698799.",
+      "fields": [
+        "/tolls/rl1/ex_tax",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3/ex_tax",
+        "/taxes/prices_include_taxes",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural (BOE-A-2026-20389, BOE núm. 243, 01/10/2026): 'Los precios sin impuestos de la tarifa de último recurso de gas natural en vigor desde las cero horas del día 1 de octubre de 2026, son los indicados a continuación'; TUR.1 3,83 (€/cliente)/mes, 5,252590 cent/kWh; TUR.2 8,17, 5,042762; TUR.3 19,32, 4,698799. 'La presente resolución surtirá efectos el 1 de octubre de 2026.'",
+      "fields": [
+        "/effective_from",
+        "/effective_until",
+        "/tolls/rl1/ex_tax",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3/ex_tax"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026 (BOE-A-2026-20389), apartado quinto: 'La deuda media unitaria acumulada, antes de impuestos, referida en el artículo 1.8 del Real Decreto-ley 25/2026, de 29 de septiembre, será de 2,051412 cent/kWh.' Customers leaving the TUR before 1 January 2027 are charged this amount times the energy billed since 1 October 2026 (or since contracting, if later), plus the financial cost.",
+      "fields": [
+        "/effective_until"
+      ]
+    }
+  ]
+}
