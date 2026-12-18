@@ -3,29 +3,36 @@
   "id": "smartestenergy",
   "name": "SMARTESTENERGY LIMITED",
   "tax_id": "GB773846584",
-  "census_entries": [
-    {
-      "code": "R2-1114",
-      "status": "active",
-      "registered_at": "2025-07-14",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.smartestenergy.com",
   "website": "https://uk.smartestenergy.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://uk.smartestenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1114",
+        "status": "active",
+        "registered_at": "2025-07-14",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.smartestenergy.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://uk.smartestenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "British supplier for businesses.",
   "evidence": [
     {
       "url": "https://uk.smartestenergy.com/",
@@ -37,10 +44,6 @@
       "note": "segments: 'Large business | Small business'."
     }
   ],
-  "conditions": "British supplier for businesses.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 1,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 1
 }

@@ -3,36 +3,43 @@
   "id": "aracan-energia",
   "name": "ARACAN ENERGIA S.L.",
   "tax_id": "B65519647",
-  "census_entries": [
-    {
-      "code": "R2-413",
-      "status": "active",
-      "registered_at": "2011-05-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "aracanenergia.es",
   "website": "https://aracanenergia.es/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://aracanenergia.es/tarifas.php",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://aracanenergia.es/tarifas.php",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-413",
+        "status": "active",
+        "registered_at": "2011-05-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "aracanenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://aracanenergia.es/tarifas.php",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://aracanenergia.es/tarifas.php"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://aracanenergia.es/tarifas.php",
@@ -48,10 +55,6 @@
       "note": "segments: 'Tarifas para empresas y particulares'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

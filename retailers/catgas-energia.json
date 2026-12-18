@@ -3,30 +3,37 @@
   "id": "catgas-energia",
   "name": "CATGAS ENERGIA SA",
   "tax_id": "A61293387",
-  "census_entries": [
-    {
-      "code": "R2-599",
-      "status": "active",
-      "registered_at": "2015-09-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.catgas.cat",
   "website": "https://catgas.cat/",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://catgas.cat/tarifes-catllum-llar/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://catgas.cat/tarifes-catllum-llar/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-599",
+        "status": "active",
+        "registered_at": "2015-09-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.catgas.cat",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://catgas.cat/tarifes-catllum-llar/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://catgas.cat/tarifes-catllum-llar/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://catgas.cat/tarifes-catllum-llar/",
@@ -38,10 +45,6 @@
       "note": "segments: 'contractes domèstics'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

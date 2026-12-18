@@ -3,35 +3,42 @@
   "id": "power-solar",
   "name": "POWER SOLAR TRADE SL",
   "tax_id": "B16735326",
-  "census_entries": [
-    {
-      "code": "R2-1029",
-      "status": "active",
-      "registered_at": "2024-04-08",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://powersolarsl.com/",
   "website": "https://powersolarsl.com/",
-  "scope": [
-    "P",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://powersolarsl.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1029",
+        "status": "active",
+        "registered_at": "2024-04-08",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://powersolarsl.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://powersolarsl.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Sells to households with an indexed tariff without publishing the margin.",
   "evidence": [
     {
       "url": "https://powersolarsl.com/",
@@ -43,10 +50,6 @@
       "note": "segments: 'Tarifa Hogar' and 'Tarifa Empresa'."
     }
   ],
-  "conditions": "Sells to households with an indexed tariff without publishing the margin.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 6,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 6
 }

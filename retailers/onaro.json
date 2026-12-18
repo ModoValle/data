@@ -3,30 +3,39 @@
   "id": "onaro",
   "name": "MERKAOÑA, S.L.",
   "tax_id": "B20795860",
-  "census_entries": [
-    {
-      "code": "R2-1140",
-      "status": "active",
-      "registered_at": "2026-03-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.onaro.eus",
   "website": "https://onaro.eus/",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1140",
+        "status": "active",
+        "registered_at": "2026-03-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.onaro.eus",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://onaro.eus/argindarra/tarifak/2-0td/"
+  },
+  "gas": null,
+  "service_area": [
+    "Oñati"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://onaro.eus/argindarra/tarifak/2-0td/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://onaro.eus/argindarra/tarifak/2-0td/",
@@ -47,12 +56,6 @@
       "note": "service_area: 'Si no soy de Oñati, ¿puedo contratar Onaro? No. Onaro ofrece servicios de electricidad y telecomunicaciones de Oñati. Es un proyecto orientado al pueblo de Oñati.'"
     }
   ],
-  "conditions": null,
   "checked_at": "2026-12-16T14:01:36+01:00",
-  "requests": 6,
-  "membership_required": null,
-  "service_area": [
-    "Oñati"
-  ],
-  "accepting_new_customers": null
+  "requests": 6
 }

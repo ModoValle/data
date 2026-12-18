@@ -3,32 +3,35 @@
   "id": "societat-municipal-distribuidora-electrica-de-llavorsi",
   "name": "SOCIETAT MUNICIPAL DISTRIBUIDORA ELÈCTRICA DE LLAVORSÍ S.L.",
   "tax_id": "B25479346",
-  "census_entries": [
-    {
-      "code": "R2-347",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2016-12-01"
-    }
-  ],
-  "census_website": "www.llavorsi.cat",
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-347",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2016-12-01"
+      }
+    ],
+    "census_website": "www.llavorsi.cat",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

@@ -3,31 +3,38 @@
   "id": "quantum-lux-6-4",
   "name": "QUANTUM LUX 6.4, S.L.",
   "tax_id": "B09922733",
-  "census_entries": [
-    {
-      "code": "R2-959",
-      "status": "active",
-      "registered_at": "2023-02-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "Quantiumlux.com",
   "website": "https://quantiumlux.com/",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://quantiumlux.com/energia/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://quantiumlux.com/energia/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-959",
+        "status": "active",
+        "registered_at": "2023-02-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "Quantiumlux.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://quantiumlux.com/energia/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://quantiumlux.com/energia/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://quantiumlux.com/energia/",
@@ -44,10 +51,6 @@
       "note": "Household fixed tariff 'PLAN CONSTANTE 2.0TD': energy 0.175252 EUR/kWh, power 27,97 EUR/kW/year in P1 and P2, without electricity tax and VAT."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }

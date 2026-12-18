@@ -3,40 +3,43 @@
   "id": "energy-diagonal-dos",
   "name": "ENERGY DIAGONAL DOS, S.L.",
   "tax_id": "B72435449",
-  "census_entries": [
-    {
-      "code": "R2-957",
-      "status": "deregistered",
-      "registered_at": "2023-02-10",
-      "deregistered_at": "2025-04-09"
-    }
-  ],
-  "census_website": "http://www.energydiagonal.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "CE",
-    "ML",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-957",
+        "status": "deregistered",
+        "registered_at": "2023-02-10",
+        "deregistered_at": "2025-04-09"
+      }
+    ],
+    "census_website": "http://www.energydiagonal.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

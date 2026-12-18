@@ -3,38 +3,41 @@
   "id": "orus-energia",
   "name": "ORUS ENERGÍA, S.L. (EXTINGUIDA)",
   "tax_id": "B64885064",
-  "census_entries": [
-    {
-      "code": "R2-339",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2013-03-18"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-339",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2013-03-18"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

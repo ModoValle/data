@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "my-energia-oner",
+  "tariff_id": "tarifa-valor",
+  "name": "TARIFA VALOR",
+  "url": "https://voltiva.energy/tarifas-luz-hogar/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.0841,
+    "p2": 0.0102
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": 0.01,
+    "formula_text": "margin: 0.01 EUR/kWh | 'Calcularemos el precio de la energía de cada periodo de facturación horariamente en función de la tarifa de acceso que corresponda al punto de suministro y a lo que marca el mercado electrico'. Average prices in November 2026: Valle 0,239, Llano 0,274, Punta 0,345 €/kWh."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Calcularemos el precio de la energía de cada periodo de facturación horariamente en función de la tarifa de acceso que corresponda al punto de suministro y a lo que marca el mercado electrico'. Average prices in November 2026: Valle 0,239, Llano 0,274, Punta 0,345 €/kWh.",
+      "source_url": "https://voltiva.energy/tarifas-luz-hogar/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": 3.9,
+        "unit": "eur_month",
+        "text": "3.9 EUR/month"
+      },
+      "expiry": "'sin límite y sin caducidad'",
+      "conditions": "'compensa tus excedentes de todos los términos y en segundas viviendas'",
+      "availability": {
+        "mode": "addon",
+        "cost_text": "3.9 EUR/month",
+        "tariffs": null
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Brand Voltiva Energy. Prices have a 'ver con impuestos' option; figures shown by default taken as without taxes. 'Sin permanencia'. Power unit printed as '€/kWdía'. 'Coste del servicio: 0,01 €/kWh'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:02:11+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://voltiva.energy/tarifas-luz-hogar/",
+      "checked_at": "2026-12-16T16:02:11+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

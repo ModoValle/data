@@ -3,29 +3,36 @@
   "id": "ayluz-comercializadora-electrica",
   "name": "AYLUZ COMERCIALIZADORA ELECTRICA S.L",
   "tax_id": "B73852972",
-  "census_entries": [
-    {
-      "code": "R2-556",
-      "status": "active",
-      "registered_at": "2015-03-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.ayluz.com",
   "website": "https://www.ayluz.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.ayluz.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-556",
+        "status": "active",
+        "registered_at": "2015-03-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.ayluz.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.ayluz.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.ayluz.com/",
@@ -37,10 +44,6 @@
       "note": "segments: business and industrial sector."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 3
 }

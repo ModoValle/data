@@ -3,36 +3,45 @@
   "id": "aeq-energia-wind-to-market",
   "name": "WIND TO MARKET, S.A.",
   "tax_id": "A84000884",
-  "census_entries": [
-    {
-      "code": "R2-248",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.aeqenergia.com",
   "website": "https://www.aeqenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-248",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.aeqenergia.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses",
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.aeqenergia.com/"
+  },
+  "gas": null,
+  "service_area": [
+    "todo el territorio nacional excepto Ceuta y Melilla"
   ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses",
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.aeqenergia.com/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Different entity from AEQ W2M (aeq-energia, R2-1093), with a different NIF; same website.",
   "evidence": [
     {
       "url": "https://www.aeqenergia.com/",
@@ -49,12 +58,6 @@
       "note": "service_area: 'Trabajamos en todo el territorio nacional (*excepto Ceuta y Melilla).'"
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "todo el territorio nacional excepto Ceuta y Melilla"
-  ],
-  "accepting_new_customers": null,
-  "conditions": "Different entity from AEQ W2M (aeq-energia, R2-1093), with a different NIF; same website.",
   "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 1
 }

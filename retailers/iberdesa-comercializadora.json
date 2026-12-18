@@ -3,35 +3,42 @@
   "id": "iberdesa-comercializadora",
   "name": "IBERDESA COMERCIALIZADORA SL",
   "tax_id": "B90393497",
-  "census_entries": [
-    {
-      "code": "R2-782",
-      "status": "active",
-      "registered_at": "2019-11-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "http://iberdesacomercializadora.es/",
   "website": "http://iberdesacomercializadora.es/",
-  "scope": [
-    "P",
-    "SB",
-    "ML",
-    "CE",
-    "HI",
-    "PA",
-    "GC",
-    "FL",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "http://iberdesacomercializadora.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "ML",
+      "CE",
+      "HI",
+      "PA",
+      "GC",
+      "FL",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-782",
+        "status": "active",
+        "registered_at": "2019-11-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "http://iberdesacomercializadora.es/",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "http://iberdesacomercializadora.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "http://iberdesacomercializadora.es/",
@@ -52,10 +59,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:25:24+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:25:24+01:00",
   "requests": 16
 }

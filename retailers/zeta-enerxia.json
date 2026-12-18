@@ -3,36 +3,43 @@
   "id": "zeta-enerxia",
   "name": "ZETA ENERXÍA GALEGA, S.L.",
   "tax_id": "B70785100",
-  "census_entries": [
-    {
-      "code": "R2-1033",
-      "status": "active",
-      "registered_at": "2024-06-07",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.zetaenerxia.com/",
   "website": "https://www.zetaenerxia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1033",
+        "status": "active",
+        "registered_at": "2024-06-07",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.zetaenerxia.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.zetaenerxia.com/preguntas-frecuentes/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.zetaenerxia.com/preguntas-frecuentes/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16: indexed with margin published only as a range (15-20 %) on the market price; power published at the BOE price. Classified no_public_prices because a range is not a price.",
   "evidence": [
     {
       "url": "https://www.zetaenerxia.com/tarifas-fogares/",
@@ -48,10 +55,6 @@
       "note": "segments: Tarifas menu 'Fogares | Empresas | Gran Consumidor'."
     }
   ],
-  "conditions": "Second review 2026-12-16: indexed with margin published only as a range (15-20 %) on the market price; power published at the BOE price. Classified no_public_prices because a range is not a price.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 5,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 5
 }

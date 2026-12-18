@@ -3,38 +3,41 @@
   "id": "insignia-energia",
   "name": "INSIGNIA ENERGIA SL",
   "tax_id": "B76615970",
-  "census_entries": [
-    {
-      "code": "R2-495",
-      "status": "deregistered",
-      "registered_at": "2013-12-26",
-      "deregistered_at": "2022-07-28"
-    }
-  ],
-  "census_website": "insigniaenergia.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-495",
+        "status": "deregistered",
+        "registered_at": "2013-12-26",
+        "deregistered_at": "2022-07-28"
+      }
+    ],
+    "census_website": "insigniaenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

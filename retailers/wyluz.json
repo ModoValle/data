@@ -3,36 +3,43 @@
   "id": "wyluz",
   "name": "GESTION INTEGRAL COMUNIDADES ENERGETICA EUROPA, S.L.",
   "tax_id": "B21947171",
-  "census_entries": [
-    {
-      "code": "R2-1137",
-      "status": "active",
-      "registered_at": "2026-02-24",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://wyluz.es/",
   "website": "https://wyluz.es/",
-  "scope": [
-    "P",
-    "FL",
-    "CG",
-    "HI",
-    "PA",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://wyluz.es/hogar",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "CG",
+      "HI",
+      "PA",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1137",
+        "status": "active",
+        "registered_at": "2026-02-24",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://wyluz.es/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://wyluz.es/hogar"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "The legal name mentions energy communities, but the website offers supply to homes and businesses.",
   "evidence": [
     {
       "url": "https://wyluz.es/hogar",
@@ -44,10 +51,6 @@
       "note": "segments: menu 'Empresas y Autónomos | Hogar'."
     }
   ],
-  "conditions": "The legal name mentions energy communities, but the website offers supply to homes and businesses.",
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

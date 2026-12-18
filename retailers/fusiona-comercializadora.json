@@ -3,33 +3,36 @@
   "id": "fusiona-comercializadora",
   "name": "FUSIONA COMERCIALIZADORA SA",
   "tax_id": "A87414934",
-  "census_entries": [
-    {
-      "code": "R2-616",
-      "status": "deregistered",
-      "registered_at": "2016-03-22",
-      "deregistered_at": "2022-04-20"
-    }
-  ],
-  "census_website": "www.fusionasoluciones.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-616",
+        "status": "deregistered",
+        "registered_at": "2016-03-22",
+        "deregistered_at": "2022-04-20"
+      }
+    ],
+    "census_website": "www.fusionasoluciones.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

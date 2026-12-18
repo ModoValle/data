@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "arsus-energia",
+  "tariff_id": "tarifas-a-medida",
+  "name": "Tarifas a medida",
+  "url": "https://arsusenergia.es/tarifa-personalizada/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": null,
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Con la tarifa personalizada ... Estudiamos tus necesidades para que tu tarifa sea la idónea.' No prices published; contact form only.",
+  "unusual": true,
+  "unusual_reason": "Not standalone: personalised tariff offered after a study; no prices published.",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:42:43+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/energy_price_unit",
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/pricing_type",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://arsusenergia.es/tarifa-personalizada/",
+      "checked_at": "2026-12-16T15:42:43+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

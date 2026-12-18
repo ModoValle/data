@@ -3,36 +3,43 @@
   "id": "ades-energia",
   "name": "ADES ENERGÍA JUSTA, S.L.",
   "tax_id": "B09633959",
-  "census_entries": [
-    {
-      "code": "R2-1036",
-      "status": "active",
-      "registered_at": "2024-05-17",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.ades.es",
   "website": "https://www.ades.es/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.ades.es/nuestras-tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1036",
+        "status": "active",
+        "registered_at": "2024-05-17",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.ades.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.ades.es/nuestras-tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Sells to private customers without published prices.",
   "evidence": [
     {
       "url": "https://www.ades.es/nuestras-tarifas/",
@@ -44,10 +51,6 @@
       "note": "segments: 'la opción que mejor se adapta a tu hogar o negocio'; 'tanto particulares como empresas pueden acceder'."
     }
   ],
-  "conditions": "Sells to private customers without published prices.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 4,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 4
 }

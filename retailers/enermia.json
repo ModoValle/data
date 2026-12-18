@@ -3,33 +3,40 @@
   "id": "enermia",
   "name": "ENERMIA COMERCIALIZADORA ELECTRICA, S.L.",
   "tax_id": "B72438104",
-  "census_entries": [
-    {
-      "code": "R2-1005",
-      "status": "active",
-      "registered_at": "2023-12-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.enermia.es",
   "website": "https://www.enermia.es",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.enermia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1005",
+        "status": "active",
+        "registered_at": "2023-12-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.enermia.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.enermia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, further attempts (https with -k returns 403, certificate of another domain; web reader 500/rejected). Search found no clear alternative website.",
   "evidence": [
     {
       "url": "https://www.enermia.es/",
@@ -46,10 +53,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:24:33+01:00): http_403_robots. robots.txt returned HTTP 403 (Apache) after the certificate check failed. TLS certificate not valid: wrong host: certificate CN=*.srv.cat (SAN *.srv.cat, srv.cat), does not cover www.enermia.es; robots.txt was read without certificate verification; the homepage was not requested because robots.txt returned 403."
     }
   ],
-  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, further attempts (https with -k returns 403, certificate of another domain; web reader 500/rejected). Search found no clear alternative website.",
   "checked_at": "2026-12-16T14:24:33+01:00",
-  "requests": 11,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 11
 }

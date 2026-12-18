@@ -1,0 +1,179 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "nosa-enerxia-soc-cooperativa-galega",
+  "tariff_id": "tarifa-indexada-2-0-tdi",
+  "name": "Tarifa indexada 2.0 TDI",
+  "url": "https://nosaenerxia.gal/es/tarifa/tarifa-indexada-de-200/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 28.43055,
+    "p2": 2.197588
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 28.43055,
+        "p2": 2.197588
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": 0.026,
+    "formula_text": "margin: 0.026 EUR/kWh | 'la energía tiene un precio variable, ya que cambia cada hora y cada día'. Page lists average prices by month and year."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'la energía tiene un precio variable, ya que cambia cada hora y cada día'. Page lists average prices by month and year.",
+      "source_url": "https://nosaenerxia.gal/es/tarifa/tarifa-indexada-de-200/"
+    },
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: Precio diario del mercado – Coste de gestión",
+      "source_url": "https://nosaenerxia.gal/es/tarifa/tarifa-indexada-de-200/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Bolsillo Virtual",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free"
+      },
+      "expiry": "'El saldo del Bolsillo Virtual vence a los 5 años desde el mes en el que se acumuló el saldo.'",
+      "conditions": "Applies to all self-consumption supplies with simplified surplus compensation; one balance account per holder, usable on other supply points of the same holder.",
+      "availability": {
+        "mode": "included",
+        "cost_text": null,
+        "tariffs": null
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "management price 0,0205 €/kWh",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "para contratos con potencias contratadas mayores a 5kW la gestión implicaría 0,0205 €/kWh",
+      "evidence": null
+    },
+    {
+      "name": "management price 0,0235 €/kWh",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "para contratos con potencias contratadas menores a 5kW la gestión implicaría 0,0235 €/kWh",
+      "evidence": null
+    },
+    {
+      "name": "management price 0,0182 €/kWh",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Para los contratos de socios que hayan aumentado el capital social hasta 500 €",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "'Sin cuotas mensuales ni permanencias ni penalizaciones'. Management price ('El precio de gestión') 'A partir del 1/4/2025'. Indexed surplus: 'Coste de gestión = 0,005 €/kWh'. Management price ('El precio de gestión', 'A partir del 1/4/2025'): base without membership 'Para los contratos de no miembros, la gestión implicaría 0,026 €/kWh'; variants in extras.",
+  "unusual": true,
+  "unusual_reason": "management price depends on contracted power (and on cooperative membership)",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:02:20+01:00",
+  "not_published": [
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://nosaenerxia.gal/es/tarifa/tarifa-indexada-de-200/",
+      "checked_at": "2026-12-16T16:02:20+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://nosaenerxia.gal/es/bolsillo-virtual/",
+      "checked_at": "2026-12-16T16:02:20+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/cost",
+        "/surplus_compensation/virtual_battery/expiry",
+        "/surplus_compensation/price"
+      ]
+    }
+  ]
+}

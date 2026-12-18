@@ -3,36 +3,43 @@
   "id": "unielectrica",
   "name": "UNIELECTRICA ENERGIA, S.A",
   "tax_id": "A14944276",
-  "census_entries": [
-    {
-      "code": "R2-443",
-      "status": "active",
-      "registered_at": "2012-06-21",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.unielectrica.com",
   "website": "https://www.unielectrica.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-443",
+        "status": "active",
+        "registered_at": "2012-06-21",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.unielectrica.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
@@ -48,10 +55,6 @@
       "note": "segments: 'ACTIVA Hogar'; 'para tu hogar', 'para tu negocio'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 6
 }

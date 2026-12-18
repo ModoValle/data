@@ -3,36 +3,43 @@
   "id": "factor-energia",
   "name": "FACTOR ENERGÍA, S.A.",
   "tax_id": "A61893871",
-  "census_entries": [
-    {
-      "code": "R2-109",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.factorenergia.com",
   "website": "https://www.factorenergia.com/es/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.factorenergia.com/es/tarifas-de-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.factorenergia.com/es/tarifas-de-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-109",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.factorenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.factorenergia.com/es/tarifas-de-luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.factorenergia.com/es/tarifas-de-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.factorenergia.com/es/tarifas-de-luz/",
@@ -48,10 +55,6 @@
       "note": "segments: menu 'Hogares | Negocios | Empresas'. 'Comunidades Solares' is shared self-consumption."
     }
   ],
-  "conditions": null,
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

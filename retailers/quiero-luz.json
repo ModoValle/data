@@ -3,27 +3,34 @@
   "id": "quiero-luz",
   "name": "QUIERO LUZ, S.L.",
   "tax_id": "B67572677",
-  "census_entries": [
-    {
-      "code": "R2-829",
-      "status": "active",
-      "registered_at": "2020-10-20",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.watiox.com",
   "website": "https://www.watiox.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.watiox.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-829",
+        "status": "active",
+        "registered_at": "2020-10-20",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.watiox.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.watiox.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.watiox.com/",
@@ -39,10 +46,6 @@
       "note": "segments: the census website is not about energy."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 9
 }

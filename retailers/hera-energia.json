@@ -3,38 +3,41 @@
   "id": "hera-energia",
   "name": "HERA ENERGÍA, S.L.",
   "tax_id": "B56593155",
-  "census_entries": [
-    {
-      "code": "R2-1018",
-      "status": "deregistered",
-      "registered_at": "2024-03-12",
-      "deregistered_at": "2026-03-24"
-    }
-  ],
-  "census_website": "www.hera-energia.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1018",
+        "status": "deregistered",
+        "registered_at": "2024-03-12",
+        "deregistered_at": "2026-03-24"
+      }
+    ],
+    "census_website": "www.hera-energia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

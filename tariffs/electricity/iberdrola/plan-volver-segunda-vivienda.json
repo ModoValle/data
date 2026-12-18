@@ -1,0 +1,178 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "iberdrola",
+  "tariff_id": "plan-volver-segunda-vivienda",
+  "name": "Plan Volver",
+  "url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "own_bands",
+  "energy_price_eur_kwh": {
+    "p1": 0.249999,
+    "p2": 0.124999,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.112301,
+    "p2": 0.112301
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.249999,
+        "p2": 0.124999,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.112301,
+        "p2": 0.112301
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Two own periods: non-promoted hours (stored in p1), published as 0.249999 EUR/kWh without taxes ('Las 24 horas del día'), and promoted hours (stored in p2) with a 50% discount on the energy term, 0.124999 EUR/kWh (half of the published price; the discounted figure is not printed on the page). Promoted periods: weekends from Friday 15:00 to Sunday 23:59; 15 June to 1 September, 24h; national public holidays; Christmas from 24 December to 6 January; Easter week, Monday to Sunday.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Same prices for contracted power up to 10 kW and above 10 kW ('Potencias de más de 10 kW'): energy 0.249999 EUR/kWh; power P1 0.112301, P2 0.112301 EUR/kW day, without taxes.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.05,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda"
+  },
+  "extras": [
+    {
+      "name": "50% discount on the energy term in promoted periods",
+      "kind": "discount",
+      "mode": "included",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-50% energy in promoted periods (weekends, summer, national holidays, Christmas, Easter)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda",
+        "quote": "50% de descuento en tu consumo de luz durante los fines de semana, festivos, verano, Navidad y Semana Santa."
+      }
+    },
+    {
+      "name": "Additional 5% discount on the energy term with a home service",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-5% energy (first year)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "si contrata el servicio de Pack Iberdrola Hogar o Protección Eléctrica Hogar Plus y condicionado a tenerlo activo",
+      "evidence": {
+        "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=/ESNWCHOGOFE010087DTL",
+        "quote": "Podrá tener un descuento adicional de 5% sobre el término de energía durante el primer año"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Second-home plan ('Plan Volver | Luz para tu segunda vivienda'). Price stable 5 years (update according to CPI and regulated charges). No lock-in ('Sin permanencia'). Smart meter required. E-invoice ('factura electrónica') included, free of charge. Surplus compensation for self-consumers: 0.05 EUR/kWh without taxes. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
+  "unusual": true,
+  "unusual_reason": "own periods (weekends, holidays and holiday seasons at 50% off), not the regulated periods",
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T10:45:00+01:00",
+  "not_published": [
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Precio de energía: Las 24 horas del día · Precio actual (sin impuestos): 0.249999 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "¿Cuál es el precio de compensación de excedentes con este plan? Se compensa a clientes autoconsumidores a 0,05 €/kWh (sin impuestos)",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=/ESNWCHOGOFE010087DTL",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Descuento del cincuenta por ciento (50 %) aplicado sobre el término de energía (TE)",
+      "fields": [
+        "/price_notes",
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/ibdmedia/docs/pysdocsvariado/cond_gen_es.pdf",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Condiciones Generales (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

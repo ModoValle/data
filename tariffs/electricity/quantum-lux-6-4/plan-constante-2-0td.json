@@ -1,0 +1,129 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "quantum-lux-6-4",
+  "tariff_id": "plan-constante-2-0td",
+  "name": "PLAN CONSTANTE 2.0TD",
+  "url": "https://quantiumlux.com/energia/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.175252,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 27.97,
+    "p2": 27.97
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.175252,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 27.97,
+        "p2": 27.97
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/conditions",
+      "kind": "other",
+      "text": "The card shows 'Contrato anual' and 'Igual o menor a 10 Kwh/año'; the meaning of the second line (unit printed as 'Kwh/año') is not explained on the page.",
+      "source_url": "https://quantiumlux.com/energia/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household fixed product ('HOGAR (PRODUCTO FIJO)'), same energy price in all periods. Annual contract ('Contrato anual'). The card states 'Igual o menor a 10 Kwh/año' under the annual contract line. No additional services required ('No se requiere contratación de servicios adicionales'). Prices exclude the social bonus financing cost, the electricity tax and VAT ('El precio No Incluye el coste de financiación del Bono Social. Asimismo, No se incluye en los precios ni el impuesto eléctrico ni el IVA correspondiente.').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:10:00+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://quantiumlux.com/energia/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "HOGAR (PRODUCTO FIJO) PLAN CONSTANTE 2.0TD Paga siempre los mismo en todos tus periodos de tarifa. Contrato anual Igual o menor a 10 Kwh/año",
+      "fields": [
+        "/name",
+        "/segment",
+        "/pricing_type",
+        "/energy_periods",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://quantiumlux.com/energia/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Precio Potencia: P1: 27,97 €/KW/año P2: 27,97 €/KW/año Precio Energia: 0.175252 €/Kwh P1-P2-P3",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax"
+      ]
+    },
+    {
+      "url": "https://quantiumlux.com/energia/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "El precio No Incluye el coste de financiación del Bono Social. Asimismo, No se incluye en los precios ni el impuesto eléctrico ni el IVA correspondiente. No se requiere contratación de servicios adicionales.",
+      "fields": [
+        "/taxes",
+        "/conditions"
+      ]
+    }
+  ]
+}

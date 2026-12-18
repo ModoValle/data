@@ -3,36 +3,43 @@
   "id": "nieves-energia",
   "name": "NIEVES ENERGÍA , S.L.",
   "tax_id": "B65940322",
-  "census_entries": [
-    {
-      "code": "R2-497",
-      "status": "active",
-      "registered_at": "2014-01-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://nievesenergia.com",
   "website": "https://nievesenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses",
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://nievesenergia.com/productos-y-servicios/electricidad-y-gas-natural/luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-497",
+        "status": "active",
+        "registered_at": "2014-01-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://nievesenergia.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses",
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://nievesenergia.com/productos-y-servicios/electricidad-y-gas-natural/luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://nievesenergia.com/productos-y-servicios/electricidad-y-gas-natural/luz/",
@@ -44,10 +51,6 @@
       "note": "segments: businesses, homeowners' associations and large consumers."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 5
 }

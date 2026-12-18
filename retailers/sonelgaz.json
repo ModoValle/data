@@ -3,32 +3,35 @@
   "id": "sonelgaz",
   "name": "SONELGAZ",
   "tax_id": "96916010012742000",
-  "census_entries": [
-    {
-      "code": "R2-318",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2023-07-04"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-318",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2023-07-04"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

@@ -3,37 +3,44 @@
   "id": "vimco-energia",
   "name": "VIMCOMEL SL",
   "tax_id": "B16373078",
-  "census_entries": [
-    {
-      "code": "R2-1034",
-      "status": "active",
-      "registered_at": "2024-06-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.vimcoenergia.es",
   "website": "https://www.vimcoenergia.es/",
-  "scope": [
-    "P",
-    "SB",
-    "CE",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.vimcoenergia.es/tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.vimcoenergia.es/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "CE",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1034",
+        "status": "active",
+        "registered_at": "2024-06-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.vimcoenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.vimcoenergia.es/tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.vimcoenergia.es/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Prices without taxes.",
   "evidence": [
     {
       "url": "https://www.vimcoenergia.es/tarifas/",
@@ -45,10 +52,6 @@
       "note": "segments: tariffs 'para todo el mundo' (2.0TD example) on /tarifas/; 'Empresas' page: 'Por que hay tantas empresas como tarifas'."
     }
   ],
-  "conditions": "Prices without taxes.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

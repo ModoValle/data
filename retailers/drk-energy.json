@@ -3,36 +3,43 @@
   "id": "drk-energy",
   "name": "DRK ENERGY, S.L",
   "tax_id": "B86863610",
-  "census_entries": [
-    {
-      "code": "R2-604",
-      "status": "active",
-      "registered_at": "2015-12-29",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.drkenergia.es",
   "website": "https://drk.es/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://drk.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-604",
+        "status": "active",
+        "registered_at": "2015-12-29",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.drkenergia.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://drk.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://drk.es/",
@@ -44,10 +51,6 @@
       "note": "segments: households, self-employed and SMEs, businesses."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 1
 }

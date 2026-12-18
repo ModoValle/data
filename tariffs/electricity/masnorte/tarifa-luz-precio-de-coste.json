@@ -1,0 +1,215 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "masnorte",
+  "tariff_id": "tarifa-luz-precio-de-coste",
+  "name": "tarifa de luz a precio de coste",
+  "url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": true,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": null,
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "servicio de gestión",
+      "kind": "management_fee",
+      "amount": 0.2,
+      "unit": "eur_day",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": null,
+    "formula_text": "Energy at the real electricity market price ('Pagas la luz al precio real del mercado eléctrico.'), which changes every 15 minutes, plus regulated costs, plus a management fee of 0,20 EUR/day without taxes (0,25 EUR/day with taxes). No margin per kWh is mentioned ('Y nada más.')."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Pagas la luz al precio real del mercado eléctrico.'; 'El precio de la electricidad cambia cada 15 minutos en el mercado.' No EUR/kWh price is published; the page only shows today's market average, lowest and highest prices, which are not contracted prices.",
+      "source_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power charged at the regulated price only: 'En Masnorte te cobramos por la potencia contratada exactamente lo que marca el BOE, sin márgenes añadidos'.",
+      "source_url": "https://www.masnorte.es/preguntas-frecuentes/"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "'Le sumamos 0,20 €/día por nuestro servicio de gestión (con impuestos, 0,25 €/día). Y nada más.'",
+      "source_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": "bill",
+    "cap_text": "Surplus paid at market price but floored at 0 EUR ('limitados a 0€'); the discount can never produce a negative bill.",
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Monedero Virtual Masnorte",
+      "cost": {
+        "amount": 0.15,
+        "unit": "unknown",
+        "text": "'Salvo indicación contraria expresa, el importe de la citada cuota será de 0,15 €/día.' Updated yearly with the CPI; tax treatment of the fee not stated."
+      },
+      "expiry": "never ('sin límite máximo ni fecha de caducidad')",
+      "conditions": "Optional service for self-consumption customers with surplus compensation, activated on request ('Contacta para activarlo'). Balance can be applied to other supply points of the same holder; maximum 2 contracts per wallet. Balance is lost if all supplies with Masnorte are cancelled.",
+      "availability": {
+        "mode": "addon",
+        "cost_text": "0,15 €/día by default",
+        "tariffs": null
+      }
+    },
+    "conditions": "'Activa el Monedero Virtual Masnorte (MVM): un sistema por el que te pagamos tus excedentes a precio de mercado, pero limitados a 0€ (no tendrás que pagar por ellos en los momentos en los que el precio de mercado sea negativo).' The general conditions state that the hourly surplus price is set in the particular conditions of the contract.",
+    "evidence_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/"
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household tariff at the real market price plus a management fee of 0,20 EUR/day without taxes (0,25 EUR/day with taxes). Power charged at the regulated BOE price without added margin. 100% renewable energy. No lock-in for household plans ('Sin permanencia ni cambios inesperados'; 'En Masnorte no aplicamos permanencia a los clientes con planes de hogar'). The promotions page states 'No existen promociones activas.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:27:40+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/surplus_compensation/price",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "¿Cómo funciona nuestra tarifa de luz a precio de coste? 01 Pagas la luz al precio real del mercado eléctrico. 02 Le sumamos 0,20 €/día por nuestro servicio de gestión (con impuestos, 0,25 €/día). 03 Y nada más. De verdad.",
+      "fields": [
+        "/name",
+        "/pricing_type",
+        "/indexed",
+        "/fees",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "El precio de la electricidad cambia cada 15 minutos en el mercado.",
+      "fields": [
+        "/energy_periods",
+        "/energy_price_eur_kwh"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/preguntas-frecuentes/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "En Masnorte te cobramos por la potencia contratada exactamente lo que marca el BOE, sin márgenes añadidos",
+      "fields": [
+        "/power_pass_through",
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/preguntas-frecuentes/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "En Masnorte no aplicamos permanencia a los clientes con planes de hogar",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "Sin permanencia ni cambios inesperados",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "Activa el Monedero Virtual Masnorte (MVM): un sistema por el que te pagamos tus excedentes a precio de mercado, pero limitados a 0€ (no tendrás que pagar por ellos en los momentos en los que el precio de mercado sea negativo).",
+      "fields": [
+        "/surplus_compensation/offered",
+        "/surplus_compensation/type",
+        "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/condiciones-generales-de-contratacion/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "El saldo asociado a la energía excedentaria se acumulará mensualmente, sin límite máximo ni fecha de caducidad",
+      "fields": [
+        "/surplus_compensation/virtual_battery/expiry"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/condiciones-generales-de-contratacion/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "Salvo indicación contraria expresa, el importe de la citada cuota será de 0,15 €/día.",
+      "fields": [
+        "/surplus_compensation/virtual_battery/cost"
+      ]
+    },
+    {
+      "url": "https://www.masnorte.es/preguntas-frecuentes/como-funciona-el-monedero-virtual-masnorte-mvm/",
+      "checked_at": "2026-12-18T12:27:40+01:00",
+      "quote": "El saldo no caduca, puedes aplicarlo también en otros contratos que estén a tu nombre",
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

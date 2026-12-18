@@ -3,29 +3,36 @@
   "id": "signo-energy",
   "name": "SIGNO ENERGY, S.L.",
   "tax_id": "B01804400",
-  "census_entries": [
-    {
-      "code": "R2-848",
-      "status": "active",
-      "registered_at": "2021-02-04",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.signoenergy.com",
   "website": "https://www.signoenergy.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://www.signoenergy.com/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.signoenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-848",
+        "status": "active",
+        "registered_at": "2021-02-04",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.signoenergy.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.signoenergy.com/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.signoenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.signoenergy.com/",
@@ -37,10 +44,6 @@
       "note": "segments: single-price domestic tariff; customer type not explicitly stated."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

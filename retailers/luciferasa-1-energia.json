@@ -3,32 +3,35 @@
   "id": "luciferasa-1-energia",
   "name": "LUCIFERASA-1 ENERGÍA, S.L.",
   "tax_id": "B56231335",
-  "census_entries": [
-    {
-      "code": "R2-1022",
-      "status": "deregistered",
-      "registered_at": "2024-03-04",
-      "deregistered_at": "2026-04-14"
-    }
-  ],
-  "census_website": "https://fluxaenergy.com/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1022",
+        "status": "deregistered",
+        "registered_at": "2024-03-04",
+        "deregistered_at": "2026-04-14"
+      }
+    ],
+    "census_website": "https://fluxaenergy.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

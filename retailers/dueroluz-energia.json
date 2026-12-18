@@ -3,30 +3,37 @@
   "id": "dueroluz-energia",
   "name": "DUEROLUZ ENERGIA, S.L.",
   "tax_id": "B22605943",
-  "census_entries": [
-    {
-      "code": "R2-1107",
-      "status": "active",
-      "registered_at": "2025-09-30",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://dueroluzenergia.com/",
   "website": "https://dueroluzenergia.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://dueroluzenergia.com/soluciones-consumo-energetico/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1107",
+        "status": "active",
+        "registered_at": "2025-09-30",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://dueroluzenergia.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://dueroluzenergia.com/soluciones-consumo-energetico/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16.",
   "evidence": [
     {
       "url": "https://dueroluzenergia.com/soluciones-consumo-energetico/",
@@ -38,10 +45,6 @@
       "note": "segments: 'Comercializadora de energía para hogar, empresa e organismos públicos'."
     }
   ],
-  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

@@ -3,27 +3,34 @@
   "id": "inargy-spot",
   "name": "INARGY SPOT, S.L.U.",
   "tax_id": "B55442214",
-  "census_entries": [
-    {
-      "code": "R2-1064",
-      "status": "active",
-      "registered_at": "2024-09-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.inargy.com",
   "website": "https://www.inargy.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.inargy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1064",
+        "status": "active",
+        "registered_at": "2024-09-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.inargy.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.inargy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "No supply offer to end customers.",
   "evidence": [
     {
       "url": "https://www.inargy.com/",
@@ -35,10 +42,6 @@
       "note": "segments: nothing found; market analysis/trading company, no retail sales."
     }
   ],
-  "conditions": "No supply offer to end customers.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

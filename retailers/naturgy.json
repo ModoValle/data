@@ -3,39 +3,46 @@
   "id": "naturgy",
   "name": "NATURGY CLIENTES, S.A.U.",
   "tax_id": "A67760876",
-  "census_entries": [
-    {
-      "code": "R2-911",
-      "status": "active",
-      "registered_at": "2022-02-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.naturgy.es/hogar",
   "website": "https://www.naturgy.es/hogar",
-  "scope": [
-    "P",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "CE",
-    "ML",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://www.naturgy.es/hogar/luz",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.naturgy.es/hogar/luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "CE",
+      "ML",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-911",
+        "status": "active",
+        "registered_at": "2022-02-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.naturgy.es/hogar",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": "https://www.naturgy.es/hogar/luz",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.naturgy.es/hogar/luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Prices without taxes.",
   "evidence": [
     {
       "url": "https://www.naturgy.es/hogar/luz",
@@ -51,10 +58,6 @@
       "note": "segments: menu 'Hogar | Empresas y autónomos | Comunidades | Grandes Clientes'."
     }
   ],
-  "conditions": "Prices without taxes.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

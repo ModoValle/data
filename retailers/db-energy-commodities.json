@@ -3,32 +3,35 @@
   "id": "db-energy-commodities",
   "name": "DB ENERGY COMMODITIES LIMITED",
   "tax_id": "GB243609761",
-  "census_entries": [
-    {
-      "code": "R2-361",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2014-09-12"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-361",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2014-09-12"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

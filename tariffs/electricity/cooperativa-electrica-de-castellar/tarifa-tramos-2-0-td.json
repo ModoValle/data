@@ -1,0 +1,186 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "cooperativa-electrica-de-castellar",
+  "tariff_id": "tarifa-tramos-2-0-td",
+  "name": "TARIFA TRAMOS 2.0 TD",
+  "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.21619,
+    "p2": 0.139487,
+    "p3": 0.107631
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 31.711722,
+    "p2": 11.725893
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.21619,
+        "p2": 0.139487,
+        "p3": 0.107631
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 31.711722,
+        "p2": 11.725893
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06552,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": 1.65,
+        "unit": "eur_month",
+        "text": "'1,65 €/mes por suministro asociado'; '1,65 euros más I.V.A. por cada punto de suministro vinculado'"
+      },
+      "expiry": null,
+      "conditions": "Optional service for self-consumption customers who contract it. Surplus amounts not compensated in the same bill are stored in euros and can be compensated in later bills or in bills of other supply points of the same holder.",
+      "availability": {
+        "mode": "addon",
+        "cost_text": "1,65 €/mes por suministro asociado",
+        "tariffs": null
+      }
+    },
+    "conditions": "Exported energy (self-consumption surplus compensation) 0,065520 EUR/kWh. Surplus compensation is applied to the energy term of the consumption from the grid.",
+    "evidence_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf"
+  },
+  "extras": [
+    {
+      "name": "Batería Virtual",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 1.65,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "'1,65 euros más I.V.A.' per linked supply point"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://coopcastellar.com/wp-content/uploads/2023/05/BATERIA-VIRTUAL-PARA-AUTOCONSUMIDORES.pdf",
+        "quote": "Por la gestión de tu batería virtual, la Cooperativa cobrará una comisión mensual de 1,65 euros más I.V.A. por cada punto de suministro vinculado a la batería de cada titular."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Tariffs 2.0TD for customers with contracted power of 15 kW or less ('la mayor parte de hogares y comercios'). Prices without taxes ('IMPUESTOS NO INCLUIDOS'), last modification 01/01/2026. The tariffs page lists these prices under 'Tarifas hasta 31-12-2026'. A tariff sheet for January 2027 ('Tarifas a partir del 01-01-2027', last modification 01/01/2027) is also published, with different 2.0TD prices and surplus compensation of 0,080000 EUR/kWh.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2026-01-01",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T12:10:00+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/expiry"
+  ],
+  "evidence": [
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "TARIFAS 2.0TD - CLIENTES CON POTENCIA CONTRATADA ≤ 15 kW (la mayor parte de hogares y comercios) TARIFA TRAMOS 2.0 TD ... P1 Punta 0,216190 ... P2 Llano 0,139487 ... P3 Valle 0,107631",
+      "fields": [
+        "/name",
+        "/segment",
+        "/energy_price_eur_kwh",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Precio Potencia contratada → P1 31,711722 €/kW año, P2 11,725893 €/kW año",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "IMPUESTOS NO INCLUIDOS Última modificación – 01/01/2026",
+      "fields": [
+        "/taxes",
+        "/valid_from"
+      ]
+    },
+    {
+      "url": "https://coopcastellar.com/tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Tarifas hasta 31-12-2026 Tarifas a partir del 01-01-2027",
+      "fields": [
+        "/valid_to",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/12/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2027.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "TARIFAS COOPERATIVA ELÉCTRICA DE CASTELLAR, S.C.V. IMPUESTOS NO INCLUIDOS Última modificación – 01/01/2027 ... TARIFA TRAMOS 2.0 TD ... 0,251528 ... 0,173576 ... 0,159628 ... Energía Exportada (Compensación Excedentes Autoconsumo) → 0,080000 €/kWh",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Energía Exportada (Compensación Excedentes Autoconsumo) → 0,065520 €/kWh Batería Virtual (clientes con autoconsumo que la contraten) → 1,65 €/mes por suministro asociado",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/price"
+      ]
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2023/05/BATERIA-VIRTUAL-PARA-AUTOCONSUMIDORES.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Por la gestión de tu batería virtual, la Cooperativa cobrará una comisión mensual de 1,65 euros más I.V.A. por cada punto de suministro vinculado a la batería de cada titular. ... podrás almacenar el importe en euros de estos excedentes para compensarlos en próximas facturas ... o incluso compensarlos en las facturas de otros puntos de suministro, siempre y cuando el titular del contrato sea el mismo.",
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/extras"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "la-corriente-sdad",
+  "tariff_id": "energia-por-tramos",
+  "name": "Energía por tramos",
+  "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.347728,
+    "p2": 0.259979,
+    "p3": 0.213356
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.081382,
+    "p2": 0.007467
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.347728,
+        "p2": 0.259979,
+        "p3": 0.213356
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.081382,
+        "p2": 0.007467
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power is shown as an annual price ('Potencia contratada (€/kW)': 29,704413 and 2,725423 EUR/kW year for P1 and P2) and as a daily price in the 'Precio por día' column (0,081382 and 0,007467); the page says the bill shows it in EUR/kW per day ('En tu factura aparece en €/kW al día'). The daily values are stored.",
+      "source_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "'Punta: de 10 a 14 h y de 18 a 22 h', 'Llano: de 8 a 10 h, de 14 a 18 h y de 22 a 24 h', 'Valle: de 0 a 8 h, y fines de semana y festivos' (regulated 2.0TD periods).",
+      "source_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.0739,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "monedero virtual",
+      "cost": null,
+      "expiry": "up to 5 years ('El saldo está disponible hasta 5 años')",
+      "conditions": "Surplus not compensated in the bill goes to the virtual wallet ('monedero virtual'), which pays all bill concepts (energy, power, taxes...) and can leave the bill at one cent; it can also be used on another La Corriente contract in the holder's name. No extra fee for the wallet is stated.",
+      "availability": null
+    },
+    "conditions": "Surplus compensation price with the tariff by periods ('Con tarifa por tramos') 0,073900 EUR/kWh, without taxes.",
+    "evidence_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/"
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Cooperative without profit motive; prices are revised every quarter ('revisamos los precios cada trimestre'). No lock-in ('Sin permanencia'). 100% renewable energy. Prices without taxes: the bill adds the electricity tax and VAT, plus meter rental and social bonus financing ('Precios sin impuestos. En la factura se suman el impuesto eléctrico y el IVA, además del alquiler del contador y la financiación del bono social.'). Contracting requires being part of the cooperative: a 100 EUR refundable contribution to the share capital, which can cover up to four contracts. Current prices valid from 1 October to 31 December 2026; prices from 1 January to 31 March 2027 are also published.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T12:10:00+01:00",
+  "not_published": [
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/cost"
+  ],
+  "evidence": [
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Energía por tramos ... Punta 0,347728 €/kWh 2.0TD tramos Llano 0,259979 €/kWh 2.0TD tramos Valle 0,213356 €/kWh 2.0TD tramos",
+      "fields": [
+        "/name",
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Hasta 15 kW: hogares y pequeños negocios Es la tarifa 2.0TD",
+      "fields": [
+        "/segment",
+        "/access_tariff"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Precio de compensación de excedentes (€/kWh) ... Con tarifa por tramos 0,073900 €/kWh Autoconsumo ... Precios sin impuestos.",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/price"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Y lo que sobra no se pierde: va a tu monedero virtual, con el que pagas todos los conceptos de tus facturas (energía, potencia, impuestos…), que pueden quedarse en un céntimo. También puedes usarlo en otro contrato de La Corriente a tu nombre. El saldo está disponible hasta 5 años.",
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Potencia punta (P1) 29,704413 0,081382 €/kW año ... Potencia valle (P2) 2,725423 0,007467 ... Igual en la tarifa por tramos y en la indexada. En tu factura aparece en €/kW al día.",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Precios sin impuestos. En la factura se suman el impuesto eléctrico y el IVA, además del alquiler del contador y la financiación del bono social.",
+      "fields": [
+        "/taxes"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Precios vigentes: ... Vigencia Del 1 de octubre al 31 de diciembre de 2026 ... Vigencia Del 1 de enero al 31 de marzo de 2027",
+      "fields": [
+        "/valid_from",
+        "/valid_to",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Sin permanencia Revisión trimestral 100% renovable Cooperativa sin ánimo de lucro",
+      "fields": [
+        "/lock_in/permanence",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://lacorrientecoop.es/asociate/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Con 100 € pasas a ser dueña o dueño de tu cooperativa eléctrica ... Y si algún día decides marcharte, te la devolvemos íntegra. ... Una sola aportación, hasta cuatro contratos de luz",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

@@ -3,27 +3,34 @@
   "id": "energy-light",
   "name": "LAMPYRIS ENERGIA, S.L.",
   "tax_id": "B75925271",
-  "census_entries": [
-    {
-      "code": "R2-1128",
-      "status": "active",
-      "registered_at": "2026-01-21",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://energylight.es",
   "website": "https://energylight.es/",
-  "scope": [
-    "p"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://energylight.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "p"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1128",
+        "status": "active",
+        "registered_at": "2026-01-21",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://energylight.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://energylight.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review.",
   "evidence": [
     {
       "url": "https://energylight.es/",
@@ -39,10 +46,6 @@
       "note": "segments: the website does not say who it sells to."
     }
   ],
-  "conditions": "Second review.",
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

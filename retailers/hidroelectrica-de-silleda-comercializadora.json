@@ -3,30 +3,37 @@
   "id": "hidroelectrica-de-silleda-comercializadora",
   "name": "HIDROELECTRICA DE SILLEDA COMERCIALIZADORA, S.L",
   "tax_id": "B87579769",
-  "census_entries": [
-    {
-      "code": "R2-643",
-      "status": "active",
-      "registered_at": "2016-11-24",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.hscomercializadora.com",
   "website": "https://www.hscomercializadora.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.hscomercializadora.com/tarifas_precios",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-643",
+        "status": "active",
+        "registered_at": "2016-11-24",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.hscomercializadora.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.hscomercializadora.com/tarifas_precios"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.hscomercializadora.com/tarifas_precios",
@@ -38,10 +45,6 @@
       "note": "segments: Hogar and Empresas."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

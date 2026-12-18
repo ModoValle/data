@@ -3,29 +3,36 @@
   "id": "praetium-energy",
   "name": "PRAETIUM ENERGY, S.L.",
   "tax_id": "B22728109",
-  "census_entries": [
-    {
-      "code": "R2-1104",
-      "status": "active",
-      "registered_at": "2025-09-11",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://praetium-energy.github.io/site/",
   "website": "https://praetium-energy.github.io/site/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://praetium-energy.github.io/site/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1104",
+        "status": "active",
+        "registered_at": "2025-09-11",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://praetium-energy.github.io/site/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://praetium-energy.github.io/site/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "github.io website listed in the census. Businesses/industry only.",
   "evidence": [
     {
       "url": "https://praetium-energy.github.io/site/",
@@ -37,10 +44,6 @@
       "note": "segments: 'para empresas'; 'Adquisición de Energía Industrial'."
     }
   ],
-  "conditions": "github.io website listed in the census. Businesses/industry only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 1,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 1
 }

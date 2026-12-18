@@ -3,40 +3,43 @@
   "id": "capital-energy-comercializadora",
   "name": "CAPITAL ENERGY COMERCIALIZADORA, S.L.U",
   "tax_id": "B88575063",
-  "census_entries": [
-    {
-      "code": "R2-803",
-      "status": "deregistered",
-      "registered_at": "2020-05-29",
-      "deregistered_at": "2025-06-30"
-    }
-  ],
-  "census_website": "https://capitalenergy.com/energia-verde/nosotros",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "ML",
-    "FL",
-    "PA",
-    "HI",
-    "CE",
-    "GC",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "ML",
+      "FL",
+      "PA",
+      "HI",
+      "CE",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-803",
+        "status": "deregistered",
+        "registered_at": "2020-05-29",
+        "deregistered_at": "2025-06-30"
+      }
+    ],
+    "census_website": "https://capitalenergy.com/energia-verde/nosotros",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

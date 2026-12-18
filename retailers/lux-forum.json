@@ -3,27 +3,34 @@
   "id": "lux-forum",
   "name": "LUX FORUM SL",
   "tax_id": "B87517017",
-  "census_entries": [
-    {
-      "code": "R2-622",
-      "status": "active",
-      "registered_at": "2016-06-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.luxforum.es",
   "website": "https://luxforum.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": "https://luxforum.es/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://luxforum.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-622",
+        "status": "active",
+        "registered_at": "2016-06-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.luxforum.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": "https://luxforum.es/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://luxforum.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://luxforum.es/",
@@ -35,10 +42,6 @@
       "note": "segments: 'una única tarifa para todos'; does not specify customer type."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 1
 }

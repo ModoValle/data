@@ -3,40 +3,43 @@
   "id": "powen-iberia-unipersonal",
   "name": "POWEN IBERIA, S.L. UNIPERSONAL",
   "tax_id": "B56389943",
-  "census_entries": [
-    {
-      "code": "R2-1019",
-      "status": "deregistered",
-      "registered_at": "2024-02-07",
-      "deregistered_at": "2026-03-03"
-    }
-  ],
-  "census_website": "www.powen.es",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "ML",
-    "FL",
-    "PA",
-    "HI",
-    "CE",
-    "GC",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "ML",
+      "FL",
+      "PA",
+      "HI",
+      "CE",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1019",
+        "status": "deregistered",
+        "registered_at": "2024-02-07",
+        "deregistered_at": "2026-03-03"
+      }
+    ],
+    "census_website": "www.powen.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

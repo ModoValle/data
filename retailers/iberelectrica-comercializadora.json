@@ -3,36 +3,43 @@
   "id": "iberelectrica-comercializadora",
   "name": "IBERELECTRICA COMERCIALIZADORA, SL",
   "tax_id": "B90037243",
-  "census_entries": [
-    {
-      "code": "R2-521",
-      "status": "active",
-      "registered_at": "2014-06-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.iberelectrica.com",
   "website": "https://iberelectrica.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://iberelectrica.com/suministro-de-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-521",
+        "status": "active",
+        "registered_at": "2014-06-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.iberelectrica.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://iberelectrica.com/suministro-de-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://iberelectrica.com/suministro-de-luz/",
@@ -48,10 +55,6 @@
       "note": "segments: households, SMEs, large industry."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 3
 }

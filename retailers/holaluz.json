@@ -3,30 +3,37 @@
   "id": "holaluz",
   "name": "HOLALUZ-CLIDOM, S.A",
   "tax_id": "A65445033",
-  "census_entries": [
-    {
-      "code": "R2-408",
-      "status": "active",
-      "registered_at": "2011-02-24",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.holaluz.com",
   "website": "https://www.holaluz.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.holaluz.com/luz/tarifas-luz",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.holaluz.com/luz/tarifas-luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-408",
+        "status": "active",
+        "registered_at": "2011-02-24",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.holaluz.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.holaluz.com/luz/tarifas-luz",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.holaluz.com/luz/tarifas-luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.holaluz.com/luz/tarifas-luz",
@@ -42,10 +49,6 @@
       "note": "segments: electricity tariffs for private customers and 'Empresas' section."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 3
 }

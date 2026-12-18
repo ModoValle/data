@@ -3,30 +3,33 @@
   "id": "global-power-generation",
   "name": "GLOBAL POWER GENERATION, S.A.",
   "tax_id": "A61713301",
-  "census_entries": [
-    {
-      "code": "R2-141",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2012-12-05"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [],
+    "census_entries": [
+      {
+        "code": "R2-141",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2012-12-05"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

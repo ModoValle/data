@@ -3,30 +3,37 @@
   "id": "enerplus-energia",
   "name": "ENERPLUS ENERGIA, S.A.",
   "tax_id": "A56005903",
-  "census_entries": [
-    {
-      "code": "R2-550",
-      "status": "active",
-      "registered_at": "2014-12-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.enerplusenergia.es",
   "website": "https://www.enerplus.es/enerplus-energia/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.enerplus.es/enerplus-energia/tarifa-energetica-para-residencial/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-550",
+        "status": "active",
+        "registered_at": "2014-12-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.enerplusenergia.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.enerplus.es/enerplus-energia/tarifa-energetica-para-residencial/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.enerplusenergia.es/",
@@ -58,10 +65,6 @@
       "note": "segments: households (residencial, 'para tu hogar') and businesses (Pymes, grandes consumidores)."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:28:11+01:00",
   "requests": 12
 }

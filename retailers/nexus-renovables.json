@@ -3,37 +3,40 @@
   "id": "nexus-renovables",
   "name": "NEXUS RENOVABLES, S.L.",
   "tax_id": "B64906431",
-  "census_entries": [
-    {
-      "code": "R2-362",
-      "status": "deregistered",
-      "registered_at": "2010-10-20",
-      "deregistered_at": "2016-11-03"
-    }
-  ],
-  "census_website": "www.nexusenergia.com",
   "website": null,
-  "scope": [
-    "P",
-    "PA",
-    "FL",
-    "HI",
-    "ML",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "PA",
+      "FL",
+      "HI",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-362",
+        "status": "deregistered",
+        "registered_at": "2010-10-20",
+        "deregistered_at": "2016-11-03"
+      }
+    ],
+    "census_website": "www.nexusenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

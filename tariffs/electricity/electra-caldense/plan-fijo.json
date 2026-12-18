@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "electra-caldense",
+  "tariff_id": "plan-fijo",
+  "name": "Plan fijo",
+  "url": "https://electracaldenseenergia.com/es/luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.218979,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.086376,
+    "p2": 0.003485
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.032,
+      "includes_taxes": null
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Same figures in the tariff PDF https://electracaldenseenergia.com/wp-content/uploads/2026/09/V2026_01_11_TARIFA_ELECTRICITAT_Es.pdf. 'Posibilidad de contratar dos términos de potencia'. Surplus applies to any tariff.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:20:45+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://electracaldenseenergia.com/es/luz/",
+      "checked_at": "2026-12-16T15:20:45+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://electracaldenseenergia.com/",
+      "checked_at": "2026-12-16T15:20:45+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/availability"
+      ]
+    }
+  ]
+}

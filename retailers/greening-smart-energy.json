@@ -3,30 +3,37 @@
   "id": "greening-smart-energy",
   "name": "GREENING SMART ENERGY, S.L.",
   "tax_id": "B02943991",
-  "census_entries": [
-    {
-      "code": "R2-863",
-      "status": "active",
-      "registered_at": "2021-03-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.greeningenergy.com",
   "website": "https://lidera-energia.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://lidera-energia.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-863",
+        "status": "active",
+        "registered_at": "2021-03-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.greeningenergy.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://lidera-energia.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://lidera-energia.com/",
@@ -42,10 +49,6 @@
       "note": "segments: 'Particulares', 'Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 1
 }

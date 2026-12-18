@@ -3,29 +3,36 @@
   "id": "electrica-de-cadiz",
   "name": "COMERCIALIZADORA ELECTRICA DE CADIZ, S.A.U",
   "tax_id": "A11507357",
-  "census_entries": [
-    {
-      "code": "R2-019",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electricadecadiz.es",
   "website": "https://comercializadora.electricadecadiz.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://promociones.electricadecadiz.es/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://promociones.electricadecadiz.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-019",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electricadecadiz.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://promociones.electricadecadiz.es/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://promociones.electricadecadiz.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "The prices are on the subdomain promociones.electricadecadiz.es, not on /tarifas. Prices without taxes and without adjustment services or FNEE. Only supplies of up to 10 kW. No lock-in.",
   "evidence": [
     {
       "url": "https://promociones.electricadecadiz.es/",
@@ -45,10 +52,6 @@
       "note": "segments: 'Tres tarifas de hogar, sin permanencia'; no offer for businesses in the saved pages."
     }
   ],
-  "conditions": "The prices are on the subdomain promociones.electricadecadiz.es, not on /tarifas. Prices without taxes and without adjustment services or FNEE. Only supplies of up to 10 kW. No lock-in.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

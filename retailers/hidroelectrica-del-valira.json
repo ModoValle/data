@@ -3,27 +3,34 @@
   "id": "hidroelectrica-del-valira",
   "name": "HIDROELÉCTRICA DEL VALIRA, S.L.",
   "tax_id": "B25365180",
-  "census_entries": [
-    {
-      "code": "R2-018",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.peusa.es",
   "website": "https://www.peusa.es",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.peusa.org/energia/llum",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-018",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.peusa.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.peusa.org/energia/llum"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Real website peusa.org (the census one, peusa.es, responds again since 2026-12-18 and redirects to peusa.org). Does not state whether prices include taxes.",
   "evidence": [
     {
       "url": "https://www.peusa.es/",
@@ -63,10 +70,6 @@
       "note": "The census website www.peusa.es responds again (HTTP 200) and redirects to https://peusa.org/ ('Inici | Peusa'). The legal notice of peusa.org names PRODUCTORA ELÈCTRICA URGELLENCA, S.A. (NIF A-25000217), not HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180), so the classification is unchanged."
     }
   ],
-  "conditions": "Real website peusa.org (the census one, peusa.es, responds again since 2026-12-18 and redirects to peusa.org). Does not state whether prices include taxes.",
   "checked_at": "2026-12-18T06:57:13+01:00",
-  "requests": 13,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 13
 }

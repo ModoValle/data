@@ -3,35 +3,42 @@
   "id": "nabalia-energia-2000",
   "name": "NABALIA ENERGIA 2000 S.A",
   "tax_id": "A66585191",
-  "census_entries": [
-    {
-      "code": "R2-608",
-      "status": "active",
-      "registered_at": "2016-01-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.nabaliaenergia.com",
   "website": "https://nabaliaenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://nabaliaenergia.com/tarifas/luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-608",
+        "status": "active",
+        "registered_at": "2016-01-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.nabaliaenergia.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://nabaliaenergia.com/tarifas/luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://nabaliaenergia.com/tarifas/luz/",
@@ -43,10 +50,6 @@
       "note": "segments: businesses, SMEs and shops."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

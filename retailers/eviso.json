@@ -3,29 +3,36 @@
   "id": "eviso",
   "name": "EVISO LUZ Y GAS, S.A.",
   "tax_id": "A27601483",
-  "census_entries": [
-    {
-      "code": "R2-1177",
-      "status": "active",
-      "registered_at": "2026-11-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.eviso.es",
   "website": "https://www.eviso.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.eviso.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1177",
+        "status": "active",
+        "registered_at": "2026-11-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.eviso.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.eviso.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review: offer and conditions reviewed; no published prices.",
   "evidence": [
     {
       "url": "https://www.eviso.es/",
@@ -41,10 +48,6 @@
       "note": "segments: specific conditions with use 'Vivienda habitual / Otro uso doméstico'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Second review: offer and conditions reviewed; no published prices.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 5
 }

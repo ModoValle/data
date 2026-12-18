@@ -3,27 +3,34 @@
   "id": "sege",
   "name": "SOCIÉTÉ EUROPÉENNE DE GESTION DE L'ENERGIE",
   "tax_id": "BE0838538571",
-  "census_entries": [
-    {
-      "code": "R2-1100",
-      "status": "active",
-      "registered_at": "2025-09-29",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.airliquide.com/group/spain",
   "website": "https://www.airliquide.com/group/spain",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.airliquide.com/group/spain",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1100",
+        "status": "active",
+        "registered_at": "2025-09-29",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.airliquide.com/group/spain",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.airliquide.com/group/spain"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Belgian entity of the Air Liquide group; no sales to households.",
   "evidence": [
     {
       "url": "https://www.airliquide.com/group/spain",
@@ -35,10 +42,6 @@
       "note": "segments: nothing found; no retail offer."
     }
   ],
-  "conditions": "Belgian entity of the Air Liquide group; no sales to households.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

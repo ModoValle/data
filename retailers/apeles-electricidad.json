@@ -3,37 +3,40 @@
   "id": "apeles-electricidad",
   "name": "APELES ELECTRICIDAD, SL",
   "tax_id": "B76654771",
-  "census_entries": [
-    {
-      "code": "R2-574",
-      "status": "deregistered",
-      "registered_at": "2015-04-10",
-      "deregistered_at": "2019-10-26"
-    }
-  ],
-  "census_website": "www.thinklight.info",
   "website": null,
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-574",
+        "status": "deregistered",
+        "registered_at": "2015-04-10",
+        "deregistered_at": "2019-10-26"
+      }
+    ],
+    "census_website": "www.thinklight.info",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

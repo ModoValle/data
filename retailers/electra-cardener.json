@@ -3,27 +3,34 @@
   "id": "electra-cardener",
   "name": "ELECTRA DEL CARDENER ENERGIA, S.A.",
   "tax_id": "A25466939",
-  "census_entries": [
-    {
-      "code": "R2-008",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.ecardener.com",
   "website": "https://ecardener.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://ecardener.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-008",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.ecardener.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://ecardener.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "No electricity offer for households or prices visible; it might sell locally (Solsona). Second review 2026-12-16: Tràmits i gestions and Preguntes freqüents reviewed; no tariffs or prices. Still unclear.",
   "evidence": [
     {
       "url": "https://ecardener.com/",
@@ -39,10 +46,6 @@
       "note": "segments: could not find which type of customers it sells to; only an incidental mention 'domicili particular o empresa' about faults."
     }
   ],
-  "conditions": "No electricity offer for households or prices visible; it might sell locally (Solsona). Second review 2026-12-16: Tràmits i gestions and Preguntes freqüents reviewed; no tariffs or prices. Still unclear.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 6,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 6
 }

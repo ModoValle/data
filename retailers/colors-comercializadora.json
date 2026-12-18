@@ -3,38 +3,41 @@
   "id": "colors-comercializadora",
   "name": "COLORS COMERCIALIZADORA, SL",
   "tax_id": "B88015540",
-  "census_entries": [
-    {
-      "code": "R2-1011",
-      "status": "deregistered",
-      "registered_at": "2024-02-21",
-      "deregistered_at": "2026-05-11"
-    }
-  ],
-  "census_website": "https://colorsenergy.es",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1011",
+        "status": "deregistered",
+        "registered_at": "2024-02-21",
+        "deregistered_at": "2026-05-11"
+      }
+    ],
+    "census_website": "https://colorsenergy.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

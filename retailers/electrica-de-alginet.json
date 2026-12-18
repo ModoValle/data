@@ -3,27 +3,34 @@
   "id": "electrica-de-alginet",
   "name": "COMERCIALIZADORA SUMINISTROS ESPECIALES ALGINETENSES, S.L",
   "tax_id": "B97007975",
-  "census_entries": [
-    {
-      "code": "R2-331",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electricadealginet.com",
   "website": "https://www.electricadealginet.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": "https://www.electricadealginet.com/tarifas-20td/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.electricadealginet.com/tarifas-20td/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-331",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electricadealginet.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": "https://www.electricadealginet.com/tarifas-20td/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.electricadealginet.com/tarifas-20td/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Local cooperative of Alginet; the website does not say whether membership is required. Different entity from Suministros Especiales Alginetenses S.Coop V. (R2-384).",
   "evidence": [
     {
       "url": "https://www.electricadealginet.com/tarifas-20td/",
@@ -39,10 +46,6 @@
       "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Local cooperative of Alginet; the website does not say whether membership is required. Different entity from Suministros Especiales Alginetenses S.Coop V. (R2-384).",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 4
 }

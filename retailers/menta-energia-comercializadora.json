@@ -3,32 +3,35 @@
   "id": "menta-energia-comercializadora",
   "name": "MENTA ENERGÍA COMERCIALIZADORA SL",
   "tax_id": "B90448978",
-  "census_entries": [
-    {
-      "code": "R2-787",
-      "status": "deregistered",
-      "registered_at": "2019-12-13",
-      "deregistered_at": "2023-10-03"
-    }
-  ],
-  "census_website": "https://mentacomercializadora.com/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-787",
+        "status": "deregistered",
+        "registered_at": "2019-12-13",
+        "deregistered_at": "2023-10-03"
+      }
+    ],
+    "census_website": "https://mentacomercializadora.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

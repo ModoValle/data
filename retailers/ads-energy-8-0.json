@@ -3,37 +3,44 @@
   "id": "ads-energy-8-0",
   "name": "ADS ENERGY 8.0 SL",
   "tax_id": "B66162421",
-  "census_entries": [
-    {
-      "code": "R2-505",
-      "status": "active",
-      "registered_at": "2014-02-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.ads-energy.com",
   "website": "https://www.ads-energy.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-505",
+        "status": "active",
+        "registered_at": "2014-02-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.ads-energy.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.ads-energy.com/energia-hogar-comunidades-propietarios.php",
@@ -45,10 +52,6 @@
       "note": "segments: menu 'Luz Hogares | Luz Negocios | Luz Empresas'; homeowners' associations."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 6
 }

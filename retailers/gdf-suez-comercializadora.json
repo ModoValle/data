@@ -3,30 +3,33 @@
   "id": "gdf-suez-comercializadora",
   "name": "GDF SUEZ COMERCIALIZADORA, S.A.",
   "tax_id": "A82808007",
-  "census_entries": [
-    {
-      "code": "R2-264",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2013-03-18"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [],
+    "census_entries": [
+      {
+        "code": "R2-264",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2013-03-18"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

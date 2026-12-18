@@ -3,40 +3,43 @@
   "id": "grupo-adi-energia",
   "name": "GRUPO ADI ENERGIA, S.L.",
   "tax_id": "B01724673",
-  "census_entries": [
-    {
-      "code": "R2-840",
-      "status": "deregistered",
-      "registered_at": "2020-12-17",
-      "deregistered_at": "2025-06-03"
-    }
-  ],
-  "census_website": "https://adienergia.com/",
   "website": null,
-  "scope": [
-    "P",
-    "CE",
-    "ML",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "CE",
+      "ML",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-840",
+        "status": "deregistered",
+        "registered_at": "2020-12-17",
+        "deregistered_at": "2025-06-03"
+      }
+    ],
+    "census_website": "https://adienergia.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

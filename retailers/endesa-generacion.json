@@ -3,27 +3,34 @@
   "id": "endesa-generacion",
   "name": "ENDESA GENERACION SA",
   "tax_id": "A82434697",
-  "census_entries": [
-    {
-      "code": "R2-252",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.endesa.com",
   "website": "https://www.endesa.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.endesa.com/es/luz-y-gas/luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-252",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.endesa.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.endesa.com/es/luz-y-gas/luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "www.endesa.com, the census website of ENDESA GENERACION SA (R2-252), is the commercial website of ENDESA ENERGÍA S.A.U. (endesa, R2-001). The household tariff pages of endesa.com name ENDESA ENERGÍA S.A.U. as the contracting entity ('nuevas contrataciones de luz con Endesa Energía'), so the Endesa household tariffs are recorded under endesa and not under this entry.",
   "evidence": [
     {
       "url": "https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa.html",
@@ -41,10 +48,6 @@
       "note": "The census website www.endesa.com is Endesa's commercial website; its household tariffs are recorded under ENDESA ENERGÍA S.A.U. (endesa, R2-001)."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "www.endesa.com, the census website of ENDESA GENERACION SA (R2-252), is the commercial website of ENDESA ENERGÍA S.A.U. (endesa, R2-001). The household tariff pages of endesa.com name ENDESA ENERGÍA S.A.U. as the contracting entity ('nuevas contrataciones de luz con Endesa Energía'), so the Endesa household tariffs are recorded under endesa and not under this entry.",
   "checked_at": "2026-12-18T10:34:57+01:00",
   "requests": 1
 }

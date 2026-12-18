@@ -3,38 +3,41 @@
   "id": "e-miluz-sie",
   "name": "E.MILUZ SIE, S.L.",
   "tax_id": "B66382052",
-  "census_entries": [
-    {
-      "code": "R2-838",
-      "status": "deregistered",
-      "registered_at": "2020-12-21",
-      "deregistered_at": "2025-01-28"
-    }
-  ],
-  "census_website": "www.esmiluzenergia.com",
   "website": null,
-  "scope": [
-    "P",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-838",
+        "status": "deregistered",
+        "registered_at": "2020-12-21",
+        "deregistered_at": "2025-01-28"
+      }
+    ],
+    "census_website": "www.esmiluzenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

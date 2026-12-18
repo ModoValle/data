@@ -3,30 +3,37 @@
   "id": "desma-energia",
   "name": "DESMA SOLUCIONES, S.L.U.",
   "tax_id": "B21638713",
-  "census_entries": [
-    {
-      "code": "R2-1142",
-      "status": "active",
-      "registered_at": "2026-01-21",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.desma.es",
   "website": "https://desma.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://desma.es/hogar-fijo",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://desma.es/hogar-fijo",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1142",
+        "status": "active",
+        "registered_at": "2026-01-21",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.desma.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://desma.es/hogar-fijo",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://desma.es/hogar-fijo"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://desma.es/hogar-fijo",
@@ -42,10 +49,6 @@
       "note": "segments: menu 'Luz Hogar | Luz Empresas'."
     }
   ],
-  "conditions": null,
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

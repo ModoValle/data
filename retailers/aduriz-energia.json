@@ -3,29 +3,36 @@
   "id": "aduriz-energia",
   "name": "ADURIZ ENERGÍA S.L.U.",
   "tax_id": "B09378720",
-  "census_entries": [
-    {
-      "code": "R2-053",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.adurizenergia.es",
   "website": "https://adurizenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://adurizenergia.es/electricidad/tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://adurizenergia.es/electricidad/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-053",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.adurizenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://adurizenergia.es/electricidad/tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://adurizenergia.es/electricidad/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Shows amounts with and without taxes. Also sells fibre, mobile and alarms.",
   "evidence": [
     {
       "url": "https://adurizenergia.es/electricidad/tarifas/",
@@ -37,10 +44,6 @@
       "note": "segments: tariffs 'Menos de 15 KW y baja tensión – 2.0TD'. Businesses and communities only appear incidentally (charging 'en casa o en tu negocio'; blog news item)."
     }
   ],
-  "conditions": "Shows amounts with and without taxes. Also sells fibre, mobile and alarms.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

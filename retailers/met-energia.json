@@ -3,29 +3,38 @@
   "id": "met-energia",
   "name": "URANOSCOPIDAE ENERGIA VI, S.L.",
   "tax_id": "B05421219",
-  "census_entries": [
-    {
-      "code": "R2-1063",
-      "status": "active",
-      "registered_at": "2024-11-07",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.metclientes.com",
   "website": "https://es.met.com/es",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1063",
+        "status": "active",
+        "registered_at": "2024-11-07",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.metclientes.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://es.met.com/es/customers/power-tariffs/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://es.met.com/es/customers/power-tariffs/"
+  },
+  "gas": null,
+  "service_area": [
+    "territorio Peninsular"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://es.met.com/es/customers/power-tariffs/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://es.met.com/es/customers/power-tariffs/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Brand MET Energía España (Uranoscopidae Energía VI, S.L.).",
   "evidence": [
     {
       "url": "https://es.met.com/es/customers/power-tariffs/",
@@ -46,12 +55,6 @@
       "note": "service_area: 'Precios válidos para 12 meses en territorio Peninsular.'"
     }
   ],
-  "conditions": "Brand MET Energía España (Uranoscopidae Energía VI, S.L.).",
   "checked_at": "2026-12-16T14:01:36+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": [
-    "territorio Peninsular"
-  ],
-  "accepting_new_customers": null
+  "requests": 2
 }

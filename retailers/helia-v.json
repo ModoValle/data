@@ -3,30 +3,37 @@
   "id": "helia-v",
   "name": "HELIA COOP V",
   "tax_id": "F98894306",
-  "census_entries": [
-    {
-      "code": "R2-734",
-      "status": "active",
-      "registered_at": "2018-08-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.helialuz.com",
   "website": "https://www.helialuz.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.helialuz.com/tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.helialuz.com/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-734",
+        "status": "active",
+        "registered_at": "2018-08-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.helialuz.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.helialuz.com/tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.helialuz.com/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.helialuz.com/tarifas/",
@@ -38,10 +45,6 @@
       "note": "segments: 'hogares y pymes'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 2
 }

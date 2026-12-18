@@ -3,36 +3,43 @@
   "id": "aire-limpio",
   "name": "AIRE LIMPIO, S.L.",
   "tax_id": "B02469096",
-  "census_entries": [
-    {
-      "code": "R2-746",
-      "status": "active",
-      "registered_at": "2018-12-29",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.airelimpioenergia.com",
   "website": "https://www.airelimpioenergia.com/",
-  "scope": [
-    "P",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.airelimpioenergia.com/tarifas-luz-hogar/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.airelimpioenergia.com/tarifas-luz-hogar/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-746",
+        "status": "active",
+        "registered_at": "2018-12-29",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.airelimpioenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.airelimpioenergia.com/tarifas-luz-hogar/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.airelimpioenergia.com/tarifas-luz-hogar/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.airelimpioenergia.com/tarifas-luz-hogar/",
@@ -44,10 +51,6 @@
       "note": "segments: 'Tarifas luz hogar'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 2
 }

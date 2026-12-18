@@ -3,29 +3,36 @@
   "id": "electrica-ntra-sra-de-gracia-sdad-valenciana",
   "name": "ELECTRICA NTRA SRA DE GRACIA SDAD COOP VALENCIANA",
   "tax_id": "F03013356",
-  "census_entries": [
-    {
-      "code": "R2-493",
-      "status": "active",
-      "registered_at": "2014-01-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.coopelectricabiar.com",
   "website": "https://coopelectricabiar.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": null,
-  "prices_format": "pdf",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://coopelectricabiar.com/wp-content/uploads/2026/12/FOLLETO-INFORMATIVO-TARIFA.pdf",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-493",
+        "status": "active",
+        "registered_at": "2014-01-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.coopelectricabiar.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": null,
+    "prices_format": "pdf",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://coopelectricabiar.com/wp-content/uploads/2026/12/FOLLETO-INFORMATIVO-TARIFA.pdf"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://coopelectricabiar.com/wp-content/uploads/2026/12/FOLLETO-INFORMATIVO-TARIFA.pdf",
@@ -41,10 +48,6 @@
       "note": "segments: 'energía para tu hogar'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 7
 }

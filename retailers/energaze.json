@@ -3,27 +3,34 @@
   "id": "energaze",
   "name": "ENERGAZE, S.L.",
   "tax_id": "B02658730",
-  "census_entries": [
-    {
-      "code": "R2-921",
-      "status": "active",
-      "registered_at": "2022-03-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energaze.com",
   "website": "https://www.energaze.com",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.energaze.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-921",
+        "status": "active",
+        "registered_at": "2022-03-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energaze.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.energaze.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.energaze.com/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:24:21+01:00): http_403_robots. robots.txt returned HTTP 403 (Hostinger CDN, server hcdn); homepage not requested, no retry."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:24:21+01:00",
   "requests": 6
 }

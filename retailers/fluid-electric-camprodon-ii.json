@@ -3,27 +3,34 @@
   "id": "fluid-electric-camprodon-ii",
   "name": "FLUID ELECTRIC CAMPRODON II, S.L",
   "tax_id": "B17652694",
-  "census_entries": [
-    {
-      "code": "R2-216",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "CAMPRODON LLANARS (GE)"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "no_website",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": null,
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "CAMPRODON LLANARS (GE)"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-216",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "no_website",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": null
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": null,
@@ -35,10 +42,6 @@
       "note": "segments: no website."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 6
 }

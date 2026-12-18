@@ -3,30 +3,33 @@
   "id": "global3-energia-comercializadora",
   "name": "GLOBAL3 ENERGIA COMERCIALIZADORA, S.L.U.",
   "tax_id": "B25378779",
-  "census_entries": [
-    {
-      "code": "R2-221",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2005-09-21"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [],
+    "census_entries": [
+      {
+        "code": "R2-221",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2005-09-21"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

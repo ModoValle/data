@@ -3,27 +3,34 @@
   "id": "electrica-vaquer-energia",
   "name": "ELÉCTRICA VAQUER ENERGIA, S.A",
   "tax_id": "A17651829",
-  "census_entries": [
-    {
-      "code": "R2-011",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "no_website",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": null,
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-011",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "no_website",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": null
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "No website in the census. A quick search only returns business directories, no website of its own. Second review 2026-12-16: new search by name only returns business directories; no website of its own found.",
   "evidence": [
     {
       "url": null,
@@ -31,10 +38,6 @@
       "note": "segments: nothing found; no website."
     }
   ],
-  "conditions": "No website in the census. A quick search only returns business directories, no website of its own. Second review 2026-12-16: new search by name only returns business directories; no website of its own found.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

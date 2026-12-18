@@ -1,0 +1,189 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "alcanzia",
+  "tariff_id": "tarifa-unica",
+  "name": "Tarifa Única",
+  "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.187397,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.101948,
+    "p2": 0.08553
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": 21,
+    "electricity_tax_rate_percent": 5.11269632,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.187397,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.101948,
+        "p2": 0.08553
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "The power prices are printed with the unit '€/kWh/día'; they are stored as EUR/kW/day (eur_kw_day), the usual unit of the 2.0TD power term.",
+      "source_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "Fixed-price electricity contracts signed by individuals with the 2.0TD tariff: if terminated before the first renewal, a penalty of 5% of the contract price on the estimated consumption pending supply for the remaining agreed period ('una penalización equivalente al 5 % del precio del Contrato ... por el consumo estimado pendiente de suministro durante el periodo restante pactado').",
+      "source_url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.08,
+      "includes_taxes": null
+    },
+    "cap": "energy_term",
+    "cap_text": "el importe máximo a compensar en cada factura no podrá superar el importe del término de energía eléctrica consumida",
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería virtual",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "text": "'un coste de 1,99 €/mes más IVA'"
+      },
+      "expiry": "never ('el saldo acumulado nunca caduca')",
+      "conditions": "Optional service: surpluses are converted into euros and accumulated as a balance that can offset bills of one or several supply points (electricity or gas) of the same holder, active with Alcanzia. In virtual battery mode surpluses are valued at the variable market price during solar hours; the fixed surplus price is the alternative 'compensación de excedentes' option.",
+      "availability": {
+        "mode": "addon",
+        "cost_text": "1,99 €/mes más IVA",
+        "tariffs": null
+      }
+    },
+    "conditions": "Fixed surplus price of 80 EUR/MWh (0.08 EUR/kWh) for self-consumption with simplified compensation, capped at the energy term of each bill (general conditions). Alternatively, the optional virtual battery values surpluses at the market price.",
+    "evidence_url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/"
+  },
+  "extras": [
+    {
+      "name": "Batería virtual",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "'1,99 €/mes más IVA'"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.alcanzia.es/eficiencia-energetica/bateria-virtual/",
+        "quote": "El servicio de batería virtual conlleva un coste de 1,99 €/mes más IVA."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "EASY tariffs are mixed tariffs: a fixed energy price plus a variable charge for the regulated adjustment services (REE). The adjustment services are updated if, in the billing cycle, their cost published by REE rises or falls by more than 20% versus the reference value, currently 12 EUR/MWh. The prices do not include the regulated cost of financing the social bonus ('Financiación del Bono Social'), which is added to the bill. Prices may change with regulated charges, tolls and taxes. Contract duration one year, tacitly renewed yearly. Power for contracted power up to 15 kW ('Precio potencia hasta 15kW').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:10:00+01:00",
+  "not_published": [
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Tarifa Única ... Precio potencia hasta 15kW P1: 0,101948 €/kWh/día Con IEE e IVA: 0,129660 €/kWh/día P2: 0,085530 €/kWh/día Con IEE e IVA:0,108779 €/kWh/día",
+      "fields": [
+        "/name",
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Precio energía P1, P2 y P3: 0,187397 €/kWh Con IEE e IVA: 0,238337 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "En cuanto a los precios con impuestos, los precios incluyen IVA del 21 % e Impuesto Especial sobre Electricidad (IEE) del 5,11269632 %",
+      "fields": [
+        "/taxes/prices_include_taxes",
+        "/taxes/vat_rate_percent",
+        "/taxes/electricity_tax_rate_percent"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "El presente Contrato entrará en vigor con la firma de ambas partes y tendrá una duración de un año desde la fecha de activación e inicio del suministro ... En contratos de energía eléctrica con precio fijo formalizados por consumidores persona física acogidos al segmento tarifario 2.0 TD, si la resolución tiene lugar antes de iniciada la primera prórroga del Contrato, se aplicará una penalización equivalente al 5 % del precio del Contrato",
+      "fields": [
+        "/lock_in"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "El precio que ALCANZIA pagará por la energía eléctrica excedentaria será de 80 €/MWh considerando que el importe máximo a compensar en cada factura no podrá superar el importe del término de energía eléctrica consumida.",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/price",
+        "/surplus_compensation/cap"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/eficiencia-energetica/bateria-virtual/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "El servicio de batería virtual conlleva un coste de 1,99 €/mes más IVA. ... el saldo acumulado nunca caduca. ... Los excedentes se convertirán en euros a precio variable de mercado, teniendo en cuenta las horas solares. Si prefieres un precio fijo por tus excedentes, puedes elegir la opción de compensación de excedentes.",
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/extras"
+      ]
+    }
+  ]
+}

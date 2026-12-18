@@ -1,0 +1,150 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "unielectrica",
+  "tariff_id": "activa-2-0td",
+  "name": "Activa 2.0TD",
+  "url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.180417,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 40.15,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.180417,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 40.15,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/power_price/p2",
+      "kind": "other",
+      "text": "published as 0",
+      "source_url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "text": "1.99 EUR/month maintenance"
+      },
+      "expiry": "no expiry ('Saldo virtual sin caducidad')",
+      "conditions": "surplus valued 'por el precio pactado en tus condiciones particulares'; balance shareable across supply points of the same holder, including gas",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de Asesoría Comercial y Energética",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 2.99,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "2.99 EUR/month (3.62 with VAT)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    },
+    {
+      "name": "promotion subject to digital billing",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "not published"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Esta tarifa es una promoción especial que está sujeta a la contratación con facturación digital",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "'Para tarifas 2.0TD con consumos anuales entre 5.000 kWh y 15.000 kWh.' Power P2 published as 0 ('P2 0.000000 €/kW*año').",
+  "unusual": true,
+  "unusual_reason": "price depends on annual consumption (5,000 to 15,000 kWh)",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:35:15+01:00",
+  "not_published": [
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/surplus_compensation/price",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
+      "checked_at": "2026-12-16T15:35:15+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.unielectrica.com/productos-y-servicios/bateria-virtual/",
+      "checked_at": "2026-12-16T15:35:15+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/offered"
+      ]
+    }
+  ]
+}

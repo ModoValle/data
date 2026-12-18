@@ -3,27 +3,34 @@
   "id": "edf-trading",
   "name": "EDF TRADING LIMITED",
   "tax_id": "GB735547907",
-  "census_entries": [
-    {
-      "code": "R2-303",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.edftrading.com",
   "website": "https://www.edftrading.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.edftrading.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-303",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.edftrading.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.edftrading.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Wholesale retailer; no offer for households seen.",
   "evidence": [
     {
       "url": "https://www.edftrading.com/",
@@ -39,10 +46,6 @@
       "note": "segments: nothing found; 'The wholesale energy market specialist', no retail offer."
     }
   ],
-  "conditions": "Wholesale retailer; no offer for households seen.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

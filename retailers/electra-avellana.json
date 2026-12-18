@@ -3,30 +3,37 @@
   "id": "electra-avellana",
   "name": "ELECTRA AVELLANA COMERCIAL, S.L",
   "tax_id": "B17659111",
-  "census_entries": [
-    {
-      "code": "R2-078",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "electraavellana.com",
   "website": "https://electraavellana.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-078",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "electraavellana.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16: prices on the tariff detail page (not in the listing). Prices without taxes. Valid until 31/12/2026.",
   "evidence": [
     {
       "url": "https://electraavellana.com/tarifes/habitatge/",
@@ -46,10 +53,6 @@
       "note": "segments: Tarifes menu 'Habitatge | Empresa | Petit comerç | PIME i gran empresa'."
     }
   ],
-  "conditions": "Second review 2026-12-16: prices on the tariff detail page (not in the listing). Prices without taxes. Valid until 31/12/2026.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 10,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 10
 }

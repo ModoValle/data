@@ -3,32 +3,35 @@
   "id": "seven-trade-solutions",
   "name": "SEVEN TRADE SOLUTIONS, S.L.U.",
   "tax_id": "B01813104",
-  "census_entries": [
-    {
-      "code": "R2-868",
-      "status": "deregistered",
-      "registered_at": "2021-05-13",
-      "deregistered_at": "2023-07-28"
-    }
-  ],
-  "census_website": "https://neogy.es/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-868",
+        "status": "deregistered",
+        "registered_at": "2021-05-13",
+        "deregistered_at": "2023-07-28"
+      }
+    ],
+    "census_website": "https://neogy.es/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

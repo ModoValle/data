@@ -3,27 +3,34 @@
   "id": "tornadizos-energy",
   "name": "TORNADIZOS ENERGY, S.L.",
   "tax_id": "B19872191",
-  "census_entries": [
-    {
-      "code": "R2-1085",
-      "status": "active",
-      "registered_at": "2024-12-04",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://tornadizosenergy.com/",
   "website": "https://tornadizosenergy.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://tornadizosenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1085",
+        "status": "active",
+        "registered_at": "2024-12-04",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://tornadizosenergy.com/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://tornadizosenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Trading, no retail sales.",
   "evidence": [
     {
       "url": "https://tornadizosenergy.com/",
@@ -35,10 +42,6 @@
       "note": "segments: nothing found; trading and asset management website."
     }
   ],
-  "conditions": "Trading, no retail sales.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 1,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 1
 }

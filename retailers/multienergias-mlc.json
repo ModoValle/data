@@ -3,38 +3,45 @@
   "id": "multienergias-mlc",
   "name": "MULTIENERGIAS MLC, S.L.",
   "tax_id": "B19707355",
-  "census_entries": [
-    {
-      "code": "R2-907",
-      "status": "active",
-      "registered_at": "2021-12-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://mlcluzygas.com/",
   "website": "https://mlcluzygas.com/",
-  "scope": [
-    "P",
-    "CE",
-    "ML",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://mlcluzygas.com/home/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://mlcluzygas.com/home/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "CE",
+      "ML",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-907",
+        "status": "active",
+        "registered_at": "2021-12-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://mlcluzygas.com/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://mlcluzygas.com/home/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://mlcluzygas.com/home/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://mlcluzygas.com/home/",
@@ -50,10 +57,6 @@
       "note": "segments: menu Grandes cuentas, Negocios, Hogar."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

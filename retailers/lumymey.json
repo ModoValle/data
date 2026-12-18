@@ -3,31 +3,40 @@
   "id": "lumymey",
   "name": "HIDROELÉCTRICA LUMYMEY S.L.U.",
   "tax_id": "B15552060",
-  "census_entries": [
-    {
-      "code": "R2-327",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.lumymey.es",
   "website": "https://hidroelectricalumymey.es/",
-  "scope": [
-    "P",
-    "SB"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-327",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.lumymey.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://hidroelectricalumymey.es/"
+  },
+  "gas": null,
+  "service_area": [
+    "territorio peninsular"
   ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://hidroelectricalumymey.es/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://hidroelectricalumymey.es/",
@@ -53,12 +62,6 @@
       "note": "service_area: '¿Puedo contratar Hidroeléctrica Lumymey? Sí, puedes contratar con nosotros cualquier particular o empresa que se encuentre dentro del territorio peninsular.'"
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "territorio peninsular"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:01:36+01:00",
   "requests": 9
 }

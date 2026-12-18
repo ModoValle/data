@@ -3,30 +3,37 @@
   "id": "hanwha-energy-retail-spain",
   "name": "HANWHA ENERGY RETAIL SPAIN SL",
   "tax_id": "B88480330",
-  "census_entries": [
-    {
-      "code": "R2-795",
-      "status": "active",
-      "registered_at": "2020-03-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://imaginaenergia.com/",
   "website": "https://imaginaenergia.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://imaginaenergia.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-795",
+        "status": "active",
+        "registered_at": "2020-03-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://imaginaenergia.com/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://imaginaenergia.com/tarifa-luz-sin-horas/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://imaginaenergia.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://imaginaenergia.com/",
@@ -43,10 +50,6 @@
       "note": "Household price page 'Tarifa de luz Sin Horas': 'Antes: 0,162 €/kWh', 'Ahora 20%: 0,129 €/kWh'; power 'Valle: 0,086 €/kW', 'Punta: 0,142 €/kW'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

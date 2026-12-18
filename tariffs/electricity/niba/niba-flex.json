@@ -1,0 +1,152 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "niba",
+  "tariff_id": "niba-flex",
+  "name": "niba Flex",
+  "url": "https://niba.es/luz-y-gas",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.076,
+    "p2": 0.002
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.076,
+        "p2": 0.002
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 4.9,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: 'Fee Coste 4,90 €/mes' | '¡Precio de energía hora a hora!' 'Energía y potencia a precio de coste'. Quarter-hourly formula in the indexed particular conditions (market price MDq plus system costs, losses, etc.)."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'¡Precio de energía hora a hora!' 'Energía y potencia a precio de coste'. Quarter-hourly formula in the indexed particular conditions (market price MDq plus system costs, losses, etc.).",
+      "source_url": "https://niba.es/luz-y-gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "addon",
+      "cost_text": "niba Solar (fixed 0.06 EUR/kWh, or indexed market value with 0 EUR/kWh management fee, or no compensation)",
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "niba Solar surplus add-on",
+      "kind": "other",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "free (fee 0 EUR/kWh for indexed option)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Bono social financing, meter rental and power excess added on top. Surplus options as published: 'PRECIO FIJO ... (0.06 €/kWh)', 'PRECIO INDEXADO Valor de mercado (fee de gestión de 0 €/kWh)', 'SIN COMPENSACIÓN'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:10:36+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://niba.es/luz-y-gas",
+      "checked_at": "2026-12-16T15:10:36+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://niba.es/condiciones-particulares-precio-indexado",
+      "checked_at": "2026-12-16T15:10:36+01:00",
+      "quote": null,
+      "fields": [
+        "/price_notes"
+      ]
+    }
+  ]
+}

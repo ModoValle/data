@@ -3,27 +3,34 @@
   "id": "emaya-empresa-municipal-d-aigues-i-clavegueram",
   "name": "EMAYA, EMPRESA MUNICIPAL D'AIGÜES I CLAVEGUERAM, S.A.",
   "tax_id": "A07000029",
-  "census_entries": [
-    {
-      "code": "R2-864",
-      "status": "active",
-      "registered_at": "2021-03-23",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.emaya.es",
   "website": "https://www.emaya.es/es",
-  "scope": [
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.emaya.es/es",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-864",
+        "status": "active",
+        "registered_at": "2021-03-23",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.emaya.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.emaya.es/es"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.emaya.es/es",
@@ -35,10 +42,6 @@
       "note": "segments: the website does not talk about selling electricity."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

@@ -1,0 +1,171 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "chc-energia",
+  "tariff_id": "plan-ilumina-duo-promo",
+  "name": "Plan Ilumina Dúo Promo",
+  "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.179,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.078144,
+    "p2": 0.059938
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": 21,
+    "electricity_tax_rate_percent": 5.11,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.179,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.078144,
+        "p2": 0.059938
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price tariff with the same energy price 24 hours a day ('Mismo precio las 24 horas'), described as ideal for second homes and occasionally used homes ('Ideal para segundas residencias y viviendas de uso ocasional'), for 2.0TD supplies up to 15 kW ('2.0TD de hasta 15 kW'). The page does not state a surplus compensation price. No lock-in ('ninguna de las tarifas de CHC Energía tiene permanencia'). The general conditions of the electricity contract (V2.4/2026) set a contract duration of at most one year, renewed automatically for periods of the same length, and a price revision by the CPI after twelve months from the contract start. Prices are shown without taxes by default; each tariff page has a switch 'Mostrar precios con IVA incluido', off by default, which shows the prices with the electricity tax (5.11%) and VAT (21%). Prices do not include the bono social financing cost (9,011295 €/CUPS) or the FNEE contribution (0,002871 €/kWh), which are billed separately.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:50:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Plan Ilumina Dúo Promo ... Ideal para segundas residencias y viviendas de uso ocasional. ... Perfecta para segundas residencias ... Para potencias de 0 - 15 kW ... Precio fijo todo el día Mismo precio las 24 horas",
+      "fields": [
+        "/name",
+        "/segment",
+        "/pricing_type",
+        "/energy_periods",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Con esta tarifa 2.0TD de hasta 15 kW todo es mejor.",
+      "fields": [
+        "/access_tariff"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Energía ... Precio 0,179000 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Potencia ... Punta 0,078144 €/kW día ... Valle 0,059938 €/kW día",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Para visualizar los precios con impuestos, es necesario activar la opción «Mostrar precios con IVA incluido». Los precios mostrados incluyen el Impuesto Eléctrico (5,11 %) y el IVA (21 %), así como los peajes, cargos y demás conceptos regulados vigentes.",
+      "fields": [
+        "/taxes/prices_include_taxes",
+        "/taxes/includes_vat",
+        "/taxes/includes_electricity_tax",
+        "/taxes/vat_rate_percent",
+        "/taxes/electricity_tax_rate_percent"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Los precios indicados no incluyen el coste de financiación del bono social, que, de conformidad con lo establecido en la Orden TED/634/2026, de 17 de junio, asciende a 9,011295 €/CUPS, ni la aportación al Fondo Nacional de Eficiencia Energética (FNEE), correspondiente al Sistema Nacional de Obligaciones de Eficiencia Energética (SNOEE), que se facturará como un concepto independiente en la factura eléctrica. El importe aplicable al FNEE es de 0,002871 €/kWh",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "No. Así de sencillo, ninguna de las tarifas de CHC Energía tiene permanencia.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://media-pro.chcenergia.es/chc-app/public/2026-09/ccgge_v2.4.2026.pdf",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "Con carácter general, la duración del contrato será como máximo de un (1) año, salvo que se especifique otra duración en las Condiciones Específicas. [...] Una vez llegado su vencimiento, se entenderá prorrogado por periodos de igual duración al contratado, salvo que cualquiera de las partes manifieste por escrito su voluntad de darlo por concluido, con al menos veinte (20) días de antelación.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://media-pro.chcenergia.es/chc-app/public/2026-09/ccgge_v2.4.2026.pdf",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "quote": "La revisión de precios por variación del Índice de Precios al Consumo (IPC), o del índice que lo sustituya, se realizará una vez transcurridos doce (12) meses desde la fecha de inicio del Contrato, salvo que CHC decida posponer dicha revisión.",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

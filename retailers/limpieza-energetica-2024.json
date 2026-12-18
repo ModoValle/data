@@ -3,32 +3,35 @@
   "id": "limpieza-energetica-2024",
   "name": "LIMPIEZA ENERGÉTICA 2024, S.L.",
   "tax_id": "B44886182",
-  "census_entries": [
-    {
-      "code": "R2-986",
-      "status": "deregistered",
-      "registered_at": "2023-09-22",
-      "deregistered_at": "2026-09-25"
-    }
-  ],
-  "census_website": "https://soltec.com/es/soluciones/green-energy/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-986",
+        "status": "deregistered",
+        "registered_at": "2023-09-22",
+        "deregistered_at": "2026-09-25"
+      }
+    ],
+    "census_website": "https://soltec.com/es/soluciones/green-energy/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

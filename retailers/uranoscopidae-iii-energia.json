@@ -3,32 +3,35 @@
   "id": "uranoscopidae-iii-energia",
   "name": "URANOSCOPIDAE III ENERGIA, S.L.",
   "tax_id": "B88630504",
-  "census_entries": [
-    {
-      "code": "R2-870",
-      "status": "deregistered",
-      "registered_at": "2021-05-18",
-      "deregistered_at": "2024-02-16"
-    }
-  ],
-  "census_website": "https//:one-energy.es.",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-870",
+        "status": "deregistered",
+        "registered_at": "2021-05-18",
+        "deregistered_at": "2024-02-16"
+      }
+    ],
+    "census_website": "https//:one-energy.es.",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

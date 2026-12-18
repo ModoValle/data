@@ -3,39 +3,46 @@
   "id": "comercast-energias",
   "name": "COMERCAST ENERGIAS, S.L.",
   "tax_id": "B42718924",
-  "census_entries": [
-    {
-      "code": "R2-929",
-      "status": "active",
-      "registered_at": "2022-06-06",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://esluz.es/",
   "website": "https://esluz.es/",
-  "scope": [
-    "P",
-    "SB",
-    "CE",
-    "ML",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://esluz.es/tarifas-electricidad-hogares/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://esluz.es/tarifas-electricidad-hogares/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "CE",
+      "ML",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-929",
+        "status": "active",
+        "registered_at": "2022-06-06",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://esluz.es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": "https://esluz.es/tarifas-electricidad-hogares/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://esluz.es/tarifas-electricidad-hogares/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://esluz.es/tarifas-electricidad-hogares/",
@@ -51,10 +58,6 @@
       "note": "segments: 'Hogar', 'Empresas'; 'Locales, oficinas, comercios, talleres, comunidades o empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

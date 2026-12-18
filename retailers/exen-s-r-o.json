@@ -3,32 +3,35 @@
   "id": "exen-s-r-o",
   "name": "EXEN, S.R.O.",
   "tax_id": "C227767191",
-  "census_entries": [
-    {
-      "code": "R2-391",
-      "status": "deregistered",
-      "registered_at": "2012-02-28",
-      "deregistered_at": "2014-12-05"
-    }
-  ],
-  "census_website": "www.exen.biz",
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-391",
+        "status": "deregistered",
+        "registered_at": "2012-02-28",
+        "deregistered_at": "2014-12-05"
+      }
+    ],
+    "census_website": "www.exen.biz",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

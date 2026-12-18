@@ -3,39 +3,46 @@
   "id": "acos-t-iberica",
   "name": "ACOS T IBERICA, S.L.",
   "tax_id": "B23879950",
-  "census_entries": [
-    {
-      "code": "R2-1160",
-      "status": "active",
-      "registered_at": "2026-06-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://acos-t.com/",
   "website": "https://acos-t.com/",
-  "scope": [
-    "P",
-    "SB",
-    "CE",
-    "ML",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://acos-t.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "CE",
+      "ML",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1160",
+        "status": "active",
+        "registered_at": "2026-06-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://acos-t.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://acos-t.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexed at cost price; fee not published. Second review.",
   "evidence": [
     {
       "url": "https://acos-t.com/",
@@ -47,10 +54,6 @@
       "note": "segments: 'Hogares'; 'Empresas y comunidades'."
     }
   ],
-  "conditions": "Indexed at cost price; fee not published. Second review.",
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 1,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 1
 }

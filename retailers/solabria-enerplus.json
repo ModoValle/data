@@ -3,30 +3,37 @@
   "id": "solabria-enerplus",
   "name": "SOLABRIA S.COOP. - ENERPLUS S.C.",
   "tax_id": "F39781794",
-  "census_entries": [
-    {
-      "code": "R2-613",
-      "status": "active",
-      "registered_at": "2016-04-11",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.solabria.es",
   "website": "https://solabria.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://solabria.es/2-0td/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://solabria.es/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-613",
+        "status": "active",
+        "registered_at": "2016-04-11",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.solabria.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://solabria.es/2-0td/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://solabria.es/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://solabria.es/tarifas/",
@@ -42,10 +49,6 @@
       "note": "segments: households and small businesses."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 4
 }

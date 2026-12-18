@@ -1,0 +1,129 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "unielectrica",
+  "tariff_id": "eco-2-0td",
+  "name": "eco 2.0TD",
+  "url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.304788,
+    "p2": 0.217397,
+    "p3": 0.17074
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 27.704413,
+    "p2": 0.725423
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.304788,
+        "p2": 0.217397,
+        "p3": 0.17074
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 27.704413,
+        "p2": 0.725423
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "text": "1.99 EUR/month maintenance"
+      },
+      "expiry": "no expiry ('Saldo virtual sin caducidad')",
+      "conditions": "surplus valued 'por el precio pactado en tus condiciones particulares'; balance shareable across supply points of the same holder, including gas",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de Asesoría Comercial y Energética",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 2.99,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "2.99 EUR/month (3.62 with VAT)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": null,
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:35:15+01:00",
+  "not_published": [
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/surplus_compensation/price",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.unielectrica.com/tarifas-de-luz/tarifa-campana/",
+      "checked_at": "2026-12-16T15:35:15+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.unielectrica.com/productos-y-servicios/bateria-virtual/",
+      "checked_at": "2026-12-16T15:35:15+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/offered"
+      ]
+    }
+  ]
+}

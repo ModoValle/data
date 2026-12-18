@@ -3,30 +3,37 @@
   "id": "ronda-oeste-energia",
   "name": "RONDA OESTE ENERGÍA, S.L",
   "tax_id": "B37500238",
-  "census_entries": [
-    {
-      "code": "R2-594",
-      "status": "active",
-      "registered_at": "2015-08-03",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.rondaoesteenergia.com",
   "website": "https://rondaoesteenergia.com/tarifas/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://rondaoesteenergia.com/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-594",
+        "status": "active",
+        "registered_at": "2015-08-03",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.rondaoesteenergia.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://rondaoesteenergia.com/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://rondaoesteenergia.com/tarifas/",
@@ -38,10 +45,6 @@
       "note": "segments: Para Hogares, Para Empresas."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

@@ -3,32 +3,35 @@
   "id": "proactiva-y-desarrollo-empresarial",
   "name": "PROACTIVA Y DESARROLLO EMPRESARIAL, S.L.",
   "tax_id": "B13635446",
-  "census_entries": [
-    {
-      "code": "R2-1026",
-      "status": "deregistered",
-      "registered_at": "2023-11-07",
-      "deregistered_at": "2025-06-09"
-    }
-  ],
-  "census_website": "https://proaso.es/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1026",
+        "status": "deregistered",
+        "registered_at": "2023-11-07",
+        "deregistered_at": "2025-06-09"
+      }
+    ],
+    "census_website": "https://proaso.es/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

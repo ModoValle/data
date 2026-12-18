@@ -3,30 +3,41 @@
   "id": "la-corriente-sdad",
   "name": "LA CORRIENTE SDAD COOP",
   "tax_id": "F87460515",
-  "census_entries": [
-    {
-      "code": "R2-769",
-      "status": "active",
-      "registered_at": "2019-02-04",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://lacorrientecoop.es/",
   "website": "https://lacorrientecoop.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-769",
+        "status": "active",
+        "registered_at": "2019-02-04",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://lacorrientecoop.es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "Contribution of €100 to the share capital. To contract the electricity you must be part of the cooperative, either directly or through sponsorship by an existing member. The contribution is refunded when leaving."
+  },
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://lacorrientecoop.es/contrata-la-luz/nuestras-tarifas/",
@@ -57,14 +68,6 @@
       "note": "segments: 'hogares y pequeños negocios'."
     }
   ],
-  "membership_required": {
-    "required": true,
-    "fee": 100,
-    "notes": "Contribution of €100 to the share capital. To contract the electricity you must be part of the cooperative, either directly or through sponsorship by an existing member. The contribution is refunded when leaving."
-  },
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 8
 }

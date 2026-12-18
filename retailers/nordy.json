@@ -3,50 +3,57 @@
   "id": "nordy",
   "name": "ESCANDINAVA DE ELECTRICIDAD, S.L.U",
   "tax_id": "B85551273",
-  "census_entries": [
-    {
-      "code": "R2-288",
-      "status": "active",
-      "registered_at": "2009-06-30",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://escandinavaelectricidad.es/",
   "website": "https://nordy.es/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG",
-    "CE",
-    "ML"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://nordy.es/tarifas",
   "brands": [
     {
       "name": "Nordy",
       "website": "https://nordy.es/",
-      "prices_url": "https://nordy.es/tarifas"
+      "electricity_prices_url": "https://nordy.es/tarifas"
     },
     {
       "name": "Chippio",
       "website": "https://chippio.es/",
-      "prices_url": "https://chippio.es/tarifas-de-luz"
+      "electricity_prices_url": "https://chippio.es/tarifas-de-luz"
     }
   ],
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://nordy.es/tarifas",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG",
+      "CE",
+      "ML"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-288",
+        "status": "active",
+        "registered_at": "2009-06-30",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://escandinavaelectricidad.es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://nordy.es/tarifas",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://nordy.es/tarifas"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Brands Nordy and Chippio. 'Chippio es una marca de Escandinava de Electricidad, S.L.U.' (Chippio contracting conditions).",
   "evidence": [
     {
       "url": "https://nordy.es/tarifas",
@@ -68,10 +75,6 @@
       "note": "Chippio household tariffs: 'Tarifa Constante', 'Tarifa Transparente', 'Tarifa Presente'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Brands Nordy and Chippio. 'Chippio es una marca de Escandinava de Electricidad, S.L.U.' (Chippio contracting conditions).",
   "checked_at": "2026-12-18T12:30:00+01:00",
   "requests": 2
 }

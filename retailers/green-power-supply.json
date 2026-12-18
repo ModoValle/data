@@ -3,40 +3,43 @@
   "id": "green-power-supply",
   "name": "GREEN POWER SUPPLY, S.L.U.",
   "tax_id": "B19505049",
-  "census_entries": [
-    {
-      "code": "R2-523",
-      "status": "deregistered",
-      "registered_at": "2014-06-02",
-      "deregistered_at": "2022-11-28"
-    }
-  ],
-  "census_website": "www.eneluz.es",
   "website": null,
-  "scope": [
-    "P",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "SB",
-    "CE",
-    "ML",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "SB",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-523",
+        "status": "deregistered",
+        "registered_at": "2014-06-02",
+        "deregistered_at": "2022-11-28"
+      }
+    ],
+    "census_website": "www.eneluz.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

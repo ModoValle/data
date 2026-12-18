@@ -3,27 +3,34 @@
   "id": "electroroute-energy-trading",
   "name": "ELECTROROUTE ENERGY TRADING LIMITED [EXTINGUIDA]",
   "tax_id": "IE9783448U",
-  "census_entries": [
-    {
-      "code": "R2-573",
-      "status": "active",
-      "registered_at": "2015-05-25",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electroroute.com",
   "website": "https://electroroute.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://electroroute.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-573",
+        "status": "active",
+        "registered_at": "2015-05-25",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electroroute.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://electroroute.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://electroroute.com/",
@@ -35,10 +42,6 @@
       "note": "segments: trading and services to producers; no offer to households."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 1
 }

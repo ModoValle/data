@@ -3,30 +3,33 @@
   "id": "hidroelectrica-del-cabrera",
   "name": "HIDROELECTRICA DEL CABRERA,S L",
   "tax_id": "B24373367",
-  "census_entries": [
-    {
-      "code": "R2-365",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2011-08-08"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [],
+    "census_entries": [
+      {
+        "code": "R2-365",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2011-08-08"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

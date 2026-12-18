@@ -3,41 +3,48 @@
   "id": "spock",
   "name": "SPOCK P2P, S.L.",
   "tax_id": "B67743567",
-  "census_entries": [
-    {
-      "code": "R2-1024",
-      "status": "deregistered",
-      "registered_at": "2024-03-08",
-      "deregistered_at": "2026-03-31"
-    },
-    {
-      "code": "R2-1167",
-      "status": "active",
-      "registered_at": "2026-05-14",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://spock.es/informacion-sobre-spock-p2p-sl",
   "website": "https://spock.es/",
-  "scope": [
-    "P",
-    "CE",
-    "ML",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://spock.es/sobre-nosotros",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "CE",
+      "ML",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1024",
+        "status": "deregistered",
+        "registered_at": "2024-03-08",
+        "deregistered_at": "2026-03-31"
+      },
+      {
+        "code": "R2-1167",
+        "status": "active",
+        "registered_at": "2026-05-14",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://spock.es/informacion-sobre-spock-p2p-sl",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://spock.es/sobre-nosotros"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16: Spock states it is not a retailer; it does not sell supply directly. Although listed in the census as a retailer, it does not sell to households as such.",
   "evidence": [
     {
       "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
@@ -57,10 +64,6 @@
       "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock says it is not a retailer (collective purchases). segments stays [] (2026-12-16) because segments only describes who a real retailer sells to, and Spock says it is not a retailer."
     }
   ],
-  "conditions": "Second review 2026-12-16: Spock states it is not a retailer; it does not sell supply directly. Although listed in the census as a retailer, it does not sell to households as such.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 4,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 4
 }

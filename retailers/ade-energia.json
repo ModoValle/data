@@ -3,36 +3,43 @@
   "id": "ade-energia",
   "name": "A2J ENERGÍA, S.L.",
   "tax_id": "B19734938",
-  "census_entries": [
-    {
-      "code": "R2-1042",
-      "status": "active",
-      "registered_at": "2024-09-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://a2jenergia.es/",
   "website": "https://a2jenergia.es/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://a2jenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1042",
+        "status": "active",
+        "registered_at": "2024-09-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://a2jenergia.es/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://a2jenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Only the home page was reviewed (no linked tariff page found). To be verified.",
   "evidence": [
     {
       "url": "https://a2jenergia.es/",
@@ -44,10 +51,6 @@
       "note": "segments: 'soluciones de energía eléctrica y energía solar para hogares y pequeños negocios'."
     }
   ],
-  "conditions": "Only the home page was reviewed (no linked tariff page found). To be verified.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 5,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 5
 }

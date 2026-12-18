@@ -1,6 +1,6 @@
 # Modo Valle data
 
-Open data on Spanish household electricity tariffs and retailers, kept fresh by the community and a few bots who never sleep.
+Open data on Spanish household electricity and gas tariffs and retailers, kept fresh by the community.
 
 > Work in progress. The data is being collected and is not complete yet.
 
@@ -8,20 +8,24 @@ Open data on Spanish household electricity tariffs and retailers, kept fresh by 
 
 ## What is here
 
-- `retailers/<slug>.json`: one file per electricity retailer in the CNMC census, with its website, whether it sells to households, where it publishes its prices, and the evidence for each answer.
-- `tariffs/<retailer_id>/<tariff_id>.json`: one file per household tariff (coming soon).
-  - `retailer_id` is the retailer file name in `retailers/`; `tariff_id` is a stable slug, unique within that retailer.
-  - One tariff per file, validated against `schemas/tariff.schema.json`. Prices are stored exactly as published, with their units and tax flags.
+- `retailers/<slug>.json`: one file per retailer across the CNMC electricity and gas censuses, with common identity fields and symmetric `electricity` and `gas` blocks (at least one non-null), plus evidence for each answer. Validated against `schemas/retailer.schema.json`.
+- `tariffs/electricity/<retailer_id>/<tariff_id>.json`: one file per household electricity tariff, validated against `schemas/electricity-tariff.schema.json`.
+- `tariffs/gas/<retailer_id>/<tariff_id>.json`: one file per household gas tariff (RL.1 / RL.2 / RL.3 toll bands), validated against `schemas/gas-tariff.schema.json`.
+  - `retailer_id` is the retailer file name in `retailers/`; `tariff_id` is a stable slug, unique within that retailer and energy type.
+  - Prices are stored exactly as published, with their units and tax flags.
   - Fields that were looked for and are not published by the retailer are `null`, and their JSON pointer is listed in `not_published`.
   - Each `evidence` entry has the source `url`, `checked_at`, an optional `quote`, and `fields`: the JSON pointers of the fields it backs.
-- `schemas/`: JSON Schemas that every file is validated against.
+- `schemas/`: JSON Schemas (draft 2020-12) that every file is validated against:
+  - `schemas/retailer.schema.json`
+  - `schemas/electricity-tariff.schema.json`
+  - `schemas/gas-tariff.schema.json`
 
 Every file links to the public source it was taken from and the date it was checked.
 
 ## Sources
 
-- Retailer list: the public census of electricity retailers published by the CNMC.
-- Tariffs: each retailer's own public website.
+- Retailer lists: the public CNMC censuses of electricity and gas retailers.
+- Tariffs: each retailer's own public website (and the BOE for regulated tariffs).
 
 ## Contributing
 

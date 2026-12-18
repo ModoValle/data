@@ -3,32 +3,35 @@
   "id": "premium-alta-tension",
   "name": "PREMIUM ALTA TENSIÓN, S.L",
   "tax_id": "B24691867",
-  "census_entries": [
-    {
-      "code": "R2-636",
-      "status": "deregistered",
-      "registered_at": "2016-11-07",
-      "deregistered_at": "2020-11-24"
-    }
-  ],
-  "census_website": "www.premiumenergia.com",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-636",
+        "status": "deregistered",
+        "registered_at": "2016-11-07",
+        "deregistered_at": "2020-11-24"
+      }
+    ],
+    "census_website": "www.premiumenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

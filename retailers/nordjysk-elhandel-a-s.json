@@ -3,32 +3,35 @@
   "id": "nordjysk-elhandel-a-s",
   "name": "NORDJYSK ELHANDEL A/S",
   "tax_id": "NORDJYSK",
-  "census_entries": [
-    {
-      "code": "R2-422",
-      "status": "deregistered",
-      "registered_at": "2011-03-24",
-      "deregistered_at": "2012-03-05"
-    }
-  ],
-  "census_website": "www.neasenergy.com",
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-422",
+        "status": "deregistered",
+        "registered_at": "2011-03-24",
+        "deregistered_at": "2012-03-05"
+      }
+    ],
+    "census_website": "www.neasenergy.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

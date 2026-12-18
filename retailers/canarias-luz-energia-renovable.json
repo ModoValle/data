@@ -3,31 +3,38 @@
   "id": "canarias-luz-energia-renovable",
   "name": "CANARIAS LUZ ENERGIA RENOVABLE, S.L.",
   "tax_id": "B16733834",
-  "census_entries": [
-    {
-      "code": "R2-930",
-      "status": "active",
-      "registered_at": "2022-03-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.canariasluz.net",
   "website": "https://www.canariasluz.net/",
-  "scope": [
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.canariasluz.net/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-930",
+        "status": "active",
+        "registered_at": "2022-03-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.canariasluz.net",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.canariasluz.net/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.canariasluz.net/",
@@ -39,10 +46,6 @@
       "note": "segments: does not say which customers it sells to."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

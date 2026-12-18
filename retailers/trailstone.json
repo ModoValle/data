@@ -3,33 +3,36 @@
   "id": "trailstone",
   "name": "TRAILSTONE GMBH",
   "tax_id": "DE289523572",
-  "census_entries": [
-    {
-      "code": "R2-544",
-      "status": "deregistered",
-      "registered_at": "2014-04-17",
-      "deregistered_at": "2021-02-12"
-    }
-  ],
-  "census_website": "www.trailstonegroup.com",
   "website": null,
-  "scope": [
-    "P",
-    "INT FR"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "INT FR"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-544",
+        "status": "deregistered",
+        "registered_at": "2014-04-17",
+        "deregistered_at": "2021-02-12"
+      }
+    ],
+    "census_website": "www.trailstonegroup.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

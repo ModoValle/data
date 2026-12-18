@@ -3,34 +3,41 @@
   "id": "eleva-2-comercializadora",
   "name": "ELEVA 2 COMERCIALIZADORA, S.L",
   "tax_id": "B98670763",
-  "census_entries": [
-    {
-      "code": "R2-553",
-      "status": "active",
-      "registered_at": "2015-02-06",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.elevados.es",
   "website": "https://elevados.es/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://elevados.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-553",
+        "status": "active",
+        "registered_at": "2015-02-06",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.elevados.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://elevados.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://elevados.es/",
@@ -42,10 +49,6 @@
       "note": "segments: businesses exclusively."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 1
 }

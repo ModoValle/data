@@ -3,35 +3,44 @@
   "id": "comercializadora-electrica-de-tenerife",
   "name": "COMERCIALIZADORA ELECTRICA DE TENERIFE, S.L.",
   "tax_id": "B56895949",
-  "census_entries": [
-    {
-      "code": "R2-1086",
-      "status": "active",
-      "registered_at": "2025-03-11",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://comercializadoraelectricadetenerife.es",
   "website": "https://comercializadoraelectricadetenerife.es/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1086",
+        "status": "active",
+        "registered_at": "2025-03-11",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://comercializadoraelectricadetenerife.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://comercializadoraelectricadetenerife.es/tarifa-hogar"
+  },
+  "gas": null,
+  "service_area": [
+    "las Islas Canarias"
   ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://comercializadoraelectricadetenerife.es/tarifa-hogar",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16.",
   "evidence": [
     {
       "url": "https://comercializadoraelectricadetenerife.es/tarifa-hogar",
@@ -52,12 +61,6 @@
       "note": "service_area: '¿Puedo contratar CET en toda España? Atendemos solicitudes de hogares y empresas en las Islas Canarias.'"
     }
   ],
-  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T14:01:36+01:00",
-  "requests": 5,
-  "membership_required": null,
-  "service_area": [
-    "las Islas Canarias"
-  ],
-  "accepting_new_customers": null
+  "requests": 5
 }

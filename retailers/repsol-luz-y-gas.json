@@ -3,36 +3,43 @@
   "id": "repsol-luz-y-gas",
   "name": "REPSOL COMERCIALIZADORA DE ELECTRICIDAD Y GAS, S.L.U",
   "tax_id": "B39540760",
-  "census_entries": [
-    {
-      "code": "R2-243",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.repsolluzygas.com/",
   "website": "https://www.repsol.es/particulares/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-243",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.repsolluzygas.com/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Household electricity tariffs with published prices are on https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/. Prices are shown without taxes by default ('Ver precios con impuestos' switch, off by default).",
   "evidence": [
     {
       "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
@@ -55,10 +62,6 @@
       "note": "segments: menu 'Particulares | Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Household electricity tariffs with published prices are on https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/. Prices are shown without taxes by default ('Ver precios con impuestos' switch, off by default).",
   "checked_at": "2026-12-18T11:00:00+01:00",
   "requests": 13
 }

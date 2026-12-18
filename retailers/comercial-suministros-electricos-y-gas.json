@@ -3,38 +3,41 @@
   "id": "comercial-suministros-electricos-y-gas",
   "name": "COMERCIAL SUMINISTROS ELECTRICOS Y GAS, S.L.",
   "tax_id": "B98989239",
-  "census_entries": [
-    {
-      "code": "R2-766",
-      "status": "deregistered",
-      "registered_at": "2019-04-25",
-      "deregistered_at": "2022-04-21"
-    }
-  ],
-  "census_website": "www.cosegas.es",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-766",
+        "status": "deregistered",
+        "registered_at": "2019-04-25",
+        "deregistered_at": "2022-04-21"
+      }
+    ],
+    "census_website": "www.cosegas.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

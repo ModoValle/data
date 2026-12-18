@@ -3,32 +3,35 @@
   "id": "international-marina-tarragona",
   "name": "INTERNATIONAL MARINA TARRAGONA, S.L.",
   "tax_id": "B83682245",
-  "census_entries": [
-    {
-      "code": "R2-395",
-      "status": "deregistered",
-      "registered_at": "2010-10-11",
-      "deregistered_at": "2012-03-05"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "T"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "T"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-395",
+        "status": "deregistered",
+        "registered_at": "2010-10-11",
+        "deregistered_at": "2012-03-05"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

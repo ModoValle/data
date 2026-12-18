@@ -3,30 +3,37 @@
   "id": "electricitat-d-almenar",
   "name": "ELECTRICITAT D'ALMENAR, S.L.",
   "tax_id": "B25819749",
-  "census_entries": [
-    {
-      "code": "R2-701",
-      "status": "active",
-      "registered_at": "2017-08-25",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.eda.cat",
   "website": "https://eda.cat/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://eda.cat/estructura-de-tarifes/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-701",
+        "status": "active",
+        "registered_at": "2017-08-25",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.eda.cat",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://eda.cat/estructura-de-tarifes/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://eda.cat/estructura-de-tarifes/",
@@ -42,10 +49,6 @@
       "note": "segments: 'domèstics petites empreses'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 5
 }

@@ -3,27 +3,34 @@
   "id": "comercial-y-asesora-de-electricidad",
   "name": "COMERCIAL Y ASESORA DE ELECTRICIDAD, S.L.",
   "tax_id": "B14888325",
-  "census_entries": [
-    {
-      "code": "R2-379",
-      "status": "active",
-      "registered_at": "2010-05-21",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.cyade.es",
   "website": "https://www.cyade.es",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.cyade.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-379",
+        "status": "active",
+        "registered_at": "2010-05-21",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.cyade.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.cyade.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.cyade.es/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:22:20+01:00): parked_or_unconfigured_domain. HTTP 200 but the registrar placeholder page 'Dominio no encontrado Site not found powered by dondominio.com'. TLS certificate not valid: wrong host: certificate CN=*.dondominio.com, does not cover www.cyade.es; the public page was read without certificate verification."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:22:20+01:00",
   "requests": 9
 }

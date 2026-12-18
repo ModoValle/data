@@ -3,27 +3,34 @@
   "id": "iberdrola-energia-espana",
   "name": "IBERDROLA ENERGÍA ESPAÑA, S.A.U",
   "tax_id": "A95758371",
-  "census_entries": [
-    {
-      "code": "R2-516",
-      "status": "active",
-      "registered_at": "2014-05-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": null,
   "website": "https://www.iberdrolaespana.com/iberdrola-energia-espana",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.iberdrolaespana.com/iberdrola-energia-espana/informacion-legal",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-516",
+        "status": "active",
+        "registered_at": "2014-05-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.iberdrolaespana.com/iberdrola-energia-espana/informacion-legal"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.iberdrolaespana.com/iberdrola-energia-espana/informacion-legal",
@@ -39,10 +46,6 @@
       "note": "segments: 'usuario final' without specifying households."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 6
 }

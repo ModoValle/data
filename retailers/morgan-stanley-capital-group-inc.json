@@ -3,32 +3,35 @@
   "id": "morgan-stanley-capital-group-inc",
   "name": "MORGAN STANLEY CAPITAL GROUP INC",
   "tax_id": "N4004263B",
-  "census_entries": [
-    {
-      "code": "R2-313",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2013-03-18"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-313",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2013-03-18"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

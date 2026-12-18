@@ -3,32 +3,35 @@
   "id": "elegrand-energia",
   "name": "ELEGRAND ENERGIA SL",
   "tax_id": "B19300334",
-  "census_entries": [
-    {
-      "code": "R2-587",
-      "status": "deregistered",
-      "registered_at": "2015-07-17",
-      "deregistered_at": "2019-10-26"
-    }
-  ],
-  "census_website": "www.elegrandenergia.com",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-587",
+        "status": "deregistered",
+        "registered_at": "2015-07-17",
+        "deregistered_at": "2019-10-26"
+      }
+    ],
+    "census_website": "www.elegrandenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

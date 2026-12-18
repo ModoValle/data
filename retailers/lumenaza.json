@@ -3,37 +3,40 @@
   "id": "lumenaza",
   "name": "LUMENAZA GMBH",
   "tax_id": "N0090188D",
-  "census_entries": [
-    {
-      "code": "R2-905",
-      "status": "deregistered",
-      "registered_at": "2021-11-30",
-      "deregistered_at": "2026-04-14"
-    }
-  ],
-  "census_website": "https://www.lumenaza.community/es/home/",
   "website": null,
-  "scope": [
-    "P",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-905",
+        "status": "deregistered",
+        "registered_at": "2021-11-30",
+        "deregistered_at": "2026-04-14"
+      }
+    ],
+    "census_website": "https://www.lumenaza.community/es/home/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

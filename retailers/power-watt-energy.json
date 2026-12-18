@@ -3,32 +3,35 @@
   "id": "power-watt-energy",
   "name": "POWER WATT ENERGY, S.L.",
   "tax_id": "B93695567",
-  "census_entries": [
-    {
-      "code": "R2-793",
-      "status": "deregistered",
-      "registered_at": "2020-01-25",
-      "deregistered_at": "2025-02-25"
-    }
-  ],
-  "census_website": "https://pwespain.es/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-793",
+        "status": "deregistered",
+        "registered_at": "2020-01-25",
+        "deregistered_at": "2025-02-25"
+      }
+    ],
+    "census_website": "https://pwespain.es/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

@@ -3,30 +3,37 @@
   "id": "totalenergies-clientes",
   "name": "TOTALENERGIES CLIENTES S.A.U.",
   "tax_id": "A95000295",
-  "census_entries": [
-    {
-      "code": "R2-182",
-      "status": "active",
-      "registered_at": "2001-10-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.totalenergies.es",
   "website": "https://www.totalenergies.es/es/hogares",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-182",
+        "status": "active",
+        "registered_at": "2001-10-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.totalenergies.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.totalenergies.es/es/hogares/tarifas-luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Household electricity prices are published without taxes by default, with a 'Ver precios con impuestos' switch on the price cards.",
   "evidence": [
     {
       "url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
@@ -44,10 +51,6 @@
       "note": "segments: selector 'Hogares | Pymes | Clientes industriales'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Household electricity prices are published without taxes by default, with a 'Ver precios con impuestos' switch on the price cards.",
   "checked_at": "2026-12-18T11:15:00+01:00",
   "requests": 1
 }

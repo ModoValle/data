@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "electrica-de-meliana",
+  "tariff_id": "tarifa-2-0td-24h",
+  "name": "Tarifa 2.0TD 24h",
+  "url": "https://electricademeliana.com/tarifes/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.129496,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.1033,
+    "p2": 0.037604
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'NOVES TARIFES FIXES 2026' ... 'un preu estable per a tot l’any 2026' | Default tariff: 'per defecte hem programat la Tarifa 24h a tots'. The single energy price is labelled 'P1' on the page. Cooperative prices addressed 'a totes les persones sòcies'. Power labelled 'Potència contractada (kW/dia)'. '* Els nostres preus inclouen Cost tope del gas RDL10/2022, així com també el cost regulat de finançament del Bo Social'. Does not state whether VAT is included. The page also says the cooperative 'aplicarà un descompte' on the energy term to adjust it to monthly purchase costs, which conflicts with the 'tarifes fixes' heading.",
+  "unusual": true,
+  "unusual_reason": "Doubtful data: the page announces fixed 2026 prices but also says a discount is applied to the energy term to match monthly purchase costs.",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:56:29+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://electricademeliana.com/tarifes/",
+      "checked_at": "2026-12-16T15:56:29+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

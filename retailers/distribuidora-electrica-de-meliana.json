@@ -3,32 +3,35 @@
   "id": "distribuidora-electrica-de-meliana",
   "name": "DISTRIBUIDORA ELECTRICA DE MELIANA, S.L.",
   "tax_id": "B98196249",
-  "census_entries": [
-    {
-      "code": "R2-377",
-      "status": "deregistered",
-      "registered_at": "2010-03-28",
-      "deregistered_at": "2018-05-09"
-    }
-  ],
-  "census_website": "electricademeliana.com",
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-377",
+        "status": "deregistered",
+        "registered_at": "2010-03-28",
+        "deregistered_at": "2018-05-09"
+      }
+    ],
+    "census_website": "electricademeliana.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

@@ -3,36 +3,43 @@
   "id": "masnorte",
   "name": "MASNORTE GLOBAL POWER, S.L.",
   "tax_id": "B75616243",
-  "census_entries": [
-    {
-      "code": "R2-1074",
-      "status": "active",
-      "registered_at": "2025-03-07",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.masnorte.es",
   "website": "https://www.masnorte.es/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1074",
+        "status": "active",
+        "registered_at": "2025-03-07",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.masnorte.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.masnorte.es/planes-de-precios/tarifas-para-hogares/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.masnorte.es/aviso-legal/",
@@ -60,10 +67,6 @@
       "note": "segments: 'para hogares, negocios e industrias'; 'Tarifas para hogares' and 'Tarifas para empresas'."
     }
   ],
-  "conditions": null,
   "checked_at": "2026-12-18T12:27:40+01:00",
-  "requests": 6,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 6
 }

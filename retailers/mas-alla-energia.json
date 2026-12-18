@@ -3,36 +3,43 @@
   "id": "mas-alla-energia",
   "name": "MAS ALLA PRODUCTOS ENERGETICOS, S.L.",
   "tax_id": "B75383729",
-  "census_entries": [
-    {
-      "code": "R2-1080",
-      "status": "active",
-      "registered_at": "2025-03-11",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://masalla-energia.com",
   "website": "https://www.masalla-energia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.masalla-energia.com/precios/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.masalla-energia.com/precios/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1080",
+        "status": "active",
+        "registered_at": "2025-03-11",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://masalla-energia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.masalla-energia.com/precios/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.masalla-energia.com/precios/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "The census website without www does not respond; www.masalla-energia.com does.",
   "evidence": [
     {
       "url": "https://www.masalla-energia.com/precios/",
@@ -48,10 +55,6 @@
       "note": "segments: 'asesoramiento sobre el mejor plan para tu hogar o empresa'."
     }
   ],
-  "conditions": "The census website without www does not respond; www.masalla-energia.com does.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 4,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 4
 }

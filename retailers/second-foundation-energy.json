@@ -3,27 +3,34 @@
   "id": "second-foundation-energy",
   "name": "SECOND FOUNDATION ENERGY, A.S.",
   "tax_id": "CZ14160218",
-  "census_entries": [
-    {
-      "code": "R2-996",
-      "status": "active",
-      "registered_at": "2022-12-15",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.second-foundation.eu/",
   "website": "https://www.second-foundation.eu/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.second-foundation.eu/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-996",
+        "status": "active",
+        "registered_at": "2022-12-15",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.second-foundation.eu/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.second-foundation.eu/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.second-foundation.eu/",
@@ -35,10 +42,6 @@
       "note": "segments: trading and market making."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 1
 }

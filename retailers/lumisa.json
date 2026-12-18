@@ -3,31 +3,38 @@
   "id": "lumisa",
   "name": "COMPAÑIA LUMISA ENERGIAS, SL",
   "tax_id": "B65711855",
-  "census_entries": [
-    {
-      "code": "R2-442",
-      "status": "active",
-      "registered_at": "2012-06-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.lumisa.es",
   "website": "https://lumisa.es/es",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://lumisa.es/es/tarifa-fija",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://lumisa.es/es/tarifa-fija",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-442",
+        "status": "active",
+        "registered_at": "2012-06-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.lumisa.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": "https://lumisa.es/es/tarifa-fija",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://lumisa.es/es/tarifa-fija"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Household 2.0TD electricity tariffs with published prices: Lumisa 3 and Lumisa Simple 24h (https://lumisa.es/es/tarifa-fija), Lumisa Solar (https://lumisa.es/es/tarifas-solar-bateria-virtual) and Lumisa Indexada (https://lumisa.es/es/tarifa-indexada). Prices are shown without taxes by default ('Sin impuestos' switch on each price card) and include the regulated bono social financing cost.",
   "evidence": [
     {
       "url": "https://lumisa.es/es/tarifa-fija",
@@ -59,10 +66,6 @@
       "note": "segments: 'Ahorro garantizado para hogares, negocios y comunidades de vecinos'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Household 2.0TD electricity tariffs with published prices: Lumisa 3 and Lumisa Simple 24h (https://lumisa.es/es/tarifa-fija), Lumisa Solar (https://lumisa.es/es/tarifas-solar-bateria-virtual) and Lumisa Indexada (https://lumisa.es/es/tarifa-indexada). Prices are shown without taxes by default ('Sin impuestos' switch on each price card) and include the regulated bono social financing cost.",
   "checked_at": "2026-12-18T11:36:00+01:00",
   "requests": 2
 }

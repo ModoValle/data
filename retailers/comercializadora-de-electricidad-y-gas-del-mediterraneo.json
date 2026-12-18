@@ -3,38 +3,45 @@
   "id": "comercializadora-de-electricidad-y-gas-del-mediterraneo",
   "name": "COMERCIALIZADORA DE ELECTRICIDAD Y GAS DEL MEDITERRÁNEO S.L",
   "tax_id": "B93506681",
-  "census_entries": [
-    {
-      "code": "R2-635",
-      "status": "active",
-      "registered_at": "2016-10-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energiasdelmediterraneo.es",
   "website": "https://www.energiasdelmediterraneo.es/",
-  "scope": [
-    "P",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "SB",
-    "CE",
-    "ML",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "SB",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-635",
+        "status": "active",
+        "registered_at": "2016-10-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energiasdelmediterraneo.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
@@ -46,10 +53,6 @@
       "note": "segments: menu 'Hogares | Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

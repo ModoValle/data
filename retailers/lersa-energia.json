@@ -3,27 +3,34 @@
   "id": "lersa-energia",
   "name": "COMERCIALIZADORA LERSA, S.L.",
   "tax_id": "B17650995",
-  "census_entries": [
-    {
-      "code": "R2-038",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.lersaenergia.com",
   "website": "https://lersaenergia.com/es/inicio/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://lersaenergia.com/es/inicio/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-038",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.lersaenergia.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://lersaenergia.com/es/inicio/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Looks like a local retailer linked to a distributor; no explicit household offer or prices visible. Second review 2026-12-16: the home page says \"Ahorra con nuestras tarifas\" but links no tariff page and shows no prices. Still unclear.",
   "evidence": [
     {
       "url": "https://lersaenergia.com/es/inicio/",
@@ -35,10 +42,6 @@
       "note": "segments: could not find which type of customers it sells to ('Escoge la [tarifa] que mejor se adapte a tu consumo diario', without stating the customer type)."
     }
   ],
-  "conditions": "Looks like a local retailer linked to a distributor; no explicit household offer or prices visible. Second review 2026-12-16: the home page says \"Ahorra con nuestras tarifas\" but links no tariff page and shows no prices. Still unclear.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 5,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 5
 }

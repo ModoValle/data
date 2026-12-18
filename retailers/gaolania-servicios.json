@@ -3,35 +3,42 @@
   "id": "gaolania-servicios",
   "name": "GAOLANIA SERVICIOS SL",
   "tax_id": "B98717457",
-  "census_entries": [
-    {
-      "code": "R2-567",
-      "status": "active",
-      "registered_at": "2015-04-24",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.ganaenergia.com",
   "website": "https://www.ganaenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-567",
+        "status": "active",
+        "registered_at": "2015-04-24",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.ganaenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://ganaenergia.com/tarifas-luz/tramos-horarios"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
@@ -54,10 +61,6 @@
       "note": "robots.txt allows the tariff pages; it disallows PDFs ('Disallow: *.pdf$'). The block is Cloudflare, not robots.txt."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:20:00+01:00",
   "requests": 6
 }

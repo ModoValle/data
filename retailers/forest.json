@@ -3,31 +3,40 @@
   "id": "forest",
   "name": "SUSTAINING AIR FOR EVERYONE, S.R.L.",
   "tax_id": "B19355189",
-  "census_entries": [
-    {
-      "code": "R2-1121",
-      "status": "active",
-      "registered_at": "2025-11-20",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.safe-forest.es",
   "website": "https://www.safe-forest.es/",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1121",
+        "status": "active",
+        "registered_at": "2025-11-20",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.safe-forest.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": "https://www.safe-forest.es/precios-1",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.safe-forest.es/precios-1"
+  },
+  "gas": null,
+  "service_area": [
+    "la península"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://www.safe-forest.es/precios-1",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.safe-forest.es/precios-1",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Brand FOREST.",
   "evidence": [
     {
       "url": "https://www.safe-forest.es/precios-1",
@@ -44,12 +53,6 @@
       "note": "service_area: 'Tarifas disponibles en la península.'; 'Somos de Vigo y damos luz en toda la península.'"
     }
   ],
-  "conditions": "Brand FOREST.",
   "checked_at": "2026-12-16T14:01:36+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": [
-    "la península"
-  ],
-  "accepting_new_customers": null
+  "requests": 2
 }

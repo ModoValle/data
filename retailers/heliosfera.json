@@ -3,34 +3,41 @@
   "id": "heliosfera",
   "name": "HELIOSFERA SL",
   "tax_id": "B76741016",
-  "census_entries": [
-    {
-      "code": "R2-799",
-      "status": "active",
-      "registered_at": "2020-04-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "http://www.heliosfera.es",
   "website": "https://www.heliosfera.es",
-  "scope": [
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://heliosfera.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-799",
+        "status": "active",
+        "registered_at": "2020-04-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "http://www.heliosfera.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://heliosfera.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://heliosfera.es/",
@@ -57,10 +64,6 @@
       "note": "segments: 'Damos servicio a hogares y empresas de todas las islas Canarias'; contact form options 'Luz para mi hogar', 'Luz para mi empresa'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-18T06:56:59+01:00",
   "requests": 9
 }

@@ -3,27 +3,34 @@
   "id": "societat-municipal-de-comercialitzacio-electrica-de-tirvia",
   "name": "SOCIETAT MUNICIPAL DE COMERCIALITZACIO ELECTRICA DE TIRVIA, S.L.",
   "tax_id": "B25821265",
-  "census_entries": [
-    {
-      "code": "R2-712",
-      "status": "active",
-      "registered_at": "2018-01-08",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034",
   "website": "https://tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-712",
+        "status": "active",
+        "registered_at": "2018-01-08",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:26:37+01:00): http_503. HTTP 503 with hosting page 'SSL Error - There is no SSL certificate configured for this domain.' TLS certificate not valid: wrong host and incomplete chain: certificate CN=*.dadapro.com does not cover tirvia.cat; unable to verify the first certificate; the public page was read without certificate verification."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:26:37+01:00",
   "requests": 11
 }

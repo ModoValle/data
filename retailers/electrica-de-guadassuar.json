@@ -3,30 +3,37 @@
   "id": "electrica-de-guadassuar",
   "name": "ELECTRICA DE GUADASSUAR COOP V",
   "tax_id": "F46004750",
-  "census_entries": [
-    {
-      "code": "R2-374",
-      "status": "active",
-      "registered_at": "2010-06-30",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electricaguadassuar.es",
   "website": "https://www.electricaguadassuar.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.electricaguadassuar.es/sede-electronica/carta-tarifa-unica-2-0/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.electricaguadassuar.es/sede-electronica/carta-tarifa-unica-2-0/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-374",
+        "status": "active",
+        "registered_at": "2010-06-30",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electricaguadassuar.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.electricaguadassuar.es/sede-electronica/carta-tarifa-unica-2-0/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.electricaguadassuar.es/sede-electronica/carta-tarifa-unica-2-0/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Cooperative; the website says a 100 EUR contribution is required to become a member, but does not say whether membership is required to sign up. The contracting page still shows 2021 text and power values printed as 'kW'.",
   "evidence": [
     {
       "url": "https://www.electricaguadassuar.es/contratacion/",
@@ -48,10 +55,6 @@
       "note": "General conditions of the supply contract: prices do not include current taxes and levies (VAT, electricity tax, etc.)."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Cooperative; the website says a 100 EUR contribution is required to become a member, but does not say whether membership is required to sign up. The contracting page still shows 2021 text and power values printed as 'kW'.",
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }

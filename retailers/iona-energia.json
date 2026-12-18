@@ -3,30 +3,37 @@
   "id": "iona-energia",
   "name": "IONA ENERGÍA, S.L.",
   "tax_id": "B23993900",
-  "census_entries": [
-    {
-      "code": "R2-1154",
-      "status": "active",
-      "registered_at": "2026-06-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.iona.es/",
   "website": "https://www.iona.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.iona.es/tarifas",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.iona.es/tarifas",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1154",
+        "status": "active",
+        "registered_at": "2026-06-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.iona.es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.iona.es/tarifas",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.iona.es/tarifas"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexed; its own management fee is published.",
   "evidence": [
     {
       "url": "https://www.iona.es/tarifas",
@@ -38,10 +45,6 @@
       "note": "segments: 'Hogar y negocio'; 'Tu hogar', 'Tu negocio'."
     }
   ],
-  "conditions": "Indexed; its own management fee is published.",
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

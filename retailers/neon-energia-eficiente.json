@@ -3,36 +3,43 @@
   "id": "neon-energia-eficiente",
   "name": "NEÓN ENERGÍA EFICIENTE, S.L",
   "tax_id": "B67580092",
-  "census_entries": [
-    {
-      "code": "R2-824",
-      "status": "active",
-      "registered_at": "2020-10-08",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.neonenergy.es",
   "website": "https://neonenergy.es/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://neonenergy.es/tarifas-de-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-824",
+        "status": "active",
+        "registered_at": "2020-10-08",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.neonenergy.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://neonenergy.es/tarifas-de-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://neonenergy.es/tarifas-de-luz/",
@@ -44,10 +51,6 @@
       "note": "segments: 'tu hogar'; home or business."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 2
 }

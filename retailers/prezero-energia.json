@@ -3,27 +3,34 @@
   "id": "prezero-energia",
   "name": "PREZERO ENERGIA, S.L.",
   "tax_id": "B24843088",
-  "census_entries": [
-    {
-      "code": "R2-1171",
-      "status": "active",
-      "registered_at": "2026-12-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://prezero.com/es/prezero-energia",
   "website": "https://prezero.com/es/prezero-energia",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://prezero.com/es/prezero-energia",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1171",
+        "status": "active",
+        "registered_at": "2026-12-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://prezero.com/es/prezero-energia",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://prezero.com/es/prezero-energia"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Internal retailer of the group; does not contract with external customers.",
   "evidence": [
     {
       "url": "https://prezero.com/es/prezero-energia",
@@ -35,10 +42,6 @@
       "note": "segments: PreZero internal customer only; does not contract with external customers. segments []."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Internal retailer of the group; does not contract with external customers.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 1
 }

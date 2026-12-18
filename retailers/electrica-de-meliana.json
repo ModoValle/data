@@ -3,27 +3,38 @@
   "id": "electrica-de-meliana",
   "name": "ELÉCTRICA DE MELIANA, S.C.V.",
   "tax_id": "F46004768",
-  "census_entries": [
-    {
-      "code": "R2-389",
-      "status": "active",
-      "registered_at": "2010-08-14",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electricademeliana.com",
   "website": "https://electricademeliana.com/",
-  "scope": [
-    "V"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": "https://electricademeliana.com/tarifes/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://electricademeliana.com/tarifes/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "V"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-389",
+        "status": "active",
+        "registered_at": "2010-08-14",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electricademeliana.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": "https://electricademeliana.com/tarifes/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://electricademeliana.com/tarifes/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": {
+    "required": true,
+    "fee": null,
+    "notes": "The published bylaws limit electricity supply to the use and consumption of members and those living with them. The fee is not published."
+  },
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://electricademeliana.com/tarifes/",
@@ -40,14 +51,6 @@
       "note": "segments: the website talks about members (socis) and homes (habitatge), without distinguishing customer types."
     }
   ],
-  "membership_required": {
-    "required": true,
-    "fee": null,
-    "notes": "The published bylaws limit electricity supply to the use and consumption of members and those living with them. The fee is not published."
-  },
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 7
 }

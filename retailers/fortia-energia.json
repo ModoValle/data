@@ -3,29 +3,36 @@
   "id": "fortia-energia",
   "name": "FORTIA ENERGIA S.L.",
   "tax_id": "B85228138",
-  "census_entries": [
-    {
-      "code": "R2-267",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.fortiaenergia.es",
   "website": "https://www.fortiaenergia.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.fortiaenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-267",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.fortiaenergia.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.fortiaenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Businesses only.",
   "evidence": [
     {
       "url": "https://www.fortiaenergia.es/",
@@ -37,10 +44,6 @@
       "note": "segments: 'Los clientes de FORTIA son empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 1
 }

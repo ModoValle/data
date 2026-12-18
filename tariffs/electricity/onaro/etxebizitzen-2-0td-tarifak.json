@@ -1,0 +1,105 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "onaro",
+  "tariff_id": "etxebizitzen-2-0td-tarifak",
+  "name": "Etxebizitzen 2.0TD tarifak",
+  "url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.261551,
+    "p2": 0.183313,
+    "p3": 0.147705
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 29.704413,
+    "p2": 2.725423
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.261551,
+        "p2": 0.183313,
+        "p3": 0.147705
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 29.704413,
+        "p2": 2.725423
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.0345,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Eskaintza baliagarria noiztik: 2026/10/01; Eskaintza baliagarria noiz arte: 2026/12/31 | Basque-language page. Prices exclude social-bonus financing, meter rental and electricity taxes. Power includes a retailer management amount of 2,0000 €/kW-year in each period. 'Autokontsumo konpentsazio tarifa: 0,03450 €/kWh'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-16T16:02:26+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered"
+  ],
+  "evidence": [
+    {
+      "url": "https://onaro.eus/argindarra/tarifak/2-0td/",
+      "checked_at": "2026-12-16T16:02:26+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

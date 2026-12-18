@@ -3,30 +3,37 @@
   "id": "energia-unica",
   "name": "ENERGIA UNICA SOLUCIONES INTEGRALES, S.L.",
   "tax_id": "B06912281",
-  "census_entries": [
-    {
-      "code": "R2-1045",
-      "status": "active",
-      "registered_at": "2024-04-16",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "energiaunica.com",
   "website": "https://energiaunica.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://energiaunica.com/tarifas-hogar/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://energiaunica.com/tarifas-hogar/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1045",
+        "status": "active",
+        "registered_at": "2024-04-16",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "energiaunica.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://energiaunica.com/tarifas-hogar/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://energiaunica.com/tarifas-hogar/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Does not clearly state whether taxes are included.",
   "evidence": [
     {
       "url": "https://energiaunica.com/tarifas-hogar/",
@@ -38,10 +45,6 @@
       "note": "segments: menu 'Tarifas Hogar | Tarifas Empresa'."
     }
   ],
-  "conditions": "Does not clearly state whether taxes are included.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

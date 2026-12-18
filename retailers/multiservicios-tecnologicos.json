@@ -3,27 +3,34 @@
   "id": "multiservicios-tecnologicos",
   "name": "MULTISERVICIOS TECNOLÓGICOS, S.A.",
   "tax_id": "A81655540",
-  "census_entries": [
-    {
-      "code": "R2-894",
-      "status": "active",
-      "registered_at": "2021-11-11",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.multitec.es/",
   "website": "https://multitec.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://multitec.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-894",
+        "status": "active",
+        "registered_at": "2021-11-11",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.multitec.es/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://multitec.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://multitec.es/",
@@ -35,10 +42,6 @@
       "note": "segments: maintenance company, no retail sales of its own."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 1
 }

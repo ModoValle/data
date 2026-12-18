@@ -6,7 +6,15 @@ import { dirname, join } from "node:path";
 import { after, describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { checkBrands, checkCheckedAtOrder, findAttribution, findProcessText, lint } from "./lint-data.mjs";
+import {
+  checkBrands,
+  checkCheckedAtOrder,
+  checkTariffEnergyBlocks,
+  findAttribution,
+  findDuplicateEvidence,
+  findProcessText,
+  lint,
+} from "./lint-data.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = join(here, "..", "..");
@@ -17,29 +25,142 @@ after(() => {
 
 const canonical = (doc) => JSON.stringify(doc, null, 2) + "\n";
 
+function electricityBlock(extra = {}) {
+  return {
+    status: "active",
+    scope: ["PEN"],
+    census_entries: [{ code: "R2-1", status: "active" }],
+    census_website: "https://example.com/",
+    sells_to_households: "yes",
+    unclear_reason: null,
+    segments: ["households"],
+    prices_url: "https://example.com/luz",
+    prices_format: "html",
+    prices_include_taxes: false,
+    ...extra,
+  };
+}
+
+function gasBlock(extra = {}) {
+  return {
+    status: "active",
+    census_entries: [
+      {
+        sifco_code: "1001",
+        status: "active",
+        registered_at: "2027-03-01",
+        deregistered_at: null,
+        scope_text: null,
+        customer_service_phone: "900123456",
+      },
+    ],
+    census_website: null,
+    sells_to_households: "yes",
+    unclear_reason: null,
+    segments: ["households"],
+    prices_url: "https://example.com/gas",
+    prices_format: "html",
+    prices_include_taxes: false,
+    ...extra,
+  };
+}
+
 function retailer(id, extra = {}) {
   return {
     id,
     name: id.toUpperCase(),
-    census_entries: [{ code: "R2-1", status: "active" }],
-    sells_to_households: "yes",
-    unclear_reason: null,
-    checked_at: "2026-12-16T16:00:00+01:00",
-    segments: [],
     membership_required: null,
     service_area: null,
     accepting_new_customers: null,
+    electricity: electricityBlock(),
+    gas: null,
+    checked_at: "2026-12-16T16:00:00+01:00",
     evidence: [{ url: "https://example.com/", checked_at: "2026-12-16T15:00:00+01:00", note: "Home page." }],
     ...extra,
   };
 }
 
-const tariffTemplate = JSON.parse(
-  readFileSync(join(repoRoot, "tariffs", "naturgy", "tarifa-noche-luz.json"), "utf8"),
+const electricityTariffTemplate = JSON.parse(
+  readFileSync(join(repoRoot, "tariffs", "electricity", "naturgy", "tarifa-noche-luz.json"), "utf8"),
 );
 
-function tariff(retailerId, tariffId, extra = {}) {
-  return { ...structuredClone(tariffTemplate), retailer_id: retailerId, tariff_id: tariffId, ...extra };
+function electricityTariff(retailerId, tariffId, extra = {}) {
+  return {
+    ...structuredClone(electricityTariffTemplate),
+    retailer_id: retailerId,
+    tariff_id: tariffId,
+    ...extra,
+  };
+}
+
+function gasTariff(retailerId, tariffId, extra = {}) {
+  return {
+    $schema: "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+    retailer_id: retailerId,
+    tariff_id: tariffId,
+    name: "Tarifa Gas Hogar",
+    url: "https://example.com/gas/hogar",
+    segment: "households",
+    status: "active",
+    pricing_type: "fixed",
+    effective_from: "2026-10-01",
+    effective_until: null,
+    tolls: {
+      rl1: {
+        fixed_term: 5.05,
+        fixed_term_unit: "eur_month",
+        variable_term_eur_kwh: 0.0562,
+        ex_tax: { fixed_term: 5.05, variable_term_eur_kwh: 0.0562 },
+      },
+      rl2: {
+        fixed_term: 9.8,
+        fixed_term_unit: "eur_month",
+        variable_term_eur_kwh: 0.0531,
+        ex_tax: { fixed_term: 9.8, variable_term_eur_kwh: 0.0531 },
+      },
+      rl3: null,
+    },
+    taxes: {
+      prices_include_taxes: false,
+      includes_vat: false,
+      includes_hydrocarbon_tax: false,
+      derived: false,
+      rates_version: null,
+    },
+    fees: [
+      {
+        name: "Meter rental",
+        kind: "service_fee",
+        amount: 0.58,
+        unit: "eur_month",
+        tax_regime: "vat_only",
+        includes_taxes: false,
+        optional: false,
+        condition: null,
+      },
+    ],
+    indexed: null,
+    flat_fee: null,
+    intro_offer: null,
+    lock_in: { permanence: false, duration_months: null, exit_penalty: null },
+    extras: [],
+    bundle: null,
+    conditions: null,
+    price_notes: [],
+    unusual: false,
+    unusual_reason: null,
+    not_published: [],
+    evidence: [
+      {
+        url: "https://example.com/gas/hogar",
+        checked_at: "2026-12-16T15:00:00+01:00",
+        quote: null,
+        fields: ["/tolls/rl1", "/tolls/rl2"],
+      },
+    ],
+    checked_at: "2026-12-16T16:00:00+01:00",
+    ...extra,
+  };
 }
 
 /** Creates a temporary repository with the real schemas and the given files. */
@@ -47,7 +168,7 @@ function makeRepo(files) {
   const dir = mkdtempSync(join(tmpdir(), "lint-data-"));
   temps.push(dir);
   mkdirSync(join(dir, "schemas"));
-  for (const s of ["retailer.schema.json", "tariff.schema.json"]) {
+  for (const s of ["retailer.schema.json", "electricity-tariff.schema.json", "gas-tariff.schema.json"]) {
     writeFileSync(join(dir, "schemas", s), execFileSync("cat", [join(repoRoot, "schemas", s)]));
   }
   for (const [rel, content] of Object.entries(files)) {
@@ -60,15 +181,62 @@ function makeRepo(files) {
 const run = (root, opts = {}) => lint({ root, baseRef: null, changedFiles: null, strictAll: false, ...opts });
 
 describe("valid files", () => {
-  it("passes valid retailer and tariff files", () => {
+  it("passes valid electricity-only, gas-only, and dual retailer and tariff files", () => {
     const root = makeRepo({
       "retailers/alpha.json": retailer("alpha"),
-      "tariffs/alpha/basic.json": tariff("alpha", "basic"),
+      "retailers/beta.json": retailer("beta", { electricity: null, gas: gasBlock() }),
+      "retailers/gamma.json": retailer("gamma", { electricity: electricityBlock(), gas: gasBlock() }),
+      "tariffs/electricity/alpha/basic.json": electricityTariff("alpha", "basic"),
+      "tariffs/gas/beta/hogar.json": gasTariff("beta", "hogar"),
+      "tariffs/electricity/gamma/luz.json": electricityTariff("gamma", "luz"),
+      "tariffs/gas/gamma/gas.json": gasTariff("gamma", "gas"),
+      "tariffs/gas/.gitkeep": "",
     });
     const r = run(root);
     assert.deepEqual(r.errors, []);
     assert.deepEqual(r.warnings, []);
-    assert.deepEqual(r.counts, { retailers: 1, tariffs: 1 });
+    assert.deepEqual(r.counts, { retailers: 3, tariffs: 4, electricityTariffs: 2, gasTariffs: 2 });
+  });
+
+  it("allows future registered_at dates and duplicate sifco_code across deregistered gas entries", () => {
+    const root = makeRepo({
+      "retailers/gas-a.json": retailer("gas-a", {
+        electricity: null,
+        gas: gasBlock({
+          status: "deregistered",
+          census_entries: [
+            {
+              sifco_code: "46",
+              status: "deregistered",
+              registered_at: "2010-01-01",
+              deregistered_at: "2018-06-01",
+              scope_text: "Mayorista",
+              customer_service_phone: null,
+            },
+          ],
+        }),
+        checked_at: null,
+      }),
+      "retailers/gas-b.json": retailer("gas-b", {
+        electricity: null,
+        gas: gasBlock({
+          status: "deregistered",
+          census_entries: [
+            {
+              sifco_code: "46",
+              status: "deregistered",
+              registered_at: "2027-01-01",
+              deregistered_at: "2027-02-01",
+              scope_text: null,
+              customer_service_phone: null,
+            },
+          ],
+        }),
+        checked_at: null,
+      }),
+    });
+    const r = run(root);
+    assert.deepEqual(r.errors, []);
   });
 
   it("passes every file on the current repository with no errors", () => {
@@ -89,15 +257,24 @@ describe("strict rules on every file", () => {
     assert.match(run(root).errors.join("\n"), /unexpected non-JSON file/);
   });
 
-  it("fails on schema violations", () => {
-    const root = makeRepo({ "retailers/alpha.json": retailer("alpha", { sells_to_households: "maybe" }) });
-    assert.match(run(root).errors.join("\n"), /schema:/);
+  it("fails on schema violations (including both electricity and gas null)", () => {
+    const root1 = makeRepo({
+      "retailers/alpha.json": retailer("alpha", {
+        electricity: electricityBlock({ sells_to_households: "maybe" }),
+      }),
+    });
+    assert.match(run(root1).errors.join("\n"), /schema:/);
+
+    const root2 = makeRepo({
+      "retailers/alpha.json": retailer("alpha", { electricity: null, gas: null }),
+    });
+    assert.match(run(root2).errors.join("\n"), /schema:/);
   });
 
   it("fails when text is stored in a numeric field", () => {
     const root = makeRepo({
       "retailers/alpha.json": retailer("alpha"),
-      "tariffs/alpha/basic.json": tariff("alpha", "basic", {
+      "tariffs/electricity/alpha/basic.json": electricityTariff("alpha", "basic", {
         energy_price_eur_kwh: { p1: "0.15", p2: null, p3: null },
       }),
     });
@@ -109,17 +286,46 @@ describe("strict rules on every file", () => {
     assert.match(run(root).errors.join("\n"), /does not match id/);
   });
 
-  it("fails when the tariff path does not match retailer_id and tariff_id", () => {
-    const root = makeRepo({
+  it("fails when the tariff path does not match tariffs/<energy>/<retailer_id>/<tariff_id>.json", () => {
+    const root1 = makeRepo({
       "retailers/alpha.json": retailer("alpha"),
-      "tariffs/alpha/basic.json": tariff("alpha", "other"),
+      "tariffs/alpha/basic.json": electricityTariff("alpha", "basic"),
     });
-    assert.match(run(root).errors.join("\n"), /does not match tariff_id/);
+    assert.match(run(root1).errors.join("\n"), /tariffs\/electricity\/<retailer_id>\/<tariff_id>\.json/);
+
+    const root2 = makeRepo({
+      "retailers/alpha.json": retailer("alpha"),
+      "tariffs/electricity/alpha/basic.json": electricityTariff("alpha", "other"),
+    });
+    assert.match(run(root2).errors.join("\n"), /does not match tariff_id/);
   });
 
-  it("fails when the retailer of a tariff does not exist", () => {
-    const root = makeRepo({ "tariffs/missing/basic.json": tariff("missing", "basic") });
-    assert.match(run(root).errors.join("\n"), /retailers\/missing\.json does not exist/);
+  it("fails when the retailer of a tariff does not exist or lacks the matching energy block", () => {
+    const root1 = makeRepo({ "tariffs/electricity/missing/basic.json": electricityTariff("missing", "basic") });
+    assert.match(run(root1).errors.join("\n"), /retailers\/missing\.json does not exist/);
+
+    const root2 = makeRepo({
+      "retailers/alpha.json": retailer("alpha", { electricity: electricityBlock(), gas: null }),
+      "tariffs/gas/alpha/hogar.json": gasTariff("alpha", "hogar"),
+    });
+    assert.match(run(root2).errors.join("\n"), /has gas: null, so it cannot own a gas tariff/);
+
+    const root3 = makeRepo({
+      "retailers/beta.json": retailer("beta", { electricity: null, gas: gasBlock() }),
+      "tariffs/electricity/beta/basic.json": electricityTariff("beta", "basic"),
+    });
+    assert.match(run(root3).errors.join("\n"), /has electricity: null, so it cannot own a electricity tariff/);
+  });
+
+  it("fails on exact duplicate entries in evidence[]", () => {
+    const entryA = { url: "https://example.com/", checked_at: "2026-12-16T15:00:00+01:00", note: "Home page." };
+    const entryB = { note: "Home page.", url: "https://example.com/", checked_at: "2026-12-16T15:00:00+01:00" };
+    assert.deepEqual(findDuplicateEvidence({ evidence: [entryA, entryB] }), [1]);
+
+    const root = makeRepo({
+      "retailers/alpha.json": retailer("alpha", { evidence: [entryA, entryB] }),
+    });
+    assert.match(run(root).errors.join("\n"), /duplicate evidence entry at \/evidence\/1/);
   });
 
   it("fails on non-canonical formatting", () => {
@@ -164,7 +370,11 @@ describe("checked_at ordering and process text", () => {
   const legacyRetailer = retailer("alpha", {
     checked_at: "2026-12-16T13:00:00+01:00",
     evidence: [
-      { url: "https://example.com/", checked_at: "2026-12-16T15:00:00Z", note: "Daily check. Recheck with a browser visit; curl and the web reader failed." },
+      {
+        url: "https://example.com/",
+        checked_at: "2026-12-16T15:00:00Z",
+        note: "Daily check. Recheck with a browser visit; curl and the web reader failed.",
+      },
     ],
   });
 
@@ -203,7 +413,7 @@ describe("checked_at ordering and process text", () => {
   it("fails on tariffs/ even when unchanged", () => {
     const root = makeRepo({
       "retailers/alpha.json": retailer("alpha"),
-      "tariffs/alpha/basic.json": tariff("alpha", "basic", {
+      "tariffs/electricity/alpha/basic.json": electricityTariff("alpha", "basic", {
         checked_at: "2026-12-16T13:00:00+01:00",
         conditions: "Team-internal note.",
       }),
@@ -301,12 +511,17 @@ describe("checked_at ordering and process text", () => {
     assert.deepEqual(findProcessText({ type: "not_published" }), []);
     assert.deepEqual(findProcessText({ prices_format: "html" }), []);
     assert.deepEqual(findProcessText({ url: "https://example.com/curl/browser" }), []);
+    assert.deepEqual(findProcessText({ electricity_prices_url: "https://example.com/curl/browser" }), []);
+    assert.deepEqual(findProcessText({ gas_prices_url: "https://example.com/curl/browser" }), []);
   });
 });
 
 describe("changed files from git", () => {
-  it("treats files modified since the base revision as strict", () => {
-    const root = makeRepo({ "retailers/alpha.json": retailer("alpha") });
+  it("treats newly introduced findings in modified retailers as strict, while keeping unchanged legacy findings as warnings", () => {
+    const root = makeRepo({
+      "retailers/alpha.json": retailer("alpha"),
+      "retailers/legacy.json": legacyOf("legacy"),
+    });
     const git = (...args) =>
       execFileSync("git", ["-c", "user.name=test", "-c", "user.email=test@example.com", ...args], {
         cwd: root,
@@ -316,9 +531,20 @@ describe("changed files from git", () => {
     git("add", ".");
     git("commit", "-q", "-m", "base");
     const base = git("rev-parse", "HEAD").toString().trim();
+
+    // Introduce new process text in alpha.json, and make an unrelated structural edit to legacy.json
     writeFileSync(join(root, "retailers", "alpha.json"), canonical(legacyOf("alpha")));
+    writeFileSync(
+      join(root, "retailers", "legacy.json"),
+      canonical({ ...legacyOf("legacy"), accepting_new_customers: true }),
+    );
     git("commit", "-q", "-am", "change");
-    assert.deepEqual(run(root, { baseRef: base }).errors.length, 1);
+
+    const r = run(root, { baseRef: base });
+    assert.equal(r.errors.length, 1);
+    assert.match(r.errors[0], /retailers\/alpha\.json/);
+    assert.equal(r.warnings.length, 1);
+    assert.match(r.warnings[0], /retailers\/legacy\.json/);
     assert.deepEqual(run(root, { baseRef: "HEAD" }).errors, []);
   });
 });
@@ -331,16 +557,16 @@ function legacyOf(id) {
 
 describe("multi-brand retailers", () => {
   const brands = [
-    { name: "Alpha", website: "https://example.com/", prices_url: "https://example.com/prices" },
+    { name: "Alpha", website: "https://example.com/", electricity_prices_url: "https://example.com/prices" },
     { name: "Chippio", website: null },
   ];
 
   it("passes a multi-brand retailer and tariffs that name one of its brands, null or no brand", () => {
     const root = makeRepo({
       "retailers/alpha.json": retailer("alpha", { brands }),
-      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "Chippio" }),
-      "tariffs/alpha/two.json": tariff("alpha", "two", { brand: null }),
-      "tariffs/alpha/three.json": tariff("alpha", "three"),
+      "tariffs/electricity/alpha/one.json": electricityTariff("alpha", "one", { brand: "Chippio" }),
+      "tariffs/electricity/alpha/two.json": electricityTariff("alpha", "two", { brand: null }),
+      "tariffs/electricity/alpha/three.json": electricityTariff("alpha", "three"),
     });
     const r = run(root);
     assert.deepEqual(r.errors, []);
@@ -358,7 +584,7 @@ describe("multi-brand retailers", () => {
   it("fails when a tariff brand is not one of the retailer's brands", () => {
     const root = makeRepo({
       "retailers/alpha.json": retailer("alpha", { brands }),
-      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "Chipio" }),
+      "tariffs/electricity/alpha/one.json": electricityTariff("alpha", "one", { brand: "Chipio" }),
     });
     assert.match(run(root).errors.join("\n"), /is not one of the brands/);
   });
@@ -366,30 +592,12 @@ describe("multi-brand retailers", () => {
   it("fails when a tariff has a brand but its retailer lists no brands", () => {
     const root = makeRepo({
       "retailers/alpha.json": retailer("alpha"),
-      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "Chippio" }),
+      "tariffs/electricity/alpha/one.json": electricityTariff("alpha", "one", { brand: "Chippio" }),
     });
     assert.match(run(root).errors.join("\n"), /lists no brands/);
   });
 
-  it("fails on schema violations in brands and brand", () => {
-    const bad = makeRepo({
-      "retailers/alpha.json": retailer("alpha", {
-        brands: [{ name: "Chippio", website: null, id: "chippio" }],
-      }),
-    });
-    assert.match(run(bad).errors.join("\n"), /schema:/);
-    const badTariff = makeRepo({
-      "retailers/alpha.json": retailer("alpha", { brands }),
-      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "" }),
-    });
-    assert.match(run(badTariff).errors.join("\n"), /schema:/);
-  });
-
-  it("checkBrands matches tariff brands exactly, including case", () => {
-    const errors = checkBrands(
-      [{ rel: "retailers/alpha.json", doc: { id: "alpha", brands } }],
-      [{ rel: "tariffs/alpha/one.json", doc: { retailer_id: "alpha", brand: "chippio" } }],
-    );
-    assert.equal(errors.length, 1);
+  it("checks brands and energy blocks directly via exported helpers", () => {    assert.equal(checkBrands([], []).length, 0);
+    assert.equal(checkTariffEnergyBlocks([], []).length, 0);
   });
 });

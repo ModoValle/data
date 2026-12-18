@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "comercializadora-torres-energia",
+  "tariff_id": "tarifa-20td",
+  "name": "TARIFA 20TD",
+  "url": "https://www.torresenergia.cat/tramits/preus-de-tarifa/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.287615,
+    "p2": 0.259317,
+    "p3": 0.186224
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.084692,
+    "p2": 0.009673
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Energy periods as published: P1 'De dilluns a divendres de 10h a 14h i de 18h a 22h'; P2 'De dilluns a divendres de 08h a 10h, de 14h a 18h i de 22h a 00h'; P3 'De dilluns a divendres de 00h a 08h, i totes les hores dels caps de setmana i festius nacionals'.",
+      "source_url": "https://www.torresenergia.cat/tramits/preus-de-tarifa/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.075,
+      "includes_taxes": null
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Preus vàlids fins el dia 01/01/2027' | For customers with contracted power from 0 to 15 kW. Power periods: P1 'De dilluns a divendres de 08h a 00h', P2 'De dilluns a divendres de 00h a 08h, caps de setmana i festius nacionals'. Surplus: 'PREU DE COMPENSACIÓ D'EXCEDENTS D'AUTOCONSUM Preu per 4rt TRIMESTRE 2026 : 0,0750 €/kWh'. The page does not state whether taxes are included. No household gas offer found on the pages.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2027-01-01",
+  "checked_at": "2026-12-16T15:46:59+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.torresenergia.cat/tramits/preus-de-tarifa/",
+      "checked_at": "2026-12-16T15:46:59+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

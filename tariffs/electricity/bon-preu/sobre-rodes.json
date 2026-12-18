@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "bon-preu",
+  "tariff_id": "sobre-rodes",
+  "name": "Sobre Rodes",
+  "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "own_bands",
+  "energy_price_eur_kwh": {
+    "p1": 0.255036,
+    "p2": 0.04974,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.093151,
+    "p2": 0.093151
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.255036,
+        "p2": 0.04974,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.093151,
+        "p2": 0.093151
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Own bands: 07:00-01:00 0.255036; 01:00-07:00 0.049740. Not SSAA.",
+      "source_url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": false,
+    "type": "none",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'El Pla Sobre Rodes és contractable amb autoconsum, però no compatible amb la compensació d'excedents.'",
+  "unusual": true,
+  "unusual_reason": "own bands (EV night band), not the regulated periods",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:12:38+01:00",
+  "not_published": [
+    "/lock_in/permanence",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+      "checked_at": "2026-12-16T15:12:38+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

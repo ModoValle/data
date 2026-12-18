@@ -3,27 +3,34 @@
   "id": "sonesta-luz",
   "name": "SONESTA LUZ, S.L.",
   "tax_id": "B19892025",
-  "census_entries": [
-    {
-      "code": "R2-1087",
-      "status": "active",
-      "registered_at": "2025-01-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.sonestaluz.es",
   "website": "https://www.sonestaluz.es",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.sonestaluz.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1087",
+        "status": "active",
+        "registered_at": "2025-01-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.sonestaluz.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.sonestaluz.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.sonestaluz.es/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:26:47+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
-  "conditions": null,
   "checked_at": "2026-12-16T14:26:47+01:00",
-  "requests": 7,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 7
 }

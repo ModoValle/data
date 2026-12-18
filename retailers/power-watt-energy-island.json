@@ -3,35 +3,42 @@
   "id": "power-watt-energy-island",
   "name": "POWER WATT ENERGY ISLAND, SL",
   "tax_id": "B76299627",
-  "census_entries": [
-    {
-      "code": "R2-714",
-      "status": "active",
-      "registered_at": "2018-02-21",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "pwespain.es",
   "website": "https://pwespain.es/",
-  "scope": [
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "P",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://pwespain.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "P",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-714",
+        "status": "active",
+        "registered_at": "2018-02-21",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "pwespain.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://pwespain.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://pwespain.es/",
@@ -43,10 +50,6 @@
       "note": "segments: 'para empresas y autónomos'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }
