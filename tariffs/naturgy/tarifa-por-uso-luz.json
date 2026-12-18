@@ -46,7 +46,14 @@
   "fees": [],
   "flat_fee": null,
   "indexed": null,
-  "price_notes": [],
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "The stored prices apply to contracted power <= 10 kW ('Potencia ≤10kW'), without taxes: energy 0.148 EUR/kWh; power P1 0.12303, P2 0.061562 EUR/kW*day. Published prices without taxes for contracted power 10-15 kW ('Potencia 10-15kW'): energy 0.112 EUR/kWh; power P1 0.123030, P2 0.061562 EUR/kW*day.",
+      "source_url": "https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz"
+    }
+  ],
   "intro_offer": null,
   "lock_in": {
     "permanence": false,
@@ -124,7 +131,6 @@
       "quote": "Condiciones generales del contrato (PDF)",
       "fields": [
         "/conditions",
-        "/valid_to",
         "/lock_in"
       ]
     },
@@ -134,7 +140,6 @@
       "quote": "Condiciones particulares del contrato (PDF)",
       "fields": [
         "/conditions",
-        "/valid_to",
         "/lock_in"
       ]
     }
