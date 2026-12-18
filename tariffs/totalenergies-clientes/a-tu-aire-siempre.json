@@ -22,7 +22,7 @@
   },
   "power_pass_through": null,
   "taxes": {
-    "prices_include_taxes": "both",
+    "prices_include_taxes": "selectable",
     "includes_vat": false,
     "includes_electricity_tax": false,
     "vat_rate_percent": null,
@@ -50,8 +50,20 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'(¹)Precio sin impuestos para consumos inferiores a 4.000 kWh/año'. With taxes 0.203366.",
+      "text": "Stored prices are for annual consumption below 4,000 kWh/year ('(¹)Precio sin impuestos para consumos inferiores a 4.000 kWh/año'): energy 0.1599 EUR/kWh (0.203366 with taxes), power P1 and P2 0.094493 EUR/kW day (0.120179 with taxes). With taxes 0.203366 EUR/kWh.",
       "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "For annual consumption above 4,000 kWh/year ('Para suministros con consumos superiores a 4.000kWh/año'): energy 0.219 EUR/kWh (0.278531 with taxes), power P1 and P2 0.078055 EUR/kW day (0.099273 with taxes), without taxes. Prices valid from 1 December 2026 ('* Precios válidos desde 01 de diciembre de 2026.').",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Threshold wording: this electricity page says '(¹)Precio sin impuestos para consumos inferiores a 4.000 kWh/año', and the price tables and specific conditions also use 4,000 kWh/year; the electricity plus gas page of A tu Aire Siempre says '*Precio de luz para consumos inferiores a 3.500 kWh/año'.",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/a-tu-aire-siempre"
     }
   ],
   "intro_offer": null,
@@ -61,11 +73,14 @@
     "exit_penalty": null
   },
   "surplus_compensation": {
-    "offered": null,
-    "type": "not_published",
-    "price": null,
-    "cap": null,
-    "cap_text": null,
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.07,
+      "includes_taxes": null
+    },
+    "cap": "energy_term",
+    "cap_text": "'La compensación está limitada por la energía consumida de la red.'",
     "availability": null,
     "virtual_battery": {
       "offered": null,
@@ -75,23 +90,26 @@
       "conditions": null,
       "availability": null
     },
-    "conditions": null,
-    "evidence_url": null
+    "conditions": "Surplus compensation page: 'El excedente que produzcas y no uses te lo compramos con un precio marcado por tu tipo de tarifa de luz contratada. La tarifa siempre luz el precio es de: 0,07 €/kWh'; FAQ: 'En el caso de TotalEnergies este es siempre de 0,07€/kWh.' Whether taxes are included in the surplus price is not stated.",
+    "evidence_url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes"
   },
   "extras": [
     {
-      "name": "Facilita maintenance at 25% discount for 25 months",
+      "name": "FACILITA Luz maintenance service",
       "kind": "service",
       "mode": "optional_addon",
       "cost": {
-        "amount": null,
-        "unit": "unknown",
-        "includes_taxes": null,
-        "text": "not published"
+        "amount": 7.62,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "Optional maintenance service FACILITA Luz: 7.62 EUR/month without taxes (91.44 EUR/year), 5.71 EUR/month (68.58 EUR/year) with the 25% promotion for 25 months on the first contract. With FACILITA, 2% discount on electricity consumption prices ('Y si contratas el Servicio de Mantenimiento FACILITA, te aplicamos un 2% de descuento sobre los precios de consumo de luz.')."
       },
       "restricted_to_tariffs": null,
       "condition": null,
-      "evidence": null
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
+        "quote": "Y si contratas el Servicio de Mantenimiento FACILITA, te aplicamos un 2% de descuento sobre los precios de consumo de luz."
+      }
     },
     {
       "name": "better gas price when contracted with electricity",
@@ -101,43 +119,108 @@
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not published"
+        "text": "Amount not published"
       },
       "restricted_to_tariffs": null,
-      "condition": "dual electricity+gas",
-      "evidence": null
+      "condition": "Desbloquea un mejor precio en gas al contratarlo junto a tu luz.",
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
+        "quote": "Desbloquea un mejor precio en gas al contratarlo junto a tu luz."
+      }
     }
   ],
   "bundle": null,
-  "conditions": null,
+  "conditions": "Same energy price 24 hours a day, annual price ('precio anual revisable'). No lock-in ('Sin compromiso de permanencia: ni penalización por cambio de compañía.'). Prices published without taxes ('Precio sin impuestos') alongside 'Precio con impuestos'; the price card has a 'Ver precios con impuestos' switch. Regulated bono social financing cost not included in the prices: 'El precio fijado según la Orden TED/634/2026, de 17 de junio para la financiación del Bono Social a partir del 01/07/2026 es de 9,011295 euros/CUPS.'",
   "unusual": true,
-  "unusual_reason": "price applies only below an annual consumption threshold",
-  "valid_from": null,
+  "unusual_reason": "price depends on an annual consumption threshold (below or above 4,000 kWh/year)",
+  "valid_from": "2026-12-01",
   "valid_to": null,
-  "checked_at": "2026-12-16T14:56:34+01:00",
+  "checked_at": "2026-12-18T11:15:00+01:00",
   "not_published": [
-    "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
-    "/valid_from",
     "/valid_to"
   ],
   "evidence": [
     {
       "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
-      "checked_at": "2026-12-16T14:56:34+01:00",
-      "quote": null,
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "0.1599 €/kWh",
       "fields": [
         "/energy_price_eur_kwh",
-        "/power_price",
         "/taxes/prices_include_taxes"
       ]
     },
     {
-      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
-      "checked_at": "2026-12-16T14:56:34+01:00",
-      "quote": null,
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Potencia P1 0.094493 €/kW día",
       "fields": [
-        "/lock_in/permanence"
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "(¹)Precio sin impuestos para consumos inferiores a 4.000 kWh/año",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "*Precio de luz para consumos inferiores a 3.500 kWh/año",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Consumo superior a 4.000hWh/año : 0.219 €/Kwh",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "* Precios válidos desde 01 de diciembre de 2026.",
+      "fields": [
+        "/valid_from"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Sin compromiso de permanencia: ni penalización por cambio de compañía.",
+      "fields": [
+        "/lock_in",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "es de 9,011295 euros/CUPS",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "FACILITA Luz 7.62 91.44 25% dto. 5.71 68.58",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "En el caso de TotalEnergies este es siempre de 0,07€/kWh.",
+      "fields": [
+        "/surplus_compensation"
       ]
     }
   ]
