@@ -22,7 +22,7 @@
   },
   "power_pass_through": null,
   "taxes": {
-    "prices_include_taxes": "both",
+    "prices_include_taxes": "selectable",
     "includes_vat": false,
     "includes_electricity_tax": false,
     "vat_rate_percent": null,
@@ -56,11 +56,24 @@
   ],
   "flat_fee": null,
   "indexed": {
-    "index": "other",
-    "margin_eur_kwh": null,
-    "formula_text": "margin: 'Cuota (€/mes) Luz+Gas 4'; 'pequeño coste de gestión +4,85€ (IVA incluido)'"
+    "index": "OMIE",
+    "margin_eur_kwh": 0.0136,
+    "formula_text": "Hourly price based on the wholesale market (OMIE) plus the term OC: 'Precio consumo electricidad: Calculado de acuerdo a las fórmulas indicadas en la Condición General de Precios donde el término OC será 0,013600 €/kWh (0,016456 €/kWh IVA incluido)'. Monthly fee for electricity plus gas 4 EUR/month without taxes ('Cuota (€/mes) Luz+Gas 4')."
   },
-  "price_notes": [],
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Indexed hourly electricity price: 'Tarifa dual indexada de luz y gas', 'luz a precio de coste' plus a monthly management fee; card shows 'Desde 0.075 €/kWh' (with taxes 'Desde 0.089'). The term OC is 0,013600 EUR/kWh (0,016456 EUR/kWh with VAT).",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Monthly fee discrepancy: the page says 'con un pequeño coste de gestión +4,85€ (IVA incluido)', while the price table and the specific conditions give the Luz+Gas fee as 4 EUR/month without taxes and 4.84 EUR/month with taxes ('4.84 €/mes IVA incluido'). Stored fee: 4 EUR/month without taxes.",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual"
+    }
+  ],
   "intro_offer": null,
   "lock_in": {
     "permanence": false,
@@ -68,11 +81,14 @@
     "exit_penalty": null
   },
   "surplus_compensation": {
-    "offered": null,
-    "type": "not_published",
-    "price": null,
-    "cap": null,
-    "cap_text": null,
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.07,
+      "includes_taxes": null
+    },
+    "cap": "energy_term",
+    "cap_text": "'La compensación está limitada por la energía consumida de la red.'",
     "availability": null,
     "virtual_battery": {
       "offered": null,
@@ -82,23 +98,43 @@
       "conditions": null,
       "availability": null
     },
-    "conditions": null,
-    "evidence_url": null
+    "conditions": "Surplus compensation page: 'El excedente que produzcas y no uses te lo compramos con un precio marcado por tu tipo de tarifa de luz contratada. La tarifa siempre luz el precio es de: 0,07 €/kWh'; FAQ: 'En el caso de TotalEnergies este es siempre de 0,07€/kWh.' Whether taxes are included in the surplus price is not stated.",
+    "evidence_url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes"
   },
   "extras": [
     {
-      "name": "10% on fixed gas term (20% with Facilita)",
+      "name": "FACILITA Plus maintenance service",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 13.16,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "Optional maintenance service FACILITA Plus for the electricity plus gas bundle: 13.16 EUR/month without taxes (157.88 EUR/year), 9.87 EUR/month (118.41 EUR/year) with the 25% promotion for 25 months on the first contract; 15.92 EUR/month with taxes (191.04 EUR/year). With FACILITA, 2% discount on electricity consumption prices ('Y si contratas el Servicio de Mantenimiento FACILITA, te aplicamos un 2% de descuento sobre los precios de consumo de luz.')."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
+        "quote": "Precios Servicio de mantenimiento FACILITA Plus"
+      }
+    },
+    {
+      "name": "10% on fixed gas term (20% with FACILITA)",
       "kind": "discount",
       "mode": "conditional",
       "cost": {
         "amount": null,
         "unit": "unknown",
         "includes_taxes": null,
-        "text": "not published"
+        "text": "10% discount on the fixed gas term, 20% with FACILITA"
       },
       "restricted_to_tariffs": null,
-      "condition": "dual with gas",
-      "evidence": null
+      "condition": "Además, llévate un 10 % de descuento en tu término fijo de gas o un 20 % si incluyes Facilita",
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
+        "quote": "Además, llévate un 10 % de descuento en tu término fijo de gas o un 20 % si incluyes Facilita"
+      }
     }
   ],
   "bundle": {
@@ -106,36 +142,97 @@
     "base_tariff_name": "Plan Ahora",
     "price_note": null
   },
-  "conditions": null,
+  "conditions": "Electricity plus gas bundle: indexed hourly electricity price and gas at the same price 24h. Monthly fee 4 EUR/month without taxes (4.84 EUR/month with taxes). No lock-in ('Sin compromiso de permanencia: ni penalización por cambio de compañía.'). Regulated bono social financing cost not included in the prices: 'El precio fijado según la Orden TED/634/2026, de 17 de junio para la financiación del Bono Social a partir del 01/07/2026 es de 9,011295 euros/CUPS.'",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T14:56:59+01:00",
+  "checked_at": "2026-12-18T11:15:00+01:00",
   "not_published": [
-    "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
     "/valid_from",
     "/valid_to"
   ],
   "evidence": [
     {
-      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
-      "checked_at": "2026-12-16T14:56:59+01:00",
-      "quote": null,
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "de Precios donde el término OC será 0,013600 €/kWh (0,016456 €/kWh IVA incluido)",
       "fields": [
-        "/energy_price_eur_kwh",
-        "/power_price",
-        "/taxes/prices_include_taxes"
+        "/indexed"
       ]
     },
     {
       "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/plan-ahora",
-      "checked_at": "2026-12-16T14:56:59+01:00",
-      "quote": null,
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Se basa en el precio indexado de electricidad del mercado mayorista (OMIE).",
       "fields": [
-        "/power_price/p1",
+        "/indexed/index"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Cuota (€/mes) Luz+Gas 4 4",
+      "fields": [
         "/fees"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "un pequeño coste de gestión +4,85€ (IVA incluido)",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Potencia P1 (€/kW día) 0.080167 0.080167 Potencia P2 (€/kW día) 0.006252 0.006252",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Sin compromiso de permanencia: ni penalización por cambio de compañía.",
+      "fields": [
+        "/lock_in",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Ver precios con impuestos",
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Aumenta tus descuentos un 2% en el consumo de luz y 10% en el término fijo de gas",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-ahora-dual",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "es de 9,011295 euros/CUPS",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "En el caso de TotalEnergies este es siempre de 0,07€/kWh.",
+      "fields": [
+        "/surplus_compensation"
       ]
     }
   ]

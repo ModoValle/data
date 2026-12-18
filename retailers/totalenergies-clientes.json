@@ -23,14 +23,20 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://www.totalenergies.es/es/hogares",
+  "prices_url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
   "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.totalenergies.es/es/hogares",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
   "evidence": [
     {
-      "url": "https://www.totalenergies.es/es/hogares",
-      "note": "'Precio luz 0.1599 €/kWh. Precio con impuestos 0.203366 €/kWh'."
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "note": "Household electricity catalogue 'Tarifas de luz': 'Tu precio de luz a 0.1599 €/kWh las 24h' and '(¹)Precio sin impuestos para consumos inferiores a 4.000 kWh/año'; lists A Tu Aire Luz Siempre, A Tu Aire Luz Ahorro, Plan Ahora Luz and 4 Estaciones Luz, with links to Tarifas DAZN and Tarifas FANPLAY."
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "note": "Price card with the columns 'Precio sin impuestos' (0.1599 €/kWh) and 'Precio con impuestos' (0.203366 €/kWh) and a 'Ver precios con impuestos' switch."
     },
     {
       "url": "https://www.totalenergies.es/es/hogares",
@@ -41,7 +47,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Household electricity prices are published without taxes by default, with a 'Ver precios con impuestos' switch on the price cards.",
+  "checked_at": "2026-12-18T11:15:00+01:00",
   "requests": 1
 }
