@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
   "retailer_id": "energia-colectiva",
   "tariff_id": "precio-fijo",
+  "brand": "Lucera",
   "name": "Precio fijo",
   "url": "https://lucera.es/tarifas-luz/precio-fijo",
   "segment": "households",
