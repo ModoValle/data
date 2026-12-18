@@ -27,7 +27,7 @@
   "evidence": [
     {
       "url": "https://www.feda.ad/cat/index.aspx",
-      "note": "The census URL returns 404; the home page https://www.feda.ad/ loads."
+      "note": "The census URL www.feda.ad/cat/index.aspx no longer exists (page not found); the home page https://www.feda.ad/ is the current website."
     },
     {
       "url": "https://www.feda.ad/per-particulars/tarifes",
