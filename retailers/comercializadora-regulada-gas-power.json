@@ -41,13 +41,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "communities"
+    ],
+    "prices_url": "https://www.comercializadoraregulada.es/regulada/gas",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.comercializadoraregulada.es/regulada/gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -72,8 +75,18 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 52, 'COMERCIALIZADORA REGULADA, GAS & POWER,S.A.', NIF A65067332; Estado blank (active); no activity start date published."
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas: reference retailer (comercializadora de referencia) offering the regulated gas TUR. 'Las Tarifas de Último Recurso de gas (TUR) son las tarifas que vienen fijadas por la Administración'; TUR 1 (RL1), TUR 2 (RL2) and TUR 3 (RL3) pages publish prices without taxes and including taxes (e.g. TUR 1: 3,83 €/mes and 0,052526 €/kWh without taxes)."
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas segments: households (TUR 1, TUR 2, TUR 3 for homes) and communities of owners ('TUR Comunidades', 'Tarifa de Último Recurso para comunidades de propietarios')."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T17:56:00+01:00",
   "requests": 2
 }

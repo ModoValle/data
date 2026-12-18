@@ -42,13 +42,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "communities"
+    ],
+    "prices_url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -73,8 +76,18 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 54, 'CURENERGÍA COMERCIALIZADOR DE ÚLTIMO RECURSO, S.A.U.', NIF A95554630; Estado blank (active); no activity start date published."
+    },
+    {
+      "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas: reference retailer (comercializadora de referencia) offering the regulated gas TUR. 'Tarifa de Último Recurso (TUR) de Gas'; 'Precios vigentes desde el 01/10/2026': TUR.1, TUR.2 and TUR.3 with columns 'Con impuestos' and 'Sin impuestos' (TUR.1 without taxes 3,83 €/mes and 0,05252590 €/kWh)."
+    },
+    {
+      "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas segments: households (TUR.1 to TUR.3) and communities of owners (separate page 'ultimo-recurso-gas-comunidades', TUR.4 onwards)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T17:56:00+01:00",
   "requests": 2
 }

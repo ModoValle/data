@@ -1,0 +1,155 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "curenergia",
+  "tariff_id": "tur",
+  "name": "Tarifa de Último Recurso (TUR) de Gas",
+  "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "regulated_tur",
+  "effective_from": "2026-10-01",
+  "effective_until": "2026-12-31",
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.83,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0525259,
+      "ex_tax": {
+        "fixed_term": 3.83,
+        "variable_term_eur_kwh": 0.0525259
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.17,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.05042762,
+      "ex_tax": {
+        "fixed_term": 8.17,
+        "variable_term_eur_kwh": 0.05042762
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.32,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.04698799,
+      "ex_tax": {
+        "fixed_term": 19.32,
+        "variable_term_eur_kwh": 0.04698799
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": null,
+    "derived": false,
+    "rates_version": null,
+    "note": "Each band shows 'Con impuestos' and 'Sin impuestos' columns. Stored numbers are the prices without taxes."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Prices with taxes published for each band: TUR.1 fixed 4,63 €/mes, variable 0,06638774 €/kWh; TUR.2 fixed 9,89 €/mes, variable 0,06384882 €/kWh; TUR.3 fixed 23,38 €/mes, variable 0,05968687 €/kWh.",
+      "source_url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas"
+    },
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "The communities page (TUR for communities of owners) publishes TUR.4 to TUR.11 with and without taxes, 'Precios vigentes desde el 01/10/2026' (TUR.4 without taxes 54,82 €/mes and 0,05013845 €/kWh).",
+      "source_url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas-comunidades"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Regulated last resort tariff (TUR) for consumption up to 50,000 kWh/year and low pressure supply. 'No tiene permanencia ni penalización.' 'La duración del contrato es 1 año, prorrogable automáticamente por periodos de 1 año.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T17:56:00+01:00",
+  "not_published": [
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Tarifa de Último Recurso (TUR) de Gas'; 'Precios vigentes desde el 01/10/2026'; TUR.1 'Consumo ≤ 5.000 kWh/año', columns 'Con impuestos' and 'Sin impuestos': fixed term without taxes 3,83 €/mes, variable term without taxes 0,05252590 €/kWh; with taxes 4,63 €/mes and 0,06638774 €/kWh.",
+      "fields": [
+        "/name",
+        "/url",
+        "/segment",
+        "/pricing_type",
+        "/effective_from",
+        "/tolls/rl1",
+        "/tolls/rl1/ex_tax",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "TUR.2 '5.000 kWh/año < Consumo ≤ 15.000 kWh/año': without taxes 8,17 €/mes and 0,05042762 €/kWh; with taxes 9,89 €/mes and 0,06384882 €/kWh. TUR.3 '15.000 kWh/año < Consumo ≤ 50.000 kWh/año': without taxes 19,32 €/mes and 0,04698799 €/kWh; with taxes 23,38 €/mes and 0,05968687 €/kWh.",
+      "fields": [
+        "/tolls/rl2",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3",
+        "/tolls/rl3/ex_tax"
+      ]
+    },
+    {
+      "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'No tiene permanencia ni penalización.'; 'La duración del contrato es 1 año, prorrogable automáticamente por periodos de 1 año.'; 'para el suministro de gas el impuesto de hidrocarburos (0,00234€/kWh o según corresponda por ley)'; the page links the BOE resolution BOE-A-2026-20389.",
+      "fields": [
+        "/lock_in/permanence",
+        "/conditions",
+        "/taxes/hydrocarbon_tax_eur_kwh",
+        "/status"
+      ]
+    },
+    {
+      "url": "https://www.curenergia.es/tarifa-regulada-gas/ultimo-recurso-gas-comunidades",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Precios vigentes desde el 01/10/2026'; TUR for communities of owners, TUR.4 onwards, with and without taxes.",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural (BOE-A-2026-20389, BOE núm. 243, 01/10/2026): 'Los precios sin impuestos de la tarifa de último recurso de gas natural en vigor desde las cero horas del día 1 de octubre de 2026, son los indicados a continuación'; TUR.1 3,83 (€/cliente)/mes, 5,252590 cent/kWh; TUR.2 8,17, 5,042762; TUR.3 19,32, 4,698799. 'La presente resolución surtirá efectos el 1 de octubre de 2026.'",
+      "fields": [
+        "/effective_from",
+        "/effective_until",
+        "/tolls/rl1/ex_tax",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3/ex_tax"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026 (BOE-A-2026-20389), apartado quinto: 'La deuda media unitaria acumulada, antes de impuestos, referida en el artículo 1.8 del Real Decreto-ley 25/2026, de 29 de septiembre, será de 2,051412 cent/kWh.' Customers leaving the TUR before 1 January 2027 are charged this amount times the energy billed since 1 October 2026 (or since contracting, if later), plus the financial cost.",
+      "fields": [
+        "/effective_until"
+      ]
+    }
+  ]
+}

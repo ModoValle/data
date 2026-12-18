@@ -43,13 +43,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "communities"
+    ],
+    "prices_url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -74,8 +77,18 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 59, 'ENERGÍA XXI COMERCIALIZADORA DE REFERENCIA, S.L.', NIF B82846825; Estado blank (active); no activity start date published."
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas: reference retailer (comercializadora de referencia) offering the regulated gas TUR. 'La Tarifa de Último Recurso (TUR) es la tarifa de gas natural regulada por el Gobierno.'; TUR1, TUR2, TUR3 and TUR Vecinal; price table 'Precios con impuestos incluidos (IVA 21% e impuesto de hidrocarburos)' (TUR1 4,634300 €/mes, 0,066387 €/kWh). The TUR Vecinal page also publishes TUR.1 to TUR.3 without taxes."
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-tur-gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "note": "Gas segments: households (TUR1, TUR2, TUR3) and communities of owners ('TUR Vecinal', 'Para comunidades de propietarios')."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T17:56:00+01:00",
   "requests": 5
 }

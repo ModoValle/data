@@ -1,0 +1,143 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "baser",
+  "tariff_id": "tur",
+  "name": "TUR",
+  "url": "https://www.basercor.es/es/gas/tur-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "regulated_tur",
+  "effective_from": "2026-10-01",
+  "effective_until": "2026-12-31",
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.83,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0525259,
+      "ex_tax": {
+        "fixed_term": 3.83,
+        "variable_term_eur_kwh": 0.0525259
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.17,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.05042762,
+      "ex_tax": {
+        "fixed_term": 8.17,
+        "variable_term_eur_kwh": 0.05042762
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.32,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.04698799,
+      "ex_tax": {
+        "fixed_term": 19.32,
+        "variable_term_eur_kwh": 0.04698799
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": null,
+    "derived": false,
+    "rates_version": null,
+    "note": "Prices published without taxes ('sin impuestos')."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "The page also publishes the TUR for communities of owners ('TUR de Ahorro vecinal') for RL.4 to RL.8, without taxes, from 1 October 2026: RL.4 54,82 €/mes and 0,05013845 €/kWh; RL.5 299,66 €/mes and 0,05007554 €/kWh; RL.6 1347,14 €/mes and 0,04181028 €/kWh; RL.7 4108,56 €/mes and 0,03809061 €/kWh; RL.8 7548,89 €/mes and 0,03777202 €/kWh.",
+      "source_url": "https://www.basercor.es/es/gas/tur-gas/"
+    },
+    {
+      "field": "/effective_from",
+      "kind": "other",
+      "text": "The footnote under the prices reads '*Tarifas válidas desde el 1 de octubre de 2025. Precios sin impuestos.', while the text above the household table says 'las tarifas vigentes desde el 1 de octubre de 2026 son'. The prices match the BOE resolution in force from 1 October 2026.",
+      "source_url": "https://www.basercor.es/es/gas/tur-gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Regulated last resort tariff (TUR) for households with consumption up to 50,000 kWh/year. 'Los consumidores que contraten la TUR Gas tendrán un recargo económico posterior para asumir la limitación del precio del gas y el coste financiero que implica. Su abono es obligatorio, aunque se abandone esa tarifa.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T17:56:00+01:00",
+  "not_published": [
+    "/fees",
+    "/lock_in/permanence",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.basercor.es/es/gas/tur-gas/",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Los precios de la TUR para hogares (RL.1 a RL.3), se renuevan trimestralmente y se publican en el BOE, las tarifas vigentes desde el 1 de octubre de 2026 son:' RL.1 'Consumos menores e iguales a 5.000 kWh al año' 3,83 €/mes, 0,05252590 €/kWh; RL.2 'Consumos entre 5.000 kWh y 15.000 kWh al año' 8,17 €/mes, 0,05042762 €/kWh; RL.3 'Consumos entre 15.000 kWh y 50.000 kWh al año' 19,32 €/mes, 0,04698799 €/kWh. Columns 'Precio Fijo sin impuestos' and 'Precio Consumo sin impuestos'.",
+      "fields": [
+        "/name",
+        "/url",
+        "/segment",
+        "/pricing_type",
+        "/effective_from",
+        "/tolls/rl1",
+        "/tolls/rl2",
+        "/tolls/rl3",
+        "/tolls/rl1/ex_tax",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3/ex_tax",
+        "/taxes/prices_include_taxes",
+        "/taxes/includes_vat",
+        "/taxes/includes_hydrocarbon_tax"
+      ]
+    },
+    {
+      "url": "https://www.basercor.es/es/gas/tur-gas/",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'La Tarifa de Último Recurso (TUR) es la tarifa regulada de gas, cuyo precio es supervisado por el Gobierno cada tres meses.'; 'Se permite contratar la tarifa TUR de gas para comunidades , también conocida como TUR de Ahorro vecinal'; 'Los consumidores que contraten la TUR Gas tendrán un recargo económico posterior para asumir la limitación del precio del gas y el coste financiero que implica.'",
+      "fields": [
+        "/status",
+        "/conditions",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural (BOE-A-2026-20389, BOE núm. 243, 01/10/2026): 'Los precios sin impuestos de la tarifa de último recurso de gas natural en vigor desde las cero horas del día 1 de octubre de 2026, son los indicados a continuación'; TUR.1 3,83 (€/cliente)/mes, 5,252590 cent/kWh; TUR.2 8,17, 5,042762; TUR.3 19,32, 4,698799. 'La presente resolución surtirá efectos el 1 de octubre de 2026.'",
+      "fields": [
+        "/effective_from",
+        "/effective_until",
+        "/tolls/rl1/ex_tax",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3/ex_tax"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026 (BOE-A-2026-20389), apartado quinto: 'La deuda media unitaria acumulada, antes de impuestos, referida en el artículo 1.8 del Real Decreto-ley 25/2026, de 29 de septiembre, será de 2,051412 cent/kWh.' Customers leaving the TUR before 1 January 2027 are charged this amount times the energy billed since 1 October 2026 (or since contracting, if later), plus the financial cost.",
+      "fields": [
+        "/effective_until",
+        "/conditions"
+      ]
+    }
+  ]
+}

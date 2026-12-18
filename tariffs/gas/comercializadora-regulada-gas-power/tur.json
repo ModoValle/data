@@ -1,0 +1,180 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "comercializadora-regulada-gas-power",
+  "tariff_id": "tur",
+  "name": "TUR",
+  "url": "https://www.comercializadoraregulada.es/regulada/gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "regulated_tur",
+  "effective_from": "2026-10-01",
+  "effective_until": "2026-12-31",
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.83,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.052526,
+      "ex_tax": {
+        "fixed_term": 3.83,
+        "variable_term_eur_kwh": 0.052526
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.17,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.050428,
+      "ex_tax": {
+        "fixed_term": 8.17,
+        "variable_term_eur_kwh": 0.050428
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.32,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.046988,
+      "ex_tax": {
+        "fixed_term": 19.32,
+        "variable_term_eur_kwh": 0.046988
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": null,
+    "derived": false,
+    "rates_version": null,
+    "note": "Each page shows 'Precios sin descuentos ni impuestos' and 'Precios incluyendo impuestos (impuesto hidrocarburos e IVA 21%)'. Stored numbers are the prices without taxes."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls/rl1/variable_term_eur_kwh",
+      "kind": "other",
+      "text": "The variable terms without taxes are published rounded to 6 decimals (0,052526, 0,050428 and 0,046988 €/kWh); the BOE resolution gives 5,252590, 5,042762 and 4,698799 cent/kWh.",
+      "source_url": "https://www.comercializadoraregulada.es/regulada/gas/tur_1"
+    },
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Prices including taxes published on each page: TUR 1 fixed 4,63 €/mes, variable 0,066388 €/kWh; TUR 2 fixed 9,89 €/mes, variable 0,063849 €/kWh; TUR 3 fixed 23,38 €/mes, variable 0,059687 €/kWh.",
+      "source_url": "https://www.comercializadoraregulada.es/regulada/gas/tur_1"
+    },
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "The TUR Comunidades page publishes the prices before taxes from 1 October 2026 for RL4 to RL11 (TUR.RL4 54,82 (€/cliente)/mes and 5,013845 cent/kWh).",
+      "source_url": "https://www.comercializadoraregulada.es/regulada/gas/tur_comunidades"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Regulated last resort tariff (TUR), published as TUR 1 (RL1), TUR 2 (RL2) and TUR 3 (RL3). 'Los precios de Gas incluyen los peajes de acceso y demás conceptos regulados que resulten de aplicación conforme a la normativa vigente.' Each page links the BOE resolution for the fourth quarter of 2026.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T17:56:00+01:00",
+  "not_published": [
+    "/fees",
+    "/lock_in/permanence",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Las Tarifas de Último Recurso de gas (TUR) son las tarifas que vienen fijadas por la Administración'; 'TUR 1 Tarifa de último recurso RL1'; 'TUR 2 Tarifa de último recurso RL2'; 'TUR 3 Tarifa de último recurso RL3'; 'Plan Gas Comunidades ... Tarifa de Último Recurso para comunidades de propietarios.'",
+      "fields": [
+        "/name",
+        "/url",
+        "/segment",
+        "/status",
+        "/pricing_type"
+      ]
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas/tur_1",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Tarifa de Último Recurso de gas natural: TUR 1'; 'Precios sin descuentos ni impuestos: Término fijo: 3,83 €/mes Término variable: 0,052526 €/kWh'; 'Precios incluyendo impuestos (impuesto hidrocarburos e IVA 21%): Término fijo: 4,63 €/mes Término variable: 0,066388 €/kWh'",
+      "fields": [
+        "/tolls/rl1",
+        "/tolls/rl1/ex_tax",
+        "/taxes/prices_include_taxes",
+        "/taxes/vat_rate_percent"
+      ]
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas/tur_2",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Tarifa de Último Recurso de gas natural: TUR 2'; 'Precios sin descuentos ni impuestos: Término fijo: 8,17 €/mes Término variable: 0,050428 €/kWh'; 'Precios incluyendo impuestos (impuesto hidrocarburos e IVA 21%): Término fijo: 9,89 €/mes Término variable: 0,063849 €/kWh'",
+      "fields": [
+        "/tolls/rl2",
+        "/tolls/rl2/ex_tax",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas/tur_3",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Tarifa de Último Recurso de gas natural: TUR 3'; 'Precios sin descuentos ni impuestos: Término fijo: 19,32 €/mes Término variable: 0,046988 €/kWh'; 'Precios incluyendo impuestos (impuesto hidrocarburos e IVA 21%): Término fijo: 23,38 €/mes Término variable: 0,059687 €/kWh'",
+      "fields": [
+        "/tolls/rl3",
+        "/tolls/rl3/ex_tax",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas/tur_1",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'A partir del 1 de junio de 2026 el tipo impositivo aplicable de IVA es del 21% y a partir del 1 de octubre de 2026, el Impuesto Especial de Hidrocarburos (IEH) será de 0,00234€/kWh.'; 'Los precios de Gas incluyen los peajes de acceso y demás conceptos regulados que resulten de aplicación conforme a la normativa vigente.'",
+      "fields": [
+        "/taxes/vat_rate_percent",
+        "/taxes/hydrocarbon_tax_eur_kwh",
+        "/taxes/includes_vat",
+        "/taxes/includes_hydrocarbon_tax",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.comercializadoraregulada.es/regulada/gas/tur_comunidades",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "'Las tarifas, antes de impuestos, de aplicación desde el día 1 de octubre del 2026 para los escalones de peajes de RL4 a RL11'; TUR.RL4 54,82, 5,013845.",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural (BOE-A-2026-20389, BOE núm. 243, 01/10/2026): 'Los precios sin impuestos de la tarifa de último recurso de gas natural en vigor desde las cero horas del día 1 de octubre de 2026, son los indicados a continuación'; TUR.1 3,83 (€/cliente)/mes, 5,252590 cent/kWh; TUR.2 8,17, 5,042762; TUR.3 19,32, 4,698799. 'La presente resolución surtirá efectos el 1 de octubre de 2026.'",
+      "fields": [
+        "/effective_from",
+        "/effective_until",
+        "/tolls/rl1/ex_tax",
+        "/tolls/rl2/ex_tax",
+        "/tolls/rl3/ex_tax"
+      ]
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20389",
+      "checked_at": "2026-12-18T17:56:00+01:00",
+      "quote": "Resolución de 30 de septiembre de 2026 (BOE-A-2026-20389), apartado quinto: 'La deuda media unitaria acumulada, antes de impuestos, referida en el artículo 1.8 del Real Decreto-ley 25/2026, de 29 de septiembre, será de 2,051412 cent/kWh.' Customers leaving the TUR before 1 January 2027 are charged this amount times the energy billed since 1 October 2026 (or since contracting, if later), plus the financial cost.",
+      "fields": [
+        "/effective_until"
+      ]
+    }
+  ]
+}
