@@ -1,0 +1,201 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "nurevia-energia",
+  "tariff_id": "contigo-energia-tarifa-facil",
+  "brand": "Contigo Energía",
+  "name": "Tarifa Fácil",
+  "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.175,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.082781,
+    "p2": 0.082781
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.175,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.082781,
+        "p2": 0.082781
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "other",
+      "text": "Surplus compensation is published as '0,06 €/MWh'. As the unit is €/MWh and not €/kWh, no EUR/kWh value is stored.",
+      "source_url": "https://contigoenergia.com/hogares/tarifas-luz/"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Same power price for both periods: Punta and Valle 0,082781 €/kW día, without indirect taxes.",
+      "source_url": "https://contigoenergia.com/hogares/tarifas-luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Monedero Virtual",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_month",
+        "text": "free for every customer"
+      },
+      "expiry": null,
+      "conditions": "A free Monedero Virtual account is created for every customer; it holds the value of self-consumption surpluses not compensated in the bill and reduces later bills. The right to use it is lost when the supply contract ends.",
+      "availability": null
+    },
+    "conditions": "Published surplus price: '0,06 €/MWh' (unit as published). Tax treatment of the surplus price not stated.",
+    "evidence_url": "https://contigoenergia.com/hogares/tarifas-luz/"
+  },
+  "extras": [
+    {
+      "name": "Invita a un amigo (referral reward)",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 20,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "20 € credited to the new customer's Monedero Virtual; the referring customer receives 40 €"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "si contratas una tarifa de luz online y nos recomiendas a un amigo",
+      "evidence": {
+        "url": "https://contigoenergia.com/invita-a-un-amigo/",
+        "quote": "si contratas una tarifa de luz online y nos recomiendas a un amigo, tú ganas 40 € de descuento en tu factura de luz y tu amigo 20 € en la suya"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Same energy price at any hour ('Pagarás siempre el mismo precio, cualquier día de la semana y a cualquier hora'). Contract duration 12 months from activation, with automatic annual renewal; no lock-in ('Sin compromiso de permanencia'). Prices exclude indirect taxes: 'Impuestos indirectos no incluidos'; 'Los precios no incluyen alquiler de contador, financiación del bono social, impuesto de electricidad e IVA'. The regulated social bonus financing cost is billed on top: 0,750941 €/mes per customer (price details document). Valid for households and businesses with contracted power up to 15 kW, access tariff 2.0TD, in 'Península, Islas Baleares, Islas Canarias, Ceuta y Melilla'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:55:00+01:00",
+  "not_published": [
+    "/surplus_compensation/cap",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://contigoenergia.com/hogares/tarifas-luz/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Tarifa Fácil ... Precio de la energía consumida A cualquier hora 0,175000 €/kWh Precio de la potencia contratada Punta 0,082781 €/kW día Valle 0,082781 €/kW día Impuestos indirectos no incluidos. Duración del contrato: 12 meses desde la activación.",
+      "fields": [
+        "/name",
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Precios válidos para hogares y empresas con potencia menor o igual que 15 kW, en Península, Islas Baleares, Islas Canarias, Ceuta y Melilla, y con tarifa de acceso 2.0TD. Los precios no incluyen alquiler de contador, financiación del bono social, impuesto de electricidad e IVA.",
+      "fields": [
+        "/taxes",
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Sin compromiso de permanencia ... En cualquier momento puedes elegir otra tarifa, sin ningún tipo de penalización.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://cdn.contigoenergia.com/dataext/Contigo_Energia_CCGG_20261201.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Contigo Energía creará, de forma gratuita, una cuenta Monedero Virtual asociada a cada Cliente titular de un contrato de suministro",
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://cdn.contigoenergia.com/dataext/Contigo_Energia_CCGG_20261201.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "NUREVIA ENERGÍA, S.L.U. en adelante CONTIGO ENERGÍA, con CIF B88697925 y domicilio en Calle Tomás Redondo 1, 28033 Madrid que opera bajo la marca Contigo Energía",
+      "fields": [
+        "/brand",
+        "/retailer_id"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/invita-a-un-amigo/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "si contratas una tarifa de luz online y nos recomiendas a un amigo, tú ganas 40 € de descuento en tu factura de luz y tu amigo 20 € en la suya",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/hogares/tarifas-luz/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Precio de excedentes 0,06 €/MWh",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Duración del contrato: 12 meses desde la activación. ... Los precios se mantienen 12 meses desde la activación.",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

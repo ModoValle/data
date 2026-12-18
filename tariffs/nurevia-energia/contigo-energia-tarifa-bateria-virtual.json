@@ -1,0 +1,206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "nurevia-energia",
+  "tariff_id": "contigo-energia-tarifa-bateria-virtual",
+  "brand": "Contigo Energía",
+  "name": "Tarifa Batería Virtual",
+  "url": "https://contigoenergia.com/tarifas/bateria-virtual/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.078246,
+    "p2": 0.078246
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.078246,
+        "p2": 0.078246
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": 0.01,
+    "formula_text": "'Coste mercado + 0,01 €/kWh'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Indexed price: 'Coste mercado + 0,01 €/kWh', without indirect taxes.",
+      "source_url": "https://contigoenergia.com/hogares/tarifas-luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_month",
+        "text": "'Sin coste ni cuota de mantenimiento'"
+      },
+      "expiry": "'El saldo no caduca'",
+      "conditions": "Surpluses not compensated in the bill accumulate in the Batería Virtual and are credited to the Monedero Virtual for later bills. Batería Virtual Compartida lets the customer share the surplus balance with other supply points in their name; free, no maintenance cost.",
+      "availability": null
+    },
+    "conditions": "Surplus price published as 'OMIE': 'Los excedentes se remuneran al precio que marque OMIE en las horas solares.' Compensates 100% of generated surpluses ('Compensar el 100% de los excedentes generados').",
+    "evidence_url": "https://contigoenergia.com/tarifas/bateria-virtual/"
+  },
+  "extras": [
+    {
+      "name": "Invita a un amigo (referral reward)",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 20,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "20 € credited to the new customer's Monedero Virtual; the referring customer receives 40 €"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "si contratas una tarifa de luz online y nos recomiendas a un amigo",
+      "evidence": {
+        "url": "https://contigoenergia.com/invita-a-un-amigo/",
+        "quote": "si contratas una tarifa de luz online y nos recomiendas a un amigo, tú ganas 40 € de descuento en tu factura de luz y tu amigo 20 € en la suya"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Tariff for self-consumption customers ('Una tarifa de luz exclusiva para los clientes con autoconsumo'), households and businesses with solar panels. Indexed energy price: market cost plus 0,01 €/kWh. Contract duration 12 months from activation, with automatic annual renewal; no lock-in ('Sin compromiso de permanencia'). Prices exclude indirect taxes: 'Impuestos indirectos no incluidos'; 'Los precios no incluyen alquiler de contador, financiación del bono social, mecanismo de ajuste de costes de producción, impuesto de electricidad e IVA'. The regulated social bonus financing cost is billed on top: 0,750941 €/mes per customer (price details document). Valid for households and businesses with contracted power up to 15 kW, access tariff 2.0TD, in 'Península, Islas Baleares, Islas Canarias, Ceuta y Melilla'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:55:00+01:00",
+  "not_published": [
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/availability",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://contigoenergia.com/hogares/tarifas-luz/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Tarifa Batería Virtual ... Precio de la energía consumida Coste mercado + 0,01 €/kWh Precio de la potencia contratada Punta 0,078246 €/kW día Valle 0,078246 €/kW día Impuestos indirectos no incluidos.",
+      "fields": [
+        "/name",
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/bateria-virtual/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Precios válidos para hogares y empresas con potencia menor o igual que 15 kW, en Península, Islas Baleares, Islas Canarias, Ceuta y Melilla, y con tarifa de acceso 2.0TD. Los precios no incluyen alquiler de contador, financiación del bono social, mecanismo de ajuste de costes de producción, impuesto de electricidad e IVA.",
+      "fields": [
+        "/taxes",
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/bateria-virtual/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Sin compromiso de permanencia ... En cualquier momento puedes elegir otra tarifa, sin ningún tipo de penalización.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://cdn.contigoenergia.com/dataext/Contigo_Energia_CCGG_20261201.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Contigo Energía creará, de forma gratuita, una cuenta Monedero Virtual asociada a cada Cliente titular de un contrato de suministro",
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://cdn.contigoenergia.com/dataext/Contigo_Energia_CCGG_20261201.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "NUREVIA ENERGÍA, S.L.U. en adelante CONTIGO ENERGÍA, con CIF B88697925 y domicilio en Calle Tomás Redondo 1, 28033 Madrid que opera bajo la marca Contigo Energía",
+      "fields": [
+        "/brand",
+        "/retailer_id"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/invita-a-un-amigo/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "si contratas una tarifa de luz online y nos recomiendas a un amigo, tú ganas 40 € de descuento en tu factura de luz y tu amigo 20 € en la suya",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/bateria-virtual/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Una tarifa de luz exclusiva para los clientes con autoconsumo ... ✓ Compensar el 100% de los excedentes generados.",
+      "fields": [
+        "/conditions",
+        "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/bateria-virtual/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Precio de excedentes OMIE ... Los excedentes se remuneran al precio que marque OMIE en las horas solares.",
+      "fields": [
+        "/surplus_compensation/type"
+      ]
+    },
+    {
+      "url": "https://contigoenergia.com/tarifas/bateria-virtual/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Sin coste adicional Es totalmente gratuita. Sin coste adicional ni cuotas de mantenimiento o gestión. ... El saldo no caduca, se acumula en el Monedero Virtual",
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}
