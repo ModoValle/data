@@ -29,6 +29,18 @@
     "households"
   ],
   "prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "brands": [
+    {
+      "name": "Lucera",
+      "website": "https://lucera.es/",
+      "prices_url": "https://lucera.es/tarifas-luz/precio-fijo"
+    },
+    {
+      "name": "Pepeenergy",
+      "website": "https://www.pepeenergy.com/",
+      "prices_url": "https://www.pepeenergy.com/tarifas-luz"
+    }
+  ],
   "prices_format": "html",
   "prices_include_taxes": "both",
   "evidence_url": "https://lucera.es/tarifas-luz/precio-fijo",
@@ -41,12 +53,22 @@
       "url": "https://lucera.es/tarifas-luz/precio-fijo",
       "checked_at": "2026-12-16T13:18:56+01:00",
       "note": "segments: domestic electricity tariffs; 'persona física con vivienda habitual'."
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifa-luz-segunda-residencia",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "note": "Pepeenergy is a brand of the same company: 'Servicio Pepeenergy prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'."
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "note": "Pepeenergy household tariffs: 'Tarifa Estable de Luz', 'Tarifa Potencia a precio de coste', 'Tarifa Variable de Luz'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "conditions": "Brands Lucera and Pepeenergy. Pepeenergy: 'Servicio Pepeenergy prestado por Energía Colectiva, S.L. ... con CIF B98670003'.",
+  "checked_at": "2026-12-18T12:35:00+01:00",
   "requests": 3
 }

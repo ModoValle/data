@@ -1,0 +1,235 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "energia-colectiva",
+  "tariff_id": "pepeenergy-tarifa-variable-luz",
+  "brand": "Pepeenergy",
+  "name": "Tarifa Variable de Luz",
+  "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.0759,
+    "p2": 0.002
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.0759,
+        "p2": 0.002
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "Cuota de servicio",
+      "kind": "service_fee",
+      "amount": 3.142,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "Variable energy price by the three 2.0TD periods, changing every month ('El precio oficial de la energía varía cada mes'); power at cost. Plus a monthly service fee of 3,142 EUR without taxes. Previous month (November 2026) prices without taxes: Valle 0,2942, Llano 0,3262, Punta 0,4050 EUR/kWh; average 0,3302 EUR/kWh. These are last-month prices, not stored as contracted prices."
+  },
+  "price_notes": [
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Monthly service fee 3,142 EUR without taxes (4,00 EUR with VAT and electricity tax), per the particular conditions. The web says 'cuota mensual de 4€ (impuestos y principios incluidos)'. The fee is waived for customers of any Pepephone telecom service.",
+      "source_url": "https://www.pepeenergy.com/legal/condiciones-tarifa-estable.pdf"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Noviembre 2026 Precio de la energía': Valle 0,2942, Llano 0,3262, Punta 0,4050 EUR/kWh without taxes (0,3742 / 0,4148 / 0,5151 with taxes); 'Precio medio Noviembre 2026' 0,3302 EUR/kWh without taxes. Previous-month prices, not stored as prices. The page also shows an estimate for the next 12 months.",
+      "source_url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power at cost ('nuestra potencia es a precio de coste'). The regulated social bonus financing cost is added to the published prices: 0,75 EUR/month per customer (0,91 EUR/month with taxes in the Peninsula and Balearics).",
+      "source_url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": "'el valor económico de la energía horaria excedentaria no podrá ser superior al valor económico de la energía horaria consumida de la red en el periodo de facturación'",
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": "Surpluses are paid at market price ('Te pagamos la energía que no consumas a precio de mercado'); reference price for November 2026: 0,115820 EUR/kWh (tax treatment not stated). The particular conditions define the surplus price as the hourly day-ahead market price minus the deviation price (Pmh - DSVh).",
+    "evidence_url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz"
+  },
+  "extras": [
+    {
+      "name": "Monthly service fee waived for Pepephone customers",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": null,
+      "restricted_to_tariffs": null,
+      "condition": "cliente de cualquier servicio de Telecomunicaciones de Pepephone",
+      "evidence": {
+        "url": "https://www.pepeenergy.com/legal/condiciones-tarifa-estable.pdf",
+        "quote": "Esta cuota será descontada en caso de ser cliente de cualquier servicio de Telecomunicaciones de PEPEPHONE"
+      }
+    },
+    {
+      "name": "Discount on the Pepephone telecom bill",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 4.13,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "4,13 € plus taxes (5,00 € in the Peninsula including VAT) per electricity contract"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "clientes Pepephone que tengan contratado alguno de los productos de telefonía postpago + fibra suscritos a la promoción",
+      "evidence": {
+        "url": "https://www.pepeenergy.com/legal/bases-legales-descuento-telefonia",
+        "quote": "un descuento de 4,13€ más impuestos (5,00€ en península, incluyendo IVA) por cada contrato de electricidad"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Variable tariff with three time periods and a price that changes every month, with power at cost price. Plus a monthly service fee of 3,142 EUR without taxes (4,00 EUR with taxes), waived for Pepephone telecom customers. No lock-in. The regulated social bonus financing cost is added to the published prices: 0,75 EUR/month per customer (0,91 EUR/month with taxes in the Peninsula and Balearics).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:35:00+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "Energía y potencia a precio justo El precio oficial de la energía varía cada mes dependiendo de la demanda energética. Para ayudarte a que estés informado te facilitamos el precio del mes pasado.",
+      "fields": [
+        "/name",
+        "/pricing_type",
+        "/indexed"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "Noviembre 2026 Precio de la energía: Valle 0,2942 €/kWh ... Llano 0,3262 €/kWh ... Punta 0,4050 €/kWh",
+      "fields": [
+        "/price_notes",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "En Pepeenergy nuestra potencia es a precio de coste, es decir, el más bajo del mercado .",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "Tarifa Variable de Luz La de ser eficiente Precio medio Noviembre 2026",
+      "fields": [
+        "/name"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifa-luz-segunda-residencia",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "Servicio Pepeenergy prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003",
+      "fields": [
+        "/brand",
+        "/retailer_id"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "¿Placas solares? Te pagamos la energía que no consumas a precio de mercado Precio de compensación de excedentes. Noviembre 2026: 0,115820 €/kWh",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/legal/condiciones-tarifa-estable.pdf",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "Precio Energía = Pmh – DSVh ... el valor económico de la energía horaria excedentaria no podrá ser superior al valor económico de la energía horaria consumida de la red en el periodo de facturación",
+      "fields": [
+        "/surplus_compensation/type",
+        "/surplus_compensation/cap"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/legal/condiciones-tarifa-estable.pdf",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "CUOTA DE SERVICIO: Cuota mensual de 3,142 € (4,00 € IVA e IESE incluidos). Esta cuota será descontada en caso de ser cliente de cualquier servicio de Telecomunicaciones de PEPEPHONE",
+      "fields": [
+        "/fees",
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-variable-luz",
+      "checked_at": "2026-12-18T12:35:00+01:00",
+      "quote": "Aprovecha los tramos horarios para ahorrar en tu factura Y sin permanencia",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}
