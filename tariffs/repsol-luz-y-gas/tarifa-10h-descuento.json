@@ -1,0 +1,181 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "repsol-luz-y-gas",
+  "tariff_id": "tarifa-10h-descuento",
+  "name": "Tarifa 10 horas con descuento",
+  "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "own_bands",
+  "energy_price_eur_kwh": {
+    "p1": 0.2299,
+    "p2": 0.11495,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099726,
+    "p2": 0.099726
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.2299,
+        "p2": 0.11495,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099726,
+        "p2": 0.099726
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "p1 is the non-promoted price ('Horario no promocionado') 0.229900 EUR/kWh; p2 is the promoted price ('Horarios promocionado') 0.114950 EUR/kWh, a 50% discount, applied to 10 hours a day chosen by the customer. The hours need not be consecutive and can differ by weekday; they can be changed at most 6 times a year, plus 10 special days a year. The page also says the discounted hours can be modified 'en periodos de 10 días'.",
+      "source_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The energy prices are the same with and without the optional Asistente 24h service (4.12 EUR/month without taxes, 4.99 EUR/month including 21% VAT, first 2 months free).",
+      "source_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Asistente 24h",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 4.12,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "Optional maintenance service, 4.12 EUR/month without taxes, 4.99 EUR/month including 21% VAT, first 2 months free; the energy price is the same with or without it; sign-up Waylet balance 60 EUR instead of 40 EUR."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/",
+        "quote": "Asistente 24h 4,99 €/mes 2 meses gratis"
+      }
+    },
+    {
+      "name": "Waylet sign-up balance",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service; paid in four quarterly 25% instalments at 3, 6, 9 and 12 months; sign-ups until 10 January 2027."
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Promoción válida para contrataciones hasta el 10 de enero de 2027",
+      "evidence": {
+        "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/eess/bbnn/promo-duplica-saldo-verano-2026.pdf",
+        "quote": "Promoción válida para contrataciones hasta el 10 de enero de 2027."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Two energy bands: 10 hours a day chosen by the customer at 50% discount ('Horario promocionado') and the remaining hours ('Horario no promocionado'). Prices valid for 12 months from contracting. No lock-in ('Sin permanencia'). Plus 20 cts./l Waylet balance on fuel. Sign-up promotion valid until 10 January 2027 ('Promoción válida para contrataciones hasta el 10 de enero de 2027'): 40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service; paid in four quarterly 25% instalments at 3, 6, 9 and 12 months. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:00:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Horarios promocionado: 0,114950 €/kWh · Horario no promocionado: 0,229900 €/kWh · Hora punta 0,099726 €/kW/día · Hora valle 0,099726 €/kW/día",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Los precios tendrán una vigencia de 12 meses, a partir del momento de la contratación.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-10h-descuento/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Una vez elegidas las horas de cada día, podrás modificarlas un máximo de 6 veces al año.",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/hogar/luz-y-gas/documentos/condiciones_generales_contrato_suministro_energia_SProducts.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/servicios-mantenimiento/asistente-24h/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "4,99 €/mes con IVA",
+      "fields": [
+        "/extras"
+      ]
+    }
+  ]
+}

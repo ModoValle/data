@@ -23,33 +23,31 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "no_public_prices",
+  "sells_to_households": "yes",
   "unclear_reason": null,
   "segments": [
     "households",
     "businesses"
   ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.repsolluzygas.com/",
+  "prices_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
   "evidence": [
     {
-      "url": "https://www.repsolluzygas.com/",
-      "note": "Census website no response (curl 000, TLS error) on several attempts; web reader 500."
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "note": "Household electricity tariff catalogue linking 'Tarifa Sin Horarios', 'Tarifa Te Da Más', 'Tarifa Tranquilísima', 'Tarifa Ahorro Renovable', 'Tarifa Solar', 'Tarifa Batería Virtual', 'Tarifa Vehículo Eléctrico', 'Tarifa 10 horas con descuento', 'Tarifa Discriminación Horaria', 'Tarifa Indexada' and 'Tarifa Ahorro Potencia', with prices per kWh and per kW/día on each tariff page."
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-sin-horarios/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "note": "Household tariff page: 'Estos precios no incluyen impuestos'; the page has a 'Ver precios con impuestos' switch that is off by default."
     },
     {
       "url": "https://www.repsol.es/particulares/aviso-legal/",
       "checked_at": "2026-12-16T13:19:11+01:00",
-      "note": "Website found by search; checked against its legal notice: the legal notice of repsol.es says 'Repsol Comercializadora de Electricidad y Gas, S.L.U. con NIF B39540760', same NIF as the census (B39540760)."
-    },
-    {
-      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/",
-      "note": "Electricity tariffs for private customers ('Tarifa Sin Horarios', 'Tarifa Tranquilísima'...), but no price per kWh is shown in the HTML or with the web reader (prices loaded dynamically; no API used)."
-    },
-    {
-      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-te-da-mas/",
-      "note": "'El precio del kWh es fijo' but with no visible amount."
+      "note": "Legal notice of repsol.es: 'Repsol Comercializadora de Electricidad y Gas, S.L.U. con NIF B39540760', same NIF as the census (B39540760)."
     },
     {
       "url": "https://www.repsol.es/particulares/",
@@ -60,7 +58,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Real website repsol.es (the census one does not respond). Borderline case: sells to households but prices do not appear in the static HTML.",
-  "checked_at": "2026-12-16T13:19:11+01:00",
+  "conditions": "Household electricity tariffs with published prices are on https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/. Prices are shown without taxes by default ('Ver precios con impuestos' switch, off by default).",
+  "checked_at": "2026-12-18T11:00:00+01:00",
   "requests": 13
 }

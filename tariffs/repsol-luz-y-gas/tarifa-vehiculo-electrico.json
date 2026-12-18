@@ -1,0 +1,215 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "repsol-luz-y-gas",
+  "tariff_id": "tarifa-vehiculo-electrico",
+  "name": "Tarifa Vehículo Eléctrico",
+  "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "own_bands",
+  "energy_price_eur_kwh": {
+    "p1": 0.2399,
+    "p2": 0.0999,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099726,
+    "p2": 0.099726
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.2399,
+        "p2": 0.0999,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099726,
+        "p2": 0.099726
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "Asistente 24h Plus VE",
+      "kind": "service_fee",
+      "amount": 8.26,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Mandatory: included with this tariff ('Asistente 24h Plus VE incluido en el precio'); no option without it is offered."
+    }
+  ],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "p1 is the peak price ('Hora punta') 0.239900 EUR/kWh; p2 is the night charging period price ('Hora llana' on the card) 0.099900 EUR/kWh. The page says to charge 'entre las 00 h y las 8 h'.",
+      "source_url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The price card also shows a '24 horas' row at 0.239900 EUR/kWh above 'Hora punta' 0.239900 and 'Hora llana' 0.099900, and labels both power rows 'Hora valle' (0.099726 EUR/kW/día each).",
+      "source_url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Asistente 24h Plus VE is shown on the tariff card at 9,99 €/mes. Repsol's service page for Asistente 24h and Asistente 24h Plus states the monthly prices 'con IVA'; stored 8.26 EUR/month without 21% VAT (9.99 / 1.21).",
+      "source_url": "https://www.repsol.es/particulares/hogar/servicios-mantenimiento/asistente-24h/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Asistente 24h Plus VE",
+      "kind": "service",
+      "mode": "included",
+      "cost": {
+        "amount": 8.26,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "8.26 EUR/month without taxes, 9.99 EUR/month including 21% VAT; included with this tariff, which is only offered with it ('Asistente 24h Plus VE incluido en el precio')."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/",
+        "quote": "Asistente 24h Plus VE incluido en el precio."
+      }
+    },
+    {
+      "name": "Charger installation promotion",
+      "kind": "ev",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "120 EUR Waylet balance for installing the charger with this tariff, paid in monthly instalments over the first four months (30 EUR/month); plus 300 EUR discount on bills (taxes included), applied monthly over 5 years."
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Al contratar esta tarifa con la instalación del cargador.",
+      "evidence": {
+        "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/movilidad-electrica/documentos/bases-legales-promocion-punto-recarga.pdf",
+        "quote": "se entregará a los durante los cuatro meses siguientes a la activación del SVA Tu Asistente 24h Plus ME por parte del Participante, a razón de 30€ al mes."
+      }
+    },
+    {
+      "name": "Public charging cashback",
+      "kind": "ev",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "Up to 40% of the amount of EV charging away from home paid back as Waylet balance."
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Paga tus recargas con Waylet",
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/",
+        "quote": "Paga tus recargas con Waylet y consigue hasta el 40 % del importe en saldo."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "EV tariff with two energy periods: peak ('Hora punta') and a cheaper night charging period ('Hora llana' on the card), 'entre las 00 h y las 8 h'. Only for supply points located in 'la Península Ibérica o Baleares'. Prices valid for 12 months ('vigencia de 12 meses'). No lock-in ('Sin permanencia'). Offered only with Asistente 24h Plus VE, a mandatory service of 8.26 EUR/month without taxes, 9.99 EUR/month including 21% VAT ('Asistente 24h Plus VE incluido en el precio'). Promotions: 120 EUR Waylet balance with the charger installation (four monthly instalments), 300 EUR bill discount over 5 years, and up to 40% of public charging paid back as Waylet balance. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:00:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Hora punta 0,239900 €/kWh · Hora llana 0,099900 €/kWh · Hora valle 0,099726 €/kW/día · Hora valle 0,099726 €/kW/día · Asistente 24h Plus VE 9,99 €/mes",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/fees",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Recarga entre las 00 h y las 8 h.",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Los precios de nuestras tarifas tienen una vigencia de 12 meses tras la contratación",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/movilidad-electrica/documentos/bases-legales-promocion-punto-recarga.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "El Participante recibirá un descuento de trescientos euros impuestos incluidos (300 €) durante los cinco años siguientes",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/hogar/luz-y-gas/documentos/condiciones_generales_contrato_suministro_energia.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

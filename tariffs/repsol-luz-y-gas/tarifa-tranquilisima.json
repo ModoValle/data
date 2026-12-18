@@ -1,0 +1,187 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "repsol-luz-y-gas",
+  "tariff_id": "tarifa-tranquilisima",
+  "name": "Tarifa Tranquilísima",
+  "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1799,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.091507,
+    "p2": 0.091507
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.1799,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.091507,
+        "p2": 0.091507
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "Asistente 24h Plus",
+      "kind": "service_fee",
+      "amount": 5.78,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Mandatory: the tariff is only offered with Asistente 24h Plus; first 2 months free."
+    }
+  ],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The page offers this tariff only together with Asistente 24h Plus (5.78 EUR/month without taxes, 6.99 EUR/month including 21% VAT, first 2 months free); there is no option without the service. The stored energy price 0.179900 EUR/kWh is the published price with that service.",
+      "source_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Asistente 24h Plus",
+      "kind": "service",
+      "mode": "included",
+      "cost": {
+        "amount": 5.78,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "5.78 EUR/month without taxes, 6.99 EUR/month including 21% VAT, first 2 months free; included with this tariff, which is only offered with it."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/",
+        "quote": "Asistente 24h Plus 6,99 €/mes 2 meses gratis"
+      }
+    },
+    {
+      "name": "Waylet sign-up balance",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "60 EUR Waylet balance with this tariff, which includes a value-added service; paid in four quarterly 25% instalments; sign-ups until 10 January 2027."
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Promoción válida para contrataciones hasta el 10 de enero de 2027",
+      "evidence": {
+        "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/eess/bbnn/promo-duplica-saldo-verano-2026.pdf",
+        "quote": "60 € por la contratación de luz o gas junto con un servicio de valor añadido"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Same energy price 24 hours a day, fixed for 5 years ('el precio por kWh será siempre el mismo durante 5 años'). No lock-in ('Sin permanencia'). Offered only with Asistente 24h Plus, a mandatory service of 5.78 EUR/month without taxes, 6.99 EUR/month including 21% VAT, first 2 months free. Sign-up promotion: 60 EUR Waylet balance, for sign-ups until 10 January 2027. Plus 20 cts./l Waylet balance on fuel. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:00:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "24 horas 0,179900 €/kWh · Hora punta 0,091507 €/kW/día · Hora valle 0,091507 €/kW/día · Asistente 24h Plus 6,99 €/mes",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/fees",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Con esta tarifa pagas por lo que consumes. Suba o no la luz, el precio por kWh será siempre el mismo durante 5 años.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Sin Permanencia. Quédate el tiempo que quieras. Sin penalizaciones.",
+      "fields": [
+        "/lock_in"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/hogar/luz-y-gas/documentos/condiciones_generales_contrato_suministro_energia.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/servicios-mantenimiento/asistente-24h/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "6,99 €/mes con IVA",
+      "fields": [
+        "/fees",
+        "/extras"
+      ]
+    }
+  ]
+}
