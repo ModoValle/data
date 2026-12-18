@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "solvay-energy-services",
+  "name": "SOLVAY ENERGY SERVICES SAS",
+  "tax_id": "FR42428766976",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "85",
+        "status": "deregistered",
+        "registered_at": "2012-01-01",
+        "deregistered_at": "2017-12-20",
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 85, 'SOLVAY ENERGY SERVICES SAS', NIF FR42428766976; Estado 'Baja', delisted on 20/12/2017."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

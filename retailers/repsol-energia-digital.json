@@ -36,7 +36,27 @@
     "prices_include_taxes": false,
     "evidence_url": "https://ekiluzenergia.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "852",
+        "status": "active",
+        "registered_at": "2025-10-07",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900293741"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -55,8 +75,13 @@
       "url": "https://ekiluzenergia.com/precio-justo/",
       "checked_at": "2026-12-16T14:57:29+01:00",
       "note": "Price page 'Precio justo': 'Tarifa 2.0TD', 'Tarifa de comercialización fija 0.177534 €/día (sin impuestos)', 'Tarifa de comercialización fija 0.0255 €/kWh (sin impuestos)'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 852, 'EKILUZ ENERGÍA COMERCIALIZADORA, S.L.', NIF B75229369; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T13:40:19+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

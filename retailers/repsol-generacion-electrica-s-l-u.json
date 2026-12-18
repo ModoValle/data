@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "repsol-generacion-electrica-s-l-u",
+  "name": "REPSOL GENERACIÓN ELÉCTRICA, S.L.U.",
+  "tax_id": "B62733126",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "46",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2021-07-02",
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 46, 'REPSOL GENERACIÓN ELÉCTRICA, S.L.U.', NIF B62733126; Estado 'Baja', delisted on 02/07/2021; no activity start date published."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

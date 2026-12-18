@@ -28,7 +28,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://arsusenergia.es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "603",
+        "status": "active",
+        "registered_at": "2016-11-20",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -47,8 +67,13 @@
       "url": "https://arsusenergia.es/tarifa-2-0td/",
       "checked_at": "2026-12-16T15:42:38+01:00",
       "note": "Household price page 'Tarifa directa': 'Tu energía 100% renovable a precio de coste más una cuota mensual de 4,90€ +IVA'; reference energy prices 'Precio medio por tramo para el mes de MARZO-2023'. The page does not state that these prices are current."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 603, 'ARSUS ENERGIA, S.L.', NIF B90053232; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T13:19:00+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

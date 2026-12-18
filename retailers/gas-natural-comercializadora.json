@@ -26,7 +26,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.gasnaturalcomercializadora.com/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "1",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 100 264"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -45,8 +65,13 @@
       "url": "https://www.gasnaturalcomercializadora.com",
       "checked_at": "2026-12-16T14:24:54+01:00",
       "note": "Website check on 2026-12-16 (2026-12-16T14:24:54+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 1, 'GAS NATURAL COMERCIALIZADORA, S.A.', NIF A61797536; Estado blank (active); no activity start date published."
     }
   ],
-  "checked_at": "2026-12-16T14:24:54+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 9
 }

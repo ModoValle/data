@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "shell-western-lng-b-v-sucursal-en-espana-shell-western-lng-b-v-n0363737h",
+  "name": "SHELL WESTERN LNG B.V. Sucursal en España / (SHELL WESTERN LNG B.V. N0363737H)",
+  "tax_id": "W0364007E",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "848",
+        "status": "active",
+        "registered_at": "2025-06-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "+34 900 12 16 20"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 848, 'SHELL WESTERN LNG B.V. Sucursal en España / (SHELL WESTERN LNG B.V. N0363737H)', NIF W0364007E; Estado blank (active)."
+    }
+  ],
+  "checked_at": "2026-12-18T16:54:00+01:00",
+  "requests": 0
+}

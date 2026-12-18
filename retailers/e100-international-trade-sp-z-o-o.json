@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "e100-international-trade-sp-z-o-o",
+  "name": "E100 International Trade Sp. z o.o.",
+  "tax_id": "PL5213745637",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "719",
+        "status": "deregistered",
+        "registered_at": "2021-02-01",
+        "deregistered_at": "2021-02-19",
+        "scope_text": null,
+        "customer_service_phone": "900 192 857"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 719, 'E100 International Trade Sp. z o.o.', NIF PL5213745637; Estado 'Baja', delisted on 19/02/2021."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

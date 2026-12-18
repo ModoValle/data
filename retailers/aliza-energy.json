@@ -35,7 +35,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://alizaenergy.es/servicios/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "650",
+        "status": "deregistered",
+        "registered_at": "2018-12-01",
+        "deregistered_at": "2026-01-30",
+        "scope_text": null,
+        "customer_service_phone": "900 525 235"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -49,8 +69,13 @@
       "url": "https://alizaenergy.es/servicios/",
       "checked_at": "2026-12-16T12:16:26+01:00",
       "note": "segments: 'Servicios para hogares y empresas'. 'Servicios para Comunidades de Propietarios' are only legal advice, trades and emergencies, not supply."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 650, 'VECTOR ENERGIA, S.L.', NIF B88231576; Estado 'Baja', delisted on 30/01/2026."
     }
   ],
-  "checked_at": "2026-12-16T12:16:26+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 4
 }

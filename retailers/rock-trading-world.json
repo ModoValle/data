@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "rock-trading-world",
+  "name": "ROCK TRADING WORLD, S.A",
+  "tax_id": "CHE261964916",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "631",
+        "status": "deregistered",
+        "registered_at": "2017-11-23",
+        "deregistered_at": "2021-12-28",
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 631, 'ROCK TRADING WORLD, S.A', NIF CHE261964916; Estado 'Baja', delisted on 28/12/2021; Ámbito actuación 'Mayorista' (wholesale)."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

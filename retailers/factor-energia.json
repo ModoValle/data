@@ -35,7 +35,27 @@
     "prices_include_taxes": "selectable",
     "evidence_url": "https://www.factorenergia.com/es/tarifas-de-luz/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "82",
+        "status": "active",
+        "registered_at": "2011-11-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -53,8 +73,13 @@
       "url": "https://www.factorenergia.com/es/tarifas-de-luz/",
       "checked_at": "2026-12-16T12:25:49+01:00",
       "note": "segments: menu 'Hogares | Negocios | Empresas'. 'Comunidades Solares' is shared self-consumption."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 82, 'FACTOR ENERGÍA, S.A.', NIF A61893871; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

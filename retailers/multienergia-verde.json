@@ -32,7 +32,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.multienergia.es/luz/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "531",
+        "status": "deregistered",
+        "registered_at": "2014-04-21",
+        "deregistered_at": "2021-11-01",
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -46,8 +66,13 @@
       "url": "https://www.multienergia.es/luz/",
       "checked_at": "2026-12-16T13:18:56+01:00",
       "note": "segments: households, businesses and homeowners' associations."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 531, 'MULTIENERGIA VERDE, S.L.', NIF B99406944; Estado 'Baja', delisted on 1/11/2021."
     }
   ],
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

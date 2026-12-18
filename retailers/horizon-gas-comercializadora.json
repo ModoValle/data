@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "horizon-gas-comercializadora",
+  "name": "HORIZON GAS COMERCIALIZADORA, S.L",
+  "tax_id": "B87829255",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "621",
+        "status": "active",
+        "registered_at": "2027-10-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "launching",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 621, 'HORIZON GAS COMERCIALIZADORA, S.L', NIF B87829255; Estado blank (active); activity start date 01/10/2027, later than the census date."
+    }
+  ],
+  "checked_at": "2026-12-18T16:54:00+01:00",
+  "requests": 0
+}

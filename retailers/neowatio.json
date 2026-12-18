@@ -26,12 +26,38 @@
     "prices_include_taxes": null,
     "evidence_url": null
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "690",
+        "status": "deregistered",
+        "registered_at": "2020-03-01",
+        "deregistered_at": "2023-04-18",
+        "scope_text": null,
+        "customer_service_phone": "900 105 295"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "evidence": [],
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 690, 'WOMBBAT ENERGY SL', NIF B87993937; Estado 'Baja', delisted on 18/04/2023."
+    }
+  ],
   "checked_at": null,
   "requests": 0
 }

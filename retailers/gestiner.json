@@ -33,7 +33,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://gestiner.es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "652",
+        "status": "deregistered",
+        "registered_at": "2019-02-01",
+        "deregistered_at": "2026-11-11",
+        "scope_text": null,
+        "customer_service_phone": "900 902 886"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -55,8 +75,13 @@
       "url": "https://gestiner.es/contratar-tarifa/",
       "checked_at": "2026-12-16T12:56:39+01:00",
       "note": "segments: form: 'Empresa | Hogar | Comunidad de Propietarios | Instituciones'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 652, 'GESTINER INGENIEROS, S.L', NIF B82410549; Estado 'Baja', delisted on 11/11/2026."
     }
   ],
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 5
 }

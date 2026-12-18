@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "koch-commodities-europe",
+  "name": "KOCH COMMODITIES EUROPE LIMITED",
+  "tax_id": "6858997",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "507",
+        "status": "deregistered",
+        "registered_at": "2013-11-19",
+        "deregistered_at": "2024-09-30",
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 507, 'KOCH COMMODITIES EUROPE LIMITED', NIF 6858997; Estado 'Baja', delisted on 30/09/2024; Ámbito actuación 'Mayorista' (wholesale)."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

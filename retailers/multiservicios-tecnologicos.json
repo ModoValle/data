@@ -26,7 +26,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://multitec.es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "39",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -40,8 +60,13 @@
       "url": "https://multitec.es/",
       "checked_at": "2026-12-16T13:53:40+01:00",
       "note": "segments: maintenance company, no retail sales of its own."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 39, 'MULTISERVICIOS TECNOLÓGICOS, S.A.', NIF A81655540; Estado blank (active); no activity start date published."
     }
   ],
-  "checked_at": "2026-12-16T13:53:40+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

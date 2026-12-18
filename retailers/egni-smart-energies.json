@@ -34,7 +34,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.egni.es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "890",
+        "status": "active",
+        "registered_at": "2026-08-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900732815"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -58,8 +78,13 @@
       "url": "https://www.egni.es/",
       "checked_at": "2026-12-16T14:23:28+01:00",
       "note": "Website check on 2026-12-16: single-page site offering electricity supply: 'Luz y más', 'Sin permanencias', 'Si deseas más información acerca de las tarifas que ofrecemos, por favor ponte en contacto con nosotros'. No prices published and no statement of whether it sells to households, businesses or both; no tariff page linked. 'Egni Smart Energies SL - CIF B27524354' matches the census NIF."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 890, 'EGNI SMART ENERGIES, S.L.', NIF B27524354; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T14:23:28+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 9
 }

@@ -29,7 +29,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://petroenergia.es/gas-natural-y-electricidad/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "77",
+        "status": "active",
+        "registered_at": "2011-06-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 302 505"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -43,8 +63,13 @@
       "url": "https://petroenergia.es/gas-natural-y-electricidad/",
       "checked_at": "2026-12-16T13:19:00+01:00",
       "note": "segments: SMEs, neighbours' associations and local government."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 77, 'PETRONAVARRA, S.L.', NIF B31595523; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T13:19:00+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

@@ -27,12 +27,38 @@
     "prices_include_taxes": null,
     "evidence_url": null
   },
-  "gas": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "548",
+        "status": "deregistered",
+        "registered_at": "2015-01-01",
+        "deregistered_at": "2020-11-26",
+        "scope_text": "Mayorista",
+        "customer_service_phone": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "evidence": [],
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 548, 'TRAILSTONE GmbH', NIF DE289523572; Estado 'Baja', delisted on 26/11/2020; Ámbito actuación 'Mayorista' (wholesale)."
+    }
+  ],
   "checked_at": null,
   "requests": 0
 }

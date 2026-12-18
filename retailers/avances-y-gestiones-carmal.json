@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "avances-y-gestiones-carmal",
+  "name": "AVANCES Y GESTIONES CARMAL S.L.",
+  "tax_id": "B88318159",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "763",
+        "status": "deregistered",
+        "registered_at": "2022-02-01",
+        "deregistered_at": "2023-10-24",
+        "scope_text": null,
+        "customer_service_phone": "900 109 103"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 763, 'AVANCES Y GESTIONES CARMAL S.L.', NIF B88318159; Estado 'Baja', delisted on 24/10/2023."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

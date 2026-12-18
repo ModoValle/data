@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "q-energy-gas-markets",
+  "name": "Q-ENERGY GAS MARKETS, S.L.",
+  "tax_id": "B67883082",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "766",
+        "status": "deregistered",
+        "registered_at": "2022-07-01",
+        "deregistered_at": "2024-12-04",
+        "scope_text": null,
+        "customer_service_phone": "900 053 724"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 766, 'Q-ENERGY GAS MARKETS, S.L.', NIF B67883082; Estado 'Baja', delisted on 04/12/2024."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

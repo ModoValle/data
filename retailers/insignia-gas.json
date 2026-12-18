@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "insignia-gas",
+  "name": "INSIGNIA GAS, S.L",
+  "tax_id": "B98902810",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "612",
+        "status": "deregistered",
+        "registered_at": "2017-05-21",
+        "deregistered_at": "2022-04-01",
+        "scope_text": null,
+        "customer_service_phone": "900 802 145"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 612, 'INSIGNIA GAS, S.L', NIF B98902810; Estado 'Baja', delisted on 01/04/2022."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}

@@ -34,7 +34,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.fuseenergy.com/es"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "859",
+        "status": "active",
+        "registered_at": "2027-01-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "+34 900 869 712"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "launching",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -52,8 +72,13 @@
       "url": "https://www.fuseenergy.com/es",
       "checked_at": "2026-12-16T12:25:49+01:00",
       "note": "segments: no supply offer in Spain found; the household tariffs are for the British market."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 859, 'FUSE ENERGY IBERICA, S.L.', NIF B75274035; Estado blank (active); activity start date 01/01/2027, later than the census date."
     }
   ],
-  "checked_at": "2026-12-16T12:25:49+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

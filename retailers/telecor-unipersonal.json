@@ -43,7 +43,27 @@
     "prices_include_taxes": "selectable",
     "evidence_url": "https://www.telecor.es/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "757",
+        "status": "active",
+        "registered_at": "2021-10-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 300 370"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": [
     "territorio nacional de España, menos en las Islas Canarias, Ceuta y Melilla"
   ],
@@ -95,9 +115,14 @@
       "url": "https://www.energiaelcorteingles.es/centro-ayuda-energia-el-corte-ingles/",
       "checked_at": "2026-12-18T12:55:00+01:00",
       "note": "Service area differs here: 'Actualmente prestamos servicio en todo el territorio nacional español, exceptuando Islas Baleares, Islas Canarias, Ceuta y Melilla.'"
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 757, 'TELECOR, S.A.U', NIF A80028731; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T12:55:00+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1,
   "sells_gas": true
 }

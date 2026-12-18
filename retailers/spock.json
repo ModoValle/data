@@ -40,7 +40,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://spock.es/sobre-nosotros"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "856",
+        "status": "active",
+        "registered_at": "2025-10-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900670922"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -62,8 +82,13 @@
       "url": "https://spock.es/unidos-conseguimos-mejores-tarifas-de-luz-y-gas",
       "checked_at": "2026-12-16T12:16:26+01:00",
       "note": "segments: 'Aquí nadie se queda fuera... 🏠 Hogares. 🧯 Comunidades de vecinos. 🍽 Restaurantes. 📦 Naves industriales.'; Spock says it is not a retailer (collective purchases). segments stays [] (2026-12-16) because segments only describes who a real retailer sells to, and Spock says it is not a retailer."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 856, 'SPOCK P2P, S.L.', NIF B67743567; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T12:16:26+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 4
 }

@@ -26,7 +26,27 @@
     "prices_include_taxes": "unknown",
     "evidence_url": "https://www.beroil.es/beroil-energia/"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "807",
+        "status": "active",
+        "registered_at": "2024-02-01",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 10 90 49"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -40,8 +60,13 @@
       "url": "https://www.beroil.es/beroil-energia/",
       "checked_at": "2026-12-16T13:53:40+01:00",
       "note": "segments: does not say which customers it sells electricity to."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 807, 'BEROIL ENERGIA ELÉCTRICA, S.L.', NIF B09607144; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-16T13:53:40+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 2
 }

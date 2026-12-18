@@ -29,7 +29,27 @@
     "prices_include_taxes": "selectable",
     "evidence_url": "https://www.chcenergia.es/luz"
   },
-  "gas": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "754",
+        "status": "active",
+        "registered_at": "2021-10-30",
+        "deregistered_at": null,
+        "scope_text": null,
+        "customer_service_phone": "900 373 272"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
@@ -63,8 +83,13 @@
       "url": "https://www.chcenergia.es/",
       "checked_at": "2026-12-16T12:41:49+01:00",
       "note": "segments: 'vivienda o pequeño negocio'; 'tu hogar'."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 754, 'CIDE HCENERGIA, S.A.', NIF A74255282; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T11:50:00+01:00",
+  "checked_at": "2026-12-18T16:54:00+01:00",
   "requests": 1
 }

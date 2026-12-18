@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "green-gas-and-kilovats",
+  "name": "GREEN GAS AND KILOVATS, S.L.",
+  "tax_id": "B88394366",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "deregistered",
+    "census_entries": [
+      {
+        "sifco_code": "672",
+        "status": "deregistered",
+        "registered_at": "2019-09-15",
+        "deregistered_at": "2022-09-18",
+        "scope_text": null,
+        "customer_service_phone": "900 877 029"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-18T16:54:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 672, 'GREEN GAS AND KILOVATS, S.L.', NIF B88394366; Estado 'Baja', delisted on 18/09/2022."
+    }
+  ],
+  "checked_at": null,
+  "requests": 0
+}
