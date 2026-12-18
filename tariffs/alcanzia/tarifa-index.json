@@ -1,0 +1,195 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "alcanzia",
+  "tariff_id": "tarifa-index",
+  "name": "Tarifa INDEX luz",
+  "url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": null,
+    "formula_text": "Hourly price: 'Energía x [(Mercado Diario + Servicios Ajuste + Pagos Capacidad + Financiación OS y OM) x (1 + Pérdidas) + Remuneración + Desvíos + FNEE] x (1 + Impuesto Municipal) + ATR', plus a small marketing cost ('un pequeño gasto de comercialización') specified in the contract, whose amount is not published. With green energy the formula adds the guarantees of origin (GdOs)."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Con la tarifa INDEX pagarás el número de kWh que hayas consumido cada hora del día al precio que marque el mercado eléctrico en dichas horas, más un pequeño gasto de comercialización que estará especificado siempre en tu Contrato'. Formula: 'Energía x [(Mercado Diario + Servicios Ajuste + Pagos Capacidad + Financiación OS y OM) x (1 + Pérdidas) + Remuneración + Desvíos + FNEE] x (1 + Impuesto Municipal) + ATR'.",
+      "source_url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none ('sin permanencia'); general conditions: indexed-price contracts signed by individuals with the 2.0TD tariff can be terminated without any early-termination penalty",
+      "source_url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.08,
+      "includes_taxes": null
+    },
+    "cap": "energy_term",
+    "cap_text": "el importe máximo a compensar en cada factura no podrá superar el importe del término de energía eléctrica consumida",
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería virtual",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "text": "'un coste de 1,99 €/mes más IVA'"
+      },
+      "expiry": "never ('el saldo acumulado nunca caduca')",
+      "conditions": "Optional service: surpluses are converted into euros and accumulated as a balance that can offset bills of one or several supply points (electricity or gas) of the same holder, active with Alcanzia. In virtual battery mode surpluses are valued at the variable market price during solar hours; the fixed surplus price is the alternative 'compensación de excedentes' option.",
+      "availability": {
+        "mode": "addon",
+        "cost_text": "1,99 €/mes más IVA",
+        "tariffs": null
+      }
+    },
+    "conditions": "Fixed surplus price of 80 EUR/MWh (0.08 EUR/kWh) for self-consumption with simplified compensation, capped at the energy term of each bill (general conditions). Alternatively, the optional virtual battery values surpluses at the market price.",
+    "evidence_url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/"
+  },
+  "extras": [
+    {
+      "name": "Batería virtual",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "'1,99 €/mes más IVA'"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.alcanzia.es/eficiencia-energetica/bateria-virtual/",
+        "quote": "El servicio de batería virtual conlleva un coste de 1,99 €/mes más IVA."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Indexed tariff with time discrimination: 2.0TD supplies (contracted power up to 15 kW) have two power periods (P1 and P2) and three energy periods. Power prices are not published on the tariff page. No lock-in ('Una tarifa transparente, sin permanencia y sin primas de riesgo').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:10:00+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/indexed/margin_eur_kwh",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Tarifa indexada de luz ... Una tarifa transparente, sin permanencia y sin primas de riesgo.",
+      "fields": [
+        "/name",
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Con la tarifa INDEX pagarás el número de kWh que hayas consumido cada hora del día al precio que marque el mercado eléctrico en dichas horas, más un pequeño gasto de comercialización que estará especificado siempre en tu Contrato de manera clara y transparente.",
+      "fields": [
+        "/pricing_type",
+        "/indexed",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "La fórmula aplicada para el cálculo del precio para cada hora es: Energía x [(Mercado Diario + Servicios Ajuste + Pagos Capacidad + Financiación OS y OM) x (1 + Pérdidas) + Remuneración + Desvíos + FNEE] x (1 + Impuesto Municipal) + ATR",
+      "fields": [
+        "/indexed/formula_text"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Los suministros con Tarifa de Acceso 2.0TD (con potencia contratada de hasta 15 kW) cuentan con dos periodos de potencia (P1 y P2) y tres periodos de energía (Punta, Llano y Valle).",
+      "fields": [
+        "/access_tariff",
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "En contratos de energía eléctrica con precios indexados, suscritos por persona física con tarifa 2.0 TD, el cliente tendrá derecho a rescindir el contrato de suministro y sus prórrogas sin que proceda cargo alguno en concepto de penalización por rescisión de contrato.",
+      "fields": [
+        "/lock_in/exit_penalty"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/condiciones-generales-de-contratacion/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "El precio que ALCANZIA pagará por la energía eléctrica excedentaria será de 80 €/MWh considerando que el importe máximo a compensar en cada factura no podrá superar el importe del término de energía eléctrica consumida.",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/price",
+        "/surplus_compensation/cap"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/eficiencia-energetica/bateria-virtual/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "El servicio de batería virtual conlleva un coste de 1,99 €/mes más IVA. ... el saldo acumulado nunca caduca. ... Los excedentes se convertirán en euros a precio variable de mercado, teniendo en cuenta las horas solares. Si prefieres un precio fijo por tus excedentes, puedes elegir la opción de compensación de excedentes.",
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/extras"
+      ]
+    }
+  ]
+}

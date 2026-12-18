@@ -45,12 +45,22 @@
       "url": "https://www.alcanzia.es/",
       "checked_at": "2026-12-16T12:56:39+01:00",
       "note": "segments: 'para cada tipo de hogar'."
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-indexada/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Indexed household tariff 'Tarifa INDEX luz', hourly market price plus a marketing cost specified in the contract; 'sin permanencia'."
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "EASY household tariffs 'Tarifa Horaria', 'Tarifa Única' and 'Tarifa Doméstica', shown both without taxes and 'Con IEE e IVA'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }
