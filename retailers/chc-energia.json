@@ -23,11 +23,31 @@
     "households",
     "businesses"
   ],
-  "prices_url": "https://www.chcenergia.es/",
+  "prices_url": "https://www.chcenergia.es/luz",
   "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.chcenergia.es/",
+  "prices_include_taxes": "selectable",
+  "evidence_url": "https://www.chcenergia.es/luz",
   "evidence": [
+    {
+      "url": "https://www.chcenergia.es/luz",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "note": "Household electricity tariffs ('Particulares'): 'Plan Estrella Dúo' ('Viviendas o pequeños negocios', 'Para potencias de 0 - 15 kW'; energy 0,139000 €/kWh, power Punta 0,105277 €/kW día, Valle 0,080750 €/kW día, 'Pago compensación 0,04 €/kWh'), 'Plan Ilumina Dúo Promo' ('Perfecta para segundas residencias'; energy 0,179000 €/kWh, power 0,078144 / 0,059938 €/kW día) and 'Plan Vehículo Eléctrico' (energy Valle 0,084081, Punta 0,248745, Llano 0,248745 €/kWh; power 0,119589 / 0,111958 €/kW día). 'Los precios expuestos son sin impuestos, para ver la oferta con impuestos deberá entrar en \"Más información\".'"
+    },
+    {
+      "url": "https://www.chcenergia.es/solar",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "note": "Solar tariffs: 'Batería Virtual' (energy 0,173673 €/kWh, power 0,119589 / 0,111959 €/kW día, 'Precio Batería 2,99 €/mes', 'Pago compensación 0,06 €/kWh') and 'Plan Ahorro Solar' (energy 0,230000 €/kWh, power Punta 0,119589, Valle 0,111959, 'Pago compensación 0,10 €/kWh')."
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-estrella-duo",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "note": "Each tariff page has a switch 'Mostrar precios con IVA incluido', off by default. 'Para visualizar los precios con impuestos, es necesario activar la opción «Mostrar precios con IVA incluido». Los precios mostrados incluyen el Impuesto Eléctrico (5,11 %) y el IVA (21 %)'. Prices exclude the bono social financing cost (9,011295 €/CUPS) and the FNEE contribution (0,002871 €/kWh)."
+    },
+    {
+      "url": "https://www.chcenergia.es/luz",
+      "checked_at": "2026-12-18T11:50:00+01:00",
+      "note": "'¿Hay permanencia o penalizaciones? No. Así de sencillo, ninguna de las tarifas de CHC Energía tiene permanencia.'"
+    },
     {
       "url": "https://www.chcenergia.es/",
       "note": "'Plan Estrella Dúo ... para tu vivienda o pequeño negocio'; 'Precio 0,139000 €/kWh'; 'Los precios expuestos son sin impuestos'."
@@ -41,7 +61,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "Household 2.0TD electricity tariffs with published prices: Plan Estrella Dúo, Plan Ilumina Dúo Promo and Plan Vehículo Eléctrico (https://www.chcenergia.es/luz), and the solar tariffs Batería Virtual and Plan Ahorro Solar (https://www.chcenergia.es/solar). Prices are shown without taxes by default; tariff pages have a switch 'Mostrar precios con IVA incluido' that shows prices with the electricity tax and VAT. No lock-in on any tariff.",
+  "checked_at": "2026-12-18T11:50:00+01:00",
   "requests": 1
 }
