@@ -3,31 +3,38 @@
   "id": "iner-energia-castilla-la-mancha",
   "name": "INER ENERGIA CASTILLA LA MANCHA SL",
   "tax_id": "B02494375",
-  "census_entries": [
-    {
-      "code": "R2-459",
-      "status": "active",
-      "registered_at": "2013-03-15",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.inerenergia.es",
   "website": "https://inerenergia.es/",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://inerenergia.es/luz/hogar",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://inerenergia.es/luz/hogar",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-459",
+        "status": "active",
+        "registered_at": "2013-03-15",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.inerenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://inerenergia.es/luz/hogar",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://inerenergia.es/luz/hogar"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Same website as INER MADRID (R2-1095) and INER EUSKADI (R2-837). Rendered with a headless browser.",
   "evidence": [
     {
       "url": "https://inerenergia.es/luz/hogar",
@@ -39,10 +46,6 @@
       "note": "segments: menu 'Hogar' and 'Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Same website as INER MADRID (R2-1095) and INER EUSKADI (R2-837). Rendered with a headless browser.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 11
 }

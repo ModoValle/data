@@ -3,27 +3,34 @@
   "id": "hidrocarburos-alhaurin",
   "name": "HIDROCARBUROS ALHAURIN SL",
   "tax_id": "B29861804",
-  "census_entries": [
-    {
-      "code": "R2-961",
-      "status": "active",
-      "registered_at": "2023-01-25",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electricadealhaurin.com",
   "website": "https://electricadealhaurin.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://electricadealhaurin.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-961",
+        "status": "active",
+        "registered_at": "2023-01-25",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electricadealhaurin.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://electricadealhaurin.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://electricadealhaurin.com/",
@@ -39,10 +46,6 @@
       "note": "segments: does not say which type of customer it sells to."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 3
 }

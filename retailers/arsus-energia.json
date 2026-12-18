@@ -3,29 +3,36 @@
   "id": "arsus-energia",
   "name": "ARSUS ENERGIA, S.L",
   "tax_id": "B90053232",
-  "census_entries": [
-    {
-      "code": "R2-641",
-      "status": "active",
-      "registered_at": "2016-11-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://arsusenergia.es",
   "website": "https://arsusenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://arsusenergia.es/tarifa-2-0td/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://arsusenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-641",
+        "status": "active",
+        "registered_at": "2016-11-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://arsusenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://arsusenergia.es/tarifa-2-0td/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://arsusenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://arsusenergia.es/",
@@ -42,10 +49,6 @@
       "note": "Household price page 'Tarifa directa': 'Tu energía 100% renovable a precio de coste más una cuota mensual de 4,90€ +IVA'; reference energy prices 'Precio medio por tramo para el mes de MARZO-2023'. The page does not state that these prices are current."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 1
 }

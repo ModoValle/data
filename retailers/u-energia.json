@@ -3,34 +3,41 @@
   "id": "u-energia",
   "name": "ELECTRICA SOLLERENSE, S.A.",
   "tax_id": "A57048332",
-  "census_entries": [
-    {
-      "code": "R2-046",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": [
-    "www.electricasollerense.es",
-    "www.el-gas.es"
-  ],
   "website": "https://www.uenergia.es/es/",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.uenergia.es/es/luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.uenergia.es/es/luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-046",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": [
+      "www.electricasollerense.es",
+      "www.el-gas.es"
+    ],
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.uenergia.es/es/luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.uenergia.es/es/luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Brand: U energia. Shows prices without and with taxes. The census lists two websites (electricasollerense.es and el-gas.es).",
   "evidence": [
     {
       "url": "https://www.uenergia.es/es/luz/",
@@ -46,10 +53,6 @@
       "note": "segments: 'adecuar el gasto mínimo a las necesidades reales de cada vivienda'; menu 'Para empresas' / '¿Eres empresa o autónomo?'."
     }
   ],
-  "conditions": "Brand: U energia. Shows prices without and with taxes. The census lists two websites (electricasollerense.es and el-gas.es).",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 4,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 4
 }

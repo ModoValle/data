@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "cye-energia",
+  "tariff_id": "tarifa-solar-2-0-td-residencial",
+  "name": "Tarifa Solar 2.0 TD Residencial",
+  "url": "https://cye-energia.com/tarifa-electricidad-solar-20td/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": null,
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.075903,
+    "p2": 0.001987
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.075903,
+        "p2": 0.001987
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "Coste de gestión monedero solar",
+      "kind": "service_fee",
+      "amount": 4.99,
+      "unit": "eur_month",
+      "includes_taxes": null,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'Creada para hogares que combinan suministro y autoconsumo, hasta consumo de 10 KWH'; 'Compensación de excedentes'; 'Monedero solar'.",
+      "source_url": "https://cye-energia.com/"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Page 'Tarifa 2.0TD Solar', table 'Precio de la Tarifa 2.0TD Solar' without taxes: Energía Punta 0.230814, Llano 0.152524, Valle 0.128828 €/kWh (0.293565 / 0.193991 / 0.163852 with taxes). Footnote '*Valor promedio de los últimos 12 meses. Coste de gestión monedero solar a 4.99 euros/mes.' The page says '...compensas tus excedentes al mismo precio, sin permanencia.' Energy prices kept null because the footnote describes them as a 12-month average.",
+      "source_url": "https://cye-energia.com/tarifa-electricidad-solar-20td/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": "https://cye-energia.com/tarifa-electricidad-solar-20td/"
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Tariff listed on the home page. The home page links this tariff both to https://cye-energia.com/tarifa-electricidad-20td/ (heading link) and to https://cye-energia.com/tarifa-electricidad-solar-20td/ ('Ver tarifa' button); the household tariffs page links 'Tarifa 2.0TD Solar' to https://cye-energia.com/tarifa-electricidad-solar-20td/. Page read with a browser 2026-12-18.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T07:01:00+01:00",
+  "not_published": [
+    "/extras",
+    "/pricing_type",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://cye-energia.com/",
+      "checked_at": "2026-12-16T15:48:17+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://cye-energia.com/tarifa-electricidad-solar-20td/",
+      "checked_at": "2026-12-18T07:01:00+01:00",
+      "quote": null,
+      "fields": [
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence",
+        "/fees",
+        "/surplus_compensation/offered"
+      ]
+    }
+  ]
+}

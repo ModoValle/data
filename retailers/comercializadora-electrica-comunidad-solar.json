@@ -3,38 +3,45 @@
   "id": "comercializadora-electrica-comunidad-solar",
   "name": "COMERCIALIZADORA ELECTRICA COMUNIDAD SOLAR, S.L.",
   "tax_id": "B67571802",
-  "census_entries": [
-    {
-      "code": "R2-883",
-      "status": "active",
-      "registered_at": "2021-07-16",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://comunidadsolar.es/comercializadora-y-tarifas",
   "website": "https://comunidadsolar.es/comercializadora-y-tarifas",
-  "scope": [
-    "P",
-    "SB",
-    "ML",
-    "FL",
-    "PA",
-    "HI",
-    "CE",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "communities"
-  ],
-  "prices_url": "https://comunidadsolar.es/comercializadora-y-tarifas",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://comunidadsolar.es/comercializadora-y-tarifas",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "ML",
+      "FL",
+      "PA",
+      "HI",
+      "CE",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-883",
+        "status": "active",
+        "registered_at": "2021-07-16",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://comunidadsolar.es/comercializadora-y-tarifas",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "communities"
+    ],
+    "prices_url": "https://comunidadsolar.es/comercializadora-y-tarifas",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://comunidadsolar.es/comercializadora-y-tarifas"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Megahome only if Comunidad Solar did your installation or if a community member invites you; Megapark goes with remote self-consumption or energy communities.",
   "evidence": [
     {
       "url": "https://comunidadsolar.es/comercializadora-y-tarifas",
@@ -46,10 +53,6 @@
       "note": "segments: 'Comercializadora eléctrica para comuneros'; 'En tu hogar'; '+3.500 personas y empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Megahome only if Comunidad Solar did your installation or if a community member invites you; Megapark goes with remote self-consumption or energy communities.",
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 4
 }

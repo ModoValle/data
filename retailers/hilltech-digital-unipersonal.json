@@ -3,32 +3,35 @@
   "id": "hilltech-digital-unipersonal",
   "name": "HILLTECH DIGITAL, S.L. UNIPERSONAL",
   "tax_id": "B16911893",
-  "census_entries": [
-    {
-      "code": "R2-1008",
-      "status": "deregistered",
-      "registered_at": "2024-01-24",
-      "deregistered_at": "2026-07-21"
-    }
-  ],
-  "census_website": "silverenergia.com",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1008",
+        "status": "deregistered",
+        "registered_at": "2024-01-24",
+        "deregistered_at": "2026-07-21"
+      }
+    ],
+    "census_website": "silverenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

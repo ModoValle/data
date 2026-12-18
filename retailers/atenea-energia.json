@@ -3,34 +3,37 @@
   "id": "atenea-energia",
   "name": "ATENEA ENERGIA, S.L.",
   "tax_id": "B44703916",
-  "census_entries": [
-    {
-      "code": "R2-1115",
-      "status": "deregistered",
-      "registered_at": "2024-09-23",
-      "deregistered_at": "2026-09-01"
-    }
-  ],
-  "census_website": "www.ateneaenergia.com",
   "website": null,
-  "scope": [
-    "SB",
-    "CE",
-    "ML"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "SB",
+      "CE",
+      "ML"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1115",
+        "status": "deregistered",
+        "registered_at": "2024-09-23",
+        "deregistered_at": "2026-09-01"
+      }
+    ],
+    "census_website": "www.ateneaenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

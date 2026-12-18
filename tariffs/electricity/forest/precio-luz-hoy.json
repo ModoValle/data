@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "forest",
+  "tariff_id": "precio-luz-hoy",
+  "name": "Precio Luz Hoy",
+  "url": "https://www.safe-forest.es/precios-1",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 8.99,
+      "unit": "eur_month",
+      "includes_taxes": null,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'Tarifa indexada'; 'Pagas la luz a lo que vale en el mercado.' No figures published."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Tarifa indexada'; 'Pagas la luz a lo que vale en el mercado.' No figures published.",
+      "source_url": "https://www.safe-forest.es/precios-1"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "batería virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Cuota de gestión 8,99 €/mes'. 'Te pagamos lo que te sobra de tus placas, con batería virtual'. 'Sin permanencia ni penalizaciones'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:00:09+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/extras",
+    "/indexed/margin_eur_kwh",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/conditions",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.safe-forest.es/precios-1",
+      "checked_at": "2026-12-16T16:00:09+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

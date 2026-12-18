@@ -3,30 +3,41 @@
   "id": "goiener",
   "name": "GOIENER S.COOP",
   "tax_id": "F75074872",
-  "census_entries": [
-    {
-      "code": "R2-460",
-      "status": "active",
-      "registered_at": "2013-02-27",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.goiener.com",
   "website": "https://www.goiener.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-460",
+        "status": "active",
+        "registered_at": "2013-02-27",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.goiener.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "You must become a member (contribution of €100 to the share capital) to contract the electricity."
+  },
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
@@ -47,14 +58,6 @@
       "note": "segments: 'Etxerako eta negozio txikietarako' (home and small businesses); 3.0TD 'Enpresetarako'."
     }
   ],
-  "membership_required": {
-    "required": true,
-    "fee": 100,
-    "notes": "You must become a member (contribution of €100 to the share capital) to contract the electricity."
-  },
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 8
 }

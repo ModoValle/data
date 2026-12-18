@@ -3,30 +3,37 @@
   "id": "geo-alternativa",
   "name": "GEO ALTERNATIVA S.L.",
   "tax_id": "B87382644",
-  "census_entries": [
-    {
-      "code": "R2-603",
-      "status": "active",
-      "registered_at": "2016-02-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.mipodo.com",
   "website": "https://www.mipodo.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.mipodo.com/tarifas-luz",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.mipodo.com/tarifas-luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-603",
+        "status": "active",
+        "registered_at": "2016-02-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.mipodo.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.mipodo.com/tarifas-luz",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.mipodo.com/tarifas-luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.mipodo.com/tarifas-luz",
@@ -38,10 +45,6 @@
       "note": "segments: 'Hogar - Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

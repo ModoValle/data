@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "geo-alternativa",
+  "tariff_id": "luz-mercado",
+  "name": "Luz Mercado",
+  "url": "https://www.mipodo.com/tarifas-luz/mercado",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.131,
+    "p2": 0.029
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.131,
+        "p2": 0.029
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: 'CCE: 0,016' EUR/kWh (coste de comercialización) | 'El precio varía según mercado, lo que te indicamos es un' reference; shown per-period values P1 0,179, P2 0,109, P3 0,079 EUR/kWh are reference values. Monthly indexed formula in particular conditions."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'El precio varía según mercado, lo que te indicamos es un' reference; shown per-period values P1 0,179, P2 0,109, P3 0,079 EUR/kWh are reference values. Monthly indexed formula in particular conditions.",
+      "source_url": "https://www.mipodo.com/tarifas-luz/mercado"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Los precios serán válidos durante los primeros 12 meses' | Brand Podo. Power shown as '€ kW/día'. Particular conditions show power 47,704413 / 10,725 EUR/kW/año, equal to 0,131 / 0,029 EUR/kW/day on the tariff page.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:11:08+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.mipodo.com/tarifas-luz/mercado",
+      "checked_at": "2026-12-16T15:11:08+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.mipodo.com/condiciones-particulares-de-los-productos/tarifa-a-precio-variable-de-mercado-luz",
+      "checked_at": "2026-12-16T15:11:08+01:00",
+      "quote": null,
+      "fields": [
+        "/indexed/margin_eur_kwh"
+      ]
+    }
+  ]
+}

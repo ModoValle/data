@@ -3,27 +3,34 @@
   "id": "suministros-especiales-alginetenses",
   "name": "SUMINISTROS ESPECIALES ALGINETENSES S.COOP V.",
   "tax_id": "F46004834",
-  "census_entries": [
-    {
-      "code": "R2-384",
-      "status": "active",
-      "registered_at": "2010-05-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "http://www.electricadealginet.com",
   "website": "https://www.electricadealginet.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": "https://www.electricadealginet.com/tarifas-20td/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.electricadealginet.com/tarifas-20td/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-384",
+        "status": "active",
+        "registered_at": "2010-05-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "http://www.electricadealginet.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": "https://www.electricadealginet.com/tarifas-20td/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.electricadealginet.com/tarifas-20td/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Same website as electrica-de-alginet (R2-331, the S.L. retailer); different cooperative.",
   "evidence": [
     {
       "url": "https://www.electricadealginet.com/tarifas-20td/",
@@ -39,10 +46,6 @@
       "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Same website as electrica-de-alginet (R2-331, the S.L. retailer); different cooperative.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 3
 }

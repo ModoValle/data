@@ -3,30 +3,37 @@
   "id": "la-vall-comercializadora-electrica",
   "name": "LA VALL COMERCIALIZADORA ELECTRICA, S.L.",
   "tax_id": "B09868704",
-  "census_entries": [
-    {
-      "code": "R2-939",
-      "status": "active",
-      "registered_at": "2022-07-12",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.lavallcomercializadora.es",
   "website": "https://www.lavallcomercializadora.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-939",
+        "status": "active",
+        "registered_at": "2022-07-12",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.lavallcomercializadora.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.lavallcomercializadora.es/tarifas/2_0"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.lavallcomercializadora.es/tarifas/2_0",
@@ -47,10 +54,6 @@
       "note": "General conditions: VAT/IGIC and the electricity tax are added to the supply prices set in the economic conditions."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }

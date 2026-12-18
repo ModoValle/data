@@ -3,37 +3,46 @@
   "id": "daimuz-energia",
   "name": "DAIMUZ ENERGÍA S.L.",
   "tax_id": "B04787024",
-  "census_entries": [
-    {
-      "code": "R2-525",
-      "status": "active",
-      "registered_at": "2014-07-11",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.eresenergia.com",
   "website": "https://www.eresenergia.com/",
-  "scope": [
-    "P",
-    "ML",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "SB",
-    "TG"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "ML",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-525",
+        "status": "active",
+        "registered_at": "2014-07-11",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.eresenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.eresenergia.com/tarifas",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.eresenergia.com/tarifas"
+  },
+  "gas": null,
+  "service_area": [
+    "todo el territorio español excepto Ceuta"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.eresenergia.com/tarifas",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.eresenergia.com/tarifas",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.eresenergia.com/tarifas",
@@ -50,12 +59,6 @@
       "note": "segments: 'tarifas de luz claras para hogares y empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "todo el territorio español excepto Ceuta"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 4
 }

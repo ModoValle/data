@@ -1,0 +1,117 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "tractament-i-seleccio-de-residus",
+  "tariff_id": "tarifa-variable",
+  "name": "Tarifa Variable",
+  "url": "https://www.barcelonaenergia.cat/es/tarifa-variable",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.075903,
+    "p2": 0.001987
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "Margin: 0.01982 EUR/kWh ('Nuestro margen de gestión en el precio por energía es de solo 0,01982 €/kWh') | 'se fijará cada hora en función de los precios de mercado'. The page shows Punta (P1) 0,317845, Llano (P2) 0,212758, Valle (P3) 0,203540 €/kWh without taxes; no reference period is stated for these figures."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'se fijará cada hora en función de los precios de mercado'. The page shows Punta (P1) 0,317845, Llano (P2) 0,212758, Valle (P3) 0,203540 €/kWh without taxes; no reference period is stated for these figures.",
+      "source_url": "https://www.barcelonaenergia.cat/es/tarifa-variable"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://www.barcelonaenergia.cat/es/tarifa-variable"
+    }
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Brand Barcelona Energia. Toggle 'Incluir impuestos (IE 5,1127% - IVA 21%)' off, so figures without taxes. 'Sin permanencia ni penalizaciones'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:17:29+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.barcelonaenergia.cat/es/tarifa-variable",
+      "checked_at": "2026-12-16T16:17:29+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.barcelonaenergia.cat/es/tarifas-ciudadanas",
+      "checked_at": "2026-12-16T16:17:29+01:00",
+      "quote": null,
+      "fields": [
+        "/power_price/p1"
+      ]
+    }
+  ]
+}

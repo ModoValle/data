@@ -3,30 +3,39 @@
   "id": "energia-operativa",
   "name": "ENERGIA OPERATIVA SL",
   "tax_id": "B66115338",
-  "census_entries": [
-    {
-      "code": "R2-502",
-      "status": "active",
-      "registered_at": "2014-01-14",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energiaoperativa.com",
   "website": "https://energiaoperativa.com/",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-502",
+        "status": "active",
+        "registered_at": "2014-01-14",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energiaoperativa.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://energiaoperativa.com/"
+  },
+  "gas": null,
+  "service_area": [
+    "todo el territorio peninsular"
   ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://energiaoperativa.com/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://energiaoperativa.com/",
@@ -43,12 +52,6 @@
       "note": "segments: Hogares, Negocios, Industria."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "todo el territorio peninsular"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 2
 }

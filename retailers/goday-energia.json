@@ -3,27 +3,34 @@
   "id": "goday-energia",
   "name": "GODAY ENERGIA SL",
   "tax_id": "B36026375",
-  "census_entries": [
-    {
-      "code": "R2-624",
-      "status": "active",
-      "registered_at": "2016-06-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.godayenergia.com",
   "website": "https://ceslgoday.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://ceslgoday.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-624",
+        "status": "active",
+        "registered_at": "2016-06-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.godayenergia.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://ceslgoday.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://ceslgoday.com/",
@@ -39,10 +46,6 @@
       "note": "segments: no customer information."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 3
 }

@@ -3,29 +3,36 @@
   "id": "labor-solis-comercializadora-de-energia",
   "name": "LABOR SOLIS COMERCIALIZADORA DE ENERGIA, S.L.",
   "tax_id": "B10637155",
-  "census_entries": [
-    {
-      "code": "R2-946",
-      "status": "active",
-      "registered_at": "2022-09-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://enerai.es",
   "website": "https://enerai.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://enerai.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-946",
+        "status": "active",
+        "registered_at": "2022-09-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://enerai.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://enerai.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://enerai.es/",
@@ -37,10 +44,6 @@
       "note": "segments: 'comercializadora B2B'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

@@ -3,27 +3,34 @@
   "id": "tautra-energia",
   "name": "TAUTRA ENERGIA S.L.",
   "tax_id": "B04949384",
-  "census_entries": [
-    {
-      "code": "R2-878",
-      "status": "active",
-      "registered_at": "2021-07-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://tautra.es/",
   "website": "https://tautra.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://tautra.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-878",
+        "status": "active",
+        "registered_at": "2021-07-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://tautra.es/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://tautra.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://tautra.es/",
@@ -35,10 +42,6 @@
       "note": "segments: represents retailers; not retail sales."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

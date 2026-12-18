@@ -3,27 +3,34 @@
   "id": "electrica-de-chera",
   "name": "ELECTRICA DE CHERA, SCV",
   "tax_id": "F46233680",
-  "census_entries": [
-    {
-      "code": "R2-375",
-      "status": "active",
-      "registered_at": "2010-10-14",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "electricadechera.ecsocial.com",
   "website": "https://electricadechera.ecsocial.com",
-  "scope": [
-    "V"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://electricadechera.ecsocial.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "V"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-375",
+        "status": "active",
+        "registered_at": "2010-10-14",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "electricadechera.ecsocial.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://electricadechera.ecsocial.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://electricadechera.ecsocial.com/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:23:37+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:23:37+01:00",
   "requests": 7
 }

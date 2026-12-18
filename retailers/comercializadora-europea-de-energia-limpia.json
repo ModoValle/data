@@ -3,36 +3,39 @@
   "id": "comercializadora-europea-de-energia-limpia",
   "name": "COMERCIALIZADORA EUROPEA DE ENERGIA LIMPIA, S.L.",
   "tax_id": "B76361393",
-  "census_entries": [
-    {
-      "code": "R2-843",
-      "status": "deregistered",
-      "registered_at": "2021-01-08",
-      "deregistered_at": "2026-09-01"
-    }
-  ],
-  "census_website": "www.vulkanenergia.com",
   "website": null,
-  "scope": [
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-843",
+        "status": "deregistered",
+        "registered_at": "2021-01-08",
+        "deregistered_at": "2026-09-01"
+      }
+    ],
+    "census_website": "www.vulkanenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

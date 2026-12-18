@@ -3,36 +3,47 @@
   "id": "som-energia",
   "name": "SOM ENERGIA SCCL",
   "tax_id": "F55091367",
-  "census_entries": [
-    {
-      "code": "R2-415",
-      "status": "active",
-      "registered_at": "2011-06-14",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.somenergia.coop",
   "website": "https://www.somenergia.coop/es",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-415",
+        "status": "active",
+        "registered_at": "2011-06-14",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.somenergia.coop",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "Cooperative: to sign up you normally have to be a member (contribution of €100); the website allows sponsored people to sign up without becoming members. Doubtful."
+  },
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos",
@@ -53,14 +64,6 @@
       "note": "segments: 'Doméstico' and 'Entidades y empresas' tariffs."
     }
   ],
-  "membership_required": {
-    "required": true,
-    "fee": 100,
-    "notes": "Cooperative: to sign up you normally have to be a member (contribution of €100); the website allows sponsored people to sign up without becoming members. Doubtful."
-  },
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 3
 }

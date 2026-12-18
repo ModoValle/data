@@ -3,35 +3,42 @@
   "id": "frank-energia-iberia",
   "name": "FRANK ENERGIA IBERIA, S.L.",
   "tax_id": "B13936968",
-  "census_entries": [
-    {
-      "code": "R2-998",
-      "status": "active",
-      "registered_at": "2023-11-22",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.frankenergia.es/es",
   "website": "https://www.frankenergy.es/es",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
-  "prices_format": "html",
-  "prices_include_taxes": true,
-  "evidence_url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-998",
+        "status": "active",
+        "registered_at": "2023-11-22",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.frankenergia.es/es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
+    "prices_format": "html",
+    "prices_include_taxes": true,
+    "evidence_url": "https://www.frankenergy.es/es/tarifa-de-frank-energy"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.frankenergy.es/es/tarifa-de-frank-energy",
@@ -47,10 +54,6 @@
       "note": "segments: 'tu hogar', 'los hogares'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

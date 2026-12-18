@@ -3,37 +3,44 @@
   "id": "isoen",
   "name": "KARMA ALIMUR, S.L.",
   "tax_id": "B04987913",
-  "census_entries": [
-    {
-      "code": "R2-1007",
-      "status": "active",
-      "registered_at": "2024-02-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.isoen.es",
   "website": "https://www.isoen.es/",
-  "scope": [
-    "P",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "SB",
-    "CE",
-    "ML",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.isoen.es/conoce-isoen/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "SB",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1007",
+        "status": "active",
+        "registered_at": "2024-02-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.isoen.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.isoen.es/conoce-isoen/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16: business focus; no household offer visible.",
   "evidence": [
     {
       "url": "https://www.isoen.es/ahorro-facturas/",
@@ -53,10 +60,6 @@
       "note": "segments: 'que permita a tu empresa acceder a potentes e i[nteligentes soluciones]'."
     }
   ],
-  "conditions": "Second review 2026-12-16: business focus; no household offer visible.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

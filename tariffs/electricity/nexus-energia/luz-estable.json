@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "nexus-energia",
+  "tariff_id": "luz-estable",
+  "name": "Luz estable",
+  "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.149,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_month",
+    "p1": 3.434,
+    "p2": 3.434
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.149,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_month",
+        "p1": 3.434,
+        "p2": 3.434
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "With taxes 0.1895; power with taxes 4.368.",
+      "source_url": "https://www.nexusenergia.com/hogar/tarifas-luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": "other",
+    "cap_text": "no cap; surplus value stored in virtual battery ('Sin límites')",
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería virtual",
+      "cost": null,
+      "expiry": "'no tienen caducidad mientras seas cliente'",
+      "conditions": "'no hay límite de almacenamiento'; accumulated surplus value applied as a discount on the bill ('hucha')",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": null,
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:06:59+01:00",
+  "not_published": [
+    "/surplus_compensation/availability",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+      "checked_at": "2026-12-16T15:06:59+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.nexusenergia.com/hogar/bateria-virtual-domestico/",
+      "checked_at": "2026-12-16T15:06:59+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/offered"
+      ]
+    }
+  ]
+}

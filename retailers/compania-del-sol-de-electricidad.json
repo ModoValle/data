@@ -3,39 +3,42 @@
   "id": "compania-del-sol-de-electricidad",
   "name": "COMPAÑÍA DEL SOL DE ELECTRICIDAD, S.L.",
   "tax_id": "B16964389",
-  "census_entries": [
-    {
-      "code": "R2-910",
-      "status": "deregistered",
-      "registered_at": "2021-12-21",
-      "deregistered_at": "2025-12-04"
-    }
-  ],
-  "census_website": "www.yesenergy.es",
   "website": null,
-  "scope": [
-    "P",
-    "CE",
-    "ML",
-    "SB",
-    "GC",
-    "FL",
-    "PA: HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "CE",
+      "ML",
+      "SB",
+      "GC",
+      "FL",
+      "PA: HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-910",
+        "status": "deregistered",
+        "registered_at": "2021-12-21",
+        "deregistered_at": "2025-12-04"
+      }
+    ],
+    "census_website": "www.yesenergy.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

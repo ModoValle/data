@@ -3,29 +3,36 @@
   "id": "electra-energia",
   "name": "ELECTRA ENERGIA, S.A.",
   "tax_id": "A12542296",
-  "census_entries": [
-    {
-      "code": "R2-009",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electraenergia.es",
   "website": "https://www.electraenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.electraenergia.es/tarifas",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-009",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electraenergia.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.electraenergia.es/tarifas"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Only publishes the indexed formula, without values (neither margin nor prices). Second review 2026-12-16: the indexed formula includes no value of its own (margin/fee), so it remains no_public_prices.",
   "evidence": [
     {
       "url": "https://www.electraenergia.es/tarifas",
@@ -41,10 +48,6 @@
       "note": "segments: 'Tarifa Electra Energía Hogar'. 'EMPRESA' is only the corporate menu."
     }
   ],
-  "conditions": "Only publishes the indexed formula, without values (neither margin nor prices). Second review 2026-12-16: the indexed formula includes no value of its own (margin/fee), so it remains no_public_prices.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

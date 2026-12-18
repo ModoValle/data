@@ -3,32 +3,35 @@
   "id": "suministros-de-gas-y-luz-europa",
   "name": "SUMINISTROS DE GAS Y LUZ EUROPA,S.L.",
   "tax_id": "B87826269",
-  "census_entries": [
-    {
-      "code": "R2-743",
-      "status": "deregistered",
-      "registered_at": "2018-08-08",
-      "deregistered_at": "2025-12-03"
-    }
-  ],
-  "census_website": "www.sumingas.es",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-743",
+        "status": "deregistered",
+        "registered_at": "2018-08-08",
+        "deregistered_at": "2025-12-03"
+      }
+    ],
+    "census_website": "www.sumingas.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

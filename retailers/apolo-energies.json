@@ -3,35 +3,42 @@
   "id": "apolo-energies",
   "name": "APOLO BUSINESS, S.L.",
   "tax_id": "B56263304",
-  "census_entries": [
-    {
-      "code": "R2-1010",
-      "status": "active",
-      "registered_at": "2024-03-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://apoloenergies.es/",
   "website": "https://apoloenergies.es/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://apoloenergies.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1010",
+        "status": "active",
+        "registered_at": "2024-03-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://apoloenergies.es/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://apoloenergies.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Businesses only.",
   "evidence": [
     {
       "url": "https://apoloenergies.es/",
@@ -43,10 +50,6 @@
       "note": "segments: 'Apolo Energies: Comercializadora de energía para empresas'."
     }
   ],
-  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

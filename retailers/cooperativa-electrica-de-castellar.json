@@ -3,30 +3,39 @@
   "id": "cooperativa-electrica-de-castellar",
   "name": "COOPERATIVA ELECTRICA DE CASTELLAR, S.C.V",
   "tax_id": "F46025136",
-  "census_entries": [
-    {
-      "code": "R2-376",
-      "status": "active",
-      "registered_at": "2010-04-06",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://coopcastellar.com",
   "website": "https://coopcastellar.com/",
-  "scope": [
-    "V"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "V"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-376",
+        "status": "active",
+        "registered_at": "2010-04-06",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://coopcastellar.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+    "prices_format": "pdf",
+    "prices_include_taxes": false,
+    "evidence_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf"
+  },
+  "gas": null,
+  "service_area": [
+    "Comunidad Valenciana"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
-  "prices_format": "pdf",
-  "prices_include_taxes": false,
-  "evidence_url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
@@ -48,12 +57,6 @@
       "note": "Tariffs page links 'Tarifas hasta 31-12-2026' (January 2026 sheet) and 'Tarifas a partir del 01-01-2027' (January 2027 sheet)."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "Comunidad Valenciana"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 4
 }

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "hanwha-energy-retail-spain",
+  "tariff_id": "tarifa-luz-vehiculo-electrico",
+  "name": "Tarifa luz vehículo eléctrico",
+  "url": "https://imaginaenergia.com/tarifa-luz-vehiculo-electrico/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.253,
+    "p2": 0.179,
+    "p3": 0.114
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_no_period",
+    "p1": 0.142,
+    "p2": 0.086
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.253,
+        "p2": 0.179,
+        "p3": 0.114
+      },
+      "power_price": {
+        "unit": "eur_kw_no_period",
+        "p1": 0.142,
+        "p2": 0.086
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Brand Imagina Energía. Home page lists a 'Batería virtual' menu item.",
+  "unusual": true,
+  "unusual_reason": "power in EUR/kW with no period published",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:09:49+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://imaginaenergia.com/tarifa-luz-vehiculo-electrico/",
+      "checked_at": "2026-12-16T15:09:49+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

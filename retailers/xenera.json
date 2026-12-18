@@ -3,31 +3,38 @@
   "id": "xenera",
   "name": "XENERA COMPAÑÍA ELECTRICA, S.A",
   "tax_id": "A94071727",
-  "census_entries": [
-    {
-      "code": "R2-456",
-      "status": "active",
-      "registered_at": "2013-02-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "xenera.com",
   "website": "https://xenera.com/gl",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://xenera.com/gl",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://xenera.com/gl",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-456",
+        "status": "active",
+        "registered_at": "2013-02-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "xenera.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://xenera.com/gl",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://xenera.com/gl"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://xenera.com/gl",
@@ -43,10 +50,6 @@
       "note": "segments: 'tanto se es particular como se tes un negocio'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

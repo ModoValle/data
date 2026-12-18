@@ -3,29 +3,36 @@
   "id": "energy-trader-solutions",
   "name": "ENERGY TRADER SOLUTIONS, S.L.",
   "tax_id": "B54744073",
-  "census_entries": [
-    {
-      "code": "R2-513",
-      "status": "active",
-      "registered_at": "2014-04-03",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energytrader.es",
   "website": "https://energytrader.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://energytrader.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-513",
+        "status": "active",
+        "registered_at": "2014-04-03",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energytrader.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://energytrader.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://energytrader.es/",
@@ -37,10 +44,6 @@
       "note": "segments: large companies."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 1
 }

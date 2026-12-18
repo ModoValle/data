@@ -3,29 +3,36 @@
   "id": "molaluz",
   "name": "MOLALUZ ENERGIA, S.L.",
   "tax_id": "B16351314",
-  "census_entries": [
-    {
-      "code": "R2-1035",
-      "status": "active",
-      "registered_at": "2024-07-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.molaluzenergia.es",
   "website": "https://molaluzenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://molaluzenergia.es/tarifas/",
-  "prices_format": "none",
-  "prices_include_taxes": null,
-  "evidence_url": "https://molaluzenergia.es/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1035",
+        "status": "active",
+        "registered_at": "2024-07-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.molaluzenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://molaluzenergia.es/tarifas/",
+    "prices_format": "none",
+    "prices_include_taxes": null,
+    "evidence_url": "https://molaluzenergia.es/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Molaluz's own tariffs page describes a fixed-price tariff and a cost-price tariff (0,15 EUR/day, 5 EUR/month fuel refund) without published EUR/kWh prices, and its 'Ver tarifa' buttons have no destination. The home page links its tariff pages to lucera.es, whose supplier is Energía Colectiva S.L., a different legal entity; Lucera prices are therefore not recorded under molaluz.",
   "evidence": [
     {
       "url": "https://molaluzenergia.es/tarifas/",
@@ -53,10 +60,6 @@
       "note": "segments: 'Energía Verde: Beneficios para tu Hogar y el Medio Ambiente'."
     }
   ],
-  "conditions": "Molaluz's own tariffs page describes a fixed-price tariff and a cost-price tariff (0,15 EUR/day, 5 EUR/month fuel refund) without published EUR/kWh prices, and its 'Ver tarifa' buttons have no destination. The home page links its tariff pages to lucera.es, whose supplier is Energía Colectiva S.L., a different legal entity; Lucera prices are therefore not recorded under molaluz.",
   "checked_at": "2026-12-18T12:10:00+01:00",
-  "requests": 9,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 9
 }

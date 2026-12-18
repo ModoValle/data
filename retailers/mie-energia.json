@@ -3,32 +3,35 @@
   "id": "mie-energia",
   "name": "MIE ENERGIA SL",
   "tax_id": "B44503407",
-  "census_entries": [
-    {
-      "code": "R2-835",
-      "status": "deregistered",
-      "registered_at": "2020-12-01",
-      "deregistered_at": "2023-01-26"
-    }
-  ],
-  "census_website": "https://greenenergycomercializadora.com/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-835",
+        "status": "deregistered",
+        "registered_at": "2020-12-01",
+        "deregistered_at": "2023-01-26"
+      }
+    ],
+    "census_website": "https://greenenergycomercializadora.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

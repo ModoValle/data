@@ -3,30 +3,39 @@
   "id": "efi-duero-energy-sociedad-europea-limitada",
   "name": "EFI DUERO ENERGY SOCIEDAD COOP EUROPEA LIMITADA",
   "tax_id": "F37560554",
-  "census_entries": [
-    {
-      "code": "R2-708",
-      "status": "active",
-      "registered_at": "2017-11-03",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.efiduero.com",
   "website": "https://efiduero.com/",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-708",
+        "status": "active",
+        "registered_at": "2017-11-03",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.efiduero.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://efiduero.com/"
+  },
+  "gas": null,
+  "service_area": [
+    "territorio de la AECT Duero-Douro"
   ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://efiduero.com/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://efiduero.com/",
@@ -43,12 +52,6 @@
       "note": "segments: 'Ayuntamientos, empresas o particulares'."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "territorio de la AECT Duero-Douro"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

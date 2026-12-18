@@ -3,31 +3,38 @@
   "id": "green-energy-360",
   "name": "GREEN ENERGY 360, S.L.",
   "tax_id": "B19802305",
-  "census_entries": [
-    {
-      "code": "R2-1077",
-      "status": "active",
-      "registered_at": "2024-10-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.greenenergygroup.es/",
   "website": "https://www.greenenergygroup.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.greenenergygroup.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1077",
+        "status": "active",
+        "registered_at": "2024-10-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.greenenergygroup.es/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.greenenergygroup.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16.",
   "evidence": [
     {
       "url": "https://www.greenenergygroup.es/",
@@ -43,10 +50,6 @@
       "note": "segments: 'tarifas de luz y gas para empresas y particulares'; sectors 'Comunidades de propietarios' and 'Viviendas y particulares'."
     }
   ],
-  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

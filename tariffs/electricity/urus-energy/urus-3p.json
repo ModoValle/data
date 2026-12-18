@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "urus-energy",
+  "tariff_id": "urus-3p",
+  "name": "URUS 3P",
+  "url": "https://www.urusenergy.com/energiainteligente",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "unknown",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.174,
+    "p2": 0.142,
+    "p3": 0.096
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 39.785,
+    "p2": 33.945
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.174,
+        "p2": 0.142,
+        "p3": 0.096
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 39.785,
+        "p2": 33.945
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Marked 'Agotado temporalmente'. Page label 'Sin IVA'. Power P1 39,785, P2 33,945 EUR/kW year (reversed compared with URUS 24h). 'Incluye gestión proactiva'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:01:33+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.urusenergy.com/energiainteligente",
+      "checked_at": "2026-12-16T16:01:33+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

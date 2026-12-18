@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "geoatlanter",
+  "tariff_id": "tarifa-variable-cristalina-solar",
+  "name": "Tarifa Variable «Cristalina-Solar»",
+  "url": "https://proximaenergia.com/tarifa-cristalina/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 4.9,
+      "unit": "eur_month",
+      "includes_taxes": null,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: 4,90 €/mes + IVA for power up to 10 kW; 0,007 €/kWh for power above 10 kW"
+  },
+  "price_notes": [
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: market price",
+      "source_url": "https://proximaenergia.com/tarifa-cristalina/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería virtual",
+      "cost": null,
+      "expiry": "no expiry ('No tienen caducidad')",
+      "conditions": "'Proxihoras': negative surplus prices set to zero; 'El cargo de gestión de los excedentes nunca será más alto que el valor de éstos.'",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Brand Próxima Energía; general conditions name GeoAtlanter, SL as supplier.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:39:04+01:00",
+  "not_published": [
+    "/extras",
+    "/lock_in/exit_penalty",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/availability",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://proximaenergia.com/tarifa-cristalina/",
+      "checked_at": "2026-12-16T15:39:04+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://proximaenergia.com/bateria-virtual/",
+      "checked_at": "2026-12-16T15:39:04+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

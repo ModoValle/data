@@ -3,36 +3,43 @@
   "id": "fox-energia",
   "name": "FOX ENERGÍA S.A",
   "tax_id": "A54855093",
-  "census_entries": [
-    {
-      "code": "R2-583",
-      "status": "active",
-      "registered_at": "2015-07-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.foxenergia.com",
   "website": "https://www.foxenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.foxenergia.com/tarifa-hogar/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.foxenergia.com/tarifa-hogar/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-583",
+        "status": "active",
+        "registered_at": "2015-07-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.foxenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.foxenergia.com/tarifa-hogar/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.foxenergia.com/tarifa-hogar/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.foxenergia.com/tarifa-hogar/",
@@ -44,10 +51,6 @@
       "note": "segments: menu 'Tarifa Hogar | Tarifa Negocio | Tarifa Empresa'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

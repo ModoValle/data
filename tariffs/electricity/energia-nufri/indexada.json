@@ -1,0 +1,131 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "energia-nufri",
+  "tariff_id": "indexada",
+  "name": "Indexada",
+  "url": "https://www.energianufri.com/es/tarifas-luz",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.075903,
+    "p2": 0.001987
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 0.15,
+      "unit": "eur_day",
+      "includes_taxes": null,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'Energía y potencia a precio de coste según mercado'. No formula published."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Energía y potencia a precio de coste según mercado'. No formula published.",
+      "source_url": "https://www.energianufri.com/es/tarifas-luz"
+    },
+    {
+      "field": "/surplus_compensation/price",
+      "kind": "formula",
+      "text": "indexed: OMIE -0,005 €/kWh",
+      "source_url": "https://www.energianufri.com/es/tarifas-luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Card shows '0,150 €/día', detailed as the same amount for Punta, Llano and Valle under 'Precio energía', which corresponds to a daily fee. 'Sin restricciones de consumo o potencia contratada'. Period prices are on the home page https://www.energianufri.com/es, which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. The card shows '0,150 €/día', which is the daily fee. No energy price in €/kWh shown.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T16:14:49+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/extras",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.energianufri.com/es/tarifas-luz",
+      "checked_at": "2026-12-16T16:14:49+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.energianufri.com/es",
+      "checked_at": "2026-12-16T16:14:49+01:00",
+      "quote": null,
+      "fields": [
+        "/power_price/p1",
+        "/fees",
+        "/surplus_compensation/price",
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

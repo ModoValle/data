@@ -3,27 +3,34 @@
   "id": "sapiens-energia-v",
   "name": "SAPIENS ENERGIA COOP.V",
   "tax_id": "F40642928",
-  "census_entries": [
-    {
-      "code": "R2-898",
-      "status": "active",
-      "registered_at": "2021-10-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.sapiensenergia.es",
   "website": "https://sapiensenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "launching",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://sapiensenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-898",
+        "status": "active",
+        "registered_at": "2021-10-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.sapiensenergia.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "launching",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://sapiensenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://sapiensenergia.es/",
@@ -35,10 +42,6 @@
       "note": "segments: electricity supply has not started yet."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 5
 }

@@ -3,32 +3,35 @@
   "id": "empresa-municipal-de-distribucio-d-energia-electrica-d-almenar",
   "name": "EMPRESA MUNICIPAL DE DISTRIBUCIÓ D'ENERGIA ELÈCTRICA D'ALMENAR, SLU",
   "tax_id": "B25470766",
-  "census_entries": [
-    {
-      "code": "R2-351",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2018-12-21"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-351",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2018-12-21"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

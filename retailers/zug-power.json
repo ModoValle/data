@@ -3,29 +3,36 @@
   "id": "zug-power",
   "name": "ZUG POWER, S.L.",
   "tax_id": "B67983734",
-  "census_entries": [
-    {
-      "code": "R2-934",
-      "status": "active",
-      "registered_at": "2022-05-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://zugpower.es/",
   "website": "https://zugpower.es/es/soluciones-de-energia/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://zugpower.es/es/soluciones-de-energia/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-934",
+        "status": "active",
+        "registered_at": "2022-05-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://zugpower.es/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://zugpower.es/es/soluciones-de-energia/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://zugpower.es/es/soluciones-de-energia/",
@@ -37,10 +44,6 @@
       "note": "segments: 'Electricidad para empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

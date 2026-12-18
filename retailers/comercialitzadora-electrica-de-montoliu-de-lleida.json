@@ -3,27 +3,34 @@
   "id": "comercialitzadora-electrica-de-montoliu-de-lleida",
   "name": "COMERCIALITZADORA ELECTRICA DE MONTOLIU DE LLEIDA S.L.U",
   "tax_id": "B25813767",
-  "census_entries": [
-    {
-      "code": "R2-711",
-      "status": "active",
-      "registered_at": "2017-10-30",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "montoliulleida.ddl.net",
   "website": "https://montoliulleida.ddl.net",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://montoliulleida.ddl.net",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-711",
+        "status": "active",
+        "registered_at": "2017-10-30",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "montoliulleida.ddl.net",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://montoliulleida.ddl.net"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://montoliulleida.ddl.net",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:22:29+01:00): redirect_to_hosting_portal. Census URL redirects (301) to https://portals.ddl.net/, HTTP 200, which only shows the Diputació de Lleida portal login page ('Inicia sessió Diputació de Lleida'). TLS certificate not valid: expired and self-signed: certificate CN=ebre (issuer CN=ebre), valid 2018-04-24 to 2019-04-24; the public page was read without certificate verification."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:22:29+01:00",
   "requests": 13
 }

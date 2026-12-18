@@ -3,27 +3,34 @@
   "id": "electrodistribuidora-serrallo",
   "name": "COOP VALENCIANA ELECTRODISTRIBUIDORA DE FUERZA Y ALUMBRADO SERRALLO",
   "tax_id": "F12057196",
-  "census_entries": [
-    {
-      "code": "R2-401",
-      "status": "active",
-      "registered_at": "2010-07-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "no_website",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": null,
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-401",
+        "status": "active",
+        "registered_at": "2010-07-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "unclear",
+    "unclear_reason": "no_website",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": null
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": null,
@@ -35,10 +42,6 @@
       "note": "segments: no official website found."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 1
 }

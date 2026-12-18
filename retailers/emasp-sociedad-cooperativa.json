@@ -3,32 +3,35 @@
   "id": "emasp-sociedad-cooperativa",
   "name": "EMASP SOCIEDAD COOPERATIVA",
   "tax_id": "F71235311",
-  "census_entries": [
-    {
-      "code": "R2-595",
-      "status": "deregistered",
-      "registered_at": "2015-08-31",
-      "deregistered_at": "2021-12-17"
-    }
-  ],
-  "census_website": "www.emasp.org",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-595",
+        "status": "deregistered",
+        "registered_at": "2015-08-31",
+        "deregistered_at": "2021-12-17"
+      }
+    ],
+    "census_website": "www.emasp.org",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

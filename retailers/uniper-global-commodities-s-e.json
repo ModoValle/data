@@ -3,27 +3,34 @@
   "id": "uniper-global-commodities-s-e",
   "name": "UNIPER GLOBAL COMMODITIES S.E",
   "tax_id": "DE192205313",
-  "census_entries": [
-    {
-      "code": "R2-1165",
-      "status": "active",
-      "registered_at": "2025-07-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.uniper.energy",
   "website": "https://www.uniper.energy/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.uniper.energy/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1165",
+        "status": "active",
+        "registered_at": "2025-07-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.uniper.energy",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.uniper.energy/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Wholesale.",
   "evidence": [
     {
       "url": "https://www.uniper.energy/",
@@ -35,10 +42,6 @@
       "note": "segments: no retail sales visible; segments []."
     }
   ],
-  "conditions": "Wholesale.",
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

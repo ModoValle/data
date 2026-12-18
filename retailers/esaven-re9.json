@@ -3,32 +3,35 @@
   "id": "esaven-re9",
   "name": "ESAVEN RE9, S.L",
   "tax_id": "B26469841",
-  "census_entries": [
-    {
-      "code": "R2-1009",
-      "status": "deregistered",
-      "registered_at": "2024-02-08",
-      "deregistered_at": "2025-07-15"
-    }
-  ],
-  "census_website": "https://esaven.es/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1009",
+        "status": "deregistered",
+        "registered_at": "2024-02-08",
+        "deregistered_at": "2025-07-15"
+      }
+    ],
+    "census_website": "https://esaven.es/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

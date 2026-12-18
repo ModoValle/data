@@ -3,38 +3,45 @@
   "id": "candela-comercializadora",
   "name": "CANDELA COMERCIALIZADORA, S.L.",
   "tax_id": "B88323175",
-  "census_entries": [
-    {
-      "code": "R2-775",
-      "status": "active",
-      "registered_at": "2019-08-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://candelaenergia.es/",
   "website": "https://candelaenergia.es/",
-  "scope": [
-    "P",
-    "SB",
-    "ML",
-    "FL",
-    "PA",
-    "HI",
-    "CE",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://candelaenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "ML",
+      "FL",
+      "PA",
+      "HI",
+      "CE",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-775",
+        "status": "active",
+        "registered_at": "2019-08-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://candelaenergia.es/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://candelaenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://candelaenergia.es/",
@@ -46,10 +53,6 @@
       "note": "segments: 'PYMEs y residenciales'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

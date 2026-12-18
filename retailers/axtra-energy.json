@@ -3,31 +3,38 @@
   "id": "axtra-energy",
   "name": "INICIATIVAS ENERGETICAS AXTRA ENERGY, S.L.",
   "tax_id": "B05555511",
-  "census_entries": [
-    {
-      "code": "R2-1071",
-      "status": "active",
-      "registered_at": "2025-03-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://axtraenergy.com/",
   "website": "https://axtraenergy.com/",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://axtraenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1071",
+        "status": "active",
+        "registered_at": "2025-03-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://axtraenergy.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://axtraenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16: no linked tariff pages.",
   "evidence": [
     {
       "url": "https://axtraenergy.com/",
@@ -39,10 +46,6 @@
       "note": "segments: 'necesidades de hogares, pymes y grandes empresas'."
     }
   ],
-  "conditions": "Second review 2026-12-16: no linked tariff pages.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

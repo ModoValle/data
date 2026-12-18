@@ -1,0 +1,119 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "ole-energia",
+  "tariff_id": "tarifa-ole-fija",
+  "name": "Tarifa Olé Fija",
+  "url": "https://oleenergia.eu/luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.178,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": true,
+    "includes_vat": true,
+    "includes_electricity_tax": true,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.139952,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": null,
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": true,
+    "rates_version": "2026-06"
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "referral reward",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 50,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "50 EUR for the referrer and 25 EUR for the friend"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Si traes a un amigo",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "'IVA incluido. Garantizado 6 meses' | 'Precio único las 24h'. 'Revisión cada 6 meses'. 'Sin permanencia'. The access-tariff cards show 'Tarifa 2.0 TD A partir de 0,115 €/kWh' (fixed) and 'A partir de OMIE + 0,015€/kWh' (indexed), which are starting prices, not tariff prices. No household gas offer found on the pages.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:58:55+01:00",
+  "not_published": [
+    "/fees",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://oleenergia.eu/luz/",
+      "checked_at": "2026-12-16T15:58:55+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

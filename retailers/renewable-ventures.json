@@ -3,33 +3,36 @@
   "id": "renewable-ventures",
   "name": "RENEWABLE VENTURES SLU",
   "tax_id": "B87161543",
-  "census_entries": [
-    {
-      "code": "R2-566",
-      "status": "deregistered",
-      "registered_at": "2015-03-10",
-      "deregistered_at": "2023-04-28"
-    }
-  ],
-  "census_website": "www.ecovatios.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-566",
+        "status": "deregistered",
+        "registered_at": "2015-03-10",
+        "deregistered_at": "2023-04-28"
+      }
+    ],
+    "census_website": "www.ecovatios.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

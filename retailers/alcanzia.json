@@ -3,35 +3,42 @@
   "id": "alcanzia",
   "name": "ALCANZIA ENERGIA, S.L.",
   "tax_id": "B98373269",
-  "census_entries": [
-    {
-      "code": "R2-455",
-      "status": "active",
-      "registered_at": "2013-02-06",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.alcanzia.es",
   "website": "https://www.alcanzia.es/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-455",
+        "status": "active",
+        "registered_at": "2013-02-06",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.alcanzia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
@@ -57,10 +64,6 @@
       "note": "EASY household tariffs 'Tarifa Horaria', 'Tarifa Única' and 'Tarifa Doméstica', shown both without taxes and 'Con IEE e IVA'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }

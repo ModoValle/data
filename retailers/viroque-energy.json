@@ -3,32 +3,35 @@
   "id": "viroque-energy",
   "name": "VIROQUE ENERGY, S.L.",
   "tax_id": "B09819814",
-  "census_entries": [
-    {
-      "code": "R2-967",
-      "status": "deregistered",
-      "registered_at": "2023-01-11",
-      "deregistered_at": "2026-04-14"
-    }
-  ],
-  "census_website": "https://viroqueenergy.com/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-967",
+        "status": "deregistered",
+        "registered_at": "2023-01-11",
+        "deregistered_at": "2026-04-14"
+      }
+    ],
+    "census_website": "https://viroqueenergy.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

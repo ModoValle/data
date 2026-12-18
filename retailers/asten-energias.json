@@ -3,29 +3,36 @@
   "id": "asten-energias",
   "name": "ASTEN RENOVABLES, S.L.U.",
   "tax_id": "B22519706",
-  "census_entries": [
-    {
-      "code": "R2-1133",
-      "status": "active",
-      "registered_at": "2026-02-19",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://astenenergias.com",
   "website": "https://astenenergias.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://astenenergias.com/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://astenenergias.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1133",
+        "status": "active",
+        "registered_at": "2026-02-19",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://astenenergias.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://astenenergias.com/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://astenenergias.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": false,
+  "conditions": "Not accepting new contracts right now, but publishes a price for private customers.",
   "evidence": [
     {
       "url": "https://astenenergias.com/",
@@ -46,10 +53,6 @@
       "note": "accepting_new_customers: 'Actualmente no tenemos posibilidad de firmar nuevos contratos.'"
     }
   ],
-  "conditions": "Not accepting new contracts right now, but publishes a price for private customers.",
   "checked_at": "2026-12-16T12:34:00+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": false
+  "requests": 2
 }

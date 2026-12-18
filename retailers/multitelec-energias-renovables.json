@@ -3,33 +3,36 @@
   "id": "multitelec-energias-renovables",
   "name": "MULTITELEC ENERGIAS RENOVABLES, S.L.",
   "tax_id": "B53569844",
-  "census_entries": [
-    {
-      "code": "R2-1109",
-      "status": "deregistered",
-      "registered_at": "2025-08-22",
-      "deregistered_at": "2026-09-07"
-    }
-  ],
-  "census_website": "https://multitelec.com/",
   "website": null,
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1109",
+        "status": "deregistered",
+        "registered_at": "2025-08-22",
+        "deregistered_at": "2026-09-07"
+      }
+    ],
+    "census_website": "https://multitelec.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

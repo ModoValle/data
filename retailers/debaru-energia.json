@@ -3,32 +3,35 @@
   "id": "debaru-energia",
   "name": "DEBARU ENERGIA, S.L.",
   "tax_id": "B16685208",
-  "census_entries": [
-    {
-      "code": "R2-915",
-      "status": "deregistered",
-      "registered_at": "2022-02-22",
-      "deregistered_at": "2026-04-14"
-    }
-  ],
-  "census_website": "www.debaru.es",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-915",
+        "status": "deregistered",
+        "registered_at": "2022-02-22",
+        "deregistered_at": "2026-04-14"
+      }
+    ],
+    "census_website": "www.debaru.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

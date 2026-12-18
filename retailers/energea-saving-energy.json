@@ -3,37 +3,40 @@
   "id": "energea-saving-energy",
   "name": "ENERGEA SAVING ENERGY S.L.",
   "tax_id": "B66101171",
-  "census_entries": [
-    {
-      "code": "R2-510",
-      "status": "deregistered",
-      "registered_at": "2014-04-10",
-      "deregistered_at": "2019-03-12"
-    }
-  ],
-  "census_website": "www.3e-energea.com",
   "website": null,
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-510",
+        "status": "deregistered",
+        "registered_at": "2014-04-10",
+        "deregistered_at": "2019-03-12"
+      }
+    ],
+    "census_website": "www.3e-energea.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

@@ -3,35 +3,42 @@
   "id": "polarys-energia",
   "name": "TRICLINIUM INVERSIONES, S.L.",
   "tax_id": "B56854508",
-  "census_entries": [
-    {
-      "code": "R2-1088",
-      "status": "active",
-      "registered_at": "2025-05-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "http://polarysenergia.com",
   "website": "https://polarysenergia.com/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://polarysenergia.com/tarifas-hogar/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1088",
+        "status": "active",
+        "registered_at": "2025-05-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "http://polarysenergia.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://polarysenergia.com/tarifas-hogar/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Brand Polarys Energía (Triclinium Inversiones, S.L.). Second review 2026-12-16.",
   "evidence": [
     {
       "url": "https://polarysenergia.com/tarifas-hogar/",
@@ -43,10 +50,6 @@
       "note": "segments: 'Energía para hogar y empresa'; menu 'Hogar | Empresa'."
     }
   ],
-  "conditions": "Brand Polarys Energía (Triclinium Inversiones, S.L.). Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

@@ -3,27 +3,34 @@
   "id": "centrica-energy-trading",
   "name": "CENTRICA ENERGY TRADING, S.A.",
   "tax_id": "DK20293195",
-  "census_entries": [
-    {
-      "code": "R2-490",
-      "status": "active",
-      "registered_at": "2013-10-29",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.neasenergy.com",
   "website": "https://centricaenergy.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://centricaenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-490",
+        "status": "active",
+        "registered_at": "2013-10-29",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.neasenergy.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://centricaenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://centricaenergy.com/",
@@ -35,10 +42,6 @@
       "note": "segments: trading and PPAs; no offer to households."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 1
 }

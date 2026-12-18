@@ -3,29 +3,36 @@
   "id": "equanimity-energy",
   "name": "EQUANIMITYENERGY TO GO S.L.",
   "tax_id": "B66787458",
-  "census_entries": [
-    {
-      "code": "R2-1169",
-      "status": "active",
-      "registered_at": "2026-02-19",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://equanimity.energy/es/comercializadora/",
   "website": "https://equanimity.energy/es/comercializadora/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://equanimity.energy/es/comercializadora/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1169",
+        "status": "active",
+        "registered_at": "2026-02-19",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://equanimity.energy/es/comercializadora/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://equanimity.energy/es/comercializadora/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Logistics and fleet companies only.",
   "evidence": [
     {
       "url": "https://equanimity.energy/es/comercializadora/",
@@ -37,10 +44,6 @@
       "note": "segments: 'cliente empresarial', 'demanda B2B'."
     }
   ],
-  "conditions": "Logistics and fleet companies only.",
   "checked_at": "2026-12-16T12:32:09+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

@@ -3,31 +3,38 @@
   "id": "energya-vm",
   "name": "ENERGYA VM GESTION DE ENERGÍA, S.L",
   "tax_id": "B83393066",
-  "census_entries": [
-    {
-      "code": "R2-241",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energyavm.es",
   "website": "https://www.energyavm.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-241",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energyavm.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/",
@@ -43,10 +50,6 @@
       "note": "segments: menu 'Hogares | Negocios | Autónomos | PYMES | Grandes Empresas | Comunidades'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 3
 }

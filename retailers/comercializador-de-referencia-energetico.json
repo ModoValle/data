@@ -3,30 +3,37 @@
   "id": "comercializador-de-referencia-energetico",
   "name": "COMERCIALIZADOR DE REFERENCIA ENERGÉTICO, S.L.U.",
   "tax_id": "B86986684",
-  "census_entries": [
-    {
-      "code": "R2-540",
-      "status": "active",
-      "registered_at": "2014-07-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.corenergetico.es/es/",
   "website": "https://www.corenergetico.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-540",
+        "status": "active",
+        "registered_at": "2014-07-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.corenergetico.es/es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
@@ -43,10 +50,6 @@
       "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts of its own but says '¿Quieres conocer los precios actualizados? Consulta los precios oficiales en la web de Red Eléctrica de España' and links to the public PVPC page of ESIOS, REE's information system (https://www.esios.ree.es/es/pvpc), and to OMIE's PVPC page. Treated like an indexed tariff with published values = yes."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:14:45+01:00",
   "requests": 2
 }

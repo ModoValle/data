@@ -3,38 +3,41 @@
   "id": "p-abejas-energia",
   "name": "P ABEJAS ENERGIA, S.L.",
   "tax_id": "B76302512",
-  "census_entries": [
-    {
-      "code": "R2-742",
-      "status": "deregistered",
-      "registered_at": "2018-07-13",
-      "deregistered_at": "2025-02-27"
-    }
-  ],
-  "census_website": "www.islaluz.com",
   "website": null,
-  "scope": [
-    "P",
-    "GC",
-    "PA",
-    "HI",
-    "FL",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "GC",
+      "PA",
+      "HI",
+      "FL",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-742",
+        "status": "deregistered",
+        "registered_at": "2018-07-13",
+        "deregistered_at": "2025-02-27"
+      }
+    ],
+    "census_website": "www.islaluz.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

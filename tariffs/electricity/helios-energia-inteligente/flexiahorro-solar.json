@@ -1,0 +1,117 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "helios-energia-inteligente",
+  "tariff_id": "flexiahorro-solar",
+  "name": "FlexiAhorro Solar",
+  "url": "https://heliosenergia.es/tarifas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'TARIFA INDEXADA + EXCEDENTES'. Same reference values as FlexiAhorro Web shown on the page (average 0,15696 EUR/kWh)."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'TARIFA INDEXADA + EXCEDENTES'. Same reference values as FlexiAhorro Web shown on the page (average 0,15696 EUR/kWh).",
+      "source_url": "https://heliosenergia.es/tarifas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://heliosenergia.es/tarifas/"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": "bill",
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Cuenta Verde",
+      "cost": null,
+      "expiry": null,
+      "conditions": "Balance can compensate a second supply point, be kept for later months, or be exchanged for gifts (e.g. Amazon vouchers).",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'La tarifa FlexiAhorro Solar es la misma que la FlexiAhorro Web pero con batería virtual'. 'Con la Cuenta Verde compensamos todos los conceptos de tu factura hasta llevarla a 0€'. 'Precio medio excedentes últimos 12 meses 0,031470 €/kWh' (average, not a contracted surplus price).",
+  "unusual": true,
+  "unusual_reason": "virtual battery balance can be exchanged for gifts",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:58:16+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://heliosenergia.es/tarifas/",
+      "checked_at": "2026-12-16T15:58:16+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

@@ -3,35 +3,42 @@
   "id": "capwatt-comercial",
   "name": "CAPWATT COMERCIAL, S.L.U.",
   "tax_id": "B87492583",
-  "census_entries": [
-    {
-      "code": "R2-1057",
-      "status": "active",
-      "registered_at": "2024-12-20",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
   "website": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1057",
+        "status": "active",
+        "registered_at": "2024-12-20",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Industries and businesses only.",
   "evidence": [
     {
       "url": "https://www.capwatt.com/es/solucion-integrada-de-energia/comercializacion",
@@ -43,10 +50,6 @@
       "note": "segments: 'productos y servicios energéticos a medida para industrias y empresas'."
     }
   ],
-  "conditions": "Industries and businesses only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

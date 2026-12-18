@@ -3,30 +3,37 @@
   "id": "wiku-energia",
   "name": "WIKU ENERGIA, S.L.",
   "tax_id": "B56230659",
-  "census_entries": [
-    {
-      "code": "R2-1016",
-      "status": "active",
-      "registered_at": "2024-01-29",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://wiku.es",
   "website": "https://wiku.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://wiku.es/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1016",
+        "status": "active",
+        "registered_at": "2024-01-29",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://wiku.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://wiku.es/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Sells to households; the indexed margin does not appear on the website.",
   "evidence": [
     {
       "url": "https://wiku.es/tarifas/",
@@ -38,10 +45,6 @@
       "note": "segments: 'Para hogares y empresas'; 'Para hogares, pymes y autónomos'."
     }
   ],
-  "conditions": "Sells to households; the indexed margin does not appear on the website.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 4,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 4
 }

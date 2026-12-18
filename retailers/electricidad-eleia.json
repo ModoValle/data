@@ -3,38 +3,47 @@
   "id": "electricidad-eleia",
   "name": "ELECTRICIDAD ELEIA S.L.",
   "tax_id": "B88181441",
-  "census_entries": [
-    {
-      "code": "R2-758",
-      "status": "active",
-      "registered_at": "2019-04-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.eleiaenergia.com",
   "website": "https://www.eleiaenergia.com/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "CE",
-    "ML",
-    "SB",
-    "TG"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "CE",
+      "ML",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-758",
+        "status": "active",
+        "registered_at": "2019-04-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.eleiaenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.eleiaenergia.com/"
+  },
+  "gas": null,
+  "service_area": [
+    "todo el territorio nacional excepto Ceuta y Melilla"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.eleiaenergia.com/contratacion-luz-gas/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.eleiaenergia.com/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.eleiaenergia.com/",
@@ -56,12 +65,6 @@
       "note": "Household price page 'Contrata luz y gas para tu hogar': 'Precio único 24 h'; 'Precios sin impuestos · Válidas en todo el territorio nacional excepto Ceuta y Melilla'; 'Con impuestos' option."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "todo el territorio nacional excepto Ceuta y Melilla"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

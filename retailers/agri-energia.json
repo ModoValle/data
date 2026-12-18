@@ -3,31 +3,38 @@
   "id": "agri-energia",
   "name": "AGRI-ENERGIA, S.A.",
   "tax_id": "A17000837",
-  "census_entries": [
-    {
-      "code": "R2-174",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.agrienergia.com",
   "website": "https://agrienergia.com/",
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://agrienergia.com/tarifa-domestic-10/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://agrienergia.com/tarifa-domestic-10/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-174",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.agrienergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://agrienergia.com/tarifa-domestic-10/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://agrienergia.com/tarifa-domestic-10/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://agrienergia.com/tarifa-domestic-10/",
@@ -39,10 +46,6 @@
       "note": "segments: 'llars i negocis'; 'PIMES i negocis'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 4
 }

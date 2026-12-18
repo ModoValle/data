@@ -1,0 +1,138 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "elega-energia",
+  "tariff_id": "la-tarifa-indexada",
+  "name": "La Tarifa Indexada",
+  "url": "https://www.elegaenergia.es/tarifa-de-luz-mas-economica/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": null,
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'se basa en el precio del mercado mayorista de electricidad ... tu precio se ajusta diariamente'. No formula or price published."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'se basa en el precio del mercado mayorista de electricidad ... tu precio se ajusta diariamente'. No formula or price published.",
+      "source_url": "https://www.elegaenergia.es/tarifa-de-luz-mas-economica/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.07,
+      "includes_taxes": null
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Elega Virtual Box",
+      "cost": {
+        "amount": 2.5,
+        "unit": "eur_month",
+        "text": "2.50 EUR/month"
+      },
+      "expiry": null,
+      "conditions": "Balance can be used on future bills or on other supplies of the same holder with Elega Energía; no accumulation limit while the customer stays.",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed tariff presented on the tariffs page without prices. Surplus figures as for the fixed tariff.",
+  "unusual": true,
+  "unusual_reason": "conflicting surplus figures: tariff page says up to 0,14 EUR/kWh, Virtual Box page says 0,07 EUR/kWh",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:57:47+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/energy_price_unit",
+    "/extras",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.elegaenergia.es/tarifa-de-luz-mas-economica/",
+      "checked_at": "2026-12-16T15:57:47+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.elegaenergia.es/elega-virtual-box/",
+      "checked_at": "2026-12-16T15:57:47+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery/cost"
+      ]
+    },
+    {
+      "url": "https://www.elegaenergia.es/",
+      "checked_at": "2026-12-16T15:57:47+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

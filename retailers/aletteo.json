@@ -3,36 +3,43 @@
   "id": "aletteo",
   "name": "HAFESA MOBILITY ELC, S.L.",
   "tax_id": "B10975266",
-  "census_entries": [
-    {
-      "code": "R2-1040",
-      "status": "active",
-      "registered_at": "2024-05-30",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://aletteo.net/",
   "website": "https://aletteoenergy.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://aletteoenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1040",
+        "status": "active",
+        "registered_at": "2024-05-30",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://aletteo.net/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://aletteoenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16: /clientes, /tarifas and /tarifa-fija describe fixed and indexed tariffs \"para muchas familias y empresas\" without prices. Sells to households but without prices -> verdict no_public_prices.",
   "evidence": [
     {
       "url": "https://aletteoenergy.com/",
@@ -52,10 +59,6 @@
       "note": "segments: 'que se adaptan a la realidad de cada hogar y empresa'; 'Desde hogares hasta grandes empresas'."
     }
   ],
-  "conditions": "Second review 2026-12-16: /clientes, /tarifas and /tarifa-fija describe fixed and indexed tariffs \"para muchas familias y empresas\" without prices. Sells to households but without prices -> verdict no_public_prices.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 6,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 6
 }

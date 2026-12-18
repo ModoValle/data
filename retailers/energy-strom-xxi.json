@@ -3,36 +3,43 @@
   "id": "energy-strom-xxi",
   "name": "ENERGY STROM XXI SL",
   "tax_id": "B66040312",
-  "census_entries": [
-    {
-      "code": "R2-479",
-      "status": "active",
-      "registered_at": "2013-08-12",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.opcionenergia.com",
   "website": "https://www.opcionenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.opcionenergia.com/ofertas-luz",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.opcionenergia.com/ofertas-luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-479",
+        "status": "active",
+        "registered_at": "2013-08-12",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.opcionenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.opcionenergia.com/ofertas-luz",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.opcionenergia.com/ofertas-luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.opcionenergia.com/ofertas-luz",
@@ -48,10 +55,6 @@
       "note": "segments: menu 'Hogares | Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 2
 }

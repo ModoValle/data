@@ -3,30 +3,37 @@
   "id": "fenie-energia",
   "name": "FENIE ENERGIA, S.A.",
   "tax_id": "A85908036",
-  "census_entries": [
-    {
-      "code": "R2-403",
-      "status": "active",
-      "registered_at": "2011-01-12",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.fenieenergia.es",
   "website": "https://www.fenieenergia.es/es",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-403",
+        "status": "active",
+        "registered_at": "2011-01-12",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.fenieenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio",
@@ -42,10 +49,6 @@
       "note": "segments: menu 'Hogares' and 'Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 4
 }

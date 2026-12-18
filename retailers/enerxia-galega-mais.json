@@ -3,36 +3,43 @@
   "id": "enerxia-galega-mais",
   "name": "ENERXIA GALEGA MAIS SLU",
   "tax_id": "B27266279",
-  "census_entries": [
-    {
-      "code": "R2-543",
-      "status": "active",
-      "registered_at": "2014-11-25",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.enerxiagalegamais.es",
   "website": "https://maisenerxia.com/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://maisenerxia.com/luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://maisenerxia.com/luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-543",
+        "status": "active",
+        "registered_at": "2014-11-25",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.enerxiagalegamais.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://maisenerxia.com/luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://maisenerxia.com/luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://maisenerxia.com/luz/",
@@ -44,10 +51,6 @@
       "note": "segments: electricity tariffs; Empresas section."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 2
 }

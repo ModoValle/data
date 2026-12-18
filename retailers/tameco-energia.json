@@ -3,38 +3,41 @@
   "id": "tameco-energia",
   "name": "TAMECO ENERGIA, S.L.U. (EXTINGUIDA)",
   "tax_id": "B87205977",
-  "census_entries": [
-    {
-      "code": "R2-776",
-      "status": "deregistered",
-      "registered_at": "2019-10-25",
-      "deregistered_at": "2021-12-31"
-    }
-  ],
-  "census_website": "http://www.energiacometa.es",
   "website": null,
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-776",
+        "status": "deregistered",
+        "registered_at": "2019-10-25",
+        "deregistered_at": "2021-12-31"
+      }
+    ],
+    "census_website": "http://www.energiacometa.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

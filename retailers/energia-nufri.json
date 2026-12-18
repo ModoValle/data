@@ -3,35 +3,42 @@
   "id": "energia-nufri",
   "name": "ENERGIA NUFRI SL",
   "tax_id": "B25821356",
-  "census_entries": [
-    {
-      "code": "R2-676",
-      "status": "active",
-      "registered_at": "2017-06-21",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energianufri.com",
   "website": "https://www.energianufri.com/es",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://www.energianufri.com/es",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.energianufri.com/es",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-676",
+        "status": "active",
+        "registered_at": "2017-06-21",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energianufri.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.energianufri.com/es",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.energianufri.com/es"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.energianufri.com/es",
@@ -43,10 +50,6 @@
       "note": "segments: 'tarifas de luz para el hogar'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 1
 }

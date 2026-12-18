@@ -3,27 +3,34 @@
   "id": "comercialitzadora-electrica-d-albatarrec",
   "name": "COMERCIALITZADORA ELECTRICA D'ALBATARREC, S.L.U.",
   "tax_id": "B25813759",
-  "census_entries": [
-    {
-      "code": "R2-684",
-      "status": "active",
-      "registered_at": "2017-06-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
   "website": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-684",
+        "status": "active",
+        "registered_at": "2017-06-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://comercialitzadoraelectricaalbatarrec.eadministracio.cat/info.0",
@@ -35,10 +42,6 @@
       "note": "segments: electronic office with no commercial offer."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 7
 }

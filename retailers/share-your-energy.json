@@ -3,27 +3,34 @@
   "id": "share-your-energy",
   "name": "SHARE YOUR ENERGY, S.L.",
   "tax_id": "B02775799",
-  "census_entries": [
-    {
-      "code": "R2-919",
-      "status": "active",
-      "registered_at": "2022-01-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://shareyourenergy.es/",
   "website": "https://shareyourenergy.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://shareyourenergy.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-919",
+        "status": "active",
+        "registered_at": "2022-01-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://shareyourenergy.es/",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://shareyourenergy.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://shareyourenergy.es/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:26:17+01:00): http_403_default_hosting_page. HTTP 403 with the hosting provider's default page ('Default website / Sitio web por defecto ... Probably you are trying to access your website using a name which has not been configured'). TLS certificate not valid: wrong host: certificate CN=*.piensasolutions.com, does not cover shareyourenergy.es; the public page was read without certificate verification."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:26:17+01:00",
   "requests": 9
 }

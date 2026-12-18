@@ -3,29 +3,36 @@
   "id": "telefonica-soluciones-de-informatica-y-comunicaciones-de-espana",
   "name": "TELEFÓNICA SOLUCIONES DE INFORMÁTICA Y COMUNICACIONES DE ESPAÑA, S.A.U",
   "tax_id": "A78053147",
-  "census_entries": [
-    {
-      "code": "R2-524",
-      "status": "active",
-      "registered_at": "2014-06-27",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.movistar.es/grandes-empresas/soluciones/gestion-energetica-integral?",
   "website": "https://www.telefonicaempresas.es/grandes-empresas/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.telefonicaempresas.es/grandes-empresas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-524",
+        "status": "active",
+        "registered_at": "2014-06-27",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.movistar.es/grandes-empresas/soluciones/gestion-energetica-integral?",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.telefonicaempresas.es/grandes-empresas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.telefonicaempresas.es/grandes-empresas/",
@@ -37,10 +44,6 @@
       "note": "segments: large companies."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 1
 }

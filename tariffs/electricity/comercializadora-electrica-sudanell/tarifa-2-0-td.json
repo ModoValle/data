@@ -1,0 +1,96 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "comercializadora-electrica-sudanell",
+  "tariff_id": "tarifa-2-0-td",
+  "name": "Tarifa 2.0 TD",
+  "url": "https://electricasudanell.com/es/tarifas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": null,
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.373675,
+    "p2": 0.294703,
+    "p3": 0.265231
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.078001,
+    "p2": 0.009228
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'NOVIEMBRE 2026' | 'Potencia menor a 15kW'. Power: 'Precio Potencia' P1 0,078001 / P2 0,009228 EUR/kW/día, plus separate 'CARGOS' P1 0,011998 / P2 0,000772 EUR/kW/día (not added). The page shows a monthly 'Histórico' of P1/P2/P3 prices and 'EXCEDENTES' (NOVIEMBRE 2026: 0,167, unit not shown). Does not say whether taxes are included. Service area: 'dentro del término municipal de Sudanell'.",
+  "unusual": true,
+  "unusual_reason": "Doubtful data: prices are published under a month heading with a monthly history, but the pricing model is not stated; power charges listed separately.",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:46:12+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/pricing_type",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://electricasudanell.com/es/tarifas/",
+      "checked_at": "2026-12-16T15:46:12+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

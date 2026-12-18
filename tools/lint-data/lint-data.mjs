@@ -5,10 +5,13 @@
 //   - valid JSON, schema conformance (JSON Schema 2020-12), path/id consistency,
 //     canonical formatting, numeric fields that are numbers or null,
 //     no attribution to automated tools or assistants,
+//     no exact duplicate entries in evidence[],
 //     brand names unique within each retailer (trimmed, case-insensitive),
-//     a non-null tariff brand equal to one of the brands[].name values of its retailer.
-// Strict errors on every tariffs/ file and on every file added or modified
-// compared with the base revision:
+//     a non-null tariff brand equal to one of the brands[].name values of its retailer,
+//     electricity tariffs have a parent retailer with electricity !== null,
+//     gas tariffs have a parent retailer with gas !== null.
+// Strict errors on every tariffs/ file and on every retailers/ file whose checked_at
+// or prose findings were added or modified compared with the base revision:
 //   - checked_at not earlier than the latest evidence[].checked_at,
 //   - no internal research/process wording.
 // The same two rules only warn on untouched legacy retailers/ files.
@@ -123,6 +126,19 @@ function changedSince(root, baseRef) {
   return new Set(out.split("\n").filter(Boolean));
 }
 
+function readDocAtRef(root, baseRef, rel) {
+  try {
+    const raw = execFileSync("git", ["show", baseRef + ":" + rel], {
+      cwd: root,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    });
+    return JSON.parse(raw.replace(/^\uFEFF/, ""));
+  } catch {
+    return null;
+  }
+}
+
 function walkStrings(value, path, visit) {
   if (typeof value === "string") visit(value, path);
   else if (Array.isArray(value)) value.forEach((v, i) => walkStrings(v, path + "/" + i, visit));
@@ -132,7 +148,11 @@ function walkStrings(value, path, visit) {
 }
 
 function isUrlField(path, text) {
-  return /(^|\/)(url|website|prices_url|evidence_url|source_url|census_website)$/.test(path) || URL_ONLY.test(text);
+  return (
+    /(^|\/)(url|website|prices_url|electricity_prices_url|gas_prices_url|evidence_url|source_url|census_website)$/.test(
+      path,
+    ) || URL_ONLY.test(text)
+  );
 }
 
 /** Returns the process-wording labels found in the text fields of a document. */
@@ -186,11 +206,47 @@ export function checkCheckedAtOrder(doc) {
   return null;
 }
 
+function canonicalValue(value) {
+  if (Array.isArray(value)) return "[" + value.map(canonicalValue).join(",") + "]";
+  if (value && typeof value === "object") {
+    const keys = Object.keys(value).sort();
+    return "{" + keys.map((k) => JSON.stringify(k) + ":" + canonicalValue(value[k])).join(",") + "}";
+  }
+  return JSON.stringify(value);
+}
+
+/** Returns indices of exact duplicate entries in doc.evidence[] (canonical JSON equality). */
+export function findDuplicateEvidence(doc) {
+  if (!Array.isArray(doc?.evidence)) return [];
+  const seen = new Set();
+  const dups = [];
+  doc.evidence.forEach((entry, i) => {
+    const key = canonicalValue(entry);
+    if (seen.has(key)) dups.push(i);
+    else seen.add(key);
+  });
+  return dups;
+}
+
 function compileSchemas(root) {
   const ajv = new Ajv2020({ allErrors: true, strict: false });
   addFormats(ajv);
   const load = (name) => ajv.compile(JSON.parse(readFileSync(join(root, "schemas", name), "utf8")));
-  return { retailer: load("retailer.schema.json"), tariff: load("tariff.schema.json") };
+  return {
+    retailer: load("retailer.schema.json"),
+    electricityTariff: load("electricity-tariff.schema.json"),
+    gasTariff: load("gas-tariff.schema.json"),
+  };
+}
+
+function parseTariffPath(rel) {
+  const parts = rel.split("/");
+  if (parts[0] !== "tariffs" || parts.length !== 4) return null;
+  const energy = parts[1];
+  if (energy !== "electricity" && energy !== "gas") return null;
+  const retailerId = parts[2];
+  const tariffId = parts[3].replace(/\.json$/, "");
+  return { energy, retailerId, tariffId };
 }
 
 function checkPath(root, rel, doc) {
@@ -203,10 +259,13 @@ function checkPath(root, rel, doc) {
       errors.push("file name does not match id " + JSON.stringify(doc.id));
     }
   } else if (parts[0] === "tariffs") {
-    if (parts.length !== 3) errors.push("tariff files must be at tariffs/<retailer_id>/<tariff_id>.json");
-    else {
-      const retailerId = parts[1];
-      const tariffId = parts[2].replace(/\.json$/, "");
+    const parsed = parseTariffPath(rel);
+    if (!parsed) {
+      errors.push(
+        "tariff files must be at tariffs/electricity/<retailer_id>/<tariff_id>.json or tariffs/gas/<retailer_id>/<tariff_id>.json",
+      );
+    } else {
+      const { retailerId, tariffId } = parsed;
       if (doc && typeof doc === "object") {
         if (doc.retailer_id !== retailerId) {
           errors.push("folder name does not match retailer_id " + JSON.stringify(doc.retailer_id));
@@ -302,6 +361,44 @@ export function checkBrands(retailers, tariffs) {
   return errors;
 }
 
+/**
+ * Checks that every tariff's parent retailer has the matching energy block
+ * (electricity !== null for electricity tariffs, gas !== null for gas tariffs).
+ */
+export function checkTariffEnergyBlocks(retailers, tariffs) {
+  const errors = [];
+  const byId = new Map();
+  for (const { doc } of retailers) {
+    if (isObject(doc) && typeof doc.id === "string") byId.set(doc.id, doc);
+  }
+  for (const { rel, doc } of tariffs) {
+    const parsed = parseTariffPath(rel);
+    if (!parsed || !isObject(doc)) continue;
+    const parent = byId.get(parsed.retailerId);
+    if (!parent) continue; // Missing retailer file is already reported by checkPath.
+    if (!isObject(parent[parsed.energy])) {
+      errors.push(
+        rel +
+          ": retailer " +
+          JSON.stringify(parsed.retailerId) +
+          " has " +
+          parsed.energy +
+          ": null, so it cannot own a " +
+          parsed.energy +
+          " tariff",
+      );
+    }
+  }
+  return errors;
+}
+
+function processSignature(findings) {
+  return findings
+    .map((p) => p.label + ":" + p.text)
+    .sort()
+    .join("\n");
+}
+
 /** Lints the repository. Returns { errors, warnings, counts }. */
 export function lint(options) {
   const root = options.root;
@@ -314,13 +411,14 @@ export function lint(options) {
 
   const errors = [];
   const warnings = [];
-  const counts = { retailers: 0, tariffs: 0 };
+  const counts = { retailers: 0, tariffs: 0, electricityTariffs: 0, gasTariffs: 0 };
   const warnCounts = { checkedAt: new Set(), processText: new Set() };
   const docs = { retailers: [], tariffs: [] };
 
   for (const kind of ["retailers", "tariffs"]) {
     for (const file of listFiles(join(root, kind))) {
       const rel = relative(root, file).split(sep).join("/");
+      if (kind === "tariffs" && rel.endsWith("/.gitkeep")) continue;
       const error = (msg) => errors.push(rel + ": " + msg);
       if (!rel.endsWith(".json")) {
         error("unexpected non-JSON file under " + kind + "/");
@@ -344,17 +442,25 @@ export function lint(options) {
         error("formatting: not canonical (expected 2-space indentation and a trailing newline)");
       }
 
-      const validate = validators[kind === "retailers" ? "retailer" : "tariff"];
-      if (!validate(doc)) {
+      let validate = null;
+      if (kind === "retailers") {
+        validate = validators.retailer;
+      } else {
+        const parsed = parseTariffPath(rel);
+        if (parsed?.energy === "electricity") {
+          counts.electricityTariffs++;
+          validate = validators.electricityTariff;
+        } else if (parsed?.energy === "gas") {
+          counts.gasTariffs++;
+          validate = validators.gasTariff;
+        }
+      }
+
+      if (validate && !validate(doc)) {
         for (const e of validate.errors) {
           const where = e.instancePath || "/";
           if (e.keyword === "type" && ["number", "integer"].includes(e.params.type)) {
             error("numeric field " + where + " must be a number or null");
-          } else if (
-            e.keyword === "anyOf" ||
-            (e.keyword === "type" && Array.isArray(e.params?.type))
-          ) {
-            error("schema: " + where + " " + e.message);
           } else {
             error("schema: " + where + " " + e.message);
           }
@@ -364,27 +470,49 @@ export function lint(options) {
       for (const a of findAttribution(doc)) {
         error("attribution (" + a.label + ") at " + (a.path || "/"));
       }
+      for (const idx of findDuplicateEvidence(doc)) {
+        error("duplicate evidence entry at /evidence/" + idx);
+      }
 
-      // Rules that are strict for tariffs and changed files, warnings for legacy retailers.
-      const strict = options.strictAll || kind === "tariffs" || changed.has(rel);
-      const soft = (category, msg) => {
-        if (strict) error(msg);
+      // Rules that are strict for tariffs and newly introduced findings in changed retailers,
+      // and warnings for untouched legacy retailers (or unchanged legacy findings during a structural migration).
+      const isStrictBase = options.strictAll || kind === "tariffs";
+      const isChangedRetailer = !isStrictBase && changed.has(rel);
+      let baseDoc = undefined;
+      const getBaseDoc = () => {
+        if (baseDoc === undefined) {
+          baseDoc = options.baseRef ? readDocAtRef(root, options.baseRef, rel) : null;
+        }
+        return baseDoc;
+      };
+
+      const soft = (category, msg, unchangedFromBase) => {
+        if (isStrictBase || (isChangedRetailer && !unchangedFromBase)) error(msg);
         else {
           warnings.push(rel + ": " + msg);
           warnCounts[category].add(rel);
         }
       };
+
       const order = checkCheckedAtOrder(doc);
-      if (order) soft("checkedAt", order);
+      if (order) {
+        const prev = isChangedRetailer ? getBaseDoc() : null;
+        const unchanged = prev !== null && checkCheckedAtOrder(prev) === order;
+        soft("checkedAt", order, unchanged);
+      }
       const process = findProcessText(doc);
       const labels = [...new Set(process.map((p) => p.label))];
       if (process.length) {
+        const prev = isChangedRetailer ? getBaseDoc() : null;
+        const unchanged =
+          prev !== null && processSignature(findProcessText(prev)) === processSignature(process);
         const paths = [...new Set(process.map((p) => p.path || "/"))].join(", ");
-        soft("processText", "internal process text (" + labels.join(", ") + ") at " + paths);
+        soft("processText", "internal process text (" + labels.join(", ") + ") at " + paths, unchanged);
       }
     }
   }
   errors.push(...checkBrands(docs.retailers, docs.tariffs));
+  errors.push(...checkTariffEnergyBlocks(docs.retailers, docs.tariffs));
   return {
     errors,
     warnings,
@@ -405,8 +533,10 @@ function main() {
       " files (" +
       result.counts.retailers +
       " retailers, " +
-      result.counts.tariffs +
-      " tariffs).",
+      result.counts.electricityTariffs +
+      " electricity tariffs, " +
+      result.counts.gasTariffs +
+      " gas tariffs).",
   );
   console.log(
     "Warnings (untouched legacy retailers): " +

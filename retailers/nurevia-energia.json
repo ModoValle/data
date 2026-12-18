@@ -3,38 +3,52 @@
   "id": "nurevia-energia",
   "name": "NUREVIA ENERGÍA, S.L.U.",
   "tax_id": "B88697925",
-  "census_entries": [
+  "website": "https://nurevia.es/",
+  "brands": [
     {
-      "code": "R2-1168",
-      "status": "active",
-      "registered_at": "2026-09-10",
-      "deregistered_at": null
+      "name": "Contigo Energía",
+      "website": "https://contigoenergia.com/",
+      "electricity_prices_url": "https://contigoenergia.com/hogares/tarifas-luz/"
     }
   ],
-  "census_website": "www.nurevia.es",
-  "website": "https://nurevia.es/",
-  "scope": [
-    "P",
-    "SB",
-    "CE",
-    "ML",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://contigoenergia.com/hogares/tarifas-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://contigoenergia.com/hogares/tarifas-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "CE",
+      "ML",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1168",
+        "status": "active",
+        "registered_at": "2026-09-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.nurevia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://contigoenergia.com/hogares/tarifas-luz/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://contigoenergia.com/hogares/tarifas-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Sells to households under the brand Contigo Energía (contigoenergia.com). The supply contract general conditions (Ref. 20261201) name 'NUREVIA ENERGÍA, S.L.U. en adelante CONTIGO ENERGÍA, con CIF B88697925'. Since 1 December 2026 contigoenergia.com is no longer the corporate website of GESTERNOVA, S.A. Service area: each tariff page states 'Precios válidos para hogares y empresas con potencia menor o igual que 15 kW, en Península, Islas Baleares, Islas Canarias, Ceuta y Melilla, y con tarifa de acceso 2.0TD', while the legal notice says contracting is limited to residents of 'Península, Islas Baleares e Islas Canarias'.",
   "evidence": [
     {
       "url": "https://nurevia.es/",
@@ -62,17 +76,6 @@
       "note": "Household electricity tariffs with public prices, 'Impuestos indirectos no incluidos': 'Tarifa Fácil' 0,175000 €/kWh; 'Tarifa Mercado' and 'Tarifa Batería Virtual' indexed ('Coste mercado + 0,01 €/kWh'); 'Tarifa Horas' with three periods 0,347425 / 0,263615 / 0,219919 €/kWh. Power in €/kW día. Menu 'Hogares' and 'Empresas'; tariff pages say prices are valid for households and businesses with power up to 15 kW."
     }
   ],
-  "conditions": "Sells to households under the brand Contigo Energía (contigoenergia.com). The supply contract general conditions (Ref. 20261201) name 'NUREVIA ENERGÍA, S.L.U. en adelante CONTIGO ENERGÍA, con CIF B88697925'. Since 1 December 2026 contigoenergia.com is no longer the corporate website of GESTERNOVA, S.A. Service area: each tariff page states 'Precios válidos para hogares y empresas con potencia menor o igual que 15 kW, en Península, Islas Baleares, Islas Canarias, Ceuta y Melilla, y con tarifa de acceso 2.0TD', while the legal notice says contracting is limited to residents of 'Península, Islas Baleares e Islas Canarias'.",
   "checked_at": "2026-12-18T12:55:00+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "brands": [
-    {
-      "name": "Contigo Energía",
-      "website": "https://contigoenergia.com/",
-      "prices_url": "https://contigoenergia.com/hogares/tarifas-luz/"
-    }
-  ]
+  "requests": 2
 }

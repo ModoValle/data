@@ -3,38 +3,45 @@
   "id": "a-tu-lado-energia",
   "name": "HIDROELÉCTRICA EL CARMEN ENERGÍA, S.L",
   "tax_id": "B82773888",
-  "census_entries": [
-    {
-      "code": "R2-368",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.atuladoenergia.com/",
   "website": "https://atuladoenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "CE",
-    "ML",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://atuladoenergia.com/tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://atuladoenergia.com/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "CE",
+      "ML",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-368",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.atuladoenergia.com/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://atuladoenergia.com/tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://atuladoenergia.com/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://atuladoenergia.com/tarifas/",
@@ -50,10 +57,6 @@
       "note": "segments: 'PARA TU HOGAR', 'PARA TU EMPRESA'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

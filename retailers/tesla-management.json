@@ -3,32 +3,35 @@
   "id": "tesla-management",
   "name": "TESLA MANAGEMENT S.L.U.",
   "tax_id": "B52533106",
-  "census_entries": [
-    {
-      "code": "R2-664",
-      "status": "deregistered",
-      "registered_at": "2017-03-30",
-      "deregistered_at": "2021-07-17"
-    }
-  ],
-  "census_website": "www.teslacard.es",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-664",
+        "status": "deregistered",
+        "registered_at": "2017-03-30",
+        "deregistered_at": "2021-07-17"
+      }
+    ],
+    "census_website": "www.teslacard.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

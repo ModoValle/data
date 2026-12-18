@@ -3,27 +3,34 @@
   "id": "rdg-comercializadora",
   "name": "RDG COMERCIALIZADORA GALEGA DE ENERXÍA, S.A.U.",
   "tax_id": "A19439876",
-  "census_entries": [
-    {
-      "code": "R2-1066",
-      "status": "active",
-      "registered_at": "2025-01-23",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://rdgcomercializadora.gal/",
   "website": "https://rdgcomercializadora.gal/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://rdgcomercializadora.gal/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1066",
+        "status": "active",
+        "registered_at": "2025-01-23",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://rdgcomercializadora.gal/",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://rdgcomercializadora.gal/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Second review 2026-12-16.",
   "evidence": [
     {
       "url": "https://rdgcomercializadora.gal/",
@@ -39,10 +46,6 @@
       "note": "segments: could not find which type of customers it sells to."
     }
   ],
-  "conditions": "Second review 2026-12-16.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

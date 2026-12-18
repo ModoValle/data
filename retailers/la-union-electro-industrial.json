@@ -3,27 +3,34 @@
   "id": "la-union-electro-industrial",
   "name": "LA UNIÓN ELECTRO INDUSTRIAL, S.L.U",
   "tax_id": "B30001770",
-  "census_entries": [
-    {
-      "code": "R2-102",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.enercoop.es",
   "website": "https://www.enercoop.es",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.grupoenercoop.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-102",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.enercoop.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.grupoenercoop.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, further attempts on grupoenercoop.es (https/http, with and without www) with no response; web reader neither. Search found no alternative website.",
   "evidence": [
     {
       "url": "https://www.grupoenercoop.es/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:25:32+01:00): connection_reset_http2. https://www.enercoop.es redirects (301) to https://www.grupoenercoop.es/, which fails with 'curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)'."
     }
   ],
-  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, further attempts on grupoenercoop.es (https/http, with and without www) with no response; web reader neither. Search found no alternative website.",
   "checked_at": "2026-12-16T14:25:32+01:00",
-  "requests": 14,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 14
 }

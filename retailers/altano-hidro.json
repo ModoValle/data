@@ -3,30 +3,33 @@
   "id": "altano-hidro",
   "name": "ALTANO HIDRO, S.A.",
   "tax_id": "A82683434",
-  "census_entries": [
-    {
-      "code": "R2-154",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2017-02-27"
-    }
-  ],
-  "census_website": "www.navarrosic.com",
   "website": null,
-  "scope": [],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [],
+    "census_entries": [
+      {
+        "code": "R2-154",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2017-02-27"
+      }
+    ],
+    "census_website": "www.navarrosic.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

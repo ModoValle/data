@@ -3,40 +3,43 @@
   "id": "colabora-energia-argus",
   "name": "COLABORA ENERGIA ARGUS S.L.",
   "tax_id": "B88110341",
-  "census_entries": [
-    {
-      "code": "R2-759",
-      "status": "deregistered",
-      "registered_at": "2019-04-02",
-      "deregistered_at": "2026-04-14"
-    }
-  ],
-  "census_website": "www.colaboraenergia.com",
   "website": null,
-  "scope": [
-    "P",
-    "CE",
-    "FL",
-    "GC",
-    "HI",
-    "ML",
-    "PA",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "CE",
+      "FL",
+      "GC",
+      "HI",
+      "ML",
+      "PA",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-759",
+        "status": "deregistered",
+        "registered_at": "2019-04-02",
+        "deregistered_at": "2026-04-14"
+      }
+    ],
+    "census_website": "www.colaboraenergia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

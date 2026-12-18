@@ -3,27 +3,38 @@
   "id": "electrica-de-callosa-de-segura",
   "name": "ELÉCTRICA DE CALLOSA DE SEGURA COOP. V.L.",
   "tax_id": "F03013331",
-  "census_entries": [
-    {
-      "code": "R2-393",
-      "status": "active",
-      "registered_at": "2010-08-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "electricadecallosa.es",
   "website": "https://comercializacion.electricadecallosa.es/web/",
-  "scope": [
-    "V"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "V"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-393",
+        "status": "active",
+        "registered_at": "2010-08-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "electricadecallosa.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://comercializacion.electricadecallosa.es/web/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "Publishes different tariffs for members and for 'terceros no socios', so membership is not required."
+  },
+  "accepting_new_customers": null,
+  "conditions": "Indexed with its own fee published. The supply website is linked from the home page.",
   "evidence": [
     {
       "url": "https://comercializacion.electricadecallosa.es/web/tarifas/",
@@ -44,14 +55,6 @@
       "note": "segments: the website does not say which type of customer it sells to."
     }
   ],
-  "membership_required": {
-    "required": false,
-    "fee": null,
-    "notes": "Publishes different tariffs for members and for 'terceros no socios', so membership is not required."
-  },
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Indexed with its own fee published. The supply website is linked from the home page.",
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 5
 }

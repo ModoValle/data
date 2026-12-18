@@ -3,30 +3,33 @@
   "id": "atel-energia",
   "name": "ATEL ENERGÍA, S.A.",
   "tax_id": "A63952477",
-  "census_entries": [
-    {
-      "code": "R2-260",
-      "status": "deregistered",
-      "registered_at": "2006-02-27",
-      "deregistered_at": "2011-01-21"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [],
+    "census_entries": [
+      {
+        "code": "R2-260",
+        "status": "deregistered",
+        "registered_at": "2006-02-27",
+        "deregistered_at": "2011-01-21"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

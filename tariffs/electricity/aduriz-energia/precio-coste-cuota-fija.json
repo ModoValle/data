@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "aduriz-energia",
+  "tariff_id": "precio-coste-cuota-fija",
+  "name": "Precio coste + cuota fija",
+  "url": "https://adurizenergia.es/electricidad/tarifas/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 31.526906,
+    "p2": 0.90293
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 31.526906,
+        "p2": 0.90293
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "Shown Noviembre Punta 0,345714, Llano 0,265594, Valle 0,232229 €/kWh are 'Precios medios de referencia calculados sobre la cartera de clientes'; 'El precio en cada periodo se obtendrá mensualmente'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Shown Noviembre Punta 0,345714, Llano 0,265594, Valle 0,232229 €/kWh are 'Precios medios de referencia calculados sobre la cartera de clientes'; 'El precio en cada periodo se obtendrá mensualmente'.",
+      "source_url": "https://adurizenergia.es/electricidad/tarifas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": null,
+      "cost": null,
+      "expiry": "no expiry ('Los excedentes no se caducan')",
+      "conditions": "'si te sobra, puedes acumularlo para siguientes facturas'",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Power 'sin impuestos'. Fixed fee shown without taxes; with taxes 4,73 / 6,31 / 7,89 €/mes. Fixed fee depends on annual consumption: 3.72 (up to 5,000 kWh/year); 4.96 (5,000-10,000); 6.2 (over 10,000) EUR/month. Surplus: up to 100 EUR/MWh ('el precio de la energía excedentaria será de hasta 100€/Mwh'). Surplus cap wording: 'El resultado de la compensación no podrá ser negativo. Esta compensación se utilizará para reducir el término de energía hasta ser 0.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:40:24+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/price",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://adurizenergia.es/electricidad/tarifas/",
+      "checked_at": "2026-12-16T15:40:24+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

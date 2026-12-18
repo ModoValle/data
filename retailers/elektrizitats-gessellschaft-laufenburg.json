@@ -3,32 +3,35 @@
   "id": "elektrizitats-gessellschaft-laufenburg",
   "name": "ELEKTRIZITÄTS-GESSELLSCHAFT LAUFENBURG AG",
   "tax_id": "CH243039",
-  "census_entries": [
-    {
-      "code": "R2-305",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2018-10-31"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "INT FR"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "INT FR"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-305",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2018-10-31"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

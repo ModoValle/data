@@ -3,32 +3,35 @@
   "id": "electrica-salas-de-pallars",
   "name": "ELÈCTRICA SALÀS DE PALLARS, SLU",
   "tax_id": "B25672692",
-  "census_entries": [
-    {
-      "code": "R2-340",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2017-09-01"
-    }
-  ],
-  "census_website": "salas.ddl.net",
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-340",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2017-09-01"
+      }
+    ],
+    "census_website": "salas.ddl.net",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

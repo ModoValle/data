@@ -3,38 +3,41 @@
   "id": "neoelectra-energia",
   "name": "NEOELECTRA ENERGIA, S.L.U.",
   "tax_id": "B25512641",
-  "census_entries": [
-    {
-      "code": "R2-601",
-      "status": "deregistered",
-      "registered_at": "2015-09-28",
-      "deregistered_at": "2026-03-18"
-    }
-  ],
-  "census_website": "www.neoelectra.es/index.php/es/servicios/neoelectra-energia",
   "website": null,
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-601",
+        "status": "deregistered",
+        "registered_at": "2015-09-28",
+        "deregistered_at": "2026-03-18"
+      }
+    ],
+    "census_website": "www.neoelectra.es/index.php/es/servicios/neoelectra-energia",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

@@ -3,38 +3,47 @@
   "id": "bon-preu",
   "name": "BON PREU, SAU",
   "tax_id": "A08665838",
-  "census_entries": [
-    {
-      "code": "R2-796",
-      "status": "active",
-      "registered_at": "2020-03-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.bonpreuesclat.cat/ingadjement_en",
   "website": "https://www.bonpreuesclat.cat/energia",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "CE",
-    "ML",
-    "TG"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-796",
+        "status": "active",
+        "registered_at": "2020-03-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.bonpreuesclat.cat/ingadjement_en",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.bonpreuesclat.cat/ingadjement_en"
+  },
+  "gas": null,
+  "service_area": [
+    "la Península Ibèrica i a les Illes Balears"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.bonpreuesclat.cat/ingadjement_en",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.bonpreuesclat.cat/ingadjement_en",
@@ -59,12 +68,6 @@
       "note": "segments: 'cada llar o empresa'."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "la Península Ibèrica i a les Illes Balears"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 5
 }

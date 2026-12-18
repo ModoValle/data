@@ -3,32 +3,35 @@
   "id": "comercializadora-de-electricidad-eosun",
   "name": "COMERCIALIZADORA DE ELECTRICIDAD EOSUN, S.L.",
   "tax_id": "B88002027",
-  "census_entries": [
-    {
-      "code": "R2-715",
-      "status": "deregistered",
-      "registered_at": "2018-03-13",
-      "deregistered_at": "2019-06-23"
-    }
-  ],
-  "census_website": "www.eosun.es",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-715",
+        "status": "deregistered",
+        "registered_at": "2018-03-13",
+        "deregistered_at": "2019-06-23"
+      }
+    ],
+    "census_website": "www.eosun.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

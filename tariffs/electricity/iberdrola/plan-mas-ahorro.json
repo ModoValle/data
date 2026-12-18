@@ -1,0 +1,193 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "iberdrola",
+  "tariff_id": "plan-mas-ahorro",
+  "name": "Plan Más Ahorro",
+  "url": "https://www.iberdrola.es/luz/tarifas/plan-mas-ahorro",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.222111,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.112301,
+    "p2": 0.112301
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.222111,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.112301,
+        "p2": 0.112301
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Base price without discount ('Precio sin descuento (sin impuestos)'): 0.222111 EUR/kWh, stored as the primary price. Price with the 10% discount for the first 12 months ('Precio con 10% de descuento (primeros 12 meses) (sin impuestos)'): 0.199900 EUR/kWh. The discount grows by 5 percentage points every 12 months (10%, 15%, 20%, 25%) up to a maximum of 30% in the fifth year.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-mas-ahorro"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Stored prices apply to contracted power up to 10 kW, without taxes. For contracted power above 10 kW ('Potencias de más de 10 kW'), without taxes: energy 0.232111 EUR/kWh without discount, 0.208900 EUR/kWh with the 10% first-year discount; power P1 0.112301, P2 0.112301 EUR/kW day.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-mas-ahorro"
+    }
+  ],
+  "intro_offer": {
+    "months": 12,
+    "discount_percent": 10,
+    "energy_price_eur_kwh": {
+      "p1": 0.1999,
+      "p2": null,
+      "p3": null
+    },
+    "applies_to": "energy",
+    "conditions": "'10% de descuento durante 12 meses' on the energy term; the discount increases by 5 percentage points every 12 months, up to 30%."
+  },
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Progressive discount on the energy term",
+      "kind": "discount",
+      "mode": "included",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-10% energy in year 1, +5 percentage points every 12 months, up to -30% in year 5"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.iberdrola.es/luz/tarifas/plan-mas-ahorro",
+        "quote": "Te recompensamos con un 10% de descuento inicial, después un 15%, luego un 20%... ¡y así hasta un 30%!"
+      }
+    },
+    {
+      "name": "Additional 5% discount on the energy term with a home service",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-5% energy (first year)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "si contrata el servicio de Pack Iberdrola Hogar o Protección Eléctrica Hogar Plus y condicionado a tenerlo activo",
+      "evidence": {
+        "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE010051DTL",
+        "quote": "Podrá tener un descuento adicional de 5% sobre el término de energía durante el primer año"
+      }
+    },
+    {
+      "name": "Mi Iberdrola balance promotion",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "120 EUR of Mi Iberdrola balance"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Promotion terms not stated on the plan page",
+      "evidence": {
+        "url": "https://www.iberdrola.es/luz/tarifas/plan-mas-ahorro",
+        "quote": "¡Llévate 120€ de saldo Mi Iberdrola!"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Same energy price 24 hours a day. Price stable 5 years (annual update according to CPI, regulated charges and adjustment services). No lock-in ('Sin permanencia'). E-invoice ('factura electrónica') included, free of charge. Surplus compensation price not published: the plan page FAQ shows only the unfilled template 'XXX €/kWh', and the particular conditions refer to 'el precio publicado en la web del Plan'. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T10:45:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-mas-ahorro",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Precio de energía: Las 24 horas del día · Precio sin descuento (sin impuestos): 0.222111 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/intro_offer"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE010051DTL",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Descuento del 10% sobre el consumo de electricidad (energía activa) el primer año",
+      "fields": [
+        "/intro_offer",
+        "/extras",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/ibdmedia/docs/pysdocsvariado/cond_gen_es.pdf",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Condiciones Generales (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

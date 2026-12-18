@@ -3,27 +3,34 @@
   "id": "naturgy-clientes-empresas",
   "name": "NATURGY CLIENTES EMPRESAS, S.A.U.",
   "tax_id": "A08431090",
-  "census_entries": [
-    {
-      "code": "R2-142",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.naturgy.es",
   "website": "https://www.naturgy.es/hogar",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": "https://www.naturgy.es/empresas",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.naturgy.es/hogar",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-142",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.naturgy.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": "https://www.naturgy.es/empresas",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.naturgy.es/hogar"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "NATURGY CLIENTES EMPRESAS, S.A.U. (R2-142) is Naturgy's subsidiary for business and large clients. The household 2.0TD tariffs published on www.naturgy.es are offered by NATURGY CLIENTES, S.A.U. (naturgy), which the legal notice of the portal and the household tariff pages name, so they are recorded under naturgy and not under this entry.",
   "evidence": [
     {
       "url": "https://www.naturgy.es/legal/es/aviso_legal",
@@ -46,10 +53,6 @@
       "note": "Corporate notice naming 'NATURGY CLIENTES EMPRESAS, S.A.U.' (formerly Naturgy Iberia)."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "NATURGY CLIENTES EMPRESAS, S.A.U. (R2-142) is Naturgy's subsidiary for business and large clients. The household 2.0TD tariffs published on www.naturgy.es are offered by NATURGY CLIENTES, S.A.U. (naturgy), which the legal notice of the portal and the household tariff pages name, so they are recorded under naturgy and not under this entry.",
   "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 1
 }

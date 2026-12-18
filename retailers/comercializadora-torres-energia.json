@@ -3,30 +3,37 @@
   "id": "comercializadora-torres-energia",
   "name": "COMERCIALIZADORA TORRES ENERGIA, S.L.",
   "tax_id": "B25816745",
-  "census_entries": [
-    {
-      "code": "R2-647",
-      "status": "active",
-      "registered_at": "2017-02-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.torresenergia.cat",
   "website": "https://www.torresenergia.cat/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.torresenergia.cat/tramits/preus-de-tarifa/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.torresenergia.cat/assesorament-energetic/tarifes/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-647",
+        "status": "active",
+        "registered_at": "2017-02-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.torresenergia.cat",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.torresenergia.cat/tramits/preus-de-tarifa/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.torresenergia.cat/assesorament-energetic/tarifes/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.torresenergia.cat/assesorament-energetic/tarifes/",
@@ -46,10 +53,6 @@
       "note": "segments: domestic and industrial user."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 6
 }

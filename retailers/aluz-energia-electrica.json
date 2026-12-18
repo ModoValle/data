@@ -3,38 +3,45 @@
   "id": "aluz-energia-electrica",
   "name": "ALUZ ENERGIA ELECTRICA, S.L.",
   "tax_id": "B42747873",
-  "census_entries": [
-    {
-      "code": "R2-888",
-      "status": "active",
-      "registered_at": "2021-07-07",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.aluzenergia.com",
   "website": "https://aluzenergia.com/",
-  "scope": [
-    "P",
-    "CE",
-    "FL",
-    "GC",
-    "HI",
-    "ML",
-    "PA",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://aluzenergia.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "CE",
+      "FL",
+      "GC",
+      "HI",
+      "ML",
+      "PA",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-888",
+        "status": "active",
+        "registered_at": "2021-07-07",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.aluzenergia.com",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://aluzenergia.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://aluzenergia.com/",
@@ -50,10 +57,6 @@
       "note": "segments: 'Tarifas de luz hogar y negocio'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 3
 }

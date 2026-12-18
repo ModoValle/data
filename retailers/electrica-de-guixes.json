@@ -3,32 +3,35 @@
   "id": "electrica-de-guixes",
   "name": "ELÉCTRICA DE GUIXÉS, SL",
   "tax_id": "B25025164",
-  "census_entries": [
-    {
-      "code": "R2-431",
-      "status": "deregistered",
-      "registered_at": "2011-11-22",
-      "deregistered_at": "2015-11-30"
-    }
-  ],
-  "census_website": "www.electricaguixes.com/web",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-431",
+        "status": "deregistered",
+        "registered_at": "2011-11-22",
+        "deregistered_at": "2015-11-30"
+      }
+    ],
+    "census_website": "www.electricaguixes.com/web",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

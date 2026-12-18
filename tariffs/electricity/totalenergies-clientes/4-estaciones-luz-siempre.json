@@ -1,0 +1,204 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "totalenergies-clientes",
+  "tariff_id": "4-estaciones-luz-siempre",
+  "name": "4 Estaciones Luz Siempre",
+  "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.207826,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.092591,
+    "p2": 0.018676
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.207826,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.092591,
+        "p2": 0.018676
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Quarterly price with a single price 24 hours a day: 0.207826 EUR/kWh without taxes, 0.26432 EUR/kWh with taxes. 'Un único precio las 24h del día con un precio trimestal'. Prices valid for the current quarter ('* Precios válidos para este trimestre.').",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "The price card prints the power unit as '€/kWh día'; the price table in the specific conditions prints '€/kW día'. Stored unit: EUR/kW day.",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.07,
+      "includes_taxes": null
+    },
+    "cap": "energy_term",
+    "cap_text": "'La compensación está limitada por la energía consumida de la red.'",
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": "Surplus compensation page: 'El excedente que produzcas y no uses te lo compramos con un precio marcado por tu tipo de tarifa de luz contratada. La tarifa siempre luz el precio es de: 0,07 €/kWh'; FAQ: 'En el caso de TotalEnergies este es siempre de 0,07€/kWh.' Whether taxes are included in the surplus price is not stated.",
+    "evidence_url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes"
+  },
+  "extras": [
+    {
+      "name": "FACILITA Luz maintenance service",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 7.62,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "Optional maintenance service FACILITA Luz: 7.62 EUR/month without taxes (91.44 EUR/year), 5.71 EUR/month (68.58 EUR/year) with the 25% promotion for 25 months on the first contract. The tariff page says 'Aumenta tus descuentos un 2%' followed by 'en el consumo de gas'; a 2% discount on electricity consumption is not stated for this tariff."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/condiciones-especificas-4-estaciones-siempre",
+        "quote": "Descuento: 25% en el servicio FACILITA durante 25 meses en la primera contratación"
+      }
+    },
+    {
+      "name": "6% on gas consumption with electricity, gas and maintenance",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-6% gas"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Contrata ahora el Plan 4 Estaciones luz + gas + FACILITA y llévate un descuento en tu consumo de gas",
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre",
+        "quote": "Contrata ahora el Plan 4 Estaciones luz + gas + FACILITA"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Quarterly price with a single price 24 hours a day. No lock-in ('Sin compromiso de permanencia: ni penalización por cambio de compañía.'). Prices published without taxes ('Precio sin impuestos') alongside 'Precio con impuestos'; the price card has a 'Ver precios con impuestos' switch. The specific conditions describe the modality as 'precio anual revisable'. Regulated bono social financing cost not included in the prices: 'El precio fijado según la Orden TED/634/2026, de 17 de junio para la financiación del Bono Social a partir del 01/07/2026 es de 9,011295 euros/CUPS.'",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:15:00+01:00",
+  "not_published": [
+    "/fees",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/trimestrales-4-estaciones-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "0.207826 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-4-estaciones-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Potencia ≤ 10 kW 0.092591 0.018676",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-4-estaciones-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "* Precios válidos para este trimestre.",
+      "fields": [
+        "/price_notes",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-4-estaciones-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Sin compromiso de permanencia: ni penalización por cambio de compañía.",
+      "fields": [
+        "/lock_in",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-4-estaciones-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "Descuento: 25% en el servicio FACILITA durante 25 meses en la primera contratación",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-especificas-4-estaciones-siempre",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "es de 9,011295 euros/CUPS",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes",
+      "checked_at": "2026-12-18T11:15:00+01:00",
+      "quote": "En el caso de TotalEnergies este es siempre de 0,07€/kWh.",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    }
+  ]
+}

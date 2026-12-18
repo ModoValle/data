@@ -3,32 +3,35 @@
   "id": "nortedison-electric",
   "name": "NORTEDISON ELECTRIC S.L",
   "tax_id": "B95705489",
-  "census_entries": [
-    {
-      "code": "R2-489",
-      "status": "deregistered",
-      "registered_at": "2013-11-07",
-      "deregistered_at": "2016-05-08"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-489",
+        "status": "deregistered",
+        "registered_at": "2013-11-07",
+        "deregistered_at": "2016-05-08"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

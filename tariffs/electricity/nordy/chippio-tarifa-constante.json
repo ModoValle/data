@@ -1,0 +1,184 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "nordy",
+  "tariff_id": "chippio-tarifa-constante",
+  "brand": "Chippio",
+  "name": "Tarifa Constante",
+  "url": "https://chippio.es/tarifa-constante",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.149,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099,
+    "p2": 0.099
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.149,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099,
+        "p2": 0.099
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/taxes/prices_include_taxes",
+      "kind": "other",
+      "text": "Prices are shown without taxes by default; the switch 'Ver precios con impuestos' shows the prices with taxes: energy 0,1895 EUR/kWh and power 0,1259 EUR/kW/day (Peninsula).",
+      "source_url": "https://chippio.es/tarifas-de-luz"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The prices displayed on the page come from the retailer's own price list published within the page (without-taxes values, plus the Peninsula values with taxes); some older figures in the page before it loads are replaced by the current price-list values when the page loads. The stored values are the current price-list values without taxes.",
+      "source_url": "https://chippio.es/tarifas-de-luz"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": "Surpluses are paid at market price minus deviations: 'nosotros compraremos ese excedente a precio de mercado (menos desvíos)'. The contracting conditions use the formula 'MDI (Precios del Mercado Diario) menos DSV (Desvíos)'. Compensation is available to Chippio customers with self-consumption ('para usar nuestra funcionalidad de autoconsumo deberás ser cliente Chippio').",
+    "evidence_url": "https://chippio.es/autoconsumo-solar"
+  },
+  "extras": [
+    {
+      "name": "Energía Responsable",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 3.9,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "3,90€ al mes; VAT not stated"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://chippio.es/energia-responsable",
+        "quote": "Energía Responsable por 3,90€ al mes"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Same energy price 24 hours a day ('Un mismo precio las 24 horas'). No lock-in ('No tienes permanencia'). No monthly fee is stated for this tariff. Optional extras (e.g. 'Energía Responsable') are chosen separately.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:40:00+01:00",
+  "not_published": [
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://chippio.es/tarifas-de-luz",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Tarifa Constante El mismo precio de la energía todo el día Energía €/kWh Mismo precio las 24 h 24 horas 0,149 € /kWh Potencia kW/día Punta P1 0,099 € Valle P3 0,099 €",
+      "fields": [
+        "/name",
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://chippio.es/tarifa-constante",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "¿Tengo permanencia? No tienes permanencia, y tú decides qué extras te interesa añadir.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://chippio.es/condiciones-de-contratacion",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Chippio es una marca de Escandinava de Electricidad, S.L.U..",
+      "fields": [
+        "/brand",
+        "/retailer_id"
+      ]
+    },
+    {
+      "url": "https://chippio.es/autoconsumo-solar",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Pagamos tus excedentes a precio de mercado. ... nosotros compraremos ese excedente a precio de mercado (menos desvíos).",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/type"
+      ]
+    },
+    {
+      "url": "https://chippio.es/condiciones-de-contratacion",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "la compensación por los excedentes se calculará mediante la fórmula MDI (Precios del Mercado Diario) menos DSV (Desvíos).",
+      "fields": [
+        "/surplus_compensation/conditions"
+      ]
+    },
+    {
+      "url": "https://chippio.es/",
+      "checked_at": "2026-12-18T12:30:00+01:00",
+      "quote": "Ver precios con impuestos",
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://chippio.es/energia-responsable",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "Energía Responsable por 3,90€ al mes ... Se trata de un extra que puedes añadir tanto a la Tarifa Transparente como a la Tarifa Constante",
+      "fields": [
+        "/extras"
+      ]
+    }
+  ]
+}

@@ -3,38 +3,41 @@
   "id": "comercializadora-electrica-peninsular",
   "name": "COMERCIALIZADORA ELECTRICA PENINSULAR S.L.",
   "tax_id": "B67065441",
-  "census_entries": [
-    {
-      "code": "R2-738",
-      "status": "deregistered",
-      "registered_at": "2018-07-05",
-      "deregistered_at": "2025-08-05"
-    }
-  ],
-  "census_website": "cepenergia.es",
   "website": null,
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-738",
+        "status": "deregistered",
+        "registered_at": "2018-07-05",
+        "deregistered_at": "2025-08-05"
+      }
+    ],
+    "census_website": "cepenergia.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

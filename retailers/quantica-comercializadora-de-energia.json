@@ -3,37 +3,44 @@
   "id": "quantica-comercializadora-de-energia",
   "name": "QUANTICA COMERCIALIZADORA DE ENERGIA, S.L.",
   "tax_id": "B09615741",
-  "census_entries": [
-    {
-      "code": "R2-952",
-      "status": "active",
-      "registered_at": "2022-11-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.elyges.es",
   "website": "https://www.elyges.es/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.elyges.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-952",
+        "status": "active",
+        "registered_at": "2022-11-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.elyges.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.elyges.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.elyges.es/",
@@ -45,10 +52,6 @@
       "note": "segments: 'tu hogar o empresa'; 'Comunidades de propietarios'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 1
 }

@@ -3,38 +3,41 @@
   "id": "trade-universal-energy",
   "name": "TRADE UNIVERSAL ENERGY, S.A.",
   "tax_id": "A66531013",
-  "census_entries": [
-    {
-      "code": "R2-593",
-      "status": "deregistered",
-      "registered_at": "2015-08-06",
-      "deregistered_at": "2022-02-21"
-    }
-  ],
-  "census_website": "www.universal-energia.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-593",
+        "status": "deregistered",
+        "registered_at": "2015-08-06",
+        "deregistered_at": "2022-02-21"
+      }
+    ],
+    "census_website": "www.universal-energia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

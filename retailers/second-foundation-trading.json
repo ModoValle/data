@@ -3,27 +3,34 @@
   "id": "second-foundation-trading",
   "name": "SECOND FOUNDATION TRADING AG",
   "tax_id": "CHE-154481776MWST",
-  "census_entries": [
-    {
-      "code": "R2-1055",
-      "status": "active",
-      "registered_at": "2024-04-08",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://second-foundation.ch/",
   "website": "https://second-foundation.ch/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://second-foundation.ch/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1055",
+        "status": "active",
+        "registered_at": "2024-04-08",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://second-foundation.ch/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://second-foundation.ch/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Trader; no retail offer.",
   "evidence": [
     {
       "url": "https://second-foundation.ch/",
@@ -35,10 +42,6 @@
       "note": "segments: nothing found; commodity trading with no retail offer."
     }
   ],
-  "conditions": "Trader; no retail offer.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

@@ -3,35 +3,42 @@
   "id": "comercializadora-de-energia-directa",
   "name": "COMERCIALIZADORA DE ENERGIA DIRECTA SL",
   "tax_id": "B12965059",
-  "census_entries": [
-    {
-      "code": "R2-640",
-      "status": "active",
-      "registered_at": "2016-09-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.edirecta.es",
   "website": "https://www.edirecta.es",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.edirecta.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-640",
+        "status": "active",
+        "registered_at": "2016-09-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.edirecta.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.edirecta.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Comercializadora de Energia Directa (EDirecta, Grupo Renovae) presents itself as a B2B retailer acting as balance responsible party for other retailers and producers, and serving producers and large direct consumers. Household supply in the group is offered by Renovae Energy (renovae-consulting).",
   "evidence": [
     {
       "url": "https://www.edirecta.es/",
@@ -44,10 +51,6 @@
       "note": "The group menu links 'Edirecta' to the BRP page and 'Renovae Energy' to the electricity supply page 'Tarifas de luz para tu hogar y tu empresa', which belongs to Renovae's supply business (renovae-consulting)."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Comercializadora de Energia Directa (EDirecta, Grupo Renovae) presents itself as a B2B retailer acting as balance responsible party for other retailers and producers, and serving producers and large direct consumers. Household supply in the group is offered by Renovae Energy (renovae-consulting).",
   "checked_at": "2026-12-18T12:27:40+01:00",
   "requests": 8
 }

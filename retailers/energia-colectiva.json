@@ -3,77 +3,84 @@
   "id": "energia-colectiva",
   "name": "ENERGÍA COLECTIVA, S.L.",
   "tax_id": "B98670003",
-  "census_entries": [
-    {
-      "code": "R2-542",
-      "status": "active",
-      "registered_at": "2014-10-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.lucera.es",
   "website": "https://lucera.es/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
   "brands": [
     {
       "name": "Lucera",
       "website": "https://lucera.es/",
-      "prices_url": "https://lucera.es/tarifas-luz/precio-fijo"
+      "electricity_prices_url": "https://lucera.es/tarifas-luz/precio-fijo"
     },
     {
       "name": "Pepeenergy",
       "website": "https://www.pepeenergy.com/",
-      "prices_url": "https://www.pepeenergy.com/tarifas-luz"
+      "electricity_prices_url": "https://www.pepeenergy.com/tarifas-luz"
     },
     {
       "name": "Yoigo LUZ y GAS",
       "website": "https://www.yoigoluzygas.com/",
-      "prices_url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo"
+      "electricity_prices_url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo"
     },
     {
       "name": "MASMOVIL LUZ y GAS",
       "website": "https://www.masmovilluzygas.es/",
-      "prices_url": "https://www.masmovilluzygas.es/tarifas-luz"
+      "electricity_prices_url": "https://www.masmovilluzygas.es/tarifas-luz"
     },
     {
       "name": "Orange Energía",
       "website": "https://www.orangeenergia.es/",
-      "prices_url": "https://www.orangeenergia.es/tarifas-luz"
+      "electricity_prices_url": "https://www.orangeenergia.es/tarifas-luz"
     },
     {
       "name": "Jazztel LUZ y GAS",
       "website": "https://www.jazztelluzygas.com/",
-      "prices_url": "https://www.jazztelluzygas.com/tarifas-luz"
+      "electricity_prices_url": "https://www.jazztelluzygas.com/tarifas-luz"
     },
     {
       "name": "Euskaltel LUZ y GAS",
       "website": "https://euskaltelluzygas.com/",
-      "prices_url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel"
+      "electricity_prices_url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel"
     },
     {
       "name": "luz e gas R",
       "website": "https://luzegasr.gal/",
-      "prices_url": "https://luzegasr.gal/es/tarifas-luz-gas"
+      "electricity_prices_url": "https://luzegasr.gal/es/tarifas-luz-gas"
     }
   ],
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://lucera.es/tarifas-luz/precio-fijo",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-542",
+        "status": "active",
+        "registered_at": "2014-10-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.lucera.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://lucera.es/tarifas-luz/precio-fijo"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Brands Lucera, Pepeenergy, Yoigo LUZ y GAS, MASMOVIL LUZ y GAS, Orange Energía, Jazztel LUZ y GAS, Euskaltel LUZ y GAS and luz e gas R. Each brand's website states that its service is provided by Energía Colectiva, S.L., CIF B98670003.",
   "evidence": [
     {
       "url": "https://lucera.es/tarifas-luz/precio-fijo",
@@ -125,10 +132,6 @@
       "note": "luz e gas R is a brand of the same company: 'Servicio luz e gas R prestado por Energía Colectiva, S.L., comercializadora de electricidad y gas natural, con CIF B98670003'. Its particular conditions state: 'Energía Colectiva S.L. (en adelante R luz e gas o la COMERCIALIZADORA), NIF B.98.670.003'. Household tariff: 'Tarifa Estable de Luz'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Brands Lucera, Pepeenergy, Yoigo LUZ y GAS, MASMOVIL LUZ y GAS, Orange Energía, Jazztel LUZ y GAS, Euskaltel LUZ y GAS and luz e gas R. Each brand's website states that its service is provided by Energía Colectiva, S.L., CIF B98670003.",
   "checked_at": "2026-12-18T12:55:00+01:00",
   "requests": 3
 }

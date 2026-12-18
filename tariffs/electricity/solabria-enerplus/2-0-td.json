@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "solabria-enerplus",
+  "tariff_id": "2-0-td",
+  "name": "2.0 TD",
+  "url": "https://solabria.es/2-0td/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.336461,
+    "p2": 0.249342,
+    "p3": 0.203318
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "unknown",
+    "p1": 29.704413,
+    "p2": 2.725423
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.336461,
+        "p2": 0.249342,
+        "p3": 0.203318
+      },
+      "power_price": {
+        "unit": "unknown",
+        "p1": 29.704413,
+        "p2": 2.725423
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/power_price/unit",
+      "kind": "other",
+      "text": "Power price unit as published: \"EUR/kWh\"; stored as unknown, values not converted.",
+      "source_url": "https://solabria.es/2-0td/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.07126,
+      "includes_taxes": false
+    },
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Monedero Virtual",
+      "cost": null,
+      "expiry": "5 years from the date the balance was accumulated ('El saldo acumulado en el Monedero Virtual caduca a los 5 años')",
+      "conditions": "Stores the amount of uncompensated surplus; can be applied to any supply contracts of the same holder; applied at the end of the bill after taxes; minimum bill 0,01 EUR.",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Precio vigente' 'Válido desde 01/10/2026' 'Válido hasta 31/12/2026' | 'Tarifa ámbito doméstico / PYMES'. '* No incluye alquiler de contador, financiación del bono social, impuesto eléctrico ni IVA.' Current power table unit cell: '€/kWh'; history table header: 'Potencia (€ / kW–año)'. Next prices tab ('Próximos precios', 01/01/2027-31/03/2027): energy 0,406944 / 0,313266 / 0,257919 EUR/kWh, same power, surplus 0,086300 EUR/kWh. Breakdown includes 'Margen Solabria' 2,000000 for power. Surplus cap: the Monedero Virtual page refers to 'los autoconsumos acogidos a compensación simplificada' and says 'La modalidad de autoconsumo con compensación simplificada no permite lucrarse por la venta de excedentes.' Cooperative; the site has an 'Área cooperativista'. No household gas offer found on the pages.",
+  "unusual": true,
+  "unusual_reason": "doubtful power unit: current power table prints EUR/kWh, while the price history table prints EUR/kW-year; Power price unit as published (\"EUR/kWh\") is not a known power unit; stored as unknown",
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-16T15:59:10+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/lock_in/permanence",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost"
+  ],
+  "evidence": [
+    {
+      "url": "https://solabria.es/2-0td/",
+      "checked_at": "2026-12-16T15:59:10+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://solabria.es/monedero-virtual/",
+      "checked_at": "2026-12-16T15:59:10+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/expiry"
+      ]
+    }
+  ]
+}

@@ -3,31 +3,38 @@
   "id": "acenhol-energia-canarias",
   "name": "ACENHOL ENERGIA CANARIAS, S.L",
   "tax_id": "B13714035",
-  "census_entries": [
-    {
-      "code": "R2-1003",
-      "status": "active",
-      "registered_at": "2023-10-30",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.on510.es",
   "website": "https://www.on510.es",
-  "scope": [
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.on510.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1003",
+        "status": "active",
+        "registered_at": "2023-10-30",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.on510.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.on510.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, on510.es connects but does not respond (timeout) over http/https; web reader too. Still unreachable.",
   "evidence": [
     {
       "url": "https://www.on510.es/",
@@ -44,10 +51,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:21:35+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
-  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, on510.es connects but does not respond (timeout) over http/https; web reader too. Still unreachable.",
   "checked_at": "2026-12-16T14:21:35+01:00",
-  "requests": 14,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 14
 }

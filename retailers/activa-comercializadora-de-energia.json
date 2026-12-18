@@ -3,29 +3,38 @@
   "id": "activa-comercializadora-de-energia",
   "name": "ACTIVA COMERCIALIZADORA DE ENERGIA SL",
   "tax_id": "B40620742",
-  "census_entries": [
-    {
-      "code": "R2-785",
-      "status": "active",
-      "registered_at": "2019-12-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.activaenergia.es/",
   "website": "https://www.activaenergia.com/",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-785",
+        "status": "active",
+        "registered_at": "2019-12-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.activaenergia.es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.activaenergia.com/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.activaenergia.com/"
+  },
+  "gas": null,
+  "service_area": [
+    "la España peninsular"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://www.activaenergia.com/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.activaenergia.com/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.activaenergia.com/",
@@ -47,12 +56,6 @@
       "note": "Legal notice: the site is 'la página web accesible en la dirección URL https://www.activaenergia.com', owner 'ACTIVA COMERCIALIZADORA DE ENERGÍA SL', 'N.I.F.: B40620742', 'código R2-785'; same NIF and census code as the census entry. Evidence URLs previously on activaenergia.es, which redirects to activaenergia.com, now point to activaenergia.com."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "la España peninsular"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

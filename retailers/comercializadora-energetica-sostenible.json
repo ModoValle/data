@@ -3,29 +3,36 @@
   "id": "comercializadora-energetica-sostenible",
   "name": "COMERCIALIZADORA ENERGÉTICA SOSTENIBLE, S.A.U.",
   "tax_id": "A95978581",
-  "census_entries": [
-    {
-      "code": "R2-786",
-      "status": "active",
-      "registered_at": "2019-12-17",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.edpenergia.es",
   "website": "https://www.edpenergia.es/empresas/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.edpenergia.es/empresas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-786",
+        "status": "active",
+        "registered_at": "2019-12-17",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.edpenergia.es",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.edpenergia.es/empresas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.edpenergia.es/empresas/",
@@ -37,10 +44,6 @@
       "note": "segments: 'para su empresa'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

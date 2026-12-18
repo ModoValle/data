@@ -3,30 +3,37 @@
   "id": "quasar-energia",
   "name": "QUASAR ENERGÍA, S.L.",
   "tax_id": "B99514374",
-  "census_entries": [
-    {
-      "code": "R2-716",
-      "status": "active",
-      "registered_at": "2018-03-09",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.qener.es",
   "website": "https://www.qener.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.qener.es/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.qener.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-716",
+        "status": "active",
+        "registered_at": "2018-03-09",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.qener.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.qener.es/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.qener.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.qener.es/",
@@ -38,10 +45,6 @@
       "note": "segments: 'Tarifas Particulares / Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 1
 }

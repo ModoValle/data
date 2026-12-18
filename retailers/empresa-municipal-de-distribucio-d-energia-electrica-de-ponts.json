@@ -3,32 +3,35 @@
   "id": "empresa-municipal-de-distribucio-d-energia-electrica-de-ponts",
   "name": "EMPRESA MUNICIPAL DE DISTRIBUCIÓ D'ENERGIA ELÈCTRICA DE PONTS, SL",
   "tax_id": "B25428905",
-  "census_entries": [
-    {
-      "code": "R2-507",
-      "status": "deregistered",
-      "registered_at": "2014-02-28",
-      "deregistered_at": "2018-11-05"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "CAT"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "CAT"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-507",
+        "status": "deregistered",
+        "registered_at": "2014-02-28",
+        "deregistered_at": "2018-11-05"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

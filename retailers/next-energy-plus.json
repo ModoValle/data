@@ -3,36 +3,43 @@
   "id": "next-energy-plus",
   "name": "NEXT ENERGY PLUS, S.L.",
   "tax_id": "B19865534",
-  "census_entries": [
-    {
-      "code": "R2-1070",
-      "status": "active",
-      "registered_at": "2025-02-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.nextenergyplus.com",
   "website": "https://www.nextenergyplus.com/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "GC",
-    "HI",
-    "PA",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.nextenergyplus.com/",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.nextenergyplus.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "GC",
+      "HI",
+      "PA",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1070",
+        "status": "active",
+        "registered_at": "2025-02-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.nextenergyplus.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.nextenergyplus.com/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.nextenergyplus.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Indexed with its own management fee published.",
   "evidence": [
     {
       "url": "https://www.nextenergyplus.com/",
@@ -44,10 +51,6 @@
       "note": "segments: 'A precio de mercado o con un precio fijo, para hogares y negocios'."
     }
   ],
-  "conditions": "Indexed with its own management fee published.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 3,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 3
 }

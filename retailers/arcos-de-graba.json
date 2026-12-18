@@ -3,32 +3,35 @@
   "id": "arcos-de-graba",
   "name": "ARCOS DE GRABA, S.L.",
   "tax_id": "B78610532",
-  "census_entries": [
-    {
-      "code": "R2-045",
-      "status": "deregistered",
-      "registered_at": "2009-06-08",
-      "deregistered_at": "2018-05-02"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-045",
+        "status": "deregistered",
+        "registered_at": "2009-06-08",
+        "deregistered_at": "2018-05-02"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

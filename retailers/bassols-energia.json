@@ -3,35 +3,42 @@
   "id": "bassols-energia",
   "name": "BASSOLS ENERGIA COMERCIAL, S.L",
   "tax_id": "B17653213",
-  "census_entries": [
-    {
-      "code": "R2-005",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.bassolsenergia.com",
   "website": "https://bassolsenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://bassolsenergia.com/tarifes/",
-  "prices_format": "html",
-  "prices_include_taxes": true,
-  "evidence_url": "https://bassolsenergia.com/tarifes/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-005",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.bassolsenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://bassolsenergia.com/tarifes/",
+    "prices_format": "html",
+    "prices_include_taxes": true,
+    "evidence_url": "https://bassolsenergia.com/tarifes/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Website in Catalan. Prices are shown with the 'Preu amb impostos' selector. Tariffs for supplies of up to 15 kW.",
   "evidence": [
     {
       "url": "https://bassolsenergia.com/tarifes/",
@@ -47,10 +54,6 @@
       "note": "segments: 'Tarifes de llum per a llars'. Businesses/SMEs only appear under solar self-consumption ('solucions ... per particulars com per a negocis, pimes ... per connectar-les a l’energia solar'), not as supply."
     }
   ],
-  "conditions": "Website in Catalan. Prices are shown with the 'Preu amb impostos' selector. Tariffs for supplies of up to 15 kW.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

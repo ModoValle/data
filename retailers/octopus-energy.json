@@ -3,38 +3,45 @@
   "id": "octopus-energy",
   "name": "OCTOPUS ENERGY ESPAÑA, S.L.U.",
   "tax_id": "B40563082",
-  "census_entries": [
-    {
-      "code": "R2-760",
-      "status": "active",
-      "registered_at": "2019-04-29",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.octopusenergy.es",
   "website": "https://octopusenergy.es/",
-  "scope": [
-    "P",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "SB",
-    "CE",
-    "ML",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://octopusenergy.es/precios",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://octopusenergy.es/precios",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "SB",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-760",
+        "status": "active",
+        "registered_at": "2019-04-29",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.octopusenergy.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://octopusenergy.es/precios",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://octopusenergy.es/precios"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "The page has a 'Con impuestos' toggle that is off by default (default displayed prices exclude taxes). 1-year lock-in on Octopus Relax Dúo.",
   "evidence": [
     {
       "url": "https://octopusenergy.es/precios",
@@ -50,10 +57,6 @@
       "note": "segments: 'Tarifas de Luz: Ofertas para tu hogar'; menu 'Empresas | Tarifas de luz para empresas'."
     }
   ],
-  "conditions": "The page has a 'Con impuestos' toggle that is off by default (default displayed prices exclude taxes). 1-year lock-in on Octopus Relax Dúo.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

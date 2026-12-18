@@ -3,29 +3,36 @@
   "id": "baser",
   "name": "BASER COMERCIALIZADORA DE REFERENCIA, S.A.",
   "tax_id": "A74251836",
-  "census_entries": [
-    {
-      "code": "R2-284",
-      "status": "active",
-      "registered_at": "2011-05-16",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.basercor.es",
   "website": "https://www.basercor.es/es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.basercor.es/es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-284",
+        "status": "active",
+        "registered_at": "2011-05-16",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.basercor.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.basercor.es/es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Reference retailer: regulated PVPC, no prices of its own published.",
   "evidence": [
     {
       "url": "https://www.basercor.es/es/",
@@ -46,10 +53,6 @@
       "note": "Reference retailer (comercializadora de referencia) selling the regulated PVPC. Its PVPC page shows no amounts and links only to the general REE home page (https://www.ree.es/es), not to the public PVPC values page, so it stays no_public_prices. Borderline: the REE link could be read as an official link to the public values."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Reference retailer: regulated PVPC, no prices of its own published.",
   "checked_at": "2026-12-16T14:14:27+01:00",
   "requests": 2
 }

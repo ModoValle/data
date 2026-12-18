@@ -3,32 +3,39 @@
   "id": "endesa",
   "name": "ENDESA ENERGÍA S.A.U.",
   "tax_id": "A81948077",
-  "census_entries": [
-    {
-      "code": "R2-001",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.endesaclientes.com",
   "website": "https://www.endesa.com/",
-  "scope": [
-    "N",
-    "INTER AND"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses",
-    "communities"
-  ],
-  "prices_url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N",
+      "INTER AND"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-001",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.endesaclientes.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses",
+      "communities"
+    ],
+    "prices_url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Prices without taxes (*). The census website endesaclientes.com redirects to endesa.com.",
   "evidence": [
     {
       "url": "https://www.endesa.com/content/endesa-com/es/luz-y-gas/luz",
@@ -44,10 +51,6 @@
       "note": "segments: menu 'Hogares | Empresas y Autónomos' and 'Administradores de fincas | Comunidades de propietarios'."
     }
   ],
-  "conditions": "Prices without taxes (*). The census website endesaclientes.com redirects to endesa.com.",
   "checked_at": "2026-12-16T12:16:26+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "aracan-energia",
+  "tariff_id": "2-0tda",
+  "name": "2.0TDA",
+  "url": "https://aracanenergia.es/tarifas.php",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.370782,
+    "p2": 0.280573,
+    "p3": 0.240654
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 38.93043,
+    "p2": 12.697515
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.370782,
+        "p2": 0.280573,
+        "p3": 0.240654
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 38.93043,
+        "p2": 12.697515
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "'PRECIO FIJO'. Mainland ('Península') prices. Island ('Tarifas Insular', 'Potencias inferiores a 10 Kw.') prices: Punta 0,396822, Llano 0,305469, Valle 0,22328 €/kWh; same power prices.",
+      "source_url": "https://aracanenergia.es/tarifas.php"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Esta oferta no requiere la contratación de servicios adicionales.' 'Estos precios no incluyen descuentos, ni IVA, ni impuesto eléctrico, ni la financiación del bono social.' Lock-in from the fixed-price explanation page: 'Los contratos que se ofrecemos son de uno de duración, sin permanencia.' Indexed prices are published only for 3.0TDA and 6.1TDA, not for 2.0TD.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:42:13+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://aracanenergia.es/tarifas.php",
+      "checked_at": "2026-12-16T15:42:13+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://aracanenergia.es/tarifafija.php",
+      "checked_at": "2026-12-16T15:42:13+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

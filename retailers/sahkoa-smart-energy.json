@@ -3,37 +3,44 @@
   "id": "sahkoa-smart-energy",
   "name": "MET SERVICIOS ENERGETICOS, S.L.",
   "tax_id": "B75475038",
-  "census_entries": [
-    {
-      "code": "R2-1059",
-      "status": "active",
-      "registered_at": "2024-12-05",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "http://www.sahkoa.es/",
   "website": "https://www.sahkoa.es/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "CE",
-    "ML",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://es.met.com/es/about-us/about-our-company/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "CE",
+      "ML",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1059",
+        "status": "active",
+        "registered_at": "2024-12-05",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "http://www.sahkoa.es/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://es.met.com/es/about-us/about-our-company/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Formerly SAHKOA SMART ENERGY, S.L.; renamed MET SERVICIOS ENERGETICOS, S.L. (B75475038), part of MET Group. The census website sahkoa.es does not respond. MET Group's Spain company page describes MET SERVICIOS ENERGÉTICOS, S.L. as supplying electricity mainly to business and industrial customers.",
   "evidence": [
     {
       "url": "https://www.sahkoa.es/",
@@ -56,10 +63,6 @@
       "note": "Census 2026-12-18: company name changed from 'SAHKOA SMART ENERGY, S.L.' to 'MET SERVICIOS ENERGETICOS, S.L.'; NIF B75475038 and census website http://www.sahkoa.es/ unchanged."
     }
   ],
-  "conditions": "Formerly SAHKOA SMART ENERGY, S.L.; renamed MET SERVICIOS ENERGETICOS, S.L. (B75475038), part of MET Group. The census website sahkoa.es does not respond. MET Group's Spain company page describes MET SERVICIOS ENERGÉTICOS, S.L. as supplying electricity mainly to business and industrial customers.",
   "checked_at": "2026-12-18T12:27:40+01:00",
-  "requests": 11,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 11
 }

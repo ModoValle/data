@@ -3,30 +3,37 @@
   "id": "iner-energia",
   "name": "INER MADRID, S.L.",
   "tax_id": "B75883934",
-  "census_entries": [
-    {
-      "code": "R2-1095",
-      "status": "active",
-      "registered_at": "2025-06-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.inerenergia.es",
   "website": "https://inerenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://inerenergia.es/luz/hogar",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://inerenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1095",
+        "status": "active",
+        "registered_at": "2025-06-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.inerenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://inerenergia.es/luz/hogar",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://inerenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Reviewed 2026-12-16 with a headless browser: household electricity prices do appear when the website is rendered; changes from no_public_prices to yes.",
   "evidence": [
     {
       "url": "https://inerenergia.es/",
@@ -51,10 +58,6 @@
       "note": "Review with a headless browser (1 request): Tarifa 2.0 TD 'TRANQUILIDAD' energy 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Option 'Ver precios con impuestos y descuentos'. Same website as iner-energia-castilla-la-mancha (R2-459)."
     }
   ],
-  "conditions": "Reviewed 2026-12-16 with a headless browser: household electricity prices do appear when the website is rendered; changes from no_public_prices to yes.",
   "checked_at": "2026-12-16T12:58:32+01:00",
-  "requests": 8,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 8
 }

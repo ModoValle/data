@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "fenie-energia",
+  "tariff_id": "fijo-energetico-3p-2-0td",
+  "name": "Fijo Energético 3P 2.0TD",
+  "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-energetico-3p",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.224884,
+    "p2": 0.143616,
+    "p3": 0.117322
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.113699,
+    "p2": 0.113699
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.224884,
+        "p2": 0.143616,
+        "p3": 0.117322
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.113699,
+        "p2": 0.113699
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Feníe Energía Monedero Solar",
+      "cost": null,
+      "expiry": null,
+      "conditions": "'Acumula toda la energía que no compenses y deja tu factura a cero'",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Surplus valued 'a un precio fijo previamente estipulado con Feníe Energía, o bien ... indexados' (agreed per contract; no figure published).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:08:14+01:00",
+  "not_published": [
+    "/surplus_compensation/availability",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-energetico-3p",
+      "checked_at": "2026-12-16T15:08:14+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/solar",
+      "checked_at": "2026-12-16T15:08:14+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/offered",
+        "/surplus_compensation/cap",
+        "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/megavatio-30td",
+      "checked_at": "2026-12-16T15:08:14+01:00",
+      "quote": null,
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

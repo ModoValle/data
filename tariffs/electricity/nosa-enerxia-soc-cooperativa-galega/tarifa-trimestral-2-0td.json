@@ -1,0 +1,128 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "nosa-enerxia-soc-cooperativa-galega",
+  "tariff_id": "tarifa-trimestral-2-0td",
+  "name": "Tarifa trimestral 2.0TD",
+  "url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.334069,
+    "p2": 0.246375,
+    "p3": 0.199718
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 29.204413,
+    "p2": 2.225423
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.334069,
+        "p2": 0.246375,
+        "p3": 0.199718
+      },
+      "power_price": {
+        "unit": "eur_kw_year",
+        "p1": 29.204413,
+        "p2": 2.225423
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Prices for 1 October 2026 to 31 December 2026. Prices published for 1 January 2027 to 31 March 2027: P1 0,399785, P2 0,306117, P3 0,250859 €/kWh.",
+      "source_url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.0739,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Bolsillo Virtual",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "text": "free"
+      },
+      "expiry": "'El saldo del Bolsillo Virtual vence a los 5 años desde el mes en el que se acumuló el saldo.'",
+      "conditions": "Applies to all self-consumption supplies with simplified surplus compensation; one balance account per holder, usable on other supply points of the same holder.",
+      "availability": {
+        "mode": "included",
+        "cost_text": null,
+        "tariffs": null
+      }
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Del 1 de octubre de 2026 al 31 de diciembre de 2026 | 'Duración: un año'. 'Revisión de precios: Trimestralmente'. 'No incluye alquiler de contador, impuesto de electricidad, IVA, ni financiación del Bono Social.' Surplus compensation from 1 January 2027: 0,0865 €/kWh. Cooperative membership available.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-16T16:02:18+01:00",
+  "not_published": [
+    "/extras",
+    "/lock_in/permanence",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap"
+  ],
+  "evidence": [
+    {
+      "url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
+      "checked_at": "2026-12-16T16:02:18+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://nosaenerxia.gal/es/bolsillo-virtual/",
+      "checked_at": "2026-12-16T16:02:18+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/virtual_battery",
+        "/surplus_compensation/virtual_battery/cost",
+        "/surplus_compensation/virtual_battery/expiry"
+      ]
+    }
+  ]
+}

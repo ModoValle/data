@@ -3,27 +3,34 @@
   "id": "electrica-salas-de-pallars-comercialitzadora",
   "name": "ELECTRICA SALAS DE PALLARS COMERCIALITZADORA, S.L.",
   "tax_id": "B25818485",
-  "census_entries": [
-    {
-      "code": "R2-668",
-      "status": "active",
-      "registered_at": "2017-05-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
   "website": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-668",
+        "status": "active",
+        "registered_at": "2017-05-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:23:57+01:00): http_404. Census PDF URL redirects (301) to https://portals.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf, which returns HTTP 404. TLS certificate not valid: expired and self-signed: certificate CN=ebre (issuer CN=ebre), valid 2018-04-24 to 2019-04-24; the public page was read without certificate verification."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:23:57+01:00",
   "requests": 10
 }

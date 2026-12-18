@@ -3,27 +3,34 @@
   "id": "nortelectrica-energia",
   "name": "NORTELECTRICA ENERGIA SL",
   "tax_id": "B25829904",
-  "census_entries": [
-    {
-      "code": "R2-727",
-      "status": "active",
-      "registered_at": "2018-07-20",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.nortelectrica.com",
   "website": "https://www.nortelectrica.com",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.nortelectrica.com",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-727",
+        "status": "active",
+        "registered_at": "2018-07-20",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.nortelectrica.com",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.nortelectrica.com"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.nortelectrica.com",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:25:44+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:25:44+01:00",
   "requests": 12
 }

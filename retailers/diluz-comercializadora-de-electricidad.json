@@ -3,27 +3,34 @@
   "id": "diluz-comercializadora-de-electricidad",
   "name": "DILUZ COMERCIALIZADORA DE ELECTRICIDAD, S.L.",
   "tax_id": "B05272182",
-  "census_entries": [
-    {
-      "code": "R2-936",
-      "status": "active",
-      "registered_at": "2022-04-18",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://diluzenergia.es/",
   "website": "https://diluzenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://diluzenergia.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-936",
+        "status": "active",
+        "registered_at": "2022-04-18",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://diluzenergia.es/",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://diluzenergia.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://diluzenergia.es/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:23:14+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) TLS connect error: error:0A000438:SSL: tlsv1 alert internal error); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:23:14+01:00",
   "requests": 7
 }

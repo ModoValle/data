@@ -3,30 +3,37 @@
   "id": "corporacion-alimentaria-guissona",
   "name": "CORPORACIÓN ALIMENTARIA GUISSONA, S.A.",
   "tax_id": "A25445131",
-  "census_entries": [
-    {
-      "code": "R2-496",
-      "status": "active",
-      "registered_at": "2013-12-17",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "bonÀrea Energia",
   "website": "https://www.bonarea-energia.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.bonarea-energia.com/es/Electricitat/TarifaRelaxElectricitat",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.bonarea-energia.com/es/electricitat/tarifeselectricitat",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-496",
+        "status": "active",
+        "registered_at": "2013-12-17",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "bonÀrea Energia",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.bonarea-energia.com/es/Electricitat/TarifaRelaxElectricitat",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.bonarea-energia.com/es/electricitat/tarifeselectricitat"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.bonarea-energia.com/es/electricitat/tarifeselectricitat",
@@ -42,10 +49,6 @@
       "note": "segments: 'Tarifas Hogares'; tariffs for businesses."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:18:56+01:00",
   "requests": 4
 }

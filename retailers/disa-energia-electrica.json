@@ -3,30 +3,39 @@
   "id": "disa-energia-electrica",
   "name": "DISA ENERGIA ELECTRICA S.L.",
   "tax_id": "B76730324",
-  "census_entries": [
-    {
-      "code": "R2-681",
-      "status": "active",
-      "registered_at": "2017-07-28",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.disagrupo.es/electricidad/",
   "website": "https://www.disagrupo.es/electricidad/",
-  "scope": [
-    "N"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-681",
+        "status": "active",
+        "registered_at": "2017-07-28",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.disagrupo.es/electricidad/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.disagrupo.es/electricidad/tarifa-disa-alisios/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.disagrupo.es/electricidad/"
+  },
+  "gas": null,
+  "service_area": [
+    "Canarias"
   ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.disagrupo.es/electricidad/tarifa-disa-alisios/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.disagrupo.es/electricidad/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.disagrupo.es/electricidad/",
@@ -47,12 +56,6 @@
       "note": "segments: menu Hogares, Pymes, Gran empresa."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "Canarias"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 5
 }

@@ -3,30 +3,37 @@
   "id": "nosa-enerxia-soc-cooperativa-galega",
   "name": "NOSA ENERXIA SOC COOPERATIVA GALEGA",
   "tax_id": "F94090792",
-  "census_entries": [
-    {
-      "code": "R2-582",
-      "status": "active",
-      "registered_at": "2015-02-16",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.nosaenerxia.com/es",
   "website": "https://nosaenerxia.gal/es/tarifas/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.nosaenerxia.com/es",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-582",
+        "status": "active",
+        "registered_at": "2015-02-16",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.nosaenerxia.com/es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://nosaenerxia.gal/es/tarifa/tarifa-trimestral-de-200/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://www.nosaenerxia.com/es"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.nosaenerxia.com/es",
@@ -46,10 +53,6 @@
       "note": "segments: 'Hogar y negocios (Tarifa 2.0TD)'; Empresas 3.0TD."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 8
 }

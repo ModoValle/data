@@ -3,27 +3,34 @@
   "id": "boaenergetica-2000",
   "name": "BOAENERGETICA 2000, S.L.",
   "tax_id": "B44993350",
-  "census_entries": [
-    {
-      "code": "R2-983",
-      "status": "active",
-      "registered_at": "2024-02-15",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://ibericagreenenergy.es/",
   "website": "https://ibericagreenenergy.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://ibericagreenenergy.es/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-983",
+        "status": "active",
+        "registered_at": "2024-02-15",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://ibericagreenenergy.es/",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://ibericagreenenergy.es/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://ibericagreenenergy.es/",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:22:09+01:00): http_403_default_hosting_page. HTTP 403 with the hosting provider's default page ('Default website / Sitio web por defecto ... Probably you are trying to access your website using a name which has not been configured'). TLS certificate not valid: wrong host: certificate CN=*.piensasolutions.com, does not cover ibericagreenenergy.es; the public page was read without certificate verification."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:22:09+01:00",
   "requests": 9
 }

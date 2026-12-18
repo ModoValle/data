@@ -3,27 +3,34 @@
   "id": "tensina-de-energia-y-servicios",
   "name": "TENSINA DE ENERGÍA Y SERVICIOS, S.L.",
   "tax_id": "B22410716",
-  "census_entries": [
-    {
-      "code": "R2-691",
-      "status": "active",
-      "registered_at": "2017-08-31",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.tensinadeenergia.es",
   "website": "https://www.tensinadeenergia.es",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.tensinadeenergia.es",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-691",
+        "status": "active",
+        "registered_at": "2017-08-31",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.tensinadeenergia.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "website_down",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.tensinadeenergia.es"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.tensinadeenergia.es",
@@ -40,10 +47,6 @@
       "note": "Website check on 2026-12-16 (2026-12-16T14:27:11+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) TLS connect error: error:0A000126:SSL: unexpected eof while reading); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T14:27:11+01:00",
   "requests": 10
 }

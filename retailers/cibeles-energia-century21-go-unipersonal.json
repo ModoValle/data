@@ -3,38 +3,41 @@
   "id": "cibeles-energia-century21-go-unipersonal",
   "name": "CIBELES ENERGIA CENTURY21 GO, S.A. UNIPERSONAL",
   "tax_id": "A87102703",
-  "census_entries": [
-    {
-      "code": "R2-652",
-      "status": "deregistered",
-      "registered_at": "2017-02-13",
-      "deregistered_at": "2026-09-07"
-    }
-  ],
-  "census_website": "www.remica.es",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "GC",
-    "FL",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "GC",
+      "FL",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-652",
+        "status": "deregistered",
+        "registered_at": "2017-02-13",
+        "deregistered_at": "2026-09-07"
+      }
+    ],
+    "census_website": "www.remica.es",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

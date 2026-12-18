@@ -3,29 +3,36 @@
   "id": "engie-espana",
   "name": "ENGIE ESPAÑA, S.L",
   "tax_id": "B82508441",
-  "census_entries": [
-    {
-      "code": "R2-117",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "gdfsuez-globalenergy.com",
   "website": "https://engie.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://gdfsuez-globalenergy.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-117",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "gdfsuez-globalenergy.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://gdfsuez-globalenergy.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Real website engie.es (the census one is parked). Businesses only.",
   "evidence": [
     {
       "url": "https://gdfsuez-globalenergy.com/",
@@ -46,10 +53,6 @@
       "note": "Website found by search; checked against the legal name in its legal notice: the legal notice of engie.es says 'que pone a su disposición ENGIE ESPAÑA S.L.U.' without NIF; the census entry is ENGIE ESPAÑA, S.L (B82508441). The only difference is the abbreviated legal form (S.L.U. versus S.L.), which counts as a match."
     }
   ],
-  "conditions": "Real website engie.es (the census one is parked). Businesses only.",
   "checked_at": "2026-12-16T13:21:16+01:00",
-  "requests": 8,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 8
 }

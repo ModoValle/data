@@ -3,30 +3,39 @@
   "id": "electra-norte",
   "name": "ELECTRA NORTE ENERGÍA, S.A.",
   "tax_id": "A33531690",
-  "census_entries": [
-    {
-      "code": "R2-010",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.electra.es",
   "website": "https://www.electranorte.es/",
-  "scope": [
-    "P"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-010",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.electra.es",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.electranorte.es/comercializacion/"
+  },
+  "gas": null,
+  "service_area": [
+    "todo el territorio peninsular"
   ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.electranorte.es/comercializacion/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Sells to domestic customers but only gives a price on request.",
   "evidence": [
     {
       "url": "https://www.electranorte.es/comercializacion/",
@@ -43,12 +52,6 @@
       "note": "service_area: 'Electra Norte comercializa energía eléctrica a cualquier cliente doméstico o PYME que así lo desee en todo el territorio peninsular'."
     }
   ],
-  "conditions": "Sells to domestic customers but only gives a price on request.",
   "checked_at": "2026-12-16T14:01:36+01:00",
-  "requests": 4,
-  "membership_required": null,
-  "service_area": [
-    "todo el territorio peninsular"
-  ],
-  "accepting_new_customers": null
+  "requests": 4
 }

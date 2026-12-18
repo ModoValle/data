@@ -3,33 +3,36 @@
   "id": "captura-energia",
   "name": "CAPTURA ENERGIA",
   "tax_id": "B72725245",
-  "census_entries": [
-    {
-      "code": "R2-1081",
-      "status": "deregistered",
-      "registered_at": "2025-03-27",
-      "deregistered_at": "2026-09-01"
-    }
-  ],
-  "census_website": "https://capturaenergia.com/",
   "website": null,
-  "scope": [
-    "P",
-    "SB"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1081",
+        "status": "deregistered",
+        "registered_at": "2025-03-27",
+        "deregistered_at": "2026-09-01"
+      }
+    ],
+    "census_website": "https://capturaenergia.com/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

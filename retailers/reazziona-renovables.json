@@ -3,35 +3,42 @@
   "id": "reazziona-renovables",
   "name": "REAZZIONA RENOVABLES, S.L.",
   "tax_id": "B12985073",
-  "census_entries": [
-    {
-      "code": "R2-686",
-      "status": "active",
-      "registered_at": "2017-08-23",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://reazziona.es/",
   "website": "https://reazziona.es/",
-  "scope": [
-    "P",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://reazziona.es/luz/",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://reazziona.es/luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-686",
+        "status": "active",
+        "registered_at": "2017-08-23",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://reazziona.es/",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://reazziona.es/luz/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://reazziona.es/luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://reazziona.es/luz/",
@@ -43,10 +50,6 @@
       "note": "segments: 'para tu hogar'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:40:19+01:00",
   "requests": 3
 }

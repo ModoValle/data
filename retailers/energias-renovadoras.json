@@ -3,33 +3,42 @@
   "id": "energias-renovadoras",
   "name": "ENERGIAS RENOVADORAS, S.L.",
   "tax_id": "B16803959",
-  "census_entries": [
-    {
-      "code": "R2-908",
-      "status": "active",
-      "registered_at": "2021-12-13",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://claraenergia.com/",
   "website": "https://claraenergia.com/",
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "PA",
-    "HI",
-    "GC",
-    "TG"
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "PA",
+      "HI",
+      "GC",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-908",
+        "status": "active",
+        "registered_at": "2021-12-13",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://claraenergia.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://claraenergia.com/"
+  },
+  "gas": null,
+  "service_area": [
+    "España peninsular"
   ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://claraenergia.com/",
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://claraenergia.com/",
@@ -50,12 +59,6 @@
       "note": "segments: does not clearly say which type of customer it sells to."
     }
   ],
-  "membership_required": null,
-  "service_area": [
-    "España peninsular"
-  ],
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

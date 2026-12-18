@@ -1,0 +1,115 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "aldea-clientes",
+  "tariff_id": "dinamica-2-0td",
+  "name": "Dinámica 2.0TD",
+  "url": "https://www.aldeaenergy.com/tarifas",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.081382,
+    "p2": 0.007467
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "fixed fee",
+      "kind": "management_fee",
+      "amount": 0.1315,
+      "unit": "eur_day",
+      "includes_taxes": null,
+      "optional": null,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "'Tarifa a precio de mercado'; formula not published. Reference values 'Precio medio último mes' without taxes: average 0,2848 EUR/kWh ('Media ponderada de los precios medios del último mes según un consumo tipo: punta 25% · llano 25% · valle 50%'); P1 0,3552 / P2 0,2839 / P3 0,2501 EUR/kWh. With taxes: 0,3623; 0,4518 / 0,3611 / 0,3181."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Tarifa a precio de mercado'; formula not published. Reference values 'Precio medio último mes' without taxes: average 0,2848 EUR/kWh ('Media ponderada de los precios medios del último mes según un consumo tipo: punta 25% · llano 25% · valle 50%'); P1 0,3552 / P2 0,2839 / P3 0,2501 EUR/kWh. With taxes: 0,3623; 0,4518 / 0,3611 / 0,3181.",
+      "source_url": "https://www.aldeaenergy.com/tarifas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Labelled 'Hogares y Empresas'. 'Gestión' 0,1315 EUR/day (with taxes 0,1673). Power with taxes 0,103504 / 0,009497. Page has a 'Sin impuestos' / 'Con impuestos' selector; 'Impuesto eléctrico (5,11%) + IVA (21%) sobre el término de energía'. FAQ: 'Sin permanencia'. Figures are without taxes (first value of each pair).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:41:45+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/extras",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.aldeaenergy.com/tarifas",
+      "checked_at": "2026-12-16T15:41:45+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

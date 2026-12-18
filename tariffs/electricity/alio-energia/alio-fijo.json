@@ -1,0 +1,139 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "alio-energia",
+  "tariff_id": "alio-fijo",
+  "name": "Alio Fijo",
+  "url": "https://alioenergia.com/tarifas.html",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "unknown",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1102,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.1102,
+    "p2": 0.055
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/taxes/prices_include_taxes",
+      "kind": "other",
+      "text": "The tariffs page does not say whether the published prices include taxes. The pre-contractual information lists the electricity tax (5.1127%) and VAT (21%) among the bill concepts. The stored figures are the published ones and ex-tax values are not stored because the tax treatment is not stated.",
+      "source_url": "https://alioenergia.com/tarifas.html"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "none ('sin penalización ni carga alguna'); pre-contractual information: no permanence commitments unless a specific promotion sets them",
+      "source_url": "https://alioenergia.com/informacion-precontractual.html"
+    }
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "batería virtual",
+      "cost": null,
+      "expiry": null,
+      "conditions": "Surplus value is kept as a credit balance: whatever was left over in the previous bill is always subtracted from the next bill, so if surpluses exceed the bill amount the balance is discounted automatically from later bills ('siempre restamos de tu siguiente factura lo que sobró en la factura anterior'). Compensation price and cost of the service are not published.",
+      "availability": null
+    },
+    "conditions": "The FAQ describes a virtual battery for self-consumption surpluses; the surplus compensation price is not published.",
+    "evidence_url": "https://alioenergia.com/faq.html"
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed price 24 hours a day ('Precio fijo las 24h'). The tariffs page marks Alio Fijo as 'Temporalmente no disponible' and its button as 'No disponible', while the home page still shows a 'Contratar Alio Fijo' button. No lock-in ('Sin permanencia'). The tariffs page does not say whether the published prices include taxes. The pre-contractual information lists the electricity tax (5.1127%) and VAT (21%) among the bill concepts. The stored figures are the published ones and ex-tax values are not stored because the tax treatment is not stated.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:10:00+01:00",
+  "not_published": [
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/cost",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://alioenergia.com/tarifas.html",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Temporalmente no disponible Precio fijo las 24h Alio Fijo Sabes exactamente lo que pagas, siempre. Energía 0,1102 €/kWh Potencia Punta P1 0,1102 €/kW día Potencia Valle P2 0,0550 €/kW día No disponible",
+      "fields": [
+        "/name",
+        "/status",
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://alioenergia.com/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Alio Fijo Precios fijos las 24 horas Energía · 0,1102 €/kWh ... Potencia Punta (P1) 0,1102 €/kW, día Potencia Valle (P2) 0,0550 €/kW, día Contratar Alio Fijo",
+      "fields": [
+        "/status",
+        "/power_price/unit"
+      ]
+    },
+    {
+      "url": "https://alioenergia.com/informacion-precontractual.html",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "Impuestos: Impuesto Especial sobre la Electricidad (5,1127 %) e IVA (21 %), aplicados sobre los conceptos anteriores conforme a la normativa vigente.",
+      "fields": [
+        "/taxes",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://alioenergia.com/informacion-precontractual.html",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "No existe una duración mínima de las obligaciones del consumidor distinta de la indicada, ni compromisos de permanencia, salvo que una promoción concreta lo establezca y se te informe de ello expresamente antes de contratar.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://alioenergia.com/faq.html",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "quote": "¿Cómo funciona la batería virtual? La batería virtual te permite aprovechar al máximo los excedentes de tu instalación de autoconsumo (por ejemplo, placas solares). ... En Alio Energía lo hacemos sencillo: siempre restamos de tu siguiente factura lo que sobró en la factura anterior.",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}

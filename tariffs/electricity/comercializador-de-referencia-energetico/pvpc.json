@@ -1,0 +1,181 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "comercializador-de-referencia-energetico",
+  "tariff_id": "pvpc",
+  "name": "Precio Voluntario al Pequeño Consumidor (PVPC)",
+  "url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "PVPC",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: regulated | Regulated price (Precio Voluntario para el Pequeño Consumidor), 'un precio variable en cada hora del periodo de consumo, en función de los costes de energía en el mercado mayorista (OMIE)'. The page publishes no amounts of its own and refers to the official prices on the Red Eléctrica de España website."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Regulated hourly PVPC price. The page shows no amounts and says '¿Quieres conocer los precios actualizados? Consulta los precios oficiales en la web de Red Eléctrica de España.'",
+      "source_url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Bono social",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "regulated"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "vulnerable consumer per regulation; PVPC contract on the main residence ('Tenga contratada una potencia igual o inferior a 10 kW y esté acogido al Precio Voluntario al Pequeño Consumidor.')",
+      "evidence": {
+        "url": "https://www.corenergetico.es/bono-social",
+        "quote": "El Bono Social es un descuento que se aplica sobre el Precio Voluntario al Pequeño Consumidor, por lo que debes contratarlo previamente."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Reference retailer (COR). PVPC for homes and micro-enterprises with power up to 10 kW ('Tarifa regulada de electricidad para hogares o micro empresas con potencia de hasta 10 kW'); eligible consumers are individuals, owners' communities or micro-enterprises in low voltage with contracted power up to 10 kW. Online sign-up is a request form, after which the retailer contacts the customer. The general contract conditions refer the contract duration to the specific conditions and provide for renewal for annual periods.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:49:00+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/lock_in/permanence",
+    "/power_price/p1",
+    "/power_price/p2",
+    "/power_price/unit",
+    "/surplus_compensation",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/taxes/prices_include_taxes",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Precio Voluntario al Pequeño Consumidor (PVPC) Tarifa regulada de electricidad para hogares o micro empresas con potencia de hasta 10 kW.",
+      "fields": [
+        "/name",
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Consiste en facturar un precio variable en cada hora del periodo de consumo, en función de los costes de energía en el mercado mayorista (OMIE).",
+      "fields": [
+        "/pricing_type",
+        "/energy_periods",
+        "/indexed"
+      ]
+    },
+    {
+      "url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "¿Quieres conocer los precios actualizados? Consulta los precios oficiales en la web de Red Eléctrica de España.",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.corenergetico.es/luz/precio-voluntario-pequeno-consumidor",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Pueden optar al PVPC aquellos consumidores de baja tensión que tengan contratada una potencia inferior o igual a 10 kilovatios y que sean personas físicas, comunidades de propietarios o microempresas.",
+      "fields": [
+        "/access_tariff",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.corenergetico.es/contratacion-online",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Inicia aquí el proceso de contratación del modelo PVPC rellenando el formulario que verás a continuación, y una persona de nuestro equipo te contactará para finalizar la solicitud.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://media-pro.corenergetico.es/cor-app/public/2026-03/20230630-condiciones-contratacion-cor_compressed.pdf",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "3. DURACIÓN. La duración será por el periodo temporal establecido en las Condiciones Específicas. ... Una vez llegado su vencimiento se entenderá prorrogado por periodos anuales...",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.corenergetico.es/bono-social",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "El Bono Social es un descuento que se aplica sobre el Precio Voluntario al Pequeño Consumidor, por lo que debes contratarlo previamente.",
+      "fields": [
+        "/extras"
+      ]
+    }
+  ]
+}

@@ -3,37 +3,44 @@
   "id": "energreen-mobility",
   "name": "ENERGREEN MOBILITY S.L",
   "tax_id": "B88424445",
-  "census_entries": [
-    {
-      "code": "R2-1069",
-      "status": "active",
-      "registered_at": "2024-12-02",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.energreenmobi.com",
   "website": "https://www.energreenmobi.com/",
-  "scope": [
-    "P",
-    "CE",
-    "ML",
-    "FL",
-    "HI",
-    "GC",
-    "PA",
-    "SB",
-    "TG"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.energreenmobi.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "CE",
+      "ML",
+      "FL",
+      "HI",
+      "GC",
+      "PA",
+      "SB",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-1069",
+        "status": "active",
+        "registered_at": "2024-12-02",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.energreenmobi.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.energreenmobi.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Businesses only.",
   "evidence": [
     {
       "url": "https://www.energreenmobi.com/",
@@ -49,10 +56,6 @@
       "note": "segments: 'Gas y electricidad para empresas'."
     }
   ],
-  "conditions": "Businesses only.",
   "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 2,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 2
 }

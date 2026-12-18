@@ -3,30 +3,37 @@
   "id": "nexus-energia",
   "name": "NEXUS ENERGIA SA",
   "tax_id": "A62332580",
-  "census_entries": [
-    {
-      "code": "R2-161",
-      "status": "active",
-      "registered_at": null,
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.nexusenergia.com",
   "website": "https://www.nexusenergia.com/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-161",
+        "status": "active",
+        "registered_at": null,
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.nexusenergia.com",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.nexusenergia.com/hogar/tarifas-luz/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
@@ -38,10 +45,6 @@
       "note": "segments: menu 'Hogar | Pymes | Empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:41:49+01:00",
   "requests": 2
 }

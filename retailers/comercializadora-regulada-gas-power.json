@@ -3,29 +3,36 @@
   "id": "comercializadora-regulada-gas-power",
   "name": "COMERCIALIZADORA REGULADA, GAS & POWER, S.A.",
   "tax_id": "A65067332",
-  "census_entries": [
-    {
-      "code": "R2-356",
-      "status": "active",
-      "registered_at": "2009-10-20",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.comercializadoraregulada.es",
   "website": "https://www.comercializadoraregulada.es/regulada",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households"
-  ],
-  "prices_url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-356",
+        "status": "active",
+        "registered_at": "2009-10-20",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.comercializadoraregulada.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Reference retailer.",
   "evidence": [
     {
       "url": "https://www.comercializadoraregulada.es/regulada/luz/pvpc",
@@ -42,10 +49,6 @@
       "note": "Reference retailer (comercializadora de referencia, Naturgy group) selling the regulated PVPC. Its PVPC page does not show amounts of its own but says the prices can be checked daily on the REE website and links to the public PVPC page of ESIOS, REE's information system (https://www.esios.ree.es/es/pvpc). Treated like an indexed tariff with published values = yes."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "Reference retailer.",
   "checked_at": "2026-12-16T14:14:36+01:00",
   "requests": 2
 }

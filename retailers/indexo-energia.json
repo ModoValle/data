@@ -3,29 +3,36 @@
   "id": "indexo-energia",
   "name": "INDEXO ENERGIA SL",
   "tax_id": "B65993669",
-  "census_entries": [
-    {
-      "code": "R2-470",
-      "status": "active",
-      "registered_at": "2013-05-31",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.indexoenergia.com",
   "website": "https://indexoenergia.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://indexoenergia.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-470",
+        "status": "active",
+        "registered_at": "2013-05-31",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.indexoenergia.com",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://indexoenergia.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://indexoenergia.com/",
@@ -37,10 +44,6 @@
       "note": "segments: 'tu empresa', 'B2B'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T12:56:39+01:00",
   "requests": 2
 }

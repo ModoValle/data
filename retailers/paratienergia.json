@@ -3,30 +3,37 @@
   "id": "paratienergia",
   "name": "PARATIENERGÍA S.L.",
   "tax_id": "B04990727",
-  "census_entries": [
-    {
-      "code": "R2-943",
-      "status": "active",
-      "registered_at": "2022-09-01",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "https://www.paratienergia.com/",
   "website": "https://www.paratienergia.com/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "no_public_prices",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.paratienergia.com/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-943",
+        "status": "active",
+        "registered_at": "2022-09-01",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "https://www.paratienergia.com/",
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.paratienergia.com/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.paratienergia.com/",
@@ -42,10 +49,6 @@
       "note": "segments: 'tu negocio o vivienda'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

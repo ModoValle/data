@@ -3,32 +3,35 @@
   "id": "electrica-sudanell",
   "name": "ELECTRICA SUDANELL SL",
   "tax_id": "B25483967",
-  "census_entries": [
-    {
-      "code": "R2-336",
-      "status": "deregistered",
-      "registered_at": null,
-      "deregistered_at": "2017-08-03"
-    }
-  ],
-  "census_website": "sudanell.ddl.net",
   "website": null,
-  "scope": [
-    "N"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-336",
+        "status": "deregistered",
+        "registered_at": null,
+        "deregistered_at": "2017-08-03"
+      }
+    ],
+    "census_website": "sudanell.ddl.net",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

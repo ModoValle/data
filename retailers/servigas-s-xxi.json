@@ -3,32 +3,39 @@
   "id": "servigas-s-xxi",
   "name": "SERVIGAS S XXI SA",
   "tax_id": "A99262610",
-  "census_entries": [
-    {
-      "code": "R2-546",
-      "status": "active",
-      "registered_at": "2014-12-10",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.gashogar.info",
   "website": "https://visalia.es/comunidades/",
-  "scope": [
-    "P",
-    "SB",
-    "CE",
-    "ML"
-  ],
-  "status": "active",
-  "sells_to_households": "no",
-  "unclear_reason": null,
-  "segments": [
-    "communities"
-  ],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://visalia.es/comunidades/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P",
+      "SB",
+      "CE",
+      "ML"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-546",
+        "status": "active",
+        "registered_at": "2014-12-10",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.gashogar.info",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "communities"
+    ],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://visalia.es/comunidades/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "The census website www.gashogar.info leads to visalia.es/comunidades/, the Visalia section for communities of owners and property managers. The household electricity tariffs published on visalia.es are supplied by DOMÉSTICA GAS Y ELECTRICIDAD, S.L.U. (CIF B99340564) under the Visalia brand, so they are recorded under domestica-gas-y-electricidad and not under this entry.",
   "evidence": [
     {
       "url": "https://www.gashogar.info/",
@@ -46,10 +53,6 @@
       "note": "General conditions of the electricity and natural gas supply contract linked from visalia.es: the supplier is 'DOMÉSTICA GAS Y ELECTRICIDAD S.L.U., que operará bajo la marca comercial VISALIA', 'CIF B99340564'. SERVIGAS S XXI SA is not named."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": "The census website www.gashogar.info leads to visalia.es/comunidades/, the Visalia section for communities of owners and property managers. The household electricity tariffs published on visalia.es are supplied by DOMÉSTICA GAS Y ELECTRICIDAD, S.L.U. (CIF B99340564) under the Visalia brand, so they are recorded under domestica-gas-y-electricidad and not under this entry.",
   "checked_at": "2026-12-18T13:06:29+01:00",
   "requests": 3
 }

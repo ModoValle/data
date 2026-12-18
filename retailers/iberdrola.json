@@ -3,30 +3,37 @@
   "id": "iberdrola",
   "name": "IBERDROLA CLIENTES, S.A.U.",
   "tax_id": "A95758389",
-  "census_entries": [
-    {
-      "code": "R2-515",
-      "status": "active",
-      "registered_at": "2014-05-26",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.iberdrola.es",
   "website": "https://www.iberdrola.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.iberdrola.es/luz/tarifas",
-  "prices_format": "html",
-  "prices_include_taxes": "selectable",
-  "evidence_url": "https://www.iberdrola.es/luz/tarifas",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-515",
+        "status": "active",
+        "registered_at": "2014-05-26",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.iberdrola.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.iberdrola.es/luz/tarifas",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.iberdrola.es/luz/tarifas"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": "Prices shown without and with taxes ('Incluir impuestos' switch, off by default). Household tariffs are published on https://www.iberdrola.es/luz/tarifas.",
   "evidence": [
     {
       "url": "https://www.iberdrola.es/luz/tarifas",
@@ -47,10 +54,6 @@
       "note": "segments: home page 'La compañía energética líder para hogares'; /empresas 'Ofertas de luz, electricidad y gas para empresas'."
     }
   ],
-  "conditions": "Prices shown without and with taxes ('Incluir impuestos' switch, off by default). Household tariffs are published on https://www.iberdrola.es/luz/tarifas.",
   "checked_at": "2026-12-18T10:45:00+01:00",
-  "requests": 8,
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null
+  "requests": 8
 }

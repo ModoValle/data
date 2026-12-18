@@ -3,30 +3,37 @@
   "id": "helios-energia-inteligente",
   "name": "HELIOS ENERGÍA INTELIGENTE, S.L.",
   "tax_id": "B05299193",
-  "census_entries": [
-    {
-      "code": "R2-880",
-      "status": "active",
-      "registered_at": "2021-06-22",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.heliosenergia.es",
   "website": "https://heliosenergia.es/",
-  "scope": [
-    "P"
-  ],
-  "status": "active",
-  "sells_to_households": "yes",
-  "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://heliosenergia.es/tarifas/",
-  "prices_format": "html",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://heliosenergia.es/tarifas/",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-880",
+        "status": "active",
+        "registered_at": "2021-06-22",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.heliosenergia.es",
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://heliosenergia.es/tarifas/",
+    "prices_format": "html",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://heliosenergia.es/tarifas/"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://heliosenergia.es/tarifas/",
@@ -38,10 +45,6 @@
       "note": "segments: 'tanto para hogares como para empresas'."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:53:40+01:00",
   "requests": 2
 }

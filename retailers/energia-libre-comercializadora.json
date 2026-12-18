@@ -3,27 +3,34 @@
   "id": "energia-libre-comercializadora",
   "name": "ENERGÍA LIBRE COMERCIALIZADORA, S.L.",
   "tax_id": "B90137316",
-  "census_entries": [
-    {
-      "code": "R2-569",
-      "status": "active",
-      "registered_at": "2015-05-12",
-      "deregistered_at": null
-    }
-  ],
-  "census_website": "www.enerli.es",
   "website": "https://www.enerli.es/",
-  "scope": [
-    "N"
-  ],
-  "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "not_stated",
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
-  "evidence_url": "https://www.enerli.es/preguntas-frecuentes",
+  "electricity": {
+    "status": "active",
+    "scope": [
+      "N"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-569",
+        "status": "active",
+        "registered_at": "2015-05-12",
+        "deregistered_at": null
+      }
+    ],
+    "census_website": "www.enerli.es",
+    "sells_to_households": "unclear",
+    "unclear_reason": "not_stated",
+    "segments": [],
+    "prices_url": null,
+    "prices_format": "none",
+    "prices_include_taxes": "unknown",
+    "evidence_url": "https://www.enerli.es/preguntas-frecuentes"
+  },
+  "gas": null,
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
   "evidence": [
     {
       "url": "https://www.enerli.es/preguntas-frecuentes",
@@ -35,10 +42,6 @@
       "note": "segments: no customer information."
     }
   ],
-  "membership_required": null,
-  "service_area": null,
-  "accepting_new_customers": null,
-  "conditions": null,
   "checked_at": "2026-12-16T13:19:00+01:00",
   "requests": 2
 }

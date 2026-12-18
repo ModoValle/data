@@ -3,38 +3,41 @@
   "id": "vive-energia-electrica",
   "name": "VIVE ENERGIA ELÉCTRICA, S.A.",
   "tax_id": "A87705471",
-  "census_entries": [
-    {
-      "code": "R2-669",
-      "status": "deregistered",
-      "registered_at": "2017-05-12",
-      "deregistered_at": "2022-01-31"
-    }
-  ],
-  "census_website": "www.vive-energia.com",
   "website": null,
-  "scope": [
-    "P",
-    "SB",
-    "FL",
-    "GC",
-    "PA",
-    "HI",
-    "TG"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P",
+      "SB",
+      "FL",
+      "GC",
+      "PA",
+      "HI",
+      "TG"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-669",
+        "status": "deregistered",
+        "registered_at": "2017-05-12",
+        "deregistered_at": "2022-01-31"
+      }
+    ],
+    "census_website": "www.vive-energia.com",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

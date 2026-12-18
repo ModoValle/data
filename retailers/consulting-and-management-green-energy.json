@@ -3,32 +3,35 @@
   "id": "consulting-and-management-green-energy",
   "name": "CONSULTING AND MANAGEMENT GREEN ENERGY, S.L.",
   "tax_id": "B25545302",
-  "census_entries": [
-    {
-      "code": "R2-937",
-      "status": "deregistered",
-      "registered_at": "2022-06-16",
-      "deregistered_at": "2026-07-17"
-    }
-  ],
-  "census_website": "https://btcenergy.es/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-937",
+        "status": "deregistered",
+        "registered_at": "2022-06-16",
+        "deregistered_at": "2026-07-17"
+      }
+    ],
+    "census_website": "https://btcenergy.es/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

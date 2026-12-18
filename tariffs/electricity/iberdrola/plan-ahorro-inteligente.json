@@ -1,0 +1,189 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "iberdrola",
+  "tariff_id": "plan-ahorro-inteligente",
+  "name": "Plan Ahorro Inteligente",
+  "url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "own_bands",
+  "energy_price_eur_kwh": {
+    "p1": 0.305859,
+    "p2": 0.152929,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.112301,
+    "p2": 0.112301
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.305859,
+        "p2": 0.152929,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.112301,
+        "p2": 0.112301
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Two own bands labelled by the retailer as Periodo Punta (non-promoted hours, stored in p1) and Periodo Valle (promoted hours, stored in p2). The 8 highest-consumption hours of each day are selected automatically and billed at the promoted price; the promoted price applies to at most 70% of the energy billed in each billing period, and the remaining energy is billed at the non-promoted price. Base prices without discount ('Precio sin descuento (sin impuestos)') are stored: non-promoted 0.305859, promoted 0.152929 EUR/kWh. With the 15% discount for the first 24 months: non-promoted 0.259980, promoted 0.129990 EUR/kWh.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Stored prices apply to contracted power up to 10 kW, without taxes. For contracted power above 10 kW, without taxes: base non-promoted 0.315859, promoted 0.157929 EUR/kWh; with the 15% discount (first 24 months) non-promoted 0.268480, promoted 0.134240 EUR/kWh; power P1 0.112301, P2 0.112301 EUR/kW day.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente"
+    }
+  ],
+  "intro_offer": {
+    "months": 24,
+    "discount_percent": 15,
+    "energy_price_eur_kwh": {
+      "p1": 0.25998,
+      "p2": 0.12999,
+      "p3": null
+    },
+    "applies_to": "energy",
+    "conditions": "'15% de descuento durante 24 meses' on the energy term. p1 = non-promoted hours, p2 = promoted hours."
+  },
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.05,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente"
+  },
+  "extras": [
+    {
+      "name": "15% discount on the energy term for the first 24 months",
+      "kind": "discount",
+      "mode": "included",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-15% energy (first 24 months)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente",
+        "quote": "15% de descuento en el término de energía durante 2 años."
+      }
+    },
+    {
+      "name": "Additional 5% discount on the energy term with a home service",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-5% energy (first 2 years)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "si contrata esos 2 años el servicio de Pack Iberdrola Hogar o Protección Eléctrica Hogar Plus y condicionado a tenerlo activo",
+      "evidence": {
+        "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE000751DTL",
+        "quote": "Podrá tener un descuento adicional de 5% sobre el término de energía durante los primeros 2 años"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "The 8 hours of highest consumption each day get the promoted price automatically ('Selección automática de tus 8h de mayor consumo a un precio promocionado'), up to 70% of the energy per billing period. Smart meter required. Price stable 5 years; initial contract duration 60 months, renewing yearly. No lock-in ('Sin permanencia'). E-invoice ('factura electrónica') included, free of charge. Surplus compensation for self-consumers: 0.05 EUR/kWh without taxes. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
+  "unusual": true,
+  "unusual_reason": "promoted hours chosen dynamically each day (8 highest-consumption hours), capped at 70% of billed energy",
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T10:45:00+01:00",
+  "not_published": [
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Precio de energía: Periodo Punta · Precio sin descuento (sin impuestos): 0.305859 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/intro_offer"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "¿Cuál es el precio de compensación de excedentes con este plan? Se compensa a clientes autoconsumidores a 0,05 €/kWh (sin impuestos)",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE000751DTL",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "El Plan Ahorro Inteligente incluye las 8 horas con mayor consumo por día promocionadas y seleccionadas automáticamente.",
+      "fields": [
+        "/price_notes",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/ibdmedia/docs/pysdocsvariado/cond_gen_es.pdf",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Condiciones Generales (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

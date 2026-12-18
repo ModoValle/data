@@ -3,32 +3,35 @@
   "id": "comercializadora-energetica-castellana",
   "name": "COMERCIALIZADORA ENERGETICA CASTELLANA, S.L",
   "tax_id": "B13555586",
-  "census_entries": [
-    {
-      "code": "R2-487",
-      "status": "deregistered",
-      "registered_at": "2013-10-28",
-      "deregistered_at": "2015-05-30"
-    }
-  ],
-  "census_website": null,
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-487",
+        "status": "deregistered",
+        "registered_at": "2013-10-28",
+        "deregistered_at": "2015-05-30"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

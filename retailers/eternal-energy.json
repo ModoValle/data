@@ -3,32 +3,35 @@
   "id": "eternal-energy",
   "name": "ETERNAL ENERGY S.L.",
   "tax_id": "B90472028",
-  "census_entries": [
-    {
-      "code": "R2-814",
-      "status": "deregistered",
-      "registered_at": "2020-06-22",
-      "deregistered_at": "2024-05-29"
-    }
-  ],
-  "census_website": "http://eternalenergy.es/",
   "website": null,
-  "scope": [
-    "P"
-  ],
-  "status": "deregistered",
-  "sells_to_households": null,
-  "unclear_reason": null,
-  "segments": null,
-  "prices_url": null,
-  "prices_format": null,
-  "prices_include_taxes": null,
-  "evidence_url": null,
-  "evidence": [],
-  "membership_required": null,
+  "electricity": {
+    "status": "deregistered",
+    "scope": [
+      "P"
+    ],
+    "census_entries": [
+      {
+        "code": "R2-814",
+        "status": "deregistered",
+        "registered_at": "2020-06-22",
+        "deregistered_at": "2024-05-29"
+      }
+    ],
+    "census_website": "http://eternalenergy.es/",
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "gas": null,
   "service_area": null,
+  "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
+  "evidence": [],
   "checked_at": null,
   "requests": 0
 }

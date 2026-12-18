@@ -1,0 +1,153 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "enerxia-galega-mais",
+  "tariff_id": "mais-justa",
+  "name": "Máis Justa",
+  "url": "https://maisenerxia.com/luz/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": true,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: 0 EUR/kWh until 19/03/2027, then 0.02 EUR/kWh ('Coste de gestión') | 'Luz a coste de mercado'. Reference values: Punta (P1) 0,291, Llano (P2) 0,212, Valle (P3) 0,201 EUR/kWh; 'Precio de la energía orientativo según la media del último mes.'"
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Luz a coste de mercado'. Reference values: Punta (P1) 0,291, Llano (P2) 0,212, Valle (P3) 0,201 EUR/kWh; 'Precio de la energía orientativo según la media del último mes.'",
+      "source_url": "https://maisenerxia.com/luz/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "not_published",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": true,
+      "name": "Wallet",
+      "cost": null,
+      "expiry": null,
+      "conditions": "Stores uncompensated surplus in euros; can be applied to all supplies or a chosen one.",
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "20 EUR/MWh (0,02 EUR/kWh) on consumed energy",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0.02,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "0,02 EUR/kWh"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "se aplicará hasta el 19/03/2027",
+      "evidence": null
+    }
+  ],
+  "bundle": null,
+  "conditions": "Power: 'Precio de la potencia más barato del mercado (regulado por el BOE)'; published power figures 0,075903 / 0,001988 EUR/kW/día. 'Coste de gestión de 0 €/kWh este invierno (hasta el 19/03/2027). Después, coste de gestión de 0,02€/kWh.' Detail page: 'Precios antes de impuestos y otros cargos'; 'sin permanencia'. Labelled 'PROMO INVIERNO'.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-16T15:57:59+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/fees",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/price",
+    "/surplus_compensation/virtual_battery/availability",
+    "/surplus_compensation/virtual_battery/cost",
+    "/surplus_compensation/virtual_battery/expiry",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://maisenerxia.com/luz/",
+      "checked_at": "2026-12-16T15:57:59+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://maisenerxia.com/luz/mais-justa/",
+      "checked_at": "2026-12-16T15:57:59+01:00",
+      "quote": null,
+      "fields": [
+        "/taxes/prices_include_taxes",
+        "/extras",
+        "/indexed/margin_eur_kwh",
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://maisenerxia.com/autoconsumo/",
+      "checked_at": "2026-12-16T15:57:59+01:00",
+      "quote": null,
+      "fields": [
+        "/surplus_compensation/cap",
+        "/surplus_compensation/virtual_battery"
+      ]
+    }
+  ]
+}
