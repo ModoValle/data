@@ -17,39 +17,39 @@
     "N"
   ],
   "status": "active",
-  "sells_to_households": "yes",
+  "sells_to_households": "no",
   "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
-  "prices_format": "html",
-  "prices_include_taxes": "both",
-  "evidence_url": "https://www.esferaluz.es/",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.nexusenergia.com/hogar/esfera-luz/",
   "evidence": [
     {
-      "url": "https://www.esferaluz.es/",
-      "note": "The census website (esferaluz.es) does not respond (curl, browser and web reader)."
+      "url": "https://www.nexusenergia.com/hogar/esfera-luz/",
+      "checked_at": "2026-12-18T11:43:00+01:00",
+      "note": "'Esfera Luz ahora es Nexus Energía'. 'Esfera Luz, que pertenece al Grupo Nexus Energía, da un paso más allá y se unifica con la marca.' 'Decidimos que había que seguir adelante de forma unida, siendo todos Nexus.'"
     },
     {
       "url": "https://www.nexusenergia.com/legal/",
-      "note": "Website found by search: the legal notice of nexusenergia.com includes 'Denominación Social: THE YELLOW ENERGY, S.L.U. ... NIF: B-66.027.731', same NIF as the census (B66027731). 'Esfera Luz ahora es Nexus Energía'."
+      "checked_at": "2026-12-18T11:43:00+01:00",
+      "note": "Legal notice of nexusenergia.com: 'Denominación Social: NEXUS ENERGÍA, SA ... NIF: A-62.332.580' and 'Denominación Social: THE YELLOW ENERGY, S.L.U. ... NIF: B-66.027.731', followed by 'En adelante, ambas sociedades serán referidas como NEXUS ENERGÍA.' The NIF B-66.027.731 is the same as the census (B66027731)."
     },
     {
       "url": "https://www.nexusenergia.com/hogar/tarifas-luz/",
-      "note": "Household electricity tariffs: 'Precio energía PUNTA 0,2107 €/kWh con impuestos 0,2680€/kWh; LLANO 0,1129 €/kWh; VALLE 0,0828 €/kWh' (read with the web reader)."
+      "checked_at": "2026-12-18T11:43:00+01:00",
+      "note": "Household electricity tariffs of nexusenergia.com, 'Descubre nuestras tarifas de luz para tu hogar': 'Luz a precio de coste', 'Luz estable' and 'Luz eficiente'. These tariffs are recorded under NEXUS ENERGIA SA (nexus-energia, R2-161)."
     },
     {
-      "url": "https://www.esferaluz.es/",
-      "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menu 'Hogar | Pymes | Empresas | Productores'."
+      "url": "https://www.nexusenergia.com/hogar/ayuda/",
+      "checked_at": "2026-12-18T11:43:00+01:00",
+      "note": "Household help page, callback consent: 'Haciendo clic, acepto que NEXUS ENERGÍA, S.A. y THE YELLOW ENERGY, S.L.U me llamen para realizarme una oferta comercial.'"
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "conditions": "THE YELLOW ENERGY, S.L.U. (R2-473), formerly marketed as Esfera Luz (census website www.esferaluz.es), is a Grupo Nexus Energía company whose brand was unified under Nexus Energía ('Esfera Luz ahora es Nexus Energía'). The legal notice of nexusenergia.com lists both NEXUS ENERGÍA, SA (nexus-energia, R2-161) and THE YELLOW ENERGY, S.L.U. and states that both companies are referred to as NEXUS ENERGÍA ('En adelante, ambas sociedades serán referidas como NEXUS ENERGÍA'). The group's household electricity tariffs are published on https://www.nexusenergia.com/hogar/tarifas-luz/ and are recorded under nexus-energia, so they are not recorded again under this entry.",
+  "checked_at": "2026-12-18T11:43:00+01:00",
   "requests": 9
 }
