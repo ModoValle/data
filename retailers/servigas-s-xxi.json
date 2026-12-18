@@ -20,36 +20,36 @@
     "ML"
   ],
   "status": "active",
-  "sells_to_households": "yes",
+  "sells_to_households": "no",
   "unclear_reason": null,
   "segments": [
-    "households",
-    "businesses",
     "communities"
   ],
-  "prices_url": "https://visalia.es/luz/",
-  "prices_format": "html",
+  "prices_url": null,
+  "prices_format": "none",
   "prices_include_taxes": "unknown",
   "evidence_url": "https://visalia.es/comunidades/",
   "evidence": [
     {
-      "url": "https://visalia.es/comunidades/",
-      "note": "The census website (gashogar.info) redirects to visalia.es (redirect, not search)."
-    },
-    {
-      "url": "https://visalia.es/luz/",
-      "note": "'Solo para particulares. Precio Fijo 24 horas...'; 'Precios con impuestos': Luz fijo 24h 0,144757 €/kWh; Luz 3 Periodos Valle 0,142047 / Llano 0,170417 / Punta 0,260402 €/kWh; Coste + Cuota 4,95 €/mes."
+      "url": "https://www.gashogar.info/",
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "The census website www.gashogar.info leads to https://visalia.es/comunidades/."
     },
     {
       "url": "https://visalia.es/comunidades/",
-      "checked_at": "2026-12-16T13:18:56+01:00",
-      "note": "segments: menu 'Hogar | Empresas | Comunidades'."
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "Communities section: 'Luz y gas para tus comunidades'; addressed to property managers ('¿Eres administrador de fincas y buscas mejorar costes en tus comunidades de vecinos?'). No household electricity prices are published here."
+    },
+    {
+      "url": "https://visalia.es/wp-content/uploads/2025/11/CG-Electricidad-Gas_VISALIA_290525DCOMPDO126.pdf",
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "General conditions of the electricity and natural gas supply contract linked from visalia.es: the supplier is 'DOMÉSTICA GAS Y ELECTRICIDAD S.L.U., que operará bajo la marca comercial VISALIA', 'CIF B99340564'. SERVIGAS S XXI SA is not named."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T13:18:56+01:00",
+  "conditions": "The census website www.gashogar.info leads to visalia.es/comunidades/, the Visalia section for communities of owners and property managers. The household electricity tariffs published on visalia.es are supplied by DOMÉSTICA GAS Y ELECTRICIDAD, S.L.U. (CIF B99340564) under the Visalia brand, so they are recorded under domestica-gas-y-electricidad and not under this entry.",
+  "checked_at": "2026-12-18T13:06:29+01:00",
   "requests": 3
 }

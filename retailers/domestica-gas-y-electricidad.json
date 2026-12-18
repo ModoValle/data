@@ -32,22 +32,36 @@
   "evidence": [
     {
       "url": "https://visalia.es/",
-      "note": "The census website (domesticaenergia.es) redirects to visalia.es (redirect, not search). Menu 'Hogar | Empresas | Comunidades'."
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "The census website www.domesticaenergia.es leads to visalia.es, the commercial website of the Visalia brand. Menu 'Hogar | Empresas | Comunidades'."
+    },
+    {
+      "url": "https://visalia.es/condiciones-generales/",
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "Links the general conditions of the electricity and natural gas supply contract (CG-Electricidad-Gas_VISALIA_290525DCOMPDO126.pdf)."
+    },
+    {
+      "url": "https://visalia.es/wp-content/uploads/2025/11/CG-Electricidad-Gas_VISALIA_290525DCOMPDO126.pdf",
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "General conditions of the electricity and natural gas supply contract: 'El objeto del presente Contrato es el suministro de energía eléctrica y gas natural por DOMÉSTICA GAS Y ELECTRICIDAD S.L.U., que operará bajo la marca comercial VISALIA'. Page footer: 'DOMÉSTICA GAS Y ELECTRICIDAD, S.L.U. ... CIF B99340564', the same NIF as this census entry."
     },
     {
       "url": "https://visalia.es/luz/",
-      "note": "Same tariffs as Visalia: 'Solo para particulares'; Luz fijo 24h 0,144757 €/kWh; Luz 3 Periodos ('Precios con impuestos')."
-    },
-    {
-      "url": "https://visalia.es/",
-      "checked_at": "2026-12-16T13:19:00+01:00",
-      "note": "segments: menu 'Hogar | Empresas | Comunidades'."
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "note": "Household electricity tariffs under the Visalia brand: 'Solo para particulares'; 'Luz fijo 24h', 'Luz Coste + Cuota', 'Luz 3 Periodos'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T13:19:00+01:00",
-  "requests": 2
+  "conditions": "DOMESTICA GAS Y ELECTRICIDAD SLU supplies electricity and gas under the commercial brand Visalia (visalia.es). The Visalia household electricity tariffs are recorded under this entry.",
+  "checked_at": "2026-12-18T13:06:29+01:00",
+  "requests": 2,
+  "brands": [
+    {
+      "name": "Visalia",
+      "website": "https://visalia.es/",
+      "prices_url": "https://visalia.es/luz/"
+    }
+  ]
 }
