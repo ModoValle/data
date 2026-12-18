@@ -1,0 +1,167 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "repsol-luz-y-gas",
+  "tariff_id": "tarifa-ahorro-potencia",
+  "name": "Tarifa Ahorro Potencia",
+  "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.2199,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.084431,
+    "p2": 0.001987
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.2199,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.084431,
+        "p2": 0.001987
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Stored energy price is the standalone price without the optional Asistente 24h service: 0.219900 EUR/kWh ('No incluye asistente'). With the optional Asistente 24h (4.99 EUR/month, first 2 months free) the energy price is 0.209900 EUR/kWh. Power is the same in both options.",
+      "source_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "Asistente 24h",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 4.99,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "Optional maintenance service, 4.99 EUR/month, first 2 months free; with it the energy price is 0.209900 EUR/kWh; sign-up Waylet balance 60 EUR instead of 40 EUR."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/",
+        "quote": "Asistente 24h 4,99 €/mes 2 meses gratis"
+      }
+    },
+    {
+      "name": "Waylet sign-up balance",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service; paid in four quarterly 25% instalments at 3, 6, 9 and 12 months; sign-ups until 10 January 2027."
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Promoción válida para contrataciones hasta el 10 de enero de 2027",
+      "evidence": {
+        "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/eess/bbnn/promo-duplica-saldo-verano-2026.pdf",
+        "quote": "Promoción válida para contrataciones hasta el 10 de enero de 2027."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Same energy price 24 hours a day, with a lower fixed power term ('Precio del termino fijo muy competitivo'). Only for supply points located in 'la Península Ibérica o Baleares'. No lock-in ('Sin permanencia'). The stored price is the standalone price without Asistente 24h. Sign-up promotion valid until 10 January 2027 ('Promoción válida para contrataciones hasta el 10 de enero de 2027'): 40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service; paid in four quarterly 25% instalments at 3, 6, 9 and 12 months. Regulated SNOEE cost billed on a separate line: '0,00239 €/kWh'. The bono social financing cost is not stated on this page. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:00:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "24 horas 0,219900 €/kWh · Hora punta 0,084431 €/kW/día · Hora valle 0,001987 €/kW/día · No incluye asistente",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Los productos aquí indicados, así como sus precios, son solo aplicables a aquellos clientes cuyo punto de suministro se encuentre situado en la Península Ibérica o Baleares.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Sin Permanencia. Quédate el tiempo que quieras. Sin penalizaciones.",
+      "fields": [
+        "/lock_in"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/hogar/luz-y-gas/documentos/condiciones_generales_contrato_suministro_energia.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

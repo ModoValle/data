@@ -1,0 +1,215 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "repsol-luz-y-gas",
+  "tariff_id": "tarifa-bateria-virtual",
+  "name": "Tarifa Batería Virtual",
+  "url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.1799,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.099726,
+    "p2": 0.099726
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.1799,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.099726,
+        "p2": 0.099726
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "Batería Virtual",
+      "kind": "service_fee",
+      "amount": 1.99,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Monthly fee of the virtual battery service included in this tariff ('Cuota mensual')."
+    }
+  ],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Stored energy price is the standalone price without the optional Asistente 24h Plus service: 0.179900 EUR/kWh ('No incluye asistente'). With the optional Asistente 24h Plus (6.99 EUR/month, first 2 months free) the energy price is 0.169900 EUR/kWh. Power is the same in both options.",
+      "source_url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Virtual battery monthly fee: 'Precio batería virtual · Cuota mensual 1,990000 €/mes'.",
+      "source_url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.06,
+      "includes_taxes": false
+    },
+    "cap": "bill",
+    "cap_text": "podrás llegar a reducir tus facturas de luz y gas hasta 0 €",
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": true,
+      "name": "Batería Virtual de Repsol",
+      "cost": {
+        "amount": 1.99,
+        "unit": "eur_month",
+        "text": "Cuota mensual 1,990000 €/mes"
+      },
+      "expiry": "never ('Sin caducidad: el saldo acumulado no caduca')",
+      "conditions": "Surplus is stored as balance in the virtual battery, with no expiry and no limit, and can be shared among the customer's Repsol electricity and gas contracts, including a second home. Requires a self-consumption installation or one in progress.",
+      "availability": {
+        "mode": "included",
+        "cost_text": "1,990000 €/mes",
+        "tariffs": null
+      }
+    },
+    "conditions": "Surplus is valued at 0.060000 EUR/kWh into the virtual battery balance. The surplus compensation price for the purposes of RD 244/2019 is 0 EUR/kWh ('el precio de compensación de excedentes a efectos del RD 244/2019 es 0 €/kWh').",
+    "evidence_url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/"
+  },
+  "extras": [
+    {
+      "name": "Asistente 24h Plus",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 6.99,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "Optional maintenance service, 6.99 EUR/month, first 2 months free; with it the energy price is 0.169900 EUR/kWh; sign-up Waylet balance 60 EUR instead of 40 EUR."
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/",
+        "quote": "Asistente 24h Plus 6,99 €/mes 2 meses gratis"
+      }
+    },
+    {
+      "name": "Waylet sign-up balance",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service; paid in four quarterly 25% instalments at 3, 6, 9 and 12 months; sign-ups until 10 January 2027."
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Promoción válida para contrataciones hasta el 10 de enero de 2027",
+      "evidence": {
+        "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/eess/bbnn/promo-duplica-saldo-verano-2026.pdf",
+        "quote": "Promoción válida para contrataciones hasta el 10 de enero de 2027."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Solar tariff with a fixed energy price 24 hours a day and Repsol's virtual battery. The stored price is the standalone price without Asistente 24h Plus. Virtual battery fee 1.99 EUR/month. Surplus is valued at 0.06 EUR/kWh and stored as virtual battery balance without expiry, usable on Repsol electricity and gas bills down to 0 EUR; the compensation price under RD 244/2019 is 0 EUR/kWh. Requires a self-consumption installation or one in progress. No lock-in ('Sin permanencia'). Sign-up promotion valid until 10 January 2027 ('Promoción válida para contrataciones hasta el 10 de enero de 2027'): 40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service; paid in four quarterly 25% instalments at 3, 6, 9 and 12 months. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:00:00+01:00",
+  "not_published": [
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "24 horas 0,179900 €/kWh · Hora punta 0,099726 €/kW/día · Hora valle 0,099726 €/kW/día · No incluye asistente",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Precio batería virtual · Cuota mensual 1,990000 €/mes · Precio excedentes · Precio fijo 0,060000 €/kWh",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/price",
+        "/surplus_compensation/virtual_battery",
+        "/fees"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Para ello, el precio de compensación de excedentes a efectos del RD 244/2019 es 0 €/kWh.",
+      "fields": [
+        "/surplus_compensation/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-bateria-virtual/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Sin caducidad: el saldo acumulado no caduca, para que lo uses cuando quieras.",
+      "fields": [
+        "/surplus_compensation/virtual_battery/expiry"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/energ%C3%ADa-solar/bateria-virtual/guia-bateria-virtual-repsol.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Guía de uso: Explora Batería Virtual de Repsol",
+      "fields": [
+        "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/content/dam/images-ecommerce/particulares/hogar/luz-y-gas/documentos/condiciones_generales_contrato_suministro_energia.pdf",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}
