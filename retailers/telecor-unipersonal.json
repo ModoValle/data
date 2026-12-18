@@ -25,28 +25,76 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "no",
+  "sells_to_households": "yes",
   "unclear_reason": null,
-  "segments": [],
-  "prices_url": null,
-  "prices_format": "none",
-  "prices_include_taxes": "unknown",
+  "segments": [
+    "households"
+  ],
+  "prices_url": "https://ofertas.energiaelcorteingles.es/",
+  "prices_format": "html",
+  "prices_include_taxes": "selectable",
   "evidence_url": "https://www.telecor.es/",
   "evidence": [
     {
       "url": "https://www.telecor.es/",
-      "note": "Digital and telecommunications services 'dirigida a empresas'. No electricity offer."
+      "note": "Digital and telecommunications services 'dirigida a empresas'. No electricity offer.",
+      "checked_at": "2026-12-16T13:40:19+01:00"
     },
     {
       "url": "https://www.telecor.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: digital and telecom services for businesses."
+    },
+    {
+      "url": "https://ofertas.energiaelcorteingles.es/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Energía El Corte Inglés is a brand of TELECOR: 'Responsable TELECOR S.A.U. (Empresa del Grupo El Corte Inglés), con CIF: A80028731 ... comercializa productos y servicios del sector energético bajo la marca “Energía El Corte Inglés”'."
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/aviso-legal/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "'ésta es la página web corporativa de Energía El Corte Inglés ... TELECOR, S.A. N.I.F.: A80028731'."
+    },
+    {
+      "url": "https://ofertas.energiaelcorteingles.es/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Household electricity tariffs with prices without and with taxes (toggle 'Sin impuestos | Con impuestos'; 'Los precios indicados no incluyen impuestos'): 'Tarifa Despreocúpate' 0,145000 €/KWh; 'Tarifa Benefíciate' 0,208289 / 0,152992 / 0,105240 €/KWh; 'Energía a precio de coste', 'Cuota de servicio 6,50 €/mes' (Tarifa Lúcete)."
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-lucete/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "'Tarifa Lúcete' indexed tariff: power 'Potencia a precio regulado' 0,075903 / 0,001987 €/kW día, 'Energía a precio de coste', 'Cuota de servicio 6,50 €/mes', without taxes."
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "segments: 'La tarifa solo es aplicable a puntos de suministro vinculadas a viviendas ubicadas en el territorio nacional de España, menos en las Islas Canarias, Ceuta y Melilla.'"
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/wp-content/uploads/assets/bbll/CCGG-y-CCPP-Electricidad-y-SVA_29042025.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "'TELECOR, S.A.U., quien a estos efectos actúa bajo la marca comercial Energía El Corte Inglés'; supply 'para uso doméstico en su vivienda'; 'Energía ECI no suminsitra a Plantas Satélites ni en puntos de suministro ubicados en las Islas Canarias, Ceuta o Melilla'."
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/centro-ayuda-energia-el-corte-ingles/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "note": "Service area differs here: 'Actualmente prestamos servicio en todo el territorio nacional español, exceptuando Islas Baleares, Islas Canarias, Ceuta y Melilla.'"
     }
   ],
   "membership_required": null,
-  "service_area": null,
+  "service_area": [
+    "territorio nacional de España, menos en las Islas Canarias, Ceuta y Melilla"
+  ],
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T13:40:19+01:00",
-  "requests": 1
+  "conditions": "Brand Energía El Corte Inglés: 'TELECOR S.A.U. ... comercializa productos y servicios del sector energético bajo la marca “Energía El Corte Inglés”'. Household electricity tariffs: Tarifa Despreocúpate, Tarifa Benefíciate and Tarifa Lúcete; also residential gas (Tarifa Lúcete Gas). The tariff pages and the general conditions exclude the Canary Islands, Ceuta and Melilla ('menos en las Islas Canarias, Ceuta y Melilla'); the help centre FAQ instead says 'exceptuando Islas Baleares, Islas Canarias, Ceuta y Melilla'. telecor.es offers digital and telecommunications services for businesses.",
+  "checked_at": "2026-12-18T12:55:00+01:00",
+  "requests": 1,
+  "brands": [
+    {
+      "name": "Energía El Corte Inglés",
+      "website": "https://www.energiaelcorteingles.es/",
+      "prices_url": "https://ofertas.energiaelcorteingles.es/"
+    }
+  ],
+  "sells_gas": true
 }

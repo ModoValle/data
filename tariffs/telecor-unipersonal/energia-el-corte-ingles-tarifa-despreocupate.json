@@ -1,0 +1,343 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "telecor-unipersonal",
+  "tariff_id": "energia-el-corte-ingles-tarifa-despreocupate",
+  "brand": "Energía El Corte Inglés",
+  "name": "Tarifa Despreocúpate",
+  "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.145,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.113397,
+    "p2": 0.113397
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.145,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.113397,
+        "p2": 0.113397
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Same power price in both power periods: 'Precio fijo por potencia contratada* Tramo Punta 0,113397 €/kW día Tramo Valle 0,113397 €/kW día' (without taxes).",
+      "source_url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "Illustrative example on the page uses a different energy price: '200 kWh × 0,124572 €/kWh = 24,91 €' and '350 kWh × 0,124572 €/kWh = 43,60 €' ('Importes sin impuestos'). The stored price is the one in the price table, 0,145000 €/kWh without taxes.",
+      "source_url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/"
+    }
+  ],
+  "intro_offer": {
+    "months": 6,
+    "discount_percent": null,
+    "energy_price_eur_kwh": null,
+    "applies_to": "whole_bill",
+    "conditions": "30 € discount on the bill, split as 5 € in each of the first 6 bills after activation ('PROMOCIÓN DESCUENTO DE 30€ EN FACTURA DE SUMINISTRO ELÉCTRICO Y/O GAS FRACCIONADO EN 6 FACTURAS'), for new contracts of Tarifa Despreocúpate or Tarifa Benefíciate (and the gas tariff) signed during the promotion period (from 1/07/2026, while published). One contract per customer; not cumulative with other promotions. The offers page shows 'CONTRATA ONLINE Y LLÉVATE 30€ DTO. EN TUS PRÓXIMAS FACTURAS**'."
+  },
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": "The general conditions list a self-consumption service ('Servicio de Autoconsumo') whose conditions and prices are in an annex of specific conditions that is not published on the website. No surplus compensation price is published on the tariff pages.",
+    "evidence_url": "https://www.energiaelcorteingles.es/wp-content/uploads/assets/bbll/CCGG-y-CCPP-Electricidad-y-SVA_29042025.pdf"
+  },
+  "extras": [
+    {
+      "name": "Welcome El Corte Inglés gift card per contract",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "Amount stated in the particular conditions of the contract; the luz y gas page states 20 € per contracted product"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "cualquier persona física mayor de 18 años que realice un nuevo Contrato de suministro eléctrico y/o gas con ENERGÍA ECI",
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/wp-content/uploads/2026/04/20260414_BBPP-Publico-general_Tarjeta-Regalo-ECI-bienvenida-ElectricidadGas.pdf",
+        "quote": "El cliente recibirá una Tarjeta Regalo virtual de El Corte Inglés, con importe informado en las condiciones particulares-económicas del Contrato"
+      }
+    },
+    {
+      "name": "Refer-a-friend: 25 € El Corte Inglés gift card for the referrer and 25 € for the new customer",
+      "kind": "other",
+      "mode": "conditional",
+      "cost": {
+        "amount": 25,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "25 € gift card for each"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Los Ahijados deberán identificar al Padrino que les ha recomendado en el momento de la contratación",
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/wp-content/uploads/2026/04/20260414_BBPP-Publico-general_Tarjeta-Regalo-recomienda-un-amigo-ElectricidadGas.pdf",
+        "quote": "El importe de cada Tarjeta ECI será de 25€, es decir, 25€ para el Padrino y 25€ para el Ahijado."
+      }
+    },
+    {
+      "name": "Asiste Urgencias (Hogar Asiste)",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 3.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "3,95€/mes; \"Precios con impuestos NO incluidos\""
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+        "quote": "Asiste Urgencias Servicio de urgencias del hogar + Manitas 3,95€/mes"
+      }
+    },
+    {
+      "name": "Asiste Electrodomésticos (Hogar Asiste)",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 4.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "4,95€/mes; \"Precios con impuestos NO incluidos\""
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+        "quote": "Asiste Electrodomésticos Reparación de electrodomésticos + Manitas 4,95€/mes"
+      }
+    },
+    {
+      "name": "Asiste Total (Hogar Asiste)",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 5.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "5,95€/mes; \"Precios con impuestos NO incluidos\""
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+        "quote": "Asiste Total Urgencias del hogar + Reparación de electrodomésticos + Manitas 5,95€/mes"
+      }
+    },
+    {
+      "name": "Welcome discount on Hogar Asiste services: 4 months at 50%",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": null,
+      "restricted_to_tariffs": null,
+      "condition": "Contrata tu tarifa de luz o gas y llévate 4 MESES AL 50% en el servicio que quieras",
+      "evidence": {
+        "url": "https://www.energiaelcorteingles.es/wp-content/uploads/2026/04/20260408-BBPP-SVAS-y-SVAG.pdf",
+        "quote": "BIENVENIDA HOGAR ASISTE"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed tariff with one energy price for all hours ('luz a precio fijo las 24 horas'). Fixed price for 12 months ('el precio es fijo durante 12 meses') and no lock-in ('no hay permanencia'; 'Tarifas sin permanencia'). Prices without taxes include regulated tolls, charges and system costs. The regulated social bonus financing cost is billed separately: 0,019121 €/día without taxes (0,024319 €/día with taxes). Only for supply points linked to homes in Spain excluding the Canary Islands, Ceuta and Melilla ('menos en las Islas Canarias, Ceuta y Melilla'). The help centre FAQ instead says 'exceptuando Islas Baleares, Islas Canarias, Ceuta y Melilla'. 100% renewable energy.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T12:55:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Tarifa Despreocúpate: luz a precio fijo las 24 horas",
+      "fields": [
+        "/name",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Precio potencia Precio fijo por potencia contratada* Tramo Punta 0,113397 €/kW día Tramo Valle 0,113397 €/kW día Precio de energía Precio fijo las 24 horas del día* Periodo las 24 h. 0,145000 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "La tarifa solo es aplicable a puntos de suministro vinculadas a viviendas ubicadas en el territorio nacional de España, menos en las Islas Canarias, Ceuta y Melilla. Los precios indicados no incluyen impuestos",
+      "fields": [
+        "/taxes/prices_include_taxes",
+        "/taxes/ex_tax",
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Incluir impuestos ... Tramo Punta 0,144226 €/kW día ... 0,184421 €/kWh ... Los precios indicados incluyen los siguientes impuestos: 21% de IVA (Ley 37/1992) y el 5,113% de IEE (Ley 38/1992).",
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Porque el precio es fijo durante 12 meses y no hay permanencia.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "200 kWh × 0,124572 €/kWh = 24,91 € MÁS CON MENOS CONSUMO 350 kWh × 0,124572 €/kWh = 43,60 € ... Importes sin impuestos.",
+      "fields": [
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://ofertas.energiaelcorteingles.es/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Tarifa Despreocúpate ... Periodo las 24h. 0,145000 €/KWh 0,184421 €/KWh",
+      "fields": [
+        "/energy_price_eur_kwh"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/wp-content/uploads/assets/bbll/20260428_bbpp_cashback_30e_digital.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "PROMOCIÓN DESCUENTO DE 30€ EN FACTURA DE SUMINISTRO ELÉCTRICO Y/O GAS FRACCIONADO EN 6 FACTURAS ... • Tarifa Despreocúpate ( electricidad ) • Tarifa Benefíciate (electricidad ) ... un descuento de CINCO EUROS (5 €) en cada una de las seis (6) primeras facturas",
+      "fields": [
+        "/intro_offer"
+      ]
+    },
+    {
+      "url": "https://ofertas.energiaelcorteingles.es/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Responsable TELECOR S.A.U. (Empresa del Grupo El Corte Inglés), con CIF: A80028731 y domicilio social calle Hermosilla nº112, 28009, Madrid, comercializa productos y servicios del sector energético bajo la marca “Energía El Corte Inglés”",
+      "fields": [
+        "/brand",
+        "/retailer_id"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/wp-content/uploads/assets/bbll/CCGG-y-CCPP-Electricidad-y-SVA_29042025.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "TELECOR, S.A.U., quien a estos efectos actúa bajo la marca comercial Energía El Corte Inglés ... para uso doméstico en su vivienda",
+      "fields": [
+        "/brand",
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/wp-content/uploads/assets/bbll/CCGG-y-CCPP-Electricidad-y-SVA_29042025.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "9.4 Precio de autoconsumo Las condiciones y precios serán los indicados en el Anexo de Condiciones Específicas en caso de que el Cliente lo haya contratado.",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/centro-ayuda-energia-el-corte-ingles/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Actualmente prestamos servicio en todo el territorio nacional español, exceptuando Islas Baleares, Islas Canarias, Ceuta y Melilla.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/wp-content/uploads/2026/04/20260414_BBPP-Publico-general_Tarjeta-Regalo-ECI-bienvenida-ElectricidadGas.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "El cliente recibirá una Tarjeta Regalo virtual de El Corte Inglés, con importe informado en las condiciones particulares-económicas del Contrato",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifas-de-luz-y-gas/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "¿Cómo consigo los 40 € de tarjeta regalo? Contratando luz y gas: 20 € por cada producto",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/wp-content/uploads/2026/04/20260414_BBPP-Publico-general_Tarjeta-Regalo-recomienda-un-amigo-ElectricidadGas.pdf",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "El importe de cada Tarjeta ECI será de 25€, es decir, 25€ para el Padrino y 25€ para el Ahijado.",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-despreocupate/",
+      "checked_at": "2026-12-18T12:55:00+01:00",
+      "quote": "Hogar Asiste Completa tu tarifa con uno de nuestros servicios. Asiste Urgencias Servicio de urgencias del hogar + Manitas 3,95€/mes* Asiste Electrodomésticos Reparación de electrodomésticos + Manitas 4,95€/mes* Asiste Total Urgencias del hogar + Reparación de electrodomésticos + Manitas 5,95€/mes* *Precios con impuestos NO incluidos",
+      "fields": [
+        "/extras"
+      ]
+    }
+  ]
+}
