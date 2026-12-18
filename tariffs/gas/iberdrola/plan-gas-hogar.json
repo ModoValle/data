@@ -1,0 +1,108 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "iberdrola",
+  "tariff_id": "plan-gas-hogar",
+  "name": "Plan Gas Hogar",
+  "url": "https://www.iberdrola.es/gas/plan-gas-hogar",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.24,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.115728,
+      "ex_tax": {
+        "fixed_term": 6.24,
+        "variable_term_eur_kwh": 0.115728
+      }
+    },
+    "rl2": {
+      "fixed_term": 11.16,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.110965,
+      "ex_tax": {
+        "fixed_term": 11.16,
+        "variable_term_eur_kwh": 0.110965
+      }
+    },
+    "rl3": {
+      "fixed_term": 21.5,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.110965,
+      "ex_tax": {
+        "fixed_term": 21.5,
+        "variable_term_eur_kwh": 0.110965
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published without taxes ('sin impuestos'). Page also publishes tax-included figures (RL.1 7.55 EUR/month and 0.140031 EUR/kWh; RL.2 13.50 EUR/month and 0.134268 EUR/kWh; RL.3 26.02 EUR/month and 0.134268 EUR/kWh), which apply 21% VAT directly to the ex-tax variable prices; the tax footnote notes 0.00234 EUR/kWh IEH and 21% VAT."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Fixed term is billed daily on the invoice (EUR/day times days in the billing period) and published on the tariff page in EUR/month.",
+      "source_url": "https://www.iberdrola.es/gas/plan-gas-hogar"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas plan for consumption under 50,000 kWh/year (RL.1, RL.2, RL.3), valid until 31 December 2026. No lock-in; electronic billing included.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.iberdrola.es/gas/plan-gas-hogar",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Tarifa RL.1: Precio sin descuento (sin impuestos): 6.24 €/mes, 0.115728 €/kWh (con impuestos: 7.55 €/mes, 0.140031 €/kWh). Tarifa RL.2: 11.16 €/mes, 0.110965 €/kWh (con impuestos: 13.50 €/mes, 0.134268 €/kWh). Tarifa RL.3: 21.50 €/mes, 0.110965 €/kWh (con impuestos: 26.02 €/mes, 0.134268 €/kWh).",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/gas/plan-gas-hogar",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Sin permanencia. Oferta válida hasta el 31 de diciembre de 2026.",
+      "fields": [
+        "/lock_in/permanence",
+        "/valid_to"
+      ]
+    }
+  ]
+}

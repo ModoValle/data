@@ -42,13 +42,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.iberdrola.es/gas/plan-gas-hogar",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.iberdrola.es/gas/plan-gas-hogar"
   },
   "service_area": null,
   "membership_required": null,
@@ -77,8 +79,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 529, 'IBERDROLA CLIENTES, S.A.U', NIF A95758389; Estado blank (active)."
+    },
+    {
+      "url": "https://www.iberdrola.es/gas/plan-gas-hogar",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "note": "Gas: sells free-market household natural gas under Plan Gas Hogar (RL.1 to RL.3) with both ex-tax and tax-included prices published (ex-tax: RL.1 6.24 EUR/month, 0.115728 EUR/kWh; RL.2 11.16 EUR/month, 0.110965 EUR/kWh; RL.3 21.50 EUR/month, 0.110965 EUR/kWh)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:20:00+01:00",
   "requests": 8
 }

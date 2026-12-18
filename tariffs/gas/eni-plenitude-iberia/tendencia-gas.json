@@ -1,0 +1,121 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "eni-plenitude-iberia",
+  "tariff_id": "tendencia-gas",
+  "name": "Tarifa Tendencia Gas",
+  "url": "https://eniplenitude.es/hogar/tarifas-gas/tendencia/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 2.1337,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 2.1337,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 5.8674,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 5.8674,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": {
+      "fixed_term": 15.8362,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 15.8362,
+        "variable_term_eur_kwh": null
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored fixed terms and monthly management fee are published without taxes ('Sin impuestos'). Page also publishes tax-included figures: fixed terms RL.1 2.5817 EUR/month, RL.2 7.0996 EUR/month, RL.3 19.1618 EUR/month; management fee 4.24 EUR/month."
+  },
+  "fees": [
+    {
+      "name": "Cuota mensual",
+      "kind": "management_fee",
+      "amount": 3.5,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "PE = Promedio (Mibgas)*1.05 + ATRs"
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/indexed/formula_text",
+      "kind": "formula",
+      "text": "Variable gas energy price is indexed to daily MIBGAS: PE = Promedio (Mibgas)*1.05 + ATRs, plus regulated CNMC rate and GTS fee, and a fixed 3.50 EUR/month ex-tax management fee.",
+      "source_url": "https://eniplenitude.es/hogar/tarifas-gas/tendencia/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff (Sin Telemedida, RL.1, RL.2, RL.3) passing through MIBGAS market prices via formula PE = Promedio(Mibgas)*1.05 + ATRs plus a 3.50 EUR/month ex-tax management fee; no lock-in or exit penalties.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-gas/tendencia/",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Tarifa Tendencia Gas (Sin Telemedida) Término Fijo €/mes Sin impuestos: RL.1 2,1337 (con impuestos 2,5817), RL.2 5,8674 (7,0996), RL.3 15,8362 (19,1618). Cuota mensual todas las potencias (RL.1/2/3): 3,50 €/mes sin impuestos (4,24 €/mes con impuestos).",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl3/fixed_term",
+        "/fees",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-gas/tendencia/",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "PE = Promedio (Mibgas)*1.05 + ATRs. MIBGAS (diario) = el precio para cada día de entrega de gas publicado en www.mibgas.es bajo el titulo 'índice MIBGAS' en €/MWh. Sin compromiso de permanencia.",
+      "fields": [
+        "/indexed",
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}

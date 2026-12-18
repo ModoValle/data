@@ -1,0 +1,126 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "totalenergies-clientes",
+  "tariff_id": "a-tu-aire-gas",
+  "name": "Plan A tu Aire Gas",
+  "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/a-tu-aire",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": "2026-12-01",
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 7,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1129,
+      "ex_tax": {
+        "fixed_term": 7,
+        "variable_term_eur_kwh": 0.1129
+      }
+    },
+    "rl2": {
+      "fixed_term": 12,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1109,
+      "ex_tax": {
+        "fixed_term": 12,
+        "variable_term_eur_kwh": 0.1109
+      }
+    },
+    "rl3": {
+      "fixed_term": 22,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1089,
+      "ex_tax": {
+        "fixed_term": 22,
+        "variable_term_eur_kwh": 0.1089
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published without taxes ('Precios de gas sin impuestos'). Page also publishes a tax-included table (RL.1 7.7 EUR/month, 0.125378 EUR/kWh; RL.2 13.2 EUR/month, 0.123178 EUR/kWh; RL.3 24.2 EUR/month, 0.120978 EUR/kWh) while stating applicable 21% VAT and 0.00234 EUR/kWh IEH."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "The ex-tax table also lists daily fixed-term equivalents: RL.1 0.230137 EUR/day, RL.2 0.394521 EUR/day, RL.3 0.723288 EUR/day. Annual fixed price 24h/day.",
+      "source_url": "https://www.totalenergies.es/es/hogares/tarifas-gas/a-tu-aire"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "FACILITA Plus",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 13.16,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "13.16 EUR/month ex-tax (15.92 EUR/month with taxes); 25% discount for 25 months on first contract (9.87 EUR/month ex-tax)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/a-tu-aire",
+        "quote": "Contrata cualquier energía junto con el mantenimiento más completo de FACILITA y tendrás las reparaciones y el mantenimiento con un 25% de dto. los primeros 25 meses."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Annual fixed 24h residential gas tariff (RL.1, RL.2, RL.3), prices valid from 1 December 2026 without discounts; no lock-in or exit penalties. Online offer may vary for telephone contracting.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:20:00+01:00",
+  "not_published": [
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/a-tu-aire",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Precios de gas sin impuestos: RL1 0.230137 €/día, 7 €/mes, 0.1129 €/kWh; RL2 0.394521 €/día, 12 €/mes, 0.1109 €/kWh; RL3 0.723288 €/día, 22 €/mes, 0.1089 €/kWh. * Precios válidos desde 01 de diciembre de 2026.",
+      "fields": [
+        "/effective_from",
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/hogares/tarifas-gas/a-tu-aire",
+      "checked_at": "2026-12-18T18:20:00+01:00",
+      "quote": "Sin permanencia. Tu decides cuándo irte. Sin penalizaciones.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    }
+  ]
+}
