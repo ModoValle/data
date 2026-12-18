@@ -43,13 +43,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://agrienergia.com/gas/",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://agrienergia.com/gas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -69,8 +72,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 745, 'AGRI-ENERGIA, S.A.', NIF A17000837; Estado blank (active)."
+    },
+    {
+      "url": "https://agrienergia.com/gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes household natural gas plans Pla Gas 10 (RL.1), Pla Gas 10+ (RL.2, households and businesses) and Pla Gas Industrial (RL.3), with prices before and with hydrocarbon tax and VAT; prices valid until 4 January 2027."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 4
 }

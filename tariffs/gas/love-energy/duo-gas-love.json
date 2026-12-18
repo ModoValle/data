@@ -1,0 +1,117 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "love-energy",
+  "tariff_id": "duo-gas-love",
+  "name": "Duo Gas Love",
+  "url": "https://loveenergy.es/es/hogar-tarifa-de-luz-y-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.164896,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.096043,
+      "ex_tax": {
+        "fixed_term": 6.164896,
+        "variable_term_eur_kwh": 0.096043
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.953298,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.093944,
+      "ex_tax": {
+        "fixed_term": 8.953298,
+        "variable_term_eur_kwh": 0.093944
+      }
+    },
+    "rl3": {
+      "fixed_term": 18.568056,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.089756,
+      "ex_tax": {
+        "fixed_term": 18.568056,
+        "variable_term_eur_kwh": 0.089756
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are the first figure of each pair; the second figure is labelled 'iva incl.' (RL01 7.459524 EUR/month and 0.119043 EUR/kWh; RL02 10.833491 EUR/month and 0.116504 EUR/kWh; RL03 22.467348 EUR/month and 0.111436 EUR/kWh)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Programas de mantenimiento",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": null,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "a partir de 6,95€/mes"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://loveenergy.es/es/hogar-tarifa-de-luz-y-gas/",
+        "quote": "Consulta nuestros mantenimientos a partir de 6,95€/mes."
+      }
+    }
+  ],
+  "bundle": {
+    "kind": "electricity_gas",
+    "base_tariff_name": "Gas Love",
+    "price_note": "Lower gas prices than Gas Love for contracting electricity and gas together."
+  },
+  "conditions": "'DUO GAS LOVE Luz y gas juntos': gas tariff for customers who contract electricity and gas together, RL01, RL02 and RL03. 'Con permanencia para maximizar tu ahorro'; duration not stated.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://loveenergy.es/es/hogar-tarifa-de-luz-y-gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Duo Gas Love RL01 Término fijo 6.164896 €/mes (7.459524 €/mes iva incl.) Término variable 0.096043 €/kWh (0.119043 €/kWh iva incl.). Duo Gas Love RL02 8.953298 €/mes (10.833491), 0.093944 €/kWh (0.116504). Duo Gas Love RL03 18.568056 €/mes (22.467348), 0.089756 €/kWh (0.111436). Con permanencia para maximizar tu ahorro.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence",
+        "/bundle"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

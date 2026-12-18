@@ -1,0 +1,124 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "crea-energia-eco",
+  "tariff_id": "tarifa-gas-precio-de-coste",
+  "name": "Tarifa de Gas a Precio de Coste",
+  "url": "https://www.crea-energia.com/es/tarifas-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.4036,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1138,
+      "ex_tax": {
+        "fixed_term": 3.4036,
+        "variable_term_eur_kwh": 0.1138
+      }
+    },
+    "rl2": {
+      "fixed_term": 7.1358,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1117,
+      "ex_tax": {
+        "fixed_term": 7.1358,
+        "variable_term_eur_kwh": 0.1117
+      }
+    },
+    "rl3": {
+      "fixed_term": 17.1063,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1082,
+      "ex_tax": {
+        "fixed_term": 17.1063,
+        "variable_term_eur_kwh": 0.1082
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "'Precio sin impuestos'. The November 2026 average variable prices are stated as 'sin incluir Cuota GTS, Tasa CNMC e Impuestos'."
+  },
+  "fees": [
+    {
+      "name": "Cuota fija mensual",
+      "kind": "management_fee",
+      "amount": 5.89,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Parte Variable [€/kWh] = ((1,055) * (Mibgas) + β); β = 0.018426 EUR/kWh (RL.1), 0.016316 EUR/kWh (RL.2), 0.012858 EUR/kWh (RL.3)"
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Variable terms are the average prices of November 2026 ('Precio medio de Noviembre 2026'); the variable term is recalculated monthly from MIBGAS. The margin β varies by access toll: RL.1 0.018426, RL.2 0.016316, RL.3 0.012858 EUR/kWh.",
+      "source_url": "https://www.crea-energia.com/es/tarifas-gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff ('Gas a precio real de mercado'), RL.1, RL.2 and RL.3, plus a monthly fixed fee of 5.89 EUR + VAT. No lock-in ('Sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.crea-energia.com/es/tarifas-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifa de Gas a Precio de Coste. Una pequeña cuota fija mensual de 5,89€ +IVA. RL.1 3,4036 €/mes 0,1138 €/kWh; RL.2 7,1358 €/mes 0,1117 €/kWh; RL.3 17,1063 €/mes 0,1082 €/kWh. Precio sin impuestos. Precio medio de Noviembre 2026 sin incluir Cuota GTS, Tasa CNMC e Impuestos.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/fees",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.crea-energia.com/es/tarifas-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Parte Variable [€/kWh] = ((1,055) * (Mibgas) + β). β equivale a 0,018426 €/kWh para la tarifa RL.1, 0,016316 €/kWh para la tarifa RL.2 y 0,012858 €/kWh para la tarifa RL.3. Los Precios no incluyen Cuota GTS, Tasa CNMC, Impuesto Especial de Hidrocarburos e IVA. No hay permanencia.",
+      "fields": [
+        "/indexed/formula_text",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

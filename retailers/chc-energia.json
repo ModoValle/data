@@ -42,13 +42,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.chcenergia.es/gas",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.chcenergia.es/gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -88,8 +91,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 754, 'CIDE HCENERGIA, S.A.', NIF A74255282; Estado blank (active)."
+    },
+    {
+      "url": "https://www.chcenergia.es/gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes household natural gas plans Plan Cercanía RL.1, RL.2 and RL.3 (RL.3 also for businesses), ex-tax by default with a tax-included option; no lock-in."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 1
 }

@@ -55,7 +55,7 @@
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://ekiluzenergia.com/"
   },
   "service_area": null,
   "membership_required": null,
@@ -80,8 +80,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 852, 'EKILUZ ENERGÍA COMERCIALIZADORA, S.L.', NIF B75229369; Estado blank (active)."
+    },
+    {
+      "url": "https://ekiluzenergia.com/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: the website (Ekiluz) offers renewable self-generation electricity products and lists no gas offer, with no mention of gas. No explicit statement on household gas sales."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 1
 }

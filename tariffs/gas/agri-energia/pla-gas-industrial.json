@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "agri-energia",
+  "tariff_id": "pla-gas-industrial",
+  "name": "Pla Gas Industrial",
+  "url": "https://agrienergia.com/gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": null,
+    "rl2": null,
+    "rl3": {
+      "fixed_term": 17.84,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.103331,
+      "ex_tax": {
+        "fixed_term": 17.84,
+        "variable_term_eur_kwh": 0.103331
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published before hydrocarbon tax and VAT ('Preus amb costos regulats del sistema inclosos'; prices with IEH and VAT listed separately: fixed term 21,5864 EUR/month, variable term 0,130852 EUR/kWh). 'Preus vàlids fins al 4 de gener de 2027'."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls/rl3",
+      "kind": "other",
+      "text": "The tax-included figures on the page are labelled with the unit '€/kW' for both the variable term (EUR/kWh) and the fixed term (EUR/month).",
+      "source_url": "https://agrienergia.com/gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'La millor opció per a empreses. (RL.3)'. Fixed-price household natural gas plan for the RL.3 access toll. Prices valid until 4 January 2027 ('Preus vàlids fins al 4 de gener de 2027').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2027-01-04",
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://agrienergia.com/gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Pla Gas Industrial: La millor opció per a empreses. (RL.3). Terme variable 0,103331 €/kWh Terme Fix 17,84 €/mes. Preus amb costos regulats del sistema inclosos. Preus amb impost especial d'hidrocarburs i IVA per Terme variable 0,130852 €/kW i per Terme fix 21,5864 €/kW. Preus vàlids fins al 4 de gener de 2027.",
+      "fields": [
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/valid_to"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "chc-energia",
+  "tariff_id": "plan-cercania-rl1",
+  "name": "Plan Cercanía RL.1",
+  "url": "https://www.chcenergia.es/gas/plan-cercania-rl1",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.15,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.099,
+      "ex_tax": {
+        "fixed_term": 6.15,
+        "variable_term_eur_kwh": 0.099
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.002338,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Default displayed prices exclude taxes ('Los precios expuestos son sin impuestos' on the gas overview https://www.chcenergia.es/gas); the page has a 'Mostrar precios con IVA incluido' option showing fixed term 7,44 EUR/month and variable term 0,122621 EUR/kWh. Tax note cites IEH 0.002338 EUR/kWh and 21% VAT for the peninsula."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'La tarifa de gas perfecta a precio fijo para viviendas con consumo moderado.' Fixed-price natural gas plan for the RL.1 access toll. No lock-in ('como todos nuestros planes, no tiene permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.chcenergia.es/gas/plan-cercania-rl1",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Plan Cercanía RL.1: Energía Precio 0,099 €/kWh (con impuestos 0,122621 €/kWh); Fijo Precio 6,15 €/mes (con impuestos 7,44 €/mes). Mostrar precios con IVA incluido.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.chcenergia.es/gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Los precios expuestos son sin impuestos, para ver la oferta con impuestos deberá entrar en \"Más información\". Sin permanencia.",
+      "fields": [
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

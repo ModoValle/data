@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "corporacion-alimentaria-guissona",
+  "tariff_id": "tarifa-hogar-sin-calefaccion",
+  "name": "Tarifa Hogar sin calefacción",
+  "url": "https://www.bonarea-energia.com/es/Gas/TarifaLlarSenseCalefaccioGas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.165,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 3.165,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Tax inclusion is not stated; the page says 'Los precios de peajes, el alquiler de contadores y los impuestos aplicables se establecen siguiendo la legislación vigente.'"
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Para clientes que, generalmente, solo usan el gas para el agua caliente.' Indexed household gas tariff for RL.1 (annual consumption below 5,000 kWh): energy at MIBGAS market price ('Pagarás el gas a precio de mercado (MIBGAS)'); no lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.bonarea-energia.com/es/Gas/TarifaLlarSenseCalefaccioGas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifa Hogar sin calefacción. Precio indexado. Pagarás el gas a precio de mercado (MIBGAS). Sin permanencia. Peaje RL.1 Consumo anual Inferior a 5.000 kWh/año. Término fijo 3,165 €/mes. Término de energía Precio indexado a MIBGAS.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/indexed/index",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/tolls/rl1/ex_tax/variable_term_eur_kwh",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

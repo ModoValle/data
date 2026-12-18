@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "enerxia-galega-mais",
+  "tariff_id": "mais-estable-gas",
+  "name": "Gas Máis Estable",
+  "url": "https://maisenerxia.com/gas/mais-estable-unica/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 7.996541,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.09887,
+      "ex_tax": {
+        "fixed_term": 7.996541,
+        "variable_term_eur_kwh": 0.09887
+      }
+    },
+    "rl2": {
+      "fixed_term": 15.953541,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.09887,
+      "ex_tax": {
+        "fixed_term": 15.953541,
+        "variable_term_eur_kwh": 0.09887
+      }
+    },
+    "rl3": {
+      "fixed_term": 32.734416,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.095587,
+      "ex_tax": {
+        "fixed_term": 32.734416,
+        "variable_term_eur_kwh": 0.095587
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "'Precios antes de impuestos y otros cargos': VAT and hydrocarbon tax (0.00234 EUR/kWh) are added to these prices."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price natural gas tariff ('Precio fijo de gas'), RL.1, RL.2 and RL.3. 'Exclusivo para contratación web'. No lock-in ('Tarifa Fija de Gas sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://maisenerxia.com/gas/mais-estable-unica/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Gas Máis Estable. Precio fijo de gas. RL1 Término fijo: 7,996541€/mes Término variable: 0,098870€/kWh. RL2 Término fijo: 15,953541€/mes Término variable: 0,098870€/kWh. RL3 Término fijo: 32,734416€/mes Término variable: 0,095587€/kWh. Precios antes de impuestos y otros cargos. Tarifa Fija de Gas sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

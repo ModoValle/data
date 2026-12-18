@@ -50,13 +50,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://adelfasenergia.es/tarifas/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://adelfasenergia.es/tarifas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -80,8 +83,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 596, 'ADELFAS ENERGIA, S.L.', NIF B26500231; Estado blank (active)."
+    },
+    {
+      "url": "https://adelfasenergia.es/tarifas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: offers household natural gas ('Tarifas de gas': tariff 3.1 for low consumption and tariff 3.2 for moderate consumption; FAQ '¿Tenéis gas? Si, por supuesto') but publishes no gas rates; savings are calculated from the customer's bill."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 4
 }

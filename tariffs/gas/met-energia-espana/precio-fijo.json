@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "met-energia-espana",
+  "tariff_id": "precio-fijo",
+  "name": "PRECIO FIJO",
+  "url": "https://es.met.com/es/customers/gas-tariffs/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 8.78,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.118753,
+      "ex_tax": {
+        "fixed_term": 8.78,
+        "variable_term_eur_kwh": 0.118753
+      }
+    },
+    "rl2": {
+      "fixed_term": 12.8,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.121101,
+      "ex_tax": {
+        "fixed_term": 12.8,
+        "variable_term_eur_kwh": 0.121101
+      }
+    },
+    "rl3": {
+      "fixed_term": 24.5,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.11458,
+      "ex_tax": {
+        "fixed_term": 24.5,
+        "variable_term_eur_kwh": 0.11458
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Footnote under the Baleares table: 'Se aplicará el IVA y el Impuesto de Hidrocarburos a estas tarifas', so published figures exclude VAT and IEH. Peninsula prices stored; Baleares prices differ (see price notes)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Baleares fixed price, first 12 months, variable term: RL.1 0.133815, RL.2 0.134851, RL.3 0.134969 EUR/kWh; fixed terms as in the peninsula. Renewal variable term, peninsula: 1.034 x MIBGAS + 0.05158 (RL.1), + 0.053364 (RL.2), + 0.047860 (RL.3); Baleares: 1.039 x MIBGAS + 0.066023 (RL.1), + 0.067018 (RL.2), + 0.068152 (RL.3).",
+      "source_url": "https://es.met.com/es/customers/gas-tariffs/"
+    }
+  ],
+  "intro_offer": {
+    "months": 12,
+    "discount_percent": null,
+    "applies_to": "variable",
+    "conditions": "Fixed variable term applies during the first 12 months; on automatic renewal the variable term becomes indexed to MIBGAS."
+  },
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price gas tariff ('PRECIO FIJO') for RL.1, RL.2 and RL.3: fixed variable term for the first 12 months, then automatic renewal at an indexed price based on MIBGAS. Separate price tables for peninsula and Baleares.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://es.met.com/es/customers/gas-tariffs/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "PRECIO FIJO (PENÍNSULA). TERMINO FIJO (€/mes): RL.1 8,78; RL.2 12,8; RL.3 24,5. TERMINO VARIABLE (€/kWh) PRIMEROS 12 MESES: 0,118753; 0,121101; 0,11458. RENOVACION AUTOMÁTICA: 1,034 x MIBGAS + 0,05158; 1,034 x MIBGAS + 0,053364; 1,034 x MIBGAS + 0,047860. *Se aplicará el IVA y el Impuesto de Hidrocarburos a estas tarifas.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/intro_offer",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

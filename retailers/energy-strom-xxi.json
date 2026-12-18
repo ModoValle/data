@@ -48,13 +48,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.opcionenergia.com/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.opcionenergia.com/"
   },
   "service_area": null,
   "membership_required": null,
@@ -78,8 +81,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 552, 'ENERGY STROM XXI, S.L.', NIF B66040312; Estado blank (active)."
+    },
+    {
+      "url": "https://www.opcionenergia.com/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: offers natural gas for households ('Luz, gas y autoconsumo para hogares y empresas'; 'Gas natural: Modalidades fija o indexada adaptadas a tu peaje de acceso (RL.1, RL.2, RL.3 o superiores)') but publishes no gas rates; offers are based on a bill analysis."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 2
 }

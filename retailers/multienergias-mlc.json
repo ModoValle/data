@@ -50,13 +50,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://mlcluzygas.com/home/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://mlcluzygas.com/home/"
   },
   "service_area": null,
   "membership_required": null,
@@ -80,8 +82,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 747, 'MULTIENERGÍAS MLC, SL', NIF B19707355; Estado blank (active)."
+    },
+    {
+      "url": "https://mlcluzygas.com/home/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes the household natural gas 'Tarifa Gas' at market cost (RL.1, RL.2) plus a fee of 4.5 EUR + VAT, 'Precios sin impuestos'; no lock-in."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 2
 }

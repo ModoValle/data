@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "electra-caldense",
+  "tariff_id": "tarifes-de-gas-particulars",
+  "name": null,
+  "url": "https://electracaldenseenergia.com/gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.41,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.087092,
+      "ex_tax": {
+        "fixed_term": 5.41,
+        "variable_term_eur_kwh": 0.087092
+      }
+    },
+    "rl2": {
+      "fixed_term": 10.98,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.085024,
+      "ex_tax": {
+        "fixed_term": 10.98,
+        "variable_term_eur_kwh": 0.085024
+      }
+    },
+    "rl3": {
+      "fixed_term": 25.3,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.081634,
+      "ex_tax": {
+        "fixed_term": 25.3,
+        "variable_term_eur_kwh": 0.081634
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The page does not state whether the prices include taxes."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household gas prices for 'Particulars' (RL1, RL2, RL3), 'revisats anualment' (reviewed annually). No lock-in ('Sense permanència'). A specific offer for towns with a satellite LNG plant is available on request.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://electracaldenseenergia.com/gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifes de gas. Tram RL1 de 0 a 5.000 kWh anuals: Terme fix 5,41 € mensuals, Terme variable 0,087092 € kWh. Tram RL2 de 5.000 a 15.000 kWh anuals: Terme fix 10,98 € mensuals, Terme variable 0,085024 € kWh. Tram RL3 de 15.000 a 50.000 kWh anuals: Terme fix 25,30 € mensuals, Terme variable 0,081634 € kWh. Sense permanència.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

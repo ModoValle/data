@@ -51,7 +51,7 @@
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://cye-energia.com/"
   },
   "service_area": null,
   "membership_required": null,
@@ -75,8 +75,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 729, 'CYE ENERGIA S.L.', NIF B98516693; Estado blank (active)."
+    },
+    {
+      "url": "https://cye-energia.com/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: the website presents the company as an electricity retailer ('Somos tu compañía eléctrica de confianza') and lists electricity tariffs only, with no mention of gas. No explicit statement on household gas sales."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 9
 }

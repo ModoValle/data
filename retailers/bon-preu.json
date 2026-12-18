@@ -56,7 +56,7 @@
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.bonpreuesclat.cat/energia"
   },
   "service_area": [
     "la Península Ibèrica i a les Illes Balears"
@@ -91,8 +91,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 726, 'BON PREU, S.A.U.', NIF A08665838; Estado blank (active)."
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/energia",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: the energy page describes the company as an electricity retailer ('Som una companyia de llum catalana') and lists electricity plans only, with no mention of gas. No explicit statement on household gas sales."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 5
 }

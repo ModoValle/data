@@ -48,13 +48,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.unielectrica.com/productos-y-servicios/tarifas-de-gas/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.unielectrica.com/productos-y-servicios/tarifas-de-gas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -78,8 +81,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 628, 'UNIELECTRICA ENERGIA, S.A', NIF A14944276; Estado blank (active)."
+    },
+    {
+      "url": "https://www.unielectrica.com/productos-y-servicios/tarifas-de-gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: offers personalized natural gas tariffs for households and businesses ('nuestras tarifas personalizadas de gas natural', 'para satisfacer todas las necesidades energéticas de tu hogar o negocio') but publishes no gas rates; comparison requires uploading a bill."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 6
 }

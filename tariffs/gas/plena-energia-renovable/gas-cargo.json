@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "plena-energia-renovable",
+  "tariff_id": "gas-cargo",
+  "name": "GAS CARGO",
+  "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 0.074,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": 0.069,
+      "ex_tax": {
+        "fixed_term": 0.074,
+        "variable_term_eur_kwh": 0.069
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "'* Impuestos NO incluidos'; the page has a 'Ver precios con impuestos' option. The tax-included note states 'Precios con IVA (21%) e Impuesto de Hidrocarburos (0,001404 €/kWh) incluidos. Válidos para tarifas RL-01.' (0.0895 EUR/day and 0.0852 EUR/kWh)."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household gas at purchase cost ('¡Te damos el gas al mismo precio que lo compramos! [...] al mismo precio que lo compramos nosotros en el mercado'). Prices valid for RL-01. No lock-in ('Sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifas de Gas. GAS CARGO Término Variable (24h) 0,069 €/kWh* Término Fijo Precio al día 0,074 €/día * Impuestos NO incluidos. Ver precios con impuestos. Sin permanencia. Tax-included data: 0,0895 €/día, 0,0852 €/kWh; 'Válidos para tarifas RL-01.'",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl1/fixed_term_unit",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

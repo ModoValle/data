@@ -42,13 +42,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.bonarea-energia.com/es/Gas/TarifesGas",
+    "prices_format": "html",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.bonarea-energia.com/es/Gas/TarifesGas"
   },
   "service_area": null,
   "membership_required": null,
@@ -72,8 +75,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 660, 'CORPORACIÓN ALIMENTARIA GUISSONA S.A.', NIF A25445131; Estado blank (active)."
+    },
+    {
+      "url": "https://www.bonarea-energia.com/es/Gas/TarifesGas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes indexed household natural gas tariffs 'Tarifa Hogar sin calefacción' (RL.1) and 'Tarifa Hogar con calefacción' (RL.2, RL.3), with fixed terms; 'Tarifa Negocio' (RL.4 and RL05) on request."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 4
 }

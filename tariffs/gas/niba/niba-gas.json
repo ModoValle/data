@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "niba",
+  "tariff_id": "niba-gas",
+  "name": "niba Gas",
+  "url": "https://niba.es/luz-y-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.37,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.109,
+      "ex_tax": {
+        "fixed_term": 6.37,
+        "variable_term_eur_kwh": 0.109
+      }
+    },
+    "rl2": {
+      "fixed_term": 11.37,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.119,
+      "ex_tax": {
+        "fixed_term": 11.37,
+        "variable_term_eur_kwh": 0.119
+      }
+    },
+    "rl3": {
+      "fixed_term": 20.71,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.125,
+      "ex_tax": {
+        "fixed_term": 20.71,
+        "variable_term_eur_kwh": 0.125
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The page has a 'Ver precios con impuestos' option; default figures taken as without taxes. Particular conditions: hydrocarbon tax and indirect taxes (VAT, IGIC, IPSI) are applied on top."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household gas plan offered as a complement to niba electricity plans ('Ya puedes contratar niba Gas con tus planes de luz'); the access toll RL1, RL2 or RL3 is assigned automatically by annual consumption. Gas contracting requires an active electricity contract at the same address. Prices valid for the first 12 months. No lock-in ('Sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://niba.es/luz-y-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "GAS RL1 Viviendas con un consumo anual menor a 5000 kWh Término fijo (6,37€/mes) Término variable (0,109€/kWh). GAS RL2 [...] Término fijo (11,37€/mes) Término variable (0,119€/kWh). GAS RL3 [...] Término fijo (20,71€/mes) Término variable (0,125€/kWh). Ver precios con impuestos. Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://niba.es/condiciones-particulares-niba-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Sobre todos los conceptos se aplicarán los impuestos vigentes según corresponda por territorio y ley: Impuesto sobre hidrocarburos e impuestos indirectos (IVA, IGIC e IPSI). La contratación del suministro de gas está supeditada a la existencia previa de un contrato activo de luz en la misma dirección.",
+      "fields": [
+        "/taxes/includes_vat",
+        "/conditions"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}
