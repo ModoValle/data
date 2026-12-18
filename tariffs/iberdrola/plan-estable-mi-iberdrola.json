@@ -1,0 +1,158 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "iberdrola",
+  "tariff_id": "plan-estable-mi-iberdrola",
+  "name": "Plan Estable Mi Iberdrola",
+  "url": "https://www.iberdrola.es/luz/tarifas/plan-estable-mi-iberdrola",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.2299,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.116411,
+    "p2": 0.104082
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.2299,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.116411,
+        "p2": 0.104082
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "bands",
+      "text": "Same prices for contracted power up to 10 kW and above 10 kW ('Potencias de más de 10 kW'), without taxes: energy 0.229900 EUR/kWh (24h); power Punta (P1) 0.116411, Valle (P2) 0.104082 EUR/kW day.",
+      "source_url": "https://www.iberdrola.es/luz/tarifas/plan-estable-mi-iberdrola"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [
+    {
+      "name": "100 EUR Mi Iberdrola balance",
+      "kind": "other",
+      "mode": "included",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "100 EUR of Mi Iberdrola balance, paid monthly over the first 12 months (8.33 EUR/month)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=/ESNWCHOGOFE010072DTL",
+        "quote": "Cashback de 100€ en saldo en el programa de fidelización de Mi Iberdrola que se repartirá mensualmente los primeros 12 meses"
+      }
+    },
+    {
+      "name": "5% discount on the energy term with a home service",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "-5% energy (first year)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "si contrata el servicio de Pack Iberdrola Hogar o Protección Eléctrica Hogar Plus y condicionado a tenerlo activo",
+      "evidence": {
+        "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=/ESNWCHOGOFE010072DTL",
+        "quote": "Podrá tener un descuento adicional de 5% sobre el término de energía durante el primer año si contrata el servicio de Pack Iberdrola Hogar o Protección Eléctrica Hogar Plus"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Same energy price 24 hours a day. Price stable 5 years ('Precio estable 5 años'). No lock-in ('Sin permanencia'). Includes e-invoice ('factura electrónica'), free of charge. Includes 100 EUR of Mi Iberdrola balance ('Incluye 100 € de saldo Mi Iberdrola'). Surplus compensation price not published: the plan page FAQ shows only the unfilled template 'XXX €/kWh', and the particular conditions refer to 'el precio publicado en la web del Plan'. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T10:45:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-estable-mi-iberdrola",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Precio de energía: Las 24 horas del día · Precio actual (sin impuestos): 0.229900 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=/ESNWCHOGOFE010072DTL",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Cashback de 100€ en saldo en el programa de fidelización de Mi Iberdrola",
+      "fields": [
+        "/extras",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.iberdrola.es/ibdmedia/docs/pysdocsvariado/cond_gen_es.pdf",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "Condiciones Generales (PDF)",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}
