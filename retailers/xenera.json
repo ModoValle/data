@@ -43,13 +43,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://xenera.com/gl/tarifas/gas/contigo",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://xenera.com/gl/tarifas/gas/contigo"
   },
   "service_area": null,
   "membership_required": null,
@@ -73,8 +75,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 605, 'XENERA COMPAÑÍA ELECTRICA, S.A', NIF A94071727; Estado blank (active)."
+    },
+    {
+      "url": "https://xenera.com/gl/tarifas/gas/contigo",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes the household natural gas tariff 'A vaquiña contigo gas' (RL.1, RL.2) at market cost plus a management cost of 3 EUR/month, with and without taxes; offer valid until 31/12/2026."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 2
 }

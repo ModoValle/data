@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "hanwha-energy-retail-spain",
+  "tariff_id": "tarifa-gas-flex",
+  "name": "Tarifa GasFLEX",
+  "url": "https://imaginaenergia.com/tarifa-gas-flex/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 2.14,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0627,
+      "ex_tax": {
+        "fixed_term": 2.14,
+        "variable_term_eur_kwh": 0.0627
+      }
+    },
+    "rl2": {
+      "fixed_term": 5.88,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0606,
+      "ex_tax": {
+        "fixed_term": 5.88,
+        "variable_term_eur_kwh": 0.0606
+      }
+    },
+    "rl3": {
+      "fixed_term": 15.86,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0573,
+      "ex_tax": {
+        "fixed_term": 15.86,
+        "variable_term_eur_kwh": 0.0573
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "'*Precios sin impuestos'."
+  },
+  "fees": [
+    {
+      "name": "Cuota de gestión",
+      "kind": "management_fee",
+      "amount": 5.5,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "'** El término variable es una estimación del precio medio de 2026, calculada a partir del mercado mayorista (MIBGAS).' Fixed term corresponds to regulated tolls and charges ('El término fijo está regulado por normativa').",
+      "source_url": "https://imaginaenergia.com/tarifa-gas-flex/"
+    }
+  ],
+  "intro_offer": {
+    "months": 2,
+    "discount_percent": 100,
+    "applies_to": "fixed",
+    "conditions": "Launch promotion: 2 months free management fee; plus 10 EUR gift when electricity is also contracted."
+  },
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed household gas tariff: consumption at market price plus a management fee of 5.50 EUR/month (0.1808 EUR/day). Gas can be added to an electricity tariff. No lock-in ('Sin permanencia, ni letra pequeña').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://imaginaenergia.com/tarifa-gas-flex/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifa GasFLEX. Gas RL.1 Término fijo*: 2,14 €/mes Término variable**: 0.0627 €/kWh. Gas RL.2 Término fijo*: 5,88 €/mes Término variable**: 0.0606 €/kWh. Gas RL.3 Término fijo*: 15,86 €/mes Término variable**: 0.0573 €/kWh. Cuota de gestión 5,50 €/mes. *Precios sin impuestos. Sin permanencia, ni letra pequeña. Promoción de lanzamiento: 2 meses gratis cuota de gestión.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/fees",
+        "/intro_offer",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

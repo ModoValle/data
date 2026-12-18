@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energia-nufri",
+  "tariff_id": "gas-constante",
+  "name": "Gas Constante",
+  "url": "https://www.energianufri.com/es/tarifas-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "flat_fee",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": null,
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The listing shows 'desde 38 € / mes'; the monthly quota is calculated from the annual consumption and the access toll."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": {
+    "monthly_fee": null,
+    "includes_taxes": null,
+    "included": "Monthly quota calculated from the registered annual consumption and the access toll; settled at year end with a 13th invoice."
+  },
+  "price_notes": [
+    {
+      "field": "/flat_fee/monthly_fee",
+      "kind": "from_price",
+      "text": "Listing shows 'Gas Constante. Paga la misma cuota al mes y ajusta a final de año desde 38 € / mes'.",
+      "source_url": "https://www.energianufri.com/es/tarifas-gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Paga la misma cuota al mes y ajusta a final de año': same monthly quota calculated from the annual consumption; at year end the real consumption is compared with the estimate ('factura 13'). No lock-in ('Sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.energianufri.com/es/tarifas-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Gas Constante: Paga la misma cuota al mes y ajusta a final de año desde 38 € / mes. Cada mes pagarás lo mismo, nosotros calculamos tu cuota mensual según el consumo anual registrado y la tarifa peaje correspondiente. Al final del año [...] factura 13.",
+      "fields": [
+        "/flat_fee/included",
+        "/price_notes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

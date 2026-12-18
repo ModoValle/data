@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energya-vm",
+  "tariff_id": "formula-variable-gas-agua",
+  "name": "Fórmula Variable Gas Agua",
+  "url": "https://www.energyavm.es/gas/formula-variable-gas-agua/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": null,
+    "rl2": null,
+    "rl3": {
+      "fixed_term": 17.340493,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.108238,
+      "ex_tax": {
+        "fixed_term": 17.340493,
+        "variable_term_eur_kwh": 0.108238
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The tariff summary has an 'Incluir impuestos' option; promotions say 'Precios sin impuestos'. Stored numbers are the default figures, taken as without taxes."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": 0.00625,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls/rl3/variable_term_eur_kwh",
+      "kind": "other",
+      "text": "Variable term is the reference market energy price shown in the tariff summary; the summary also lists 'Coste de remuneración (€/kWh) 0,006250'.",
+      "source_url": "https://www.energyavm.es/gas/formula-variable-gas-agua/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "On Gas Premium",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.9,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": null
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.energyavm.es/gas/",
+        "quote": "On Gas Premium Para ayudarte a tener tu instalación de gas siempre a punto. 9,90€/mes* Impuestos no incluidos"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Indexed household gas tariff at market price (MIBGAS) for RL.3 ('Consumo desde 15.000 hasta 50.000kWh/año'; 'Gas a precio de mercado para consumos más altos'), with a remuneration cost of 0.006250 EUR/kWh. No lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.energyavm.es/gas/formula-variable-gas-agua/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Resumen tarifa Fórmula Variable Gas Agua: Consumo de 15.000 a 50.000 kWh/año I RL.3. Término Fijo 17,340493 €/mes (0,570098 €/día). Término de energía 0,108238 €/kWh. Coste de remuneración 0,006250 €/kWh. Contrata gas a precio de mercado (MIBGAS).",
+      "fields": [
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/indexed/index",
+        "/indexed/margin_eur_kwh"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

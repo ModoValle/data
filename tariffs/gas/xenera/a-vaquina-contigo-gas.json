@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "xenera",
+  "tariff_id": "a-vaquina-contigo-gas",
+  "name": "A vaquiña contigo gas",
+  "url": "https://xenera.com/gl/tarifas/gas/contigo",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 8.4,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 8.4,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 12.03,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 12.03,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are from the 'Sen impostos' column; 'Con impostos' column: RL.1 10.17 EUR/month, RL.2 14.56 EUR/month, management cost 3.63 EUR/month. 'Os prezos con impostos inclúen IVE do 21% e imposto de hidrocarburos'."
+  },
+  "fees": [
+    {
+      "name": "Custo de xestión",
+      "kind": "management_fee",
+      "amount": 3,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "UnitGas",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 8,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "durante 1 ano, por só 8 €/mes"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://xenera.com/gl/tarifas/gas/contigo",
+        "quote": "UnitGas Contrata o noso servizo de revisións técnicas de gas [...] durante 1 ano, por só 8 €/mes."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "'A vaquiña contigo gas': variable gas term at market cost ('Prezo kWh gas a custo de mercados'; 'Termo variable Segundo o prezo mensual do gas nos mercados. Inclúe peaxes'), RL.1 and RL.2, plus a management cost of 3 EUR/month. Offer valid until 31/12/2026 ('Oferta válida ata 31/12/2026').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://xenera.com/gl/tarifas/gas/contigo",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Prezos desta tarifa Sen impostos / Con impostos. Termo Fixo RL.1 8,40 / 10,17 €/mes; RL.2 12,03 / 14,56 €/mes. Termo variable Segundo o prezo mensual do gas nos mercados. Inclúe peaxes. Custo de xestión 3 € / mes (3,63 € / mes). Oferta válida ata 31/12/2026.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/fees",
+        "/taxes/prices_include_taxes",
+        "/valid_to"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/tolls/rl1/ex_tax/variable_term_eur_kwh",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/ex_tax/variable_term_eur_kwh",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/valid_from"
+  ]
+}

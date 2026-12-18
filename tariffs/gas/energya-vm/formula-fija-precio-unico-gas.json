@@ -1,0 +1,108 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energya-vm",
+  "tariff_id": "formula-fija-precio-unico-gas",
+  "name": "Fórmula Fija Precio Único Gas",
+  "url": "https://www.energyavm.es/gas/formula-fija-precio-unico-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.437582,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.119016,
+      "ex_tax": {
+        "fixed_term": 3.437582,
+        "variable_term_eur_kwh": 0.119016
+      }
+    },
+    "rl2": {
+      "fixed_term": 7.332911,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.116665,
+      "ex_tax": {
+        "fixed_term": 7.332911,
+        "variable_term_eur_kwh": 0.116665
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The tariff summary has an 'Incluir impuestos' option and promotions refer to 'precios sin impuestos'; stored numbers are the default figures, taken as without taxes. Online-only prices for new customers (individuals), offer valid until 14/01/2027."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "The summary also shows the fixed term per day: RL.1 0.113016 EUR/day, RL.2 0.241082 EUR/day. 'Consumo hasta 15.000kWh/año'.",
+      "source_url": "https://www.energyavm.es/gas/formula-fija-precio-unico-gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "On Gas Express",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 5.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": null
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.energyavm.es/gas/",
+        "quote": "On Gas Express Completa tu tarifa de gas con asistencia para los problemas diarios en tu instalación. 5,95€/mes* Impuestos no incluidos"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household gas tariff ('precio fijo anual') for RL.1 and RL.2. Online contracting only, new customers. No lock-in ('Sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.energyavm.es/gas/formula-fija-precio-unico-gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Fórmula Fija Precio Único Gas. RL.2 Consumo de 5.000 a 15.000 kWh/año T.Fijo: 7,332911€/mes T.Energía: 0,116665 €/kWh. RL.1 Consumo hasta 5.000 kWh/año T.Fijo: 3,437582€/mes T.Energía: 0,119016€/kWh. Solo contratando online sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

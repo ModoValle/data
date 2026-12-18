@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "alcanzia",
+  "tariff_id": "tarifa-indexada-gas",
+  "name": "Tarifa indexada gas",
+  "url": "https://www.alcanzia.es/gas-hogar/tarifa-indexada-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": null,
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "No numeric prices are published for the indexed gas tariff."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Precio final d = [(MIBGASd + Desb) x (1 + Mermas) + Sobrecostes + Remuneración] x (1 + Impuesto Municipal) + ATR"
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/indexed/formula_text",
+      "kind": "formula",
+      "text": "MIBGASd is the Daily Auction Price (GDAES_D+X on working days, GWEES for weekends). The retail margin ('un pequeño gasto de comercialización') is stated to be specified in the contract and is not published.",
+      "source_url": "https://www.alcanzia.es/gas-hogar/tarifa-indexada-gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff ('La tarifa indexada para tu hogar es transparente y sin permanencia'): variable term follows the MIBGAS daily auction price plus a commercialization margin specified in the contract; no lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.alcanzia.es/gas-hogar/tarifa-indexada-gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifa indexada gas: Ahorra en tu factura de gas con un precio variable gracias a las fluctuaciones del mercado. La tarifa indexada para tu hogar es transparente y sin permanencia.",
+      "fields": [
+        "/pricing_type",
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.alcanzia.es/gas-hogar/tarifa-indexada-gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Precio final d = [(MIBGASd + Desb) x (1 + Mermas) + Sobrecostes + Remuneración] x (1 + Impuesto Municipal) + ATR. [...] más un pequeño gasto de comercialización que estará especificado siempre en tu Contrato.",
+      "fields": [
+        "/indexed/index",
+        "/indexed/formula_text"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

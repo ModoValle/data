@@ -1,0 +1,119 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "multienergias-mlc",
+  "tariff_id": "tarifa-gas",
+  "name": "Tarifa Gas",
+  "url": "https://mlcluzygas.com/home/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 2.1,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 2.1,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 5.78,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 5.78,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "'* Precios sin impuestos'."
+  },
+  "fees": [
+    {
+      "name": "Cuota",
+      "kind": "management_fee",
+      "amount": 4.5,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Tarjeta MLC descuento carburantes",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "tarjeta MLC descuento valorada en 200€ en carburantes, 0.05€/l"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "Por la contratación de cualquiera de nuestros productos",
+      "evidence": {
+        "url": "https://mlcluzygas.com/home/",
+        "quote": "Contrata nuestra Tarifa Luz o Gas con MLC y te regalamos 200€ en combustible en nuestras estaciones MLC"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Household gas tariff ('MLC Gas Hogar', RL.1 and RL.2): energy at real market price ('Gas a precio de coste') plus a fee of 4.5 EUR + VAT. No lock-in ('no existe permanencia en ninguna de nuestras tarifas de hogar').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://mlcluzygas.com/home/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifa Gas. Gas a precio de coste más una cuota de 4.5€ + IVA. MLC Gas Hogar RL.1 Hasta 5.000 kWh/año Término fijo: 2,10 €/Mes Término de energía: Precio de mercado real. RL.2 Hasta 15.000 kWh/año Término fijo: 5,78 €/Mes Término de energía: Precio de mercado real. * Precios sin impuestos. No, no existe permanencia en ninguna de nuestras tarifas de hogar.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/fees",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/tolls/rl1/ex_tax/variable_term_eur_kwh",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/ex_tax/variable_term_eur_kwh",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

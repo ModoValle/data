@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "fox-energia",
+  "tariff_id": "fija-2026-rl03",
+  "name": "Fija 2026 - RL03",
+  "url": "https://www.foxenergia.com/precios-gas/?tarifaid=12&tarifaname=12fija-2026rl03",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": null,
+    "rl2": null,
+    "rl3": {
+      "fixed_term": 19.568056,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.086256,
+      "ex_tax": {
+        "fixed_term": 19.568056,
+        "variable_term_eur_kwh": 0.086256
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are from the 'Precios sin impuestos' table; the page also shows 'Precios con impuestos'. 'A partir del 1 de junio de 2026 el tipo impositivo aplicable de IVA es del 21% y a partir del 1 de octubre de 2026, el Impuesto Especial de Hidrocarburos (IEH) es de 0,00234€/kWh'."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de Mantenimiento Premium",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "9.95€ (12.04€ IVA incluido)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.foxenergia.com/precios-gas/?tarifaid=12&tarifaname=12fija-2026rl03",
+        "quote": "Servicio de Mantenimiento Premium Te ofrecemos la posibilidad de disfrutar de nuestro servicio de mantenimiento premium, con un coste mensual de 9.95€ (12.04€ IVA incluido)."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price natural gas tariff ('Disfruta de un precio estable durante 12 meses') for the RL.03 access toll, listed on https://www.foxenergia.com/tarifas-gas/. 12-month lock-in ('La permanencia del contrato es de 12 meses desde su activación'). Price may be updated every 1 January with the CPI.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.foxenergia.com/precios-gas/?tarifaid=12&tarifaname=12fija-2026rl03",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Precios gas Fija 2026 - RL03. Gas Precios sin impuestos: Término fijo 19.568056 €/mes, Término variable 0.086256 €/kWh. Gas Precios con impuestos. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

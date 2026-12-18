@@ -47,7 +47,7 @@
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://arsusenergia.es/"
   },
   "service_area": null,
   "membership_required": null,
@@ -72,8 +72,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 603, 'ARSUS ENERGIA, S.L.', NIF B90053232; Estado blank (active)."
+    },
+    {
+      "url": "https://arsusenergia.es/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: the website offers electricity tariffs only ('Tarifas luz'); gas is mentioned only in a blog article about the electricity 'tope del gas' and in the CUPS definition. No explicit statement on household gas sales."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 1
 }

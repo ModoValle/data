@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "alcanzia",
+  "tariff_id": "tarifa-fija-gas",
+  "name": "Tarifa Fija Gas",
+  "url": "https://www.alcanzia.es/gas-hogar/tarifa-fija-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 4.173351,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.107202,
+      "ex_tax": {
+        "fixed_term": 4.173351,
+        "variable_term_eur_kwh": 0.107202
+      }
+    },
+    "rl2": {
+      "fixed_term": 7.915424,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.105103,
+      "ex_tax": {
+        "fixed_term": 7.915424,
+        "variable_term_eur_kwh": 0.105103
+      }
+    },
+    "rl3": {
+      "fixed_term": 18.098495,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.101665,
+      "ex_tax": {
+        "fixed_term": 18.098495,
+        "variable_term_eur_kwh": 0.101665
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are the first figures shown for each band; the page lists figures 'Con impuesto especial hidrocarburos e IVA' separately (RL.1 5.052586 EUR/month and 0.132546 EUR/kWh; RL.2 9.580494 EUR/month and 0.130006 EUR/kWh; RL.3 21.902010 EUR/month and 0.125846 EUR/kWh). 'los precios incluyen IVA del 21 % e Impuesto Especial sobre Hidrocarburos (IEE) de 0,002340 €/kWh'."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff ('un precio fijo por los kWh de gas que consumas durante toda la vigencia del contrato'); the distributor assigns RL.1, RL.2 or RL.3 according to annual consumption.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.alcanzia.es/gas-hogar/tarifa-fija-gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifa Fija Gas. Tarifa RL.1: Término fijo: 4,173351 €/mes Término Variable: 0,107202 €/kWh. Tarifa RL.2: Término fijo: 7,915424 €/mes Término Variable: 0,105103 €/kWh. Tarifa RL.3: Término fijo: 18,098495 €/mes Término Variable: 0,101665 €/kWh. Con impuesto especial hidrocarburos e IVA: RL.1 5,052586 €/mes, 0,132546 €/kWh; RL.2 9,580494 €/mes, 0,130006 €/kWh; RL.3 21,902010 €/mes, 0,125846 €/kWh.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energy-plus-iberia",
+  "tariff_id": "plan-de-gas",
+  "name": "Plan de gas",
+  "url": "https://buala.es/gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.98,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.07163,
+      "ex_tax": {
+        "fixed_term": 5.98,
+        "variable_term_eur_kwh": 0.07163
+      }
+    },
+    "rl2": {
+      "fixed_term": 9.56,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.06958,
+      "ex_tax": {
+        "fixed_term": 9.56,
+        "variable_term_eur_kwh": 0.06958
+      }
+    },
+    "rl3": {
+      "fixed_term": 20.64,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.066192,
+      "ex_tax": {
+        "fixed_term": 20.64,
+        "variable_term_eur_kwh": 0.066192
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The page does not state whether the prices include taxes."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": null
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Plan de gas (la mejor indexada)': gas at market cost ('Precio a coste de mercado'; 'Paga tu gas al precio real del mercado, tal como está publicado'), RL1, RL2 and RL3. No management fee ('Sin cuota de gestión'). No lock-in for domestic supplies ('Sin permanencia (para suministros de uso doméstico)').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://buala.es/gas/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Plan de gas (la mejor indexada). Precio de gas de mercado. RL1 (hasta 5,000 kWh anuales) Término fijo: 5,98€/mes Término variable: 0,07163€/kWh. RL2 (entre 5,000 y 15,000 kWh anuales) Término fijo: 9,56€/mes Término variable: 0,06958€/kWh. RL3 (entre 15,000 y 50,000 kWh anuales) Término fijo: 20,64€/mes Término variable: 0,066192€/kWh. Sin cuota de gestión. Sin permanencia (para suministros de uso doméstico).",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

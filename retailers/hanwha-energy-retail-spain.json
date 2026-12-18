@@ -42,13 +42,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://imaginaenergia.com/tarifa-gas-flex/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://imaginaenergia.com/tarifa-gas-flex/"
   },
   "service_area": null,
   "membership_required": null,
@@ -73,8 +75,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 688, 'HANWHA ENERGY RETAIL SPAIN S.L.U.', NIF B88480330; Estado blank (active)."
+    },
+    {
+      "url": "https://imaginaenergia.com/tarifa-gas-flex/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes the indexed household natural gas 'Tarifa GasFLEX' (RL.1, RL.2, RL.3) plus a management fee of 5.50 EUR/month, 'Precios sin impuestos'; no lock-in."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 1
 }

@@ -49,13 +49,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://es.met.com/es/customers/gas-tariffs/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://es.met.com/es/customers/gas-tariffs/"
   },
   "service_area": [
     "territorio Peninsular"
@@ -82,8 +84,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 600, 'MET ENERGIA ESPAÑA, S.A', NIF A87612644; Estado blank (active)."
+    },
+    {
+      "url": "https://es.met.com/es/customers/gas-tariffs/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: publishes gas tariffs 'PRECIO FIJO' (fixed for the first 12 months, then MIBGAS-indexed) and 'PRECIO INDEXADO' for RL.1, RL.2 and RL.3, with separate peninsula and Baleares tables; VAT and hydrocarbon tax are applied on top."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 4
 }

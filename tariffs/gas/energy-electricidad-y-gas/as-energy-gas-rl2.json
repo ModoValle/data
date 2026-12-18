@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energy-electricidad-y-gas",
+  "tariff_id": "as-energy-gas-rl2",
+  "name": "AS Energy Gas RL2",
+  "url": "https://www.asenergy.es/tarifas-de-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": null,
+    "rl2": {
+      "fixed_term": 0.38950085,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": 0.02882701,
+      "ex_tax": {
+        "fixed_term": 0.38950085,
+        "variable_term_eur_kwh": 0.02882701
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The page does not state whether the prices include taxes."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls/rl2",
+      "kind": "other",
+      "text": "The fixed term unit is printed as '€ Kw/día'. A bundle discount is mentioned for customers who also contract electricity ('descuento por pack'), without an amount.",
+      "source_url": "https://www.asenergy.es/tarifas-de-gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Ideal para hogares con calefacción de gas y un consumo medio, que sube en invierno'. Household natural gas tariff for the RL.2 access toll. No lock-in ('sin permanencia').",
+  "unusual": true,
+  "unusual_reason": "published variable term is far below typical household gas energy prices and the page does not state whether regulated costs are included",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.asenergy.es/tarifas-de-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "AS Energy Gas RL2: Ideal para hogares con calefacción de gas y un consumo medio, que sube en invierno. Término variable 0,02882701 € Kw/h. Término fijo 0,38950085 € Kw/día. Sin permanencia.",
+      "fields": [
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

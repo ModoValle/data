@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "holaluz",
+  "tariff_id": "tarifa-gas-natural",
+  "name": null,
+  "url": "https://www.holaluz.com/tarifa-gas-natural",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.99,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.079,
+      "ex_tax": {
+        "fixed_term": 6.99,
+        "variable_term_eur_kwh": 0.079
+      }
+    },
+    "rl2": {
+      "fixed_term": 12.44,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.077,
+      "ex_tax": {
+        "fixed_term": 12.44,
+        "variable_term_eur_kwh": 0.077
+      }
+    },
+    "rl3": {
+      "fixed_term": 22.37,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.074,
+      "ex_tax": {
+        "fixed_term": 22.37,
+        "variable_term_eur_kwh": 0.074
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are labelled 'sin impuestos'; the page has a 'Ver precios con impuestos' option showing fixed terms RL1 7.69, RL2 13.68, RL3 24.61 EUR/month and variable terms RL1 0.088, RL2 0.086, RL3 0.083 EUR/kWh."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household natural gas offer ('Tarifas de gas en Holaluz'), RL1, RL2 and RL3. No lock-in ('Sin permanencia').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.holaluz.com/tarifa-gas-natural",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "Tarifas de gas en Holaluz. Precio término fijo sin impuestos: RL1 6,99 €/mes, RL2 12,44 €/mes, RL3 22,37 €/mes. Precio término variable sin impuestos: RL1 0,079 €/kWh, RL2 0,077 €/kWh, RL3 0,074 €/kWh. Ver precios con impuestos. Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

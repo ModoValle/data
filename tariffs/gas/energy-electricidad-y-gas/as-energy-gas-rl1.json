@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energy-electricidad-y-gas",
+  "tariff_id": "as-energy-gas-rl1",
+  "name": "AS Energy Gas RL1",
+  "url": "https://www.asenergy.es/tarifas-de-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 0.22063479,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": 0.03120601,
+      "ex_tax": {
+        "fixed_term": 0.22063479,
+        "variable_term_eur_kwh": 0.03120601
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": null,
+    "includes_vat": null,
+    "includes_hydrocarbon_tax": null,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "The page does not state whether the prices include taxes."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls/rl1",
+      "kind": "other",
+      "text": "The fixed term unit is printed as '€ Kw/día'. A bundle discount is mentioned for customers who also contract electricity ('descuento por pack'), without an amount.",
+      "source_url": "https://www.asenergy.es/tarifas-de-gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "'Ideal para hogares con un consumo bajo y estable durante todo el año'. Household natural gas tariff for the RL.1 access toll. No lock-in ('sin permanencia').",
+  "unusual": true,
+  "unusual_reason": "published variable term is far below typical household gas energy prices and the page does not state whether regulated costs are included",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T19:00:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.asenergy.es/tarifas-de-gas",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "quote": "AS Energy Gas RL1: Ideal para hogares con un consumo bajo y estable durante todo el año. Término variable 0,03120601 € Kw/h. Término fijo 0,22063479 € Kw/día. Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/lock_in/permanence"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

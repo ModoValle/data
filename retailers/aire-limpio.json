@@ -54,7 +54,7 @@
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.airelimpioenergia.com/"
   },
   "service_area": null,
   "membership_required": null,
@@ -74,8 +74,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 851, 'AIRE LIMPIO, S.L.', NIF B02469096; Estado blank (active)."
+    },
+    {
+      "url": "https://www.airelimpioenergia.com/",
+      "checked_at": "2026-12-18T19:00:00+01:00",
+      "note": "Gas: the website presents the company as an electricity retailer ('Comercializadora de Luz') and its tariff pages cover electricity only; gas appears only as advisory services for electricity and gas supplies. No explicit statement on household gas sales."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T19:00:00+01:00",
   "requests": 2
 }
