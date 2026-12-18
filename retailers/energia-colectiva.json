@@ -8,42 +8,50 @@
     {
       "name": "Lucera",
       "website": "https://lucera.es/",
-      "electricity_prices_url": "https://lucera.es/tarifas-luz/precio-fijo"
+      "electricity_prices_url": "https://lucera.es/tarifas-luz/precio-fijo",
+      "gas_prices_url": "https://lucera.es/tarifas-luz-gas"
     },
     {
       "name": "Pepeenergy",
       "website": "https://www.pepeenergy.com/",
-      "electricity_prices_url": "https://www.pepeenergy.com/tarifas-luz"
+      "electricity_prices_url": "https://www.pepeenergy.com/tarifas-luz",
+      "gas_prices_url": "https://www.pepeenergy.com/tarifas-gas"
     },
     {
       "name": "Yoigo LUZ y GAS",
       "website": "https://www.yoigoluzygas.com/",
-      "electricity_prices_url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo"
+      "electricity_prices_url": "https://www.yoigoluzygas.com/tarifas-luz-yoigo",
+      "gas_prices_url": "https://www.yoigoluzygas.com/tarifas-gas"
     },
     {
       "name": "MASMOVIL LUZ y GAS",
       "website": "https://www.masmovilluzygas.es/",
-      "electricity_prices_url": "https://www.masmovilluzygas.es/tarifas-luz"
+      "electricity_prices_url": "https://www.masmovilluzygas.es/tarifas-luz",
+      "gas_prices_url": "https://www.masmovilluzygas.es/tarifas-gas"
     },
     {
       "name": "Orange Energía",
       "website": "https://www.orangeenergia.es/",
-      "electricity_prices_url": "https://www.orangeenergia.es/tarifas-luz"
+      "electricity_prices_url": "https://www.orangeenergia.es/tarifas-luz",
+      "gas_prices_url": "https://www.orangeenergia.es/tarifas-gas"
     },
     {
       "name": "Jazztel LUZ y GAS",
       "website": "https://www.jazztelluzygas.com/",
-      "electricity_prices_url": "https://www.jazztelluzygas.com/tarifas-luz"
+      "electricity_prices_url": "https://www.jazztelluzygas.com/tarifas-luz",
+      "gas_prices_url": "https://www.jazztelluzygas.com/tarifas-gas"
     },
     {
       "name": "Euskaltel LUZ y GAS",
       "website": "https://euskaltelluzygas.com/",
-      "electricity_prices_url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel"
+      "electricity_prices_url": "https://euskaltelluzygas.com/tarifas-luz-euskaltel",
+      "gas_prices_url": "https://euskaltelluzygas.com/tarifas-gas"
     },
     {
       "name": "luz e gas R",
       "website": "https://luzegasr.gal/",
-      "electricity_prices_url": "https://luzegasr.gal/es/tarifas-luz-gas"
+      "electricity_prices_url": "https://luzegasr.gal/es/tarifas-luz-gas",
+      "gas_prices_url": "https://luzegasr.gal/es/tarifas-luz-gas"
     }
   ],
   "electricity": {
@@ -89,13 +97,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://lucera.es/tarifas-luz-gas",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://lucera.es/tarifas-luz-gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -155,8 +165,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 638, 'ENERGIA COLECTIVA, S.L.', NIF B98670003; Estado blank (active)."
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz-gas",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "note": "Publishes household natural gas tariffs (RL.1 and RL.2) across all eight commercial brands (Lucera, Pepeenergy, Yoigo LUZ y GAS, MASMOVIL LUZ y GAS, Orange Energía, Jazztel LUZ y GAS, Euskaltel LUZ y GAS, and luz e gas R)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:45:00+01:00",
   "requests": 3
 }

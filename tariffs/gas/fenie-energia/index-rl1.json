@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "fenie-energia",
+  "tariff_id": "index-rl1",
+  "name": "Index RL1",
+  "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-gas/rl1-index",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.41,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 5.41,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored fixed term (5.41 EUR/month) is published ex-tax (6.55 EUR/month with 21% VAT). Legal conditions publish the indexed retail margin ('Retribución') as 0.036711 EUR/kWh with 21% VAT (0.03034 EUR/kWh ex-tax)."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": 0.03034,
+    "formula_text": "Imported = Consumo x [(CMP)*(1+Mermas) + CORES + FNEE + RFE] x (1 + TM) + Peajes y cargos de conducción, where CMP = 85% MIBGAS Intradía + 15% MIBGAS Desvíos and RFE = 0.03034 EUR/kWh ex-tax (0.036711 EUR/kWh with 21% VAT)."
+  },
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Annual indexed household natural gas tariff for RL.1 consumption (0 to 5,000 kWh/year), linked to MIBGAS wholesale prices plus retail margin, with no lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-gas/rl1-index",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Index RL1: Tarifa anual indexada para consumos de gas de entre 0 y 5.000 kWh/año. Término fijo 5,41 €/mes (6,55 €/mes impuestos incluidos). Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/lock_in/permanence",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.fenieenergia.es/es/condiciones-impuestos-tarifas-gas-hogar-empresa",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "INDEX RL1 Retribución 0,036711 €/kWh (IVA 21%), Término fijo 6,55 €/mes. CMP: [85%*Precio Mibgas Intradía + 15%* Precio Mibgas Desvíos].",
+      "fields": [
+        "/indexed/index",
+        "/indexed/margin_eur_kwh",
+        "/indexed/formula_text"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energia-colectiva",
+  "tariff_id": "pepeenergy-tarifa-estable-gas",
+  "brand": "Pepeenergy",
+  "name": "Tarifa Estable de Gas",
+  "url": "https://www.pepeenergy.com/tarifas-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.7553,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.107,
+      "ex_tax": {
+        "fixed_term": 3.7553,
+        "variable_term_eur_kwh": 0.107
+      }
+    },
+    "rl2": {
+      "fixed_term": 7.8789,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.096,
+      "ex_tax": {
+        "fixed_term": 7.8789,
+        "variable_term_eur_kwh": 0.096
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published ex-tax; page also displays tax-included figures (RL.1 4.5439 EUR/month, 0.1316 EUR/kWh; RL.2 9.5334 EUR/month, 0.1183 EUR/kWh)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de mantenimiento de gas",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.5,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "9.50 EUR/month ex-tax (11.50 EUR/month VAT included)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.pepeenergy.com/tarifas-gas",
+        "quote": "Tu caldera siempre a punto: 9'50€/mes (con IVA 11,50€/mes). Revisión cada 2 años de la instalación de gas."
+      }
+    },
+    {
+      "name": "Pepephone fibre & mobile discount",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": 0,
+        "unit": "eur_once",
+        "includes_taxes": null,
+        "text": "free"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "3 EUR/month (VAT included) discount on eligible Pepephone fibre and mobile tariffs.",
+      "evidence": {
+        "url": "https://www.pepeenergy.com/tarifas-gas",
+        "quote": "En algunas tarifas de fibra y móvil tendrás un descuento de 3€, IVA incl., por contratar gas."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff (RL.1 and RL.2) under the Pepeenergy brand, revisable every 6 months, with no lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.pepeenergy.com/tarifas-gas",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Tarifa Estable de Gas: RL.1 Término variable 0,1070 €/kWh, Término fijo 3,7553 €/mes; RL.2 Término variable 0,0960 €/kWh, Término fijo 7,8789 €/mes. Mismo precio durante 6 meses. Sin permanencias.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/lock_in/permanence",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

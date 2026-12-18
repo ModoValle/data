@@ -69,8 +69,8 @@
       "cost": {
         "amount": 10.99,
         "unit": "eur_month",
-        "includes_taxes": null,
-        "text": "10.99 EUR/month"
+        "includes_taxes": true,
+        "text": "10.99 EUR/month (VAT included; 9.08 EUR/month ex-tax)"
       },
       "restricted_to_tariffs": null,
       "condition": null,

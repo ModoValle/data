@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "fenie-energia",
+  "tariff_id": "fijo-rl1",
+  "name": "Fijo RL1",
+  "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-gas/rl1",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.41,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.110038,
+      "ex_tax": {
+        "fixed_term": 5.41,
+        "variable_term_eur_kwh": 0.110038
+      }
+    },
+    "rl2": null,
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published ex-tax; the page also displays tax-included prices (6.55 EUR/month fixed term and 0.135977 EUR/kWh energy term with 21% VAT and 0.00234 EUR/kWh IEH)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Annual fixed-price household natural gas tariff for RL.1 consumption (0 to 5,000 kWh/year), with no lock-in and annually revisable economic conditions.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-gas/rl1",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Fijo RL1: Tarifa anual fija para consumos de gas de entre 0 y 5.000 kWh/año. Término de energía 0,110038 €/kWh (0,135977 €/kWh impuestos incluidos). Término fijo 5,41 €/mes (6,55 €/mes impuestos incluidos). Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/lock_in/permanence",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

@@ -8,7 +8,8 @@
     {
       "name": "Energía El Corte Inglés",
       "website": "https://www.energiaelcorteingles.es/",
-      "electricity_prices_url": "https://ofertas.energiaelcorteingles.es/"
+      "electricity_prices_url": "https://ofertas.energiaelcorteingles.es/",
+      "gas_prices_url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/"
     }
   ],
   "electricity": {
@@ -56,13 +57,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/",
+    "prices_format": "html",
+    "prices_include_taxes": "selectable",
+    "evidence_url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/"
   },
   "service_area": [
     "territorio nacional de España, menos en las Islas Canarias, Ceuta y Melilla"
@@ -120,9 +123,14 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 757, 'TELECOR, S.A.U', NIF A80028731; Estado blank (active)."
+    },
+    {
+      "url": "https://www.energiaelcorteingles.es/tarifa-lucete-gas/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "note": "Publishes indexed household natural gas tariff Tarifa Lúcete Gas (RL.1, RL.2, RL.3) under the Energía El Corte Inglés brand on https://www.energiaelcorteingles.es/tarifa-lucete-gas/."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:45:00+01:00",
   "requests": 1,
   "sells_gas": true
 }

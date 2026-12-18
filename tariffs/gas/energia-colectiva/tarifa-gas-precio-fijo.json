@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "energia-colectiva",
+  "tariff_id": "tarifa-gas-precio-fijo",
+  "brand": "Lucera",
+  "name": "Tarifa de gas a precio fijo",
+  "url": "https://lucera.es/tarifas-luz-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.5886,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.105,
+      "ex_tax": {
+        "fixed_term": 5.5886,
+        "variable_term_eur_kwh": 0.105
+      }
+    },
+    "rl2": {
+      "fixed_term": 11.5455,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.099,
+      "ex_tax": {
+        "fixed_term": 11.5455,
+        "variable_term_eur_kwh": 0.099
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published ex-tax; page also displays tax-included figures (RL.1 6.7622 EUR/month, 0.1291 EUR/kWh; RL.2 13.9701 EUR/month, 0.1219 EUR/kWh)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de mantenimiento de gas",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.5,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "9.50 EUR/month ex-tax (11.50 EUR/month VAT included)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://lucera.es/tarifas-luz-gas",
+        "quote": "Tu caldera siempre a punto: 9'50€/mes (con IVA 11,50€/mes). Revisión cada dos años de la instalación de gas."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff (RL.1 and RL.2) under the Lucera brand with price fixed for 12 months and no lock-in.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://lucera.es/tarifas-luz-gas",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Tarifa de gas a precio fijo: Mismo precio durante 12 meses. RL.1 Término variable 0,1050 €/kWh, Término fijo 5,5886 €/mes; RL.2 Término variable 0,0990 €/kWh, Término fijo 11,5455 €/mes. Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/lock_in/permanence",
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}

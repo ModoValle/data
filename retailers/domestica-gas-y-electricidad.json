@@ -8,7 +8,8 @@
     {
       "name": "Visalia",
       "website": "https://visalia.es/",
-      "electricity_prices_url": "https://visalia.es/luz/"
+      "electricity_prices_url": "https://visalia.es/luz/",
+      "gas_prices_url": "https://visalia.es/gas/"
     }
   ],
   "electricity": {
@@ -51,13 +52,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://visalia.es/gas/",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://visalia.es/gas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -88,8 +91,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 539, 'DOMESTICA GAS Y ELECTRICIDAD SLU', NIF B99340564; Estado blank (active)."
+    },
+    {
+      "url": "https://visalia.es/gas/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "note": "Publishes household natural gas tariff Gas Tarifa Fija (RL.1, RL.2, RL.3) ex-tax under the Visalia brand on https://visalia.es/gas/."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-18T18:45:00+01:00",
   "requests": 2
 }

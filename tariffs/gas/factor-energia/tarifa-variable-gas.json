@@ -1,0 +1,125 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "factor-energia",
+  "tariff_id": "tarifa-variable-gas",
+  "name": "Tarifa de gas Variable",
+  "url": "https://www.factorenergia.com/es/gas/tarifa-variable/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 6.1091,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 6.1091,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 10.6887,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 10.6887,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": {
+      "fixed_term": 20.6574,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 20.6574,
+        "variable_term_eur_kwh": null
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored fixed-term and management-fee numbers are published without taxes ('Sin impuestos') on the gas tariffs overview page, which includes a tax toggle (21% VAT and 0.00234 EUR/kWh IEH). Tax-included fixed terms displayed on the page: RL.1 7.4295 EUR/month, RL.2 13.0367 EUR/month, RL.3 25.2751 EUR/month; management fee 1.0285 EUR/month."
+  },
+  "fees": [
+    {
+      "name": "Monthly management fee (Cuota)",
+      "kind": "management_fee",
+      "amount": 0.85,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null,
+      "tax_regime": "vat_only"
+    }
+  ],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Wholesale gas market price plus regulated tolls, charges, and a 0.85 EUR/month management fee (ex-tax). Reference November 2026 variable prices published on the tariff page: RL.1 0.140818 EUR/kWh tax-incl (0.114038 EUR/kWh ex-tax), RL.2 0.138228 EUR/kWh tax-incl (0.114238 EUR/kWh ex-tax), RL.3 0.133984 EUR/kWh tax-incl (0.110730 EUR/kWh ex-tax)."
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Underlying daily fixed-term rates published in the page data: RL.1 0.200846 EUR/day (+0.001020 CNMC/GTS), RL.2 0.351408 EUR/day (+0.002811 CNMC/GTS), RL.3 0.679149 EUR/day (+0.007596 CNMC/GTS). Displayed monthly ex-tax figures multiply the base daily rate by 365/12.",
+      "source_url": "https://www.factorenergia.com/es/gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff (RL.1, RL.2, RL.3) with wholesale market variable pricing, monthly management fee of 0.85 EUR/month ex-tax, and no lock-in. Factor Energía also lists Tarifa Fija, Tarifa Oferta del mes, and Tarifa Mini on its gas page without published public prices.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T18:45:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/indexed/margin_eur_kwh",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/tolls/rl3/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.factorenergia.com/es/gas/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Tarifa de gas Variable: Sin impuestos RL.1 6,1091 €/mes, RL.2 10,6887 €/mes, RL.3 20,6574 €/mes; Térm. Variable: Según mercado; Cuota: 0,85 €/mes (1,0285 €/mes con impuestos). Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl3/fixed_term",
+        "/fees",
+        "/lock_in/permanence",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.factorenergia.com/es/gas/tarifa-variable/",
+      "checked_at": "2026-12-18T18:45:00+01:00",
+      "quote": "Evolución del precio del gas natural Noviembre 2026 (con impuestos): RL.1 0,140818 €/kWh, RL.2 0,138228 €/kWh, RL.3 0,133984 €/kWh. Cuota transparente de 0,85€/mes.",
+      "fields": [
+        "/indexed/formula_text"
+      ]
+    }
+  ]
+}
