@@ -69,7 +69,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Cuota de gestión Sin cuota' (previously 'Cuota de gestión 8,99 €/mes'). 'Peajes y cargos incluidos. Impuestos aparte.' 'Sin permanencia'. Page has 'Sin impuestos / Con IVA 21 %' selector. Daily check 2026-12-18: energy prices changed from P1 0,280 / P2 0,250 / P3 0,230 €/kWh; power prices unchanged.",
+  "conditions": "'Sin cuota' (management fee). 'Peajes y cargos incluidos. Impuestos aparte.' 'Sin permanencia'. Page has 'Sin impuestos / Con IVA 21 %' selector.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

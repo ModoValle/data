@@ -40,17 +40,17 @@
     {
       "url": "https://www.enerplusenergia.es",
       "checked_at": "2026-12-16T14:24:39+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:24:39+01:00): ok. Census URL redirects (301) to https://www.enerplus.es/enerplus-energia/, HTTP 200. TLS certificate not valid: wrong host: certificate CN=*.enerplus.es does not cover www.enerplusenergia.es (redirect target www.enerplus.es is covered); the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:24:39+01:00): ok. Census URL redirects (301) to https://www.enerplus.es/enerplus-energia/, HTTP 200. TLS certificate not valid: wrong host: certificate CN=*.enerplus.es does not cover www.enerplusenergia.es (redirect target www.enerplus.es is covered); the public page was read without certificate verification."
     },
     {
       "url": "https://www.enerplus.es/enerplus-energia/",
       "checked_at": "2026-12-16T14:24:39+01:00",
-      "note": "Recheck 2026-12-16: 'estamos dispuestos para atender las necesidades energéticas tanto de hogares, como de pequeña y mediana empresa e industria.' Menu links 'Tarifa energética para residencial', 'Tarifa energética para Pymes', 'Tarifa energética para grandes consumidores'. No prices on this page."
+      "note": "Website check on 2026-12-16: 'estamos dispuestos para atender las necesidades energéticas tanto de hogares, como de pequeña y mediana empresa e industria.' Menu links 'Tarifa energética para residencial', 'Tarifa energética para Pymes', 'Tarifa energética para grandes consumidores'. No prices on this page."
     },
     {
       "url": "https://www.enerplus.es/enerplus-energia/tarifa-energetica-para-residencial/",
       "checked_at": "2026-12-16T14:28:11+01:00",
-      "note": "Recheck 2026-12-16: 'En Enerplus Energía queremos ofrecerte las mejores condiciones de electricidad en mercado libre para tu hogar.' Lists Tarifa Fija, Tarifa Transparencia and Tarifa Indexada, but publishes no numeric prices. 'Acreditados por el Ministerio de Industria para la comercialización de electricidad (CNMC: R2-550).'"
+      "note": "Website check on 2026-12-16: 'En Enerplus Energía queremos ofrecerte las mejores condiciones de electricidad en mercado libre para tu hogar.' Lists Tarifa Fija, Tarifa Transparencia and Tarifa Indexada, but publishes no numeric prices. 'Acreditados por el Ministerio de Industria para la comercialización de electricidad (CNMC: R2-550).'"
     },
     {
       "url": "https://www.enerplus.es/enerplus-energia/tarifa-energetica-para-residencial/",
@@ -62,6 +62,6 @@
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T14:24:39+01:00",
+  "checked_at": "2026-12-16T14:28:11+01:00",
   "requests": 12
 }

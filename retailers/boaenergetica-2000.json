@@ -37,7 +37,7 @@
     {
       "url": "https://ibericagreenenergy.es/",
       "checked_at": "2026-12-16T14:22:09+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:22:09+01:00): http_403_default_hosting_page. HTTP 403 with the hosting provider's default page ('Default website / Sitio web por defecto ... Probably you are trying to access your website using a name which has not been configured'). TLS certificate not valid: wrong host: certificate CN=*.piensasolutions.com, does not cover ibericagreenenergy.es; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:22:09+01:00): http_403_default_hosting_page. HTTP 403 with the hosting provider's default page ('Default website / Sitio web por defecto ... Probably you are trying to access your website using a name which has not been configured'). TLS certificate not valid: wrong host: certificate CN=*.piensasolutions.com, does not cover ibericagreenenergy.es; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,

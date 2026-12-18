@@ -37,7 +37,7 @@
     {
       "url": "https://salas.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf",
       "checked_at": "2026-12-16T14:23:57+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:23:57+01:00): http_404. Census PDF URL redirects (301) to https://portals.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf, which returns HTTP 404. TLS certificate not valid: expired and self-signed: certificate CN=ebre (issuer CN=ebre), valid 2018-04-24 to 2019-04-24; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:23:57+01:00): http_404. Census PDF URL redirects (301) to https://portals.ddl.net/electrica/electrica_salas_comercialiltzadora.pdf, which returns HTTP 404. TLS certificate not valid: expired and self-signed: certificate CN=ebre (issuer CN=ebre), valid 2018-04-24 to 2019-04-24; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,

@@ -37,10 +37,10 @@
     {
       "url": "https://www.grupoenercoop.es/",
       "checked_at": "2026-12-16T14:25:32+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:25:32+01:00): connection_reset_http2. https://www.enercoop.es redirects (301) to https://www.grupoenercoop.es/, which fails with 'curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)'."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:32+01:00): connection_reset_http2. https://www.enercoop.es redirects (301) to https://www.grupoenercoop.es/, which fails with 'curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)'."
     }
   ],
-  "conditions": "Website unreachable on 2026-12-16. Second review 2026-12-16: retries of grupoenercoop.es (https/http, with and without www) with no response; web reader neither. Search found no alternative website.",
+  "conditions": "Website unreachable on 2026-12-16. On 2026-12-16, further attempts on grupoenercoop.es (https/http, with and without www) with no response; web reader neither. Search found no alternative website.",
   "checked_at": "2026-12-16T14:25:32+01:00",
   "requests": 14,
   "membership_required": null,

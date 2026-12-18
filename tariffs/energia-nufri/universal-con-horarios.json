@@ -72,7 +72,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices are shown in the 'Ver precios' modal, with the 'Ver precios con impuestos' switch off (without taxes). Daily check 2026-12-18: energy prices changed. Period prices are in the price data embedded in the HTML of https://www.energianufri.com/es/tarifas-luz (shown in the 'Ver precios' modal); tariff label dated 17/12/2026. Previous stored values: p1 0.296955, p2 0.211275, p3 0.176075 €/kWh.",
+  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices are shown in the 'Ver precios' modal, with the 'Ver precios con impuestos' switch off (without taxes). Period prices are in the price data embedded in the HTML of https://www.energianufri.com/es/tarifas-luz (shown in the 'Ver precios' modal); tariff label dated 17/12/2026.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

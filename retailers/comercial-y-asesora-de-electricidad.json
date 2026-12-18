@@ -37,7 +37,7 @@
     {
       "url": "https://www.cyade.es",
       "checked_at": "2026-12-16T14:22:20+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:22:20+01:00): parked_or_unconfigured_domain. HTTP 200 but the registrar placeholder page 'Dominio no encontrado Site not found powered by dondominio.com'. TLS certificate not valid: wrong host: certificate CN=*.dondominio.com, does not cover www.cyade.es; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:22:20+01:00): parked_or_unconfigured_domain. HTTP 200 but the registrar placeholder page 'Dominio no encontrado Site not found powered by dondominio.com'. TLS certificate not valid: wrong host: certificate CN=*.dondominio.com, does not cover www.cyade.es; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,

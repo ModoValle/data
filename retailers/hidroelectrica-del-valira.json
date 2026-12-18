@@ -55,7 +55,7 @@
     {
       "url": "https://www.peusa.es",
       "checked_at": "2026-12-16T14:25:05+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:25:05+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:05+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     },
     {
       "url": "https://www.peusa.es",
@@ -63,8 +63,8 @@
       "note": "The census website www.peusa.es responds again (HTTP 200) and redirects to https://peusa.org/ ('Inici | Peusa'). The legal notice of peusa.org names PRODUCTORA ELÈCTRICA URGELLENCA, S.A. (NIF A-25000217), not HIDROELÉCTRICA DEL VALIRA, S.L. (B25365180), so the classification is unchanged."
     }
   ],
-  "conditions": "Second review 2026-12-16: real website peusa.org (the census one, peusa.es, does not respond). Does not state whether prices include taxes.",
-  "checked_at": "2026-12-16T14:25:05+01:00",
+  "conditions": "Real website peusa.org (the census one, peusa.es, responds again since 2026-12-18 and redirects to peusa.org). Does not state whether prices include taxes.",
+  "checked_at": "2026-12-18T06:57:13+01:00",
   "requests": 13,
   "membership_required": null,
   "service_area": null,

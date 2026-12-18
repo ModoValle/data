@@ -37,7 +37,7 @@
     {
       "url": "https://www.grupoenercoop.es/",
       "checked_at": "2026-12-16T14:23:04+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:23:04+01:00): connection_reset_http2. https://www.enercoop.es redirects (301) to https://www.grupoenercoop.es/, which fails with 'curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)'."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:23:04+01:00): connection_reset_http2. https://www.enercoop.es redirects (301) to https://www.grupoenercoop.es/, which fails with 'curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)'."
     }
   ],
   "membership_required": null,

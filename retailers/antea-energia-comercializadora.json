@@ -43,7 +43,7 @@
     {
       "url": "https://www.anteaenergia.com",
       "checked_at": "2026-12-16T14:21:59+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:21:59+01:00): http_500. HTTP 500 Internal Server Error. TLS certificate not valid: expired: certificate CN=anteaenergia.com expired on 2026-10-28; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:21:59+01:00): http_500. HTTP 500 Internal Server Error. TLS certificate not valid: expired: certificate CN=anteaenergia.com expired on 2026-10-28; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,

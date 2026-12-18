@@ -96,7 +96,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Tariff listed on the home page. The home page links this tariff both to https://cye-energia.com/tarifa-electricidad-20td/ (heading link) and to https://cye-energia.com/tarifa-electricidad-solar-20td/ ('Ver tarifa' button); the household tariffs page links 'Tarifa 2.0TD Solar' to https://cye-energia.com/tarifa-electricidad-solar-20td/. Daily check 2026-12-18: tariff page read for the first time. Browser visit 2026-12-18 (page read with a normal browser because automated requests to cye-energia.com failed with a TLS connection close or a SiteGround challenge).",
+  "conditions": "Tariff listed on the home page. The home page links this tariff both to https://cye-energia.com/tarifa-electricidad-20td/ (heading link) and to https://cye-energia.com/tarifa-electricidad-solar-20td/ ('Ver tarifa' button); the household tariffs page links 'Tarifa 2.0TD Solar' to https://cye-energia.com/tarifa-electricidad-solar-20td/. Page read with a browser 2026-12-18.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

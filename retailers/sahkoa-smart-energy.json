@@ -45,7 +45,7 @@
     {
       "url": "http://www.sahkoa.es/",
       "checked_at": "2026-12-16T14:25:56+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:25:56+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:56+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response."
     },
     {
       "url": "http://www.sahkoa.es/",

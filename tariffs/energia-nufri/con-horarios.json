@@ -72,7 +72,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Period prices are on the home page https://www.energianufri.com/es, which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. 'Excedente solar + 0,04 €/kWh'. Daily check 2026-12-18: energy prices changed on https://www.energianufri.com/es. Previous stored values: p1 0.250912, p2 0.165234, p3 0.130031 €/kWh. Power prices unchanged.",
+  "conditions": "Period prices are on the home page https://www.energianufri.com/es, which has a 'Ver precios con impuestos' option; figures shown by default taken as without taxes. 'sin permanencia'. 'Excedente solar + 0,04 €/kWh'.",
   "unusual": true,
   "unusual_reason": "price depends on the consumption profile: only for supplies with a consumption ratio of 800 kWh per kW of power",
   "valid_from": null,

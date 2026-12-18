@@ -84,7 +84,7 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Price table shows columns 'Sin Impuestos' and 'Con Impuestos'. 'Permanencia de 12 meses.' 'Una única tarifa para hogares con hasta 15kW de potencia contratada.' Daily check 2026-12-18: energy price changed from 0,254356 €/kWh to 0,236765 €/kWh without taxes (0,266953 €/kWh with taxes); power prices unchanged. Browser visit 2026-12-18 (page read with a normal browser because automated requests to cye-energia.com failed with a TLS connection close or a SiteGround challenge).",
+  "conditions": "Price table shows columns 'Sin Impuestos' and 'Con Impuestos'. 'Permanencia de 12 meses.' 'Una única tarifa para hogares con hasta 15kW de potencia contratada.' Page read with a browser 2026-12-18.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

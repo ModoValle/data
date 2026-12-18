@@ -37,7 +37,7 @@
     {
       "url": "https://www.cooperativaelectricacatral.es",
       "checked_at": "2026-12-16T14:22:54+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:22:54+01:00): parked_or_unconfigured_domain. HTTP 200 but the Plesk default page ('Domain Default page ... there is no Web site at this address'). TLS certificate not valid: expired and self-signed: Plesk default certificate (CN=Plesk), valid 2016-11-07 to 2017-11-07; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:22:54+01:00): parked_or_unconfigured_domain. HTTP 200 but the Plesk default page ('Domain Default page ... there is no Web site at this address'). TLS certificate not valid: expired and self-signed: Plesk default certificate (CN=Plesk), valid 2016-11-07 to 2017-11-07; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,

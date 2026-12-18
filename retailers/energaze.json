@@ -37,7 +37,7 @@
     {
       "url": "https://www.energaze.com",
       "checked_at": "2026-12-16T14:24:21+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:24:21+01:00): http_403_robots. robots.txt returned HTTP 403 (Hostinger CDN, server hcdn); homepage not requested, no retry."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:24:21+01:00): http_403_robots. robots.txt returned HTTP 403 (Hostinger CDN, server hcdn); homepage not requested, no retry."
     }
   ],
   "membership_required": null,

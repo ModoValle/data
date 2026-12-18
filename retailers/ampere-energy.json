@@ -57,10 +57,10 @@
     {
       "url": "https://ampere-energy.es/es-es/comercializadora",
       "checked_at": "2026-12-16T14:21:51+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:21:51+01:00): http_404. Census URL redirects (301) to https://ampere-energy.com/es-es/comercializadora, which returns HTTP 404 'Error 404: página no encontrada'."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:21:51+01:00): http_404. Census URL redirects (301) to https://ampere-energy.com/es-es/comercializadora, which returns HTTP 404 'Error 404: página no encontrada'."
     }
   ],
-  "conditions": "Second review 2026-12-16: the census website (ampere-energy.es) does not connect; the retailer is at ampere-energy.com. It does not publish an offer or prices yet; unknown whether it will sell to households.",
+  "conditions": "On 2026-12-16, the census website (ampere-energy.es) does not connect; the retailer is at ampere-energy.com. It does not publish an offer or prices yet; unknown whether it will sell to households.",
   "checked_at": "2026-12-16T14:21:51+01:00",
   "requests": 13,
   "membership_required": null,

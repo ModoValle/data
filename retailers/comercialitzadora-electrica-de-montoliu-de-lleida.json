@@ -37,7 +37,7 @@
     {
       "url": "https://montoliulleida.ddl.net",
       "checked_at": "2026-12-16T14:22:29+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:22:29+01:00): redirect_to_hosting_portal. Census URL redirects (301) to https://portals.ddl.net/, HTTP 200, which only shows the Diputació de Lleida portal login page ('Inicia sessió Diputació de Lleida'). TLS certificate not valid: expired and self-signed: certificate CN=ebre (issuer CN=ebre), valid 2018-04-24 to 2019-04-24; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:22:29+01:00): redirect_to_hosting_portal. Census URL redirects (301) to https://portals.ddl.net/, HTTP 200, which only shows the Diputació de Lleida portal login page ('Inicia sessió Diputació de Lleida'). TLS certificate not valid: expired and self-signed: certificate CN=ebre (issuer CN=ebre), valid 2018-04-24 to 2019-04-24; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,

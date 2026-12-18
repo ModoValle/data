@@ -37,7 +37,7 @@
     {
       "url": "https://tirvia.cat/secciodinamica.php?seccio=Comercialitzadora&id_seccio=10034",
       "checked_at": "2026-12-16T14:26:37+01:00",
-      "note": "Recheck 2026-12-16 (2026-12-16T14:26:37+01:00): http_503. HTTP 503 with hosting page 'SSL Error - There is no SSL certificate configured for this domain.' TLS certificate not valid: wrong host and incomplete chain: certificate CN=*.dadapro.com does not cover tirvia.cat; unable to verify the first certificate; the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16 (2026-12-16T14:26:37+01:00): http_503. HTTP 503 with hosting page 'SSL Error - There is no SSL certificate configured for this domain.' TLS certificate not valid: wrong host and incomplete chain: certificate CN=*.dadapro.com does not cover tirvia.cat; unable to verify the first certificate; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,
