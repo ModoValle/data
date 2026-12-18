@@ -78,11 +78,8 @@
   },
   "surplus_compensation": {
     "offered": true,
-    "type": "fixed",
-    "price": {
-      "value": 0.06,
-      "includes_taxes": false
-    },
+    "type": "indexed",
+    "price": null,
     "cap": null,
     "cap_text": null,
     "availability": {
@@ -98,8 +95,8 @@
       "conditions": null,
       "availability": null
     },
-    "conditions": "The particular conditions of this plan state that surplus is compensated 'de acuerdo al PVPC medio publicado en la web de REE' (average PVPC).",
-    "evidence_url": "https://www.iberdrola.es/luz/tarifas/plan-supertranquilidad"
+    "conditions": "The particular conditions state that surplus is compensated 'de acuerdo al PVPC medio publicado en la web de REE conforme a lo estipulado en el RD 244/2019' (average PVPC, indexed). The plan page FAQ shows a fixed figure, 'Se compensa a clientes autoconsumidores a 0,06 €/kWh (sin impuestos)', which contradicts the particular conditions.",
+    "evidence_url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE010075DTL"
   },
   "extras": [
     {
@@ -138,7 +135,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Same energy price 24 hours a day. 'Precio estable durante 10 años y sin permanencia' (annual update according to CPI and regulated charges). Includes e-invoice ('factura electrónica'), free of charge. Surplus compensation for self-consumers: 0.06 EUR/kWh without taxes. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
+  "conditions": "Same energy price 24 hours a day. 'Precio estable durante 10 años y sin permanencia' (annual update according to CPI and regulated charges). Includes e-invoice ('factura electrónica'), free of charge. Surplus compensation for self-consumers: indexed to the average PVPC according to the particular conditions; the plan page FAQ shows 0,06 €/kWh without taxes. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
@@ -163,9 +160,9 @@
     {
       "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE010075DTL",
       "checked_at": "2026-12-18T10:45:00+01:00",
-      "quote": "compensará la energía excedentaria de cada período de facturación de acuerdo al PVPC medio publicado en la web de REE",
+      "quote": "Iberdrola Clientes compensará la energía excedentaria de cada período de facturación de acuerdo al PVPC medio publicado en la web de REE conforme a lo estipulado en el RD 244/2019.",
       "fields": [
-        "/conditions",
+        "/surplus_compensation",
         "/surplus_compensation/conditions"
       ]
     },

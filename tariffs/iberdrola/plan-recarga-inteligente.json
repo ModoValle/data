@@ -167,6 +167,14 @@
       ]
     },
     {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-recarga-inteligente",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "¿Cuál es el precio de compensación de excedentes con este plan? Se compensa a clientes autoconsumidores a 0,05 €/kWh (sin impuestos)",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
       "url": "https://www.iberdrola.es/ibdmedia/docs/condicionesparticulares/cond_part_planrecargainteligente_es.pdf",
       "checked_at": "2026-12-18T10:45:00+01:00",
       "quote": "El servicio ASA se ofrece de forma gratuita durante los primeros 3 meses.",

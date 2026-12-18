@@ -161,6 +161,14 @@
       ]
     },
     {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-ahorro-inteligente",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "¿Cuál es el precio de compensación de excedentes con este plan? Se compensa a clientes autoconsumidores a 0,05 €/kWh (sin impuestos)",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
       "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE000751DTL",
       "checked_at": "2026-12-18T10:45:00+01:00",
       "quote": "El Plan Ahorro Inteligente incluye las 8 horas con mayor consumo por día promocionadas y seleccionadas automáticamente.",

@@ -121,6 +121,14 @@
       ]
     },
     {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-solar",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "¿Cuál es el precio de compensación de excedentes con este plan? Se compensa a clientes autoconsumidores a 0,06 €/kWh (sin impuestos)",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
       "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=ESNWCHOGOFE010036DTL",
       "checked_at": "2026-12-18T10:45:00+01:00",
       "quote": "Promocionado: consumos realizados entre las 19:00 y las 08:59 todos los días del año.",

@@ -150,6 +150,14 @@
       ]
     },
     {
+      "url": "https://www.iberdrola.es/luz/tarifas/plan-volver-segunda-vivienda",
+      "checked_at": "2026-12-18T10:45:00+01:00",
+      "quote": "¿Cuál es el precio de compensación de excedentes con este plan? Se compensa a clientes autoconsumidores a 0,05 €/kWh (sin impuestos)",
+      "fields": [
+        "/surplus_compensation"
+      ]
+    },
+    {
       "url": "https://www.iberdrola.es/webclipb/iberdrola?IDPAG=/ESNWCHOGOFE010087DTL",
       "checked_at": "2026-12-18T10:45:00+01:00",
       "quote": "Descuento del cincuenta por ciento (50 %) aplicado sobre el término de energía (TE)",

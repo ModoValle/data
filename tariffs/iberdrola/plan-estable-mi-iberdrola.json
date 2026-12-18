@@ -115,7 +115,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Same energy price 24 hours a day. Price stable 5 years ('Precio estable 5 años'). No lock-in ('Sin permanencia'). Includes e-invoice ('factura electrónica'), free of charge. Includes 100 EUR of Mi Iberdrola balance ('Incluye 100 € de saldo Mi Iberdrola'). Surplus compensation price not stated on the plan page. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
+  "conditions": "Same energy price 24 hours a day. Price stable 5 years ('Precio estable 5 años'). No lock-in ('Sin permanencia'). Includes e-invoice ('factura electrónica'), free of charge. Includes 100 EUR of Mi Iberdrola balance ('Incluye 100 € de saldo Mi Iberdrola'). Surplus compensation price not published: the plan page FAQ shows only the unfilled template 'XXX €/kWh', and the particular conditions refer to 'el precio publicado en la web del Plan'. Regulated bono social financing cost added to the prices: 'Coste fijo por cliente (comercialización) de 0,024688 €/día'. Prices published without taxes ('sin impuestos'); the page has an 'Incluir impuestos' switch that is off by default. Offer valid until 31 December 2026 ('Oferta válida hasta el 31 de diciembre de 2026').",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
