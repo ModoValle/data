@@ -18,7 +18,7 @@
   "power_price": {
     "unit": "eur_kw_month",
     "p1": 2.849,
-    "p2": null
+    "p2": 2.849
   },
   "power_pass_through": null,
   "taxes": {
@@ -37,7 +37,7 @@
       "power_price": {
         "unit": "eur_kw_month",
         "p1": 2.849,
-        "p2": null
+        "p2": 2.849
       }
     },
     "derived": false,
@@ -111,9 +111,8 @@
   "unusual_reason": "virtual battery balance returned as loyalty points (PARA TI)",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:28:42+01:00",
+  "checked_at": "2026-12-18T10:34:57+01:00",
   "not_published": [
-    "/power_price/p2",
     "/surplus_compensation/cap",
     "/surplus_compensation/virtual_battery/cost",
     "/surplus_compensation/virtual_battery/expiry",
@@ -123,7 +122,7 @@
   "evidence": [
     {
       "url": "https://www.endesa.com/es/solar/tarifa-solar.html",
-      "checked_at": "2026-12-16T15:28:42+01:00",
+      "checked_at": "2026-12-18T10:34:57+01:00",
       "quote": null,
       "fields": [
         "/energy_price_eur_kwh",
