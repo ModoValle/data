@@ -1,0 +1,203 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "lumisa",
+  "tariff_id": "lumisa-indexada",
+  "name": "Lumisa Indexada",
+  "url": "https://lumisa.es/es/tarifa-indexada",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.075903,
+    "p2": 0.001987
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.075903,
+        "p2": 0.001987
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "gastos de gestión",
+      "kind": "management_fee",
+      "amount": 3.9,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": null,
+    "formula_text": "Precio Energía_h = { [OMIE_h + SSAA_h + PC_h + OSOM] × (1 + PERD_h) + DSV + CO + FNEE } × (1 + TM) + PyC_p; DSV and CO values are stated in the specific contract conditions (Condiciones Particulares)."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "The card shows 'Precio según cálculo OMIE': the energy price is calculated for each hour or quarter-hour from the daily market price (OMIE) plus system costs and the retailer margin, according to the published formula. No energy price in EUR/kWh is published.",
+      "source_url": "https://lumisa.es/es/tarifa-indexada"
+    },
+    {
+      "field": "/indexed/margin_eur_kwh",
+      "kind": "formula",
+      "text": "The formula includes the retailer deviation cost (DSV) and marketing cost (CO), whose values are stated in the specific contract conditions and are not published on the page.",
+      "source_url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Indexado_es_311d0789f4.pdf"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Management fee of 3.90 EUR/month without taxes (4.72 EUR/month with VAT) per supply point.",
+      "source_url": "https://lumisa.es/es/tarifa-indexada"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power is billed at the regulated prices of the access tolls and system charges ('El término de potencia se factura a los precios regulados de los peajes de acceso y cargos del sistema').",
+      "source_url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Indexado_es_311d0789f4.pdf"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Indexed tariff for households and small businesses with access tariff 2.0TD and contracted power up to 15 kW: hourly energy price based on the wholesale market (OMIE) plus a management fee of 3.90 EUR/month (4.72 EUR with VAT) per supply point. Power at regulated prices; the bono social financing contribution is billed separately as a fixed term per supply point and day. Annual contract with automatic renewal; no lock-in ('sin compromiso de permanencia'). Not compatible with the bono social. Prices are shown without taxes by default ('Sin impuestos'); the price card has a switch that shows the prices with taxes ('Con impuestos').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:36:00+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://lumisa.es/es/tarifa-indexada",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "🕒 Precio de coste Lumisa Indexada Sin impuestos ... Precio Energía Precio según cálculo OMIE Precio Potencia P1 : 0,075903 € /kW/día P2 : 0,001987 € /kW/día",
+      "fields": [
+        "/power_price",
+        "/indexed",
+        "/energy_price_eur_kwh",
+        "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-indexada",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Al precio de coste de luz le sumamos una cuota mensual de 3,90 € (4,72 € IVA incluido) por punto de suministro. Sin permanencia.",
+      "fields": [
+        "/fees",
+        "/lock_in"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-indexada",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Ideal para hogares y pequeñas empresas (≤ 15 kW).",
+      "fields": [
+        "/segment"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-indexada",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Precio Energía_h = { [OMIE_h + SSAA_h + PC_h + OSOM] × (1 + PERD_h) + DSV + CO + FNEE } × (1 + TM) + PyC_p",
+      "fields": [
+        "/indexed/formula_text",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-indexada",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Oferta para nuevas contrataciones de luz con tarifa de acceso 2.0TD , destinada a suministros con potencia contratada igual o inferior a 15 kW . Contrato de duración anual con prórroga automática y sin compromiso de permanencia : puedes darte de baja en cualquier momento sin penalización.",
+      "fields": [
+        "/access_tariff",
+        "/lock_in",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Indexado_es_311d0789f4.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Los valores de DSV y CO aplicables se indican en las Condiciones Particulares del contrato.",
+      "fields": [
+        "/indexed/margin_eur_kwh"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Indexado_es_311d0789f4.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "El término de potencia se factura a los precios regulados de los peajes de acceso y cargos del sistema, disponibles en la página web de LUMISA.",
+      "fields": [
+        "/power_price"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Indexado_es_311d0789f4.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "La aportación a la financiación del bono social se factura como término fijo por punto de suministro y día, en el importe regulado vigente.",
+      "fields": [
+        "/conditions"
+      ]
+    }
+  ]
+}

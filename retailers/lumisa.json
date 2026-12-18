@@ -26,12 +26,28 @@
   ],
   "prices_url": "https://lumisa.es/es/tarifa-fija",
   "prices_format": "html",
-  "prices_include_taxes": false,
+  "prices_include_taxes": "selectable",
   "evidence_url": "https://lumisa.es/es/tarifa-fija",
   "evidence": [
     {
       "url": "https://lumisa.es/es/tarifa-fija",
-      "note": "Lumisa 3 'Sin impuestos': P1 0,304471 € (with discount 0,2588 €)/kWh; Lumisa Simple 24h 0,20888 €/kWh. 'para hogares y pequeños negocios'."
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "note": "Fixed-price tariffs for households: 'Lumisa 3' ('Sin impuestos': P1 0,304471 €, P2 0,245647 €, P3 0,198588 €/kWh, with 15% discount 0,2588 / 0,2088 / 0,1688 €/kWh) and 'Lumisa Simple 24h' ('Las 24 horas' 0,20888 €/kWh); power 0,11888 €/kW/día. 'Oferta para nuevas contrataciones de luz con tarifa de acceso 2.0TD'."
+    },
+    {
+      "url": "https://lumisa.es/es/tarifas-solar-bateria-virtual",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "note": "'Lumisa Solar' ('Sin impuestos'): 'Las 24 horas' 0,235 €/kWh, power 0,11888 €/kW/día, 'Compensación de excedentes + 0,045 €/kWh'; includes the virtual battery service."
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-indexada",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "note": "'Lumisa Indexada' ('Sin impuestos'): 'Precio según cálculo OMIE', power P1 0,075903 €/kW/día, P2 0,001987 €/kW/día, plus 'una cuota mensual de 3,90 € (4,72 € IVA incluido) por punto de suministro'."
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "note": "Each price card has a tax switch labelled 'Sin impuestos' by default, which shows 'Con impuestos' prices when switched."
     },
     {
       "url": "https://lumisa.es/es",
@@ -46,7 +62,7 @@
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": null,
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "conditions": "Household 2.0TD electricity tariffs with published prices: Lumisa 3 and Lumisa Simple 24h (https://lumisa.es/es/tarifa-fija), Lumisa Solar (https://lumisa.es/es/tarifas-solar-bateria-virtual) and Lumisa Indexada (https://lumisa.es/es/tarifa-indexada). Prices are shown without taxes by default ('Sin impuestos' switch on each price card) and include the regulated bono social financing cost.",
+  "checked_at": "2026-12-18T11:36:00+01:00",
   "requests": 2
 }
