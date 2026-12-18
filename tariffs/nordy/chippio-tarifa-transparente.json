@@ -105,14 +105,49 @@
     "conditions": "Surpluses are paid at market price minus deviations: 'nosotros compraremos ese excedente a precio de mercado (menos desvíos)'. The contracting conditions use the formula 'MDI (Precios del Mercado Diario) menos DSV (Desvíos)'. Compensation is available to Chippio customers with self-consumption ('para usar nuestra funcionalidad de autoconsumo deberás ser cliente Chippio').",
     "evidence_url": "https://chippio.es/autoconsumo-solar"
   },
-  "extras": [],
+  "extras": [
+    {
+      "name": "Energía Responsable",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 3.9,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "3,90€ al mes; VAT not stated"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://chippio.es/energia-responsable",
+        "quote": "Energía Responsable por 3,90€ al mes"
+      }
+    },
+    {
+      "name": "Guardián de Precios",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 3.9,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "3,90€ + IVA al mes"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://chippio.es/guardian-de-precios",
+        "quote": "El Guardián de Precios vigila el mercado por ti y te permite fijar tu precio cuando lo necesites por 3,90€ + IVA al mes"
+      }
+    }
+  ],
   "bundle": null,
   "conditions": "Indexed tariff at hourly market price for energy and at the regulated market price for power ('Precio mercado'), plus a monthly fee of 3.90 EUR + VAT. No lock-in ('Puedes probarla sin permanencia').",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T12:30:00+01:00",
+  "checked_at": "2026-12-18T12:40:00+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -137,8 +172,8 @@
     },
     {
       "url": "https://chippio.es/tarifas-de-luz",
-      "checked_at": "2026-12-18T12:30:00+01:00",
-      "quote": "Tarifa Transparente El precio real del mercado cada hora Energía €/kWh Media del último mes Valle P3 0,2225 € Llano P2 0,2316 € Punta P1 0,2427 € Potencia kW/día Precio mercado Punta P1 0,0759 € Valle P3 0,0019 €",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "Tarifa Transparente El precio real del mercado cada hora Energía €/kWh Media del último mes ... Potencia kW/día Precio mercado Punta P1 0,0759 €",
       "fields": [
         "/power_price",
         "/price_notes",
@@ -193,6 +228,39 @@
       "quote": "Ver precios con impuestos",
       "fields": [
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://chippio.es/energia-responsable",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "Energía Responsable por 3,90€ al mes ... Se trata de un extra que puedes añadir tanto a la Tarifa Transparente como a la Tarifa Constante",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://chippio.es/guardian-de-precios",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "El Guardián de Precios vigila el mercado por ti y te permite fijar tu precio cuando lo necesites por 3,90€ + IVA al mes",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://chippio.es/tarifa-presente",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "La función del Guardián de Precios está vinculada de manera exclusiva a nuestra Tarifa Transparente",
+      "fields": [
+        "/extras"
+      ]
+    },
+    {
+      "url": "https://chippio.es/tarifas-de-luz",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "Price list published within the page, without taxes: data-price-source=\"transparente-energia-valle\" data-sin=\"0,2360\" ... data-price-source=\"transparente-energia-llano\" data-sin=\"0,2649\" ... data-price-source=\"transparente-energia-punta\" data-sin=\"0,3351\" ... data-price-source=\"transparente-potencia-punta\" data-sin=\"0,0759\" ... data-price-source=\"transparente-potencia-valle\" data-sin=\"0,0020\"",
+      "fields": [
+        "/power_price",
+        "/price_notes"
       ]
     }
   ]

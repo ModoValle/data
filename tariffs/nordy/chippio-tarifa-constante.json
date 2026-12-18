@@ -85,14 +85,32 @@
     "conditions": "Surpluses are paid at market price minus deviations: 'nosotros compraremos ese excedente a precio de mercado (menos desvíos)'. The contracting conditions use the formula 'MDI (Precios del Mercado Diario) menos DSV (Desvíos)'. Compensation is available to Chippio customers with self-consumption ('para usar nuestra funcionalidad de autoconsumo deberás ser cliente Chippio').",
     "evidence_url": "https://chippio.es/autoconsumo-solar"
   },
-  "extras": [],
+  "extras": [
+    {
+      "name": "Energía Responsable",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 3.9,
+        "unit": "eur_month",
+        "includes_taxes": null,
+        "text": "3,90€ al mes; VAT not stated"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://chippio.es/energia-responsable",
+        "quote": "Energía Responsable por 3,90€ al mes"
+      }
+    }
+  ],
   "bundle": null,
   "conditions": "Same energy price 24 hours a day ('Un mismo precio las 24 horas'). No lock-in ('No tienes permanencia'). No monthly fee is stated for this tariff. Optional extras (e.g. 'Energía Responsable') are chosen separately.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T12:30:00+01:00",
+  "checked_at": "2026-12-18T12:40:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/cap",
@@ -152,6 +170,14 @@
       "quote": "Ver precios con impuestos",
       "fields": [
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://chippio.es/energia-responsable",
+      "checked_at": "2026-12-18T12:40:00+01:00",
+      "quote": "Energía Responsable por 3,90€ al mes ... Se trata de un extra que puedes añadir tanto a la Tarifa Transparente como a la Tarifa Constante",
+      "fields": [
+        "/extras"
       ]
     }
   ]
