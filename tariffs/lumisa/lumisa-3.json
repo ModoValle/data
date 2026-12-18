@@ -1,0 +1,177 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "lumisa",
+  "tariff_id": "lumisa-3",
+  "name": "Lumisa 3",
+  "url": "https://lumisa.es/es/tarifa-fija",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.304471,
+    "p2": 0.245647,
+    "p3": 0.198588
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.11888,
+    "p2": 0.11888
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.304471,
+        "p2": 0.245647,
+        "p3": 0.198588
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.11888,
+        "p2": 0.11888
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "The card shows two energy prices per period: the base price (0,304471 / 0,245647 / 0,198588 EUR/kWh), stored as the primary price, and the price with the 15% first-year discount (0,2588 / 0,2088 / 0,1688 EUR/kWh), stored in intro_offer.",
+      "source_url": "https://lumisa.es/es/tarifa-fija"
+    },
+    {
+      "field": "/intro_offer",
+      "kind": "other",
+      "text": "The card badge says '15% dto. en energía incluido', but the legal bases of the discount state that the promotion is only for online sign-ups and that entering the promotional code in the online sign-up form is required.",
+      "source_url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Bases_legales_Descuento_15_1dfa804cb6.pdf"
+    }
+  ],
+  "intro_offer": {
+    "months": 12,
+    "discount_percent": 15,
+    "energy_price_eur_kwh": {
+      "p1": 0.2588,
+      "p2": 0.2088,
+      "p3": 0.1688
+    },
+    "applies_to": "energy",
+    "conditions": "15% discount on the energy term during the first 12 months of the contract; afterwards the public sale price applies. Only for online sign-ups, and the promotional code must be entered in the online sign-up form ('será imprescindible que el cliente introduzca el Código Promocional en el formulario online de contratación'). If consumption is 0 kWh for two consecutive months, the discount is withdrawn and the public sale price applies from the third bill. Combinable only with the Plan Amigo promotion."
+  },
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price tariff with three time periods (punta, llano, valle), for households and small businesses with access tariff 2.0TD, contracted power up to 15 kW and without bono social. Offer for new sign-ups; conditions stay active for 12 months from the contract start. No lock-in ('Tarifa sin compromiso de permanencia'). 15% discount on the energy term during the first year (see intro_offer). Published prices include the regulated bono social financing cost ('el coste fijo por cliente (comercialización) es de 0,0246884795 euros/día'). Prices are shown without taxes by default ('Sin impuestos'); each price card has a switch that shows the prices with IEE and VAT ('Con impuestos').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:36:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "🕒 Discriminación horaria 15% dto. en energía incluido Lumisa 3 Sin impuestos ... Precio Energía P1 : 0,304471 € 0,2588 € /kWh P2 : 0,245647 € 0,2088 € /kWh P3 : 0,198588 € 0,1688 € /kWh Precio Potencia P1 : 0,11888 € /kW/día P2 : 0,11888 € /kW/día",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/intro_offer/energy_price_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "está pensada para hogares y pequeños negocios con una potencia de hasta 15 kW. Gracias a su discriminación horaria en tres periodos",
+      "fields": [
+        "/segment",
+        "/pricing_type",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Oferta para nuevas contrataciones de luz con tarifa de acceso 2.0TD , destinada a suministros con potencia contratada inferior o igual a 15 kW y sin Bono Social. Las condiciones permanecerán activas durante 12 meses desde la fecha de inicio del contrato. Tarifa sin compromiso de permanencia.",
+      "fields": [
+        "/access_tariff",
+        "/lock_in",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Estos precios incluyen el coste regulado asociado al mecanismo de financiación del Bono Social, en el importe vigente en cada momento. Actualmente, el coste fijo por cliente (comercialización) es de 0,0246884795 euros/día",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Lumisa_3_2b5d46fb4c.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "El Plan Lumisa 3 ofrece un descuento promocional del 15% en el término de energía durante los primeros 12 meses de contrato. ... En caso de que el suministro registre dos meses consecutivos con consumo igual a 0 kWh, el precio del término de energía se ajustará al precio de venta al público en la tercera facturación.",
+      "fields": [
+        "/intro_offer"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Bases_legales_Descuento_15_1dfa804cb6.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "La Promoción es exclusiva para la contratación online con LUMISA. Por ello, para que los participantes se beneficien de esta Promoción será imprescindible que el cliente introduzca el Código Promocional en el formulario online de contratación.",
+      "fields": [
+        "/intro_offer/conditions"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Lumisa_3_2b5d46fb4c.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "El presente contrato no conlleva compromiso de permanencia, pudiendo el cliente cambiar de tarifa o rescindir el contrato sin penalización.",
+      "fields": [
+        "/lock_in"
+      ]
+    }
+  ]
+}

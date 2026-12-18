@@ -1,0 +1,137 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "lumisa",
+  "tariff_id": "lumisa-simple-24h",
+  "name": "Lumisa Simple 24h",
+  "url": "https://lumisa.es/es/tarifa-fija",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "fixed",
+  "energy_periods": "single",
+  "energy_price_eur_kwh": {
+    "p1": 0.20888,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.11888,
+    "p2": 0.11888
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": "selectable",
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.20888,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.11888,
+        "p2": 0.11888
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price tariff with a single energy price 24 hours a day, for households and small businesses with access tariff 2.0TD, contracted power up to 15 kW and without bono social. Offer for new sign-ups; conditions stay active for 12 months from the contract start. No lock-in ('Tarifa sin compromiso de permanencia'). Published prices include the regulated bono social financing cost ('el coste fijo por cliente (comercialización) es de 0,0246884795 euros/día'). Prices are shown without taxes by default ('Sin impuestos'); each price card has a switch that shows the prices with IEE and VAT ('Con impuestos').",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:36:00+01:00",
+  "not_published": [
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Lumisa Simple 24h Sin impuestos ... Precio Energía Las 24 horas : 0,20888 € /kWh Precio Potencia P1 : 0,11888 € /kW/día P2 : 0,11888 € /kW/día",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/prices_include_taxes",
+        "/energy_periods"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "es para hogares y pequeños negocios con potencia de hasta 15 kW quienes quieren pagar lo mismo a cualquier hora del día, 365 días al año",
+      "fields": [
+        "/segment",
+        "/pricing_type"
+      ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Oferta para nuevas contrataciones de luz con tarifa de acceso 2.0TD , destinada a suministros con potencia contratada inferior o igual a 15 kW y sin Bono Social. Las condiciones permanecerán activas durante 12 meses desde la fecha de inicio del contrato. Tarifa sin compromiso de permanencia.",
+      "fields": [
+        "/access_tariff",
+        "/lock_in",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Lumisa_Simple_24h_df3f7b4196.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "El presente contrato regula la contratación del Plan Lumisa Simple 24h, una tarifa de precio fijo aplicable exclusivamente a suministros con tarifa de acceso 2.0TD.",
+      "fields": [
+        "/name",
+        "/pricing_type"
+      ]
+    },
+    {
+      "url": "https://lumisa-strapi.s3.eu-south-2.amazonaws.com/Condiciones_Plan_Lumisa_Simple_24h_df3f7b4196.pdf",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "El presente contrato no conlleva compromiso de permanencia, pudiendo el cliente cambiar de tarifa o rescindir el contrato sin penalización.",
+      "fields": [
+        "/lock_in"
+      ]
+    }
+  ]
+}
