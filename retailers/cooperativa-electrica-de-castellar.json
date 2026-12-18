@@ -41,6 +41,11 @@
       "url": "https://coopcastellar.com/wp-content/uploads/2026/01/TARIFAS-COOPERATIVA-ELECTRICA-DE-CASTELLAR_ENE.2026.pdf",
       "checked_at": "2026-12-16T12:56:39+01:00",
       "note": "segments: '(la mayor parte de hogares y comercios)'."
+    },
+    {
+      "url": "https://coopcastellar.com/tarifas/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Tariffs page links 'Tarifas hasta 31-12-2026' (January 2026 sheet) and 'Tarifas a partir del 01-01-2027' (January 2027 sheet)."
     }
   ],
   "membership_required": null,
@@ -49,6 +54,6 @@
   ],
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 4
 }
