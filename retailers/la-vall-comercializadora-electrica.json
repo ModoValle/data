@@ -25,7 +25,7 @@
   ],
   "prices_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
   "prices_format": "html",
-  "prices_include_taxes": "unknown",
+  "prices_include_taxes": false,
   "evidence_url": "https://www.lavallcomercializadora.es/tarifas/2_0",
   "evidence": [
     {
@@ -40,12 +40,17 @@
       "url": "https://www.lavallcomercializadora.es/tarifas/2_0",
       "checked_at": "2026-12-16T13:53:40+01:00",
       "note": "segments: 'Hogares', 'Comercio y hosteleria', 'Industria'."
+    },
+    {
+      "url": "https://www.lavallcomercializadora.es/assets/docs/CondicionesGenerales.pdf",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "General conditions: VAT/IGIC and the electricity tax are added to the supply prices set in the economic conditions."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:53:40+01:00",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }
