@@ -10,9 +10,9 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.321972,
-    "p2": 0.23721,
-    "p3": 0.212142
+    "p1": 0.302911,
+    "p2": 0.220097,
+    "p3": 0.195179
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -30,9 +30,9 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.321972,
-        "p2": 0.23721,
-        "p3": 0.212142
+        "p1": 0.302911,
+        "p2": 0.220097,
+        "p3": 0.195179
       },
       "power_price": {
         "unit": "eur_kw_day",
@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'Precio de la energía cerrado'; 'Tarifa con discriminación horaria'. Page 'Modalidad fija': Punta 0.321972, Llano 0.237210, Valle 0.212142 €/kWh without taxes (0.409507 / 0.301700 / 0.269817 with taxes).",
+      "text": "'Precio de la energía cerrado'; 'Tarifa con discriminación horaria'. Page 'Modalidad fija': Punta 0.302911, Llano 0.220097, Valle 0.195179 €/kWh without taxes (0.385263 / 0.279935 / 0.248242 with taxes).",
       "source_url": "https://cye-energia.com/tarifa-electricidad-20td/"
     }
   ],
@@ -84,12 +84,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "The page https://cye-energia.com/tarifa-electricidad-20td/ shows 'Modalidad fija' and 'Modalidad indexada'. Columns 'Sin impuestos' and 'Con impuestos'. 'Modalidad de precio fijo: compromiso de permanencia de 12 meses.'",
+  "conditions": "The page https://cye-energia.com/tarifa-electricidad-20td/ shows 'Modalidad fija' and 'Modalidad indexada'. Columns 'Sin impuestos' and 'Con impuestos'. 'Modalidad de precio fijo: compromiso de permanencia de 12 meses.' Page read with a browser 2026-12-18.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T16:11:09+01:00",
+  "checked_at": "2026-12-18T07:02:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -107,6 +107,14 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://cye-energia.com/tarifa-electricidad-20td/",
+      "checked_at": "2026-12-18T07:02:00+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh"
       ]
     }
   ]

@@ -39,12 +39,17 @@
       "url": "https://www.edirecta.es/",
       "checked_at": "2026-12-16T13:19:00+01:00",
       "note": "segments: website not accessible."
+    },
+    {
+      "url": "https://www.edirecta.es",
+      "checked_at": "2026-12-16T14:22:50+01:00",
+      "note": "Website check on 2026-12-16 (2026-12-16T14:22:50+01:00): http_403. HTTP 403 Forbidden ('You don't have permission to access this resource.'); robots.txt returned 500. No retry."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:19:00+01:00",
-  "requests": 6
+  "checked_at": "2026-12-16T14:22:50+01:00",
+  "requests": 8
 }

@@ -33,12 +33,17 @@
       "url": "https://www.reyse-energia.com/",
       "checked_at": "2026-12-16T13:19:00+01:00",
       "note": "segments: website unavailable."
+    },
+    {
+      "url": "https://www.reyse-energia.com",
+      "checked_at": "2026-12-16T14:25:52+01:00",
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:52+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) Send failure: Broken pipe); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:19:00+01:00",
-  "requests": 5
+  "checked_at": "2026-12-16T14:25:52+01:00",
+  "requests": 7
 }

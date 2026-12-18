@@ -33,12 +33,17 @@
       "url": "https://www.tensinadeenergia.es",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: nothing found; the website does not respond."
+    },
+    {
+      "url": "https://www.tensinadeenergia.es",
+      "checked_at": "2026-12-16T14:27:11+01:00",
+      "note": "Website check on 2026-12-16 (2026-12-16T14:27:11+01:00): tls_handshake_failure. TLS handshake failed before any certificate was received (curl: (35) TLS connect error: error:0A000126:SSL: unexpected eof while reading); the server closed the connection during the handshake. Not a certificate validation error."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:40:19+01:00",
-  "requests": 8
+  "checked_at": "2026-12-16T14:27:11+01:00",
+  "requests": 10
 }

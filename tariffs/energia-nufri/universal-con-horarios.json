@@ -10,9 +10,9 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.296955,
-    "p2": 0.211275,
-    "p3": 0.176075
+    "p1": 0.288857,
+    "p2": 0.204004,
+    "p3": 0.169076
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -39,7 +39,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "'Tres tramos horarios' 'desde 0,176 €/kWh'.",
+      "text": "'Tres tramos horarios' 'desde 0,169 €/kWh'.",
       "source_url": "https://www.energianufri.com/es/tarifas-luz"
     }
   ],
@@ -72,12 +72,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices are shown in the 'Ver precios' modal, with the 'Ver precios con impuestos' switch off (without taxes).",
+  "conditions": "'Sin restricciones de consumo o potencia contratada'. 'sin permanencia' on the home page. Prices are shown in the 'Ver precios' modal, with the 'Ver precios con impuestos' switch off (without taxes). Period prices are in the price data embedded in the HTML of https://www.energianufri.com/es/tarifas-luz (shown in the 'Ver precios' modal); tariff label dated 17/12/2026.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T16:14:49+01:00",
+  "checked_at": "2026-12-18T06:39:04+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -104,6 +104,14 @@
       "quote": null,
       "fields": [
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.energianufri.com/es/tarifas-luz",
+      "checked_at": "2026-12-18T06:39:04+01:00",
+      "quote": null,
+      "fields": [
+        "/energy_price_eur_kwh"
       ]
     }
   ]

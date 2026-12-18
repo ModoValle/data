@@ -21,9 +21,12 @@
     "TG"
   ],
   "status": "active",
-  "sells_to_households": "unclear",
-  "unclear_reason": "website_down",
-  "segments": [],
+  "sells_to_households": "no_public_prices",
+  "unclear_reason": null,
+  "segments": [
+    "households",
+    "businesses"
+  ],
   "prices_url": null,
   "prices_format": "none",
   "prices_include_taxes": "unknown",
@@ -37,12 +40,27 @@
       "url": "https://heliosfera.es/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: parked domain."
+    },
+    {
+      "url": "http://www.heliosfera.es",
+      "checked_at": "2026-12-16T14:25:01+01:00",
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:01+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response."
+    },
+    {
+      "url": "https://www.heliosfera.es",
+      "checked_at": "2026-12-18T06:56:59+01:00",
+      "note": "The census website loads again (HTTP 200): 'Heliosfera | Comercializadora de luz en Canarias'. Footer: 'Heliosfera S.L. · CIF B76741016', matching the census NIF. 'Damos servicio a hogares y empresas de todas las islas Canarias'; tariffs 'Plan GEA Plus' ('Un precio indexado y asesoramiento personalizado en ahorro energético'), 'Autoconsumo Plus' and 'Empresa Alisio'. No energy or power prices published; only the surplus compensation of Autoconsumo Plus: '0,12 €/kWh', 'IGIC e impuesto eléctrico no incluidos'."
+    },
+    {
+      "url": "https://www.heliosfera.es",
+      "checked_at": "2026-12-18T06:56:59+01:00",
+      "note": "segments: 'Damos servicio a hogares y empresas de todas las islas Canarias'; contact form options 'Luz para mi hogar', 'Luz para mi empresa'."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:40:19+01:00",
-  "requests": 5
+  "checked_at": "2026-12-18T06:56:59+01:00",
+  "requests": 9
 }

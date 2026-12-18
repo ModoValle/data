@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "sahkoa-smart-energy",
-  "name": "SAHKOA SMART ENERGY, S.L.",
+  "name": "MET SERVICIOS ENERGETICOS, S.L.",
   "tax_id": "B75475038",
   "census_entries": [
     {
@@ -41,11 +41,36 @@
       "url": "https://www.sahkoa.es/",
       "checked_at": "2026-12-16T12:25:49+01:00",
       "note": "segments: nothing found; the website does not load."
+    },
+    {
+      "url": "http://www.sahkoa.es/",
+      "checked_at": "2026-12-16T14:25:56+01:00",
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:56+01:00): empty_reply. HTTP request got an empty reply (curl: (52) Empty reply from server); the server closed the connection without sending a response."
+    },
+    {
+      "url": "http://www.sahkoa.es/",
+      "checked_at": "2026-12-18T06:33:12+01:00",
+      "note": "Census 2026-12-18: company name changed from 'SAHKOA SMART ENERGY, S.L.' to 'MET SERVICIOS ENERGETICOS, S.L.'; NIF B75475038 and census website http://www.sahkoa.es/ unchanged. robots.txt of the census website: the server closed the connection without sending a response (robots unreachable), so the site is treated as disallowed today and the homepage was not requested."
+    },
+    {
+      "url": "https://www.sahkoa.es/",
+      "checked_at": "2026-12-18T06:33:19+01:00",
+      "note": "robots.txt over HTTPS: TLS connection closed during the handshake (EOF occurred in violation of protocol); not a certificate validation error. robots unreachable, site treated as disallowed today."
+    },
+    {
+      "url": "http://sahkoa.es/",
+      "checked_at": "2026-12-18T06:33:28+01:00",
+      "note": "robots.txt of the apex domain: the server closed the connection without sending a response (robots unreachable), site treated as disallowed today."
+    },
+    {
+      "url": "https://sahkoa.es/",
+      "checked_at": "2026-12-18T06:33:32+01:00",
+      "note": "robots.txt of the apex domain over HTTPS: TLS connection closed during the handshake (EOF occurred in violation of protocol); not a certificate validation error. robots unreachable, site treated as disallowed today. The new name could not be checked on the website or in a legal notice."
     }
   ],
   "conditions": null,
-  "checked_at": "2026-12-16T12:25:49+01:00",
-  "requests": 5,
+  "checked_at": "2026-12-18T06:33:32+01:00",
+  "requests": 11,
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null

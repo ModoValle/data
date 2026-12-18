@@ -47,12 +47,17 @@
       "url": "https://www.sefe.eu/en/imprint/",
       "checked_at": "2026-12-16T13:19:11+01:00",
       "note": "segments: website found by search with no legal match to the census company."
+    },
+    {
+      "url": "https://www.gazprom-mt.com",
+      "checked_at": "2026-12-16T14:25:59+01:00",
+      "note": "Website check on 2026-12-16 (2026-12-16T14:25:59+01:00): ok_redirect_to_group_site. Census URL redirects (301) via www.sefe-mt.com and www.sefe.eu to https://www.sefe.eu/en/, HTTP 200, the SEFE group corporate homepage. An earlier check on 2026-12-16 found the sefe.eu imprint does not match the census legal name/NIF, so it is not used as evidence. TLS certificate not valid: expired: certificate CN=gazprom-mt.com expired on 2026-02-24; the public page was read without certificate verification."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": "Real website: sefe.eu (SEFE group, formerly Gazprom Marketing & Trading); not linked from the census website, which does not load.",
-  "checked_at": "2026-12-16T13:19:11+01:00",
-  "requests": 7
+  "checked_at": "2026-12-16T14:25:59+01:00",
+  "requests": 14
 }
