@@ -1,0 +1,18 @@
+{
+  "name": "lint-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JSON linter for retailers/ and tariffs/",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "node lint-data.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}

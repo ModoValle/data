@@ -1,0 +1,51 @@
+name: Lint data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint-data:
+    name: lint-data
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/lint-data
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history so the diff against the pull request base works.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/lint-data/package-lock.json
+
+      - run: npm ci
+
+      - run: npm test
+
+      - name: Lint retailers/ and tariffs/
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            base="$PR_BASE_SHA"
+          else
+            base="$PUSH_BEFORE_SHA"
+          fi
+          # Files added or modified since the base are checked strictly.
+          # A missing or unknown base (for example the first push) checks every file strictly.
+          if [ -n "$base" ] && [ "$base" != "0000000000000000000000000000000000000000" ] && git cat-file -e "$base^{commit}" 2>/dev/null; then
+            node lint-data.mjs --base-ref "$base"
+          else
+            node lint-data.mjs --strict-all
+          fi
