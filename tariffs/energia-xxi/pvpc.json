@@ -1,0 +1,216 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "energia-xxi",
+  "tariff_id": "pvpc",
+  "name": "PVPC",
+  "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "hourly",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_year",
+    "p1": 39.19555,
+    "p2": 0.92264
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": true,
+    "includes_vat": true,
+    "includes_electricity_tax": true,
+    "vat_rate_percent": 21,
+    "electricity_tax_rate_percent": 5.11269632,
+    "tax_territory": null,
+    "ex_tax": null,
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "PVPC",
+    "margin_eur_kwh": null,
+    "formula_text": "margin: regulated | Regulated price (Precio Voluntario para el Pequeño Consumidor). The energy term is indexed to the daily auctions and updated every day by Red Eléctrica de España ('El término de energía de la tarifa PVPC está indexado a las subastas diarias. Red Eléctrica de España actualiza cada día estos precios.'). The price sheet lists the energy term as 'Indexado' for Punta, Llano and Valle."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Regulated hourly PVPC price; the energy term is listed as 'Indexado' in each period. The hourly prices published on the 'Precio luz hoy' page are daily values and are not stored.",
+      "source_url": "https://www.energiaxxi.com/content/dam/energiaxxi-com/condiciones-contratacion/PVPC.pdf"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power term in EUR/kW per year: 39,195550 for 'Punta-llano' (P1) and 0,922640 for the second power period, labelled 'Llano' on the price sheet (P2, valle). Prices include 21% VAT and the electricity tax (5.11269632%). Price sheet edited on 30/09/2026, valid for contracts between 01/10/2026 and 31/12/2026.",
+      "source_url": "https://www.energiaxxi.com/content/dam/energiaxxi-com/condiciones-contratacion/PVPC.pdf"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "indexed",
+    "price": null,
+    "cap": "energy_term",
+    "cap_text": "la compensación no puede superar el coste total de la energía consumida de la red en cada periodo de facturación",
+    "availability": {
+      "mode": "included",
+      "cost_text": null,
+      "tariffs": null
+    },
+    "virtual_battery": {
+      "offered": false,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": "'Los excedentes no compensados no se pagan ni se acumulan.'",
+      "availability": null
+    },
+    "conditions": "Self-consumption variant 'PVPC Autoconsumo', for individuals or micro-enterprises with contracted power up to 10 kW in low voltage and an officially registered photovoltaic self-consumption installation. Surplus is valued at the wholesale market price of each hour and day, set by Red Eléctrica de España ('El precio lo establece Red Eléctrica de España (REE)'), and deducted on the bill as 'Fact. excedentes autoconsumo'. Surplus not compensated is neither paid nor accumulated. Compatible with batteries, but only energy fed into the grid is compensated.",
+    "evidence_url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc-autoconsumo"
+  },
+  "extras": [
+    {
+      "name": "Bono social",
+      "kind": "discount",
+      "mode": "conditional",
+      "cost": {
+        "amount": null,
+        "unit": "unknown",
+        "includes_taxes": null,
+        "text": "regulated"
+      },
+      "restricted_to_tariffs": null,
+      "condition": "vulnerable consumer per regulation; PVPC contract on the main residence ('Para acceder al Bono Social es imprescindible tener contratada la tarifa PVPC')",
+      "evidence": {
+        "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc",
+        "quote": "El Bono Social supone un descuento del 42,5% o del 57,5% sobre el PVPC"
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Reference retailer (COR). PVPC for individuals and micro-enterprises connected in low voltage with contracted power up to 10 kW ('Para particulares y microempresas con una potencia contratada ≤ 10 kW en baja tensión'). No lock-in ('La tarifa PVPC no tiene permanencia. Puedes cambiar de tarifa y de compañía en cualquier momento, sin ninguna penalización.'). The contract lasts one year and renews automatically each year, without lock-in. 14-day withdrawal right. Changes in regulated components are passed on to the customer, as well as distributor charges such as reactive energy, meter rental or fees. The self-consumption variant is presented as 'PVPC Autoconsumo' on the regulated light tariff page.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2026-10-01",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-18T11:49:00+01:00",
+  "not_published": [
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/price"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Tarifa eléctrica regulada PVPC ... Precio Voluntario para el Pequeño Consumidor. Precios que cambian cada día según el mercado de la energía. Para particulares y microempresas con una potencia contratada ≤ 10 kW en baja tensión.",
+      "fields": [
+        "/name",
+        "/segment",
+        "/pricing_type"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Tarifa regulada de autoconsumo PVPC Autoconsumo ... La tarifa del mercado regulado si tienes placas solares. Compensación directa en factura por tus excedentes de energía.",
+      "fields": [
+        "/surplus_compensation/offered"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "La tarifa PVPC no tiene permanencia. Puedes cambiar de tarifa y de compañía en cualquier momento, sin ninguna penalización.",
+      "fields": [
+        "/lock_in/permanence",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "El contrato tiene una duración de un año y se renueva automáticamente cada año. Esta renovación no implica permanencia: puedes cambiarte cuando quieras.",
+      "fields": [
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/content/dam/energiaxxi-com/condiciones-contratacion/PVPC.pdf",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Precios base. IVA 21% incluido. Impuesto electricidad 5,11269632% incluido. Término de potencia €/kW y año 39,195550 Punta-llano 0,922640 Llano. Término de energía €/kWh Indexado Punta Indexado Llano Indexado Valle. ... Tarifa de acceso: 2.0TD. Potencia mínima 0,000 máxima 10,000 kW. ... Documento editado el 30/09/2026. Oferta válida para contrataciones entre 01/10/2026 y 31/12/2026.",
+      "fields": [
+        "/power_price",
+        "/power_price/unit",
+        "/power_price/p1",
+        "/power_price/p2",
+        "/taxes",
+        "/access_tariff",
+        "/energy_periods",
+        "/indexed",
+        "/valid_from",
+        "/valid_to",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/facturas/como-saber-cual-es-el-precio-de-la-luz",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Estos precios son calculados a diario por la Red Eléctrica de España (REE) y se aplican en base a los precios por hora de la energía en el mercado.",
+      "fields": [
+        "/energy_periods",
+        "/indexed/index"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc-autoconsumo",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "Se te descontará en la factura el valor total del excedente vertido a la red, calculado en función del precio en el mercado mayorista de cada hora y día.",
+      "fields": [
+        "/surplus_compensation",
+        "/surplus_compensation/type"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc-autoconsumo",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "la compensación no puede superar el coste total de la energía consumida de la red en cada periodo de facturación",
+      "fields": [
+        "/surplus_compensation/cap",
+        "/surplus_compensation/cap_text"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc-autoconsumo",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "¿Qué pasa si genero más de lo que consumo? Los excedentes no compensados no se pagan ni se acumulan.",
+      "fields": [
+        "/surplus_compensation/virtual_battery/offered"
+      ]
+    },
+    {
+      "url": "https://www.energiaxxi.com/es/contratar/tarifa-regulada-luz/pvpc-autoconsumo",
+      "checked_at": "2026-12-18T11:49:00+01:00",
+      "quote": "El precio lo establece Red Eléctrica de España (REE). Al igual que el precio de la luz de la Tarifa PVPC, el precio de los excedentes varía cada hora y cada día.",
+      "fields": [
+        "/surplus_compensation/conditions"
+      ]
+    }
+  ]
+}
