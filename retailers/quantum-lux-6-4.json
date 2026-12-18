@@ -37,12 +37,17 @@
       "url": "https://quantiumlux.com/energia/",
       "checked_at": "2026-12-16T13:53:40+01:00",
       "note": "segments: 'HOGAR', 'PYMES', 'GRANDES CUENTAS'."
+    },
+    {
+      "url": "https://quantiumlux.com/energia/",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "Household fixed tariff 'PLAN CONSTANTE 2.0TD': energy 0.175252 EUR/kWh, power 27,97 EUR/kW/year in P1 and P2, without electricity tax and VAT."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
   "conditions": null,
-  "checked_at": "2026-12-16T13:53:40+01:00",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }
