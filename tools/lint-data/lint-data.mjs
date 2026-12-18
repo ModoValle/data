@@ -4,7 +4,9 @@
 // Strict errors on every file:
 //   - valid JSON, schema conformance (JSON Schema 2020-12), path/id consistency,
 //     canonical formatting, numeric fields that are numbers or null,
-//     no attribution to automated tools or assistants.
+//     no attribution to automated tools or assistants,
+//     brand names unique within each retailer (trimmed, case-insensitive),
+//     a non-null tariff brand equal to one of the brands[].name values of its retailer.
 // Strict errors on every tariffs/ file and on every file added or modified
 // compared with the base revision:
 //   - checked_at not earlier than the latest evidence[].checked_at,
@@ -230,6 +232,76 @@ function checkFormatting(buf) {
   return { errors, text };
 }
 
+function isObject(value) {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+/** Brand name key for duplicate detection: trimmed and case-insensitive. */
+function brandNameKey(name) {
+  return name.trim().toLowerCase();
+}
+
+/**
+ * Cross-file brand checks. retailers and tariffs are lists of { rel, doc }.
+ * Returns a list of "file: message" errors.
+ */
+export function checkBrands(retailers, tariffs) {
+  const errors = [];
+  const brandsByRetailer = new Map();
+  for (const { rel, doc } of retailers) {
+    if (!isObject(doc) || typeof doc.id !== "string") continue;
+    const brands = Array.isArray(doc.brands) ? doc.brands : [];
+    const names = [];
+    const seen = new Set();
+    for (const brand of brands) {
+      if (!isObject(brand) || typeof brand.name !== "string") continue;
+      names.push(brand.name);
+      const key = brandNameKey(brand.name);
+      if (seen.has(key)) {
+        errors.push(
+          rel + ": brands: duplicate brand name " + JSON.stringify(brand.name) + " within the retailer",
+        );
+      }
+      seen.add(key);
+    }
+    brandsByRetailer.set(doc.id, names);
+  }
+  for (const { rel, doc } of tariffs) {
+    if (!isObject(doc) || doc.brand === undefined || doc.brand === null) continue;
+    if (typeof doc.brand !== "string" || typeof doc.retailer_id !== "string") continue;
+    const names = brandsByRetailer.get(doc.retailer_id);
+    if (names === undefined) {
+      errors.push(
+        rel +
+          ": brand: retailers/" +
+          doc.retailer_id +
+          ".json is missing or unreadable, so brand " +
+          JSON.stringify(doc.brand) +
+          " cannot be checked",
+      );
+    } else if (!names.includes(doc.brand)) {
+      errors.push(
+        names.length === 0
+          ? rel +
+              ": brand: " +
+              JSON.stringify(doc.brand) +
+              " is set but retailer " +
+              JSON.stringify(doc.retailer_id) +
+              " lists no brands"
+          : rel +
+              ": brand: " +
+              JSON.stringify(doc.brand) +
+              " is not one of the brands of retailer " +
+              JSON.stringify(doc.retailer_id) +
+              " (" +
+              names.map((n) => JSON.stringify(n)).join(", ") +
+              ")",
+      );
+    }
+  }
+  return errors;
+}
+
 /** Lints the repository. Returns { errors, warnings, counts }. */
 export function lint(options) {
   const root = options.root;
@@ -244,6 +316,7 @@ export function lint(options) {
   const warnings = [];
   const counts = { retailers: 0, tariffs: 0 };
   const warnCounts = { checkedAt: new Set(), processText: new Set() };
+  const docs = { retailers: [], tariffs: [] };
 
   for (const kind of ["retailers", "tariffs"]) {
     for (const file of listFiles(join(root, kind))) {
@@ -265,6 +338,7 @@ export function lint(options) {
         error("invalid JSON: " + e.message);
         continue;
       }
+      docs[kind].push({ rel, doc });
       const canonical = JSON.stringify(doc, null, 2) + "\n";
       if (fmt.text.replace(/^\uFEFF/, "") !== canonical && fmt.errors.length === 0) {
         error("formatting: not canonical (expected 2-space indentation and a trailing newline)");
@@ -310,6 +384,7 @@ export function lint(options) {
       }
     }
   }
+  errors.push(...checkBrands(docs.retailers, docs.tariffs));
   return {
     errors,
     warnings,
