@@ -103,20 +103,20 @@
   },
   "extras": [
     {
-      "name": "FACILITA Luz maintenance service",
+      "name": "FACILITA Plus maintenance service",
       "kind": "service",
       "mode": "optional_addon",
       "cost": {
-        "amount": 7.62,
+        "amount": 13.16,
         "unit": "eur_month",
         "includes_taxes": false,
-        "text": "Optional maintenance service FACILITA Luz: 7.62 EUR/month without taxes (91.44 EUR/year), 5.71 EUR/month (68.58 EUR/year) with the 25% promotion for 25 months on the first contract. With FACILITA, 2% discount on electricity consumption prices ('Y si contratas el Servicio de Mantenimiento FACILITA, te aplicamos un 2% de descuento sobre los precios de consumo de luz.')."
+        "text": "Optional maintenance service FACILITA Plus for the electricity plus gas bundle: 13.16 EUR/month without taxes (157.88 EUR/year), 9.87 EUR/month (118.41 EUR/year) with the 25% promotion for 25 months on the first contract; 15.92 EUR/month with taxes (191.04 EUR/year). With FACILITA, 2% discount on electricity consumption prices ('Y si contratas el Servicio de Mantenimiento FACILITA, te aplicamos un 2% de descuento sobre los precios de consumo de luz.')."
       },
       "restricted_to_tariffs": null,
       "condition": null,
       "evidence": {
         "url": "https://www.totalenergies.es/es/hogares/tarifas-luz-gas/plan-ahora-dual",
-        "quote": "Y si contratas el Servicio de Mantenimiento FACILITA, te aplicamos un 2% de descuento sobre los precios de consumo de luz."
+        "quote": "Precios Servicio de mantenimiento FACILITA Plus"
       }
     },
     {
