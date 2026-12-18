@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { after, describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { checkCheckedAtOrder, findAttribution, findProcessText, lint } from "./lint-data.mjs";
+import { checkBrands, checkCheckedAtOrder, findAttribution, findProcessText, lint } from "./lint-data.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = join(here, "..", "..");
@@ -328,3 +328,68 @@ function legacyOf(id) {
     evidence: [{ url: "https://example.com/", checked_at: "2026-12-16T15:00:00+01:00", note: "Browser visit." }],
   });
 }
+
+describe("multi-brand retailers", () => {
+  const brands = [
+    { name: "Alpha", website: "https://example.com/", prices_url: "https://example.com/prices" },
+    { name: "Chippio", website: null },
+  ];
+
+  it("passes a multi-brand retailer and tariffs that name one of its brands, null or no brand", () => {
+    const root = makeRepo({
+      "retailers/alpha.json": retailer("alpha", { brands }),
+      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "Chippio" }),
+      "tariffs/alpha/two.json": tariff("alpha", "two", { brand: null }),
+      "tariffs/alpha/three.json": tariff("alpha", "three"),
+    });
+    const r = run(root);
+    assert.deepEqual(r.errors, []);
+  });
+
+  it("fails on duplicate brand names within a retailer, exactly or differing in case or spaces", () => {
+    for (const dup of ["Chippio", "chippio", " Chippio "]) {
+      const root = makeRepo({
+        "retailers/alpha.json": retailer("alpha", { brands: [...brands, { name: dup, website: null }] }),
+      });
+      assert.match(run(root).errors.join("\n"), /duplicate brand name/);
+    }
+  });
+
+  it("fails when a tariff brand is not one of the retailer's brands", () => {
+    const root = makeRepo({
+      "retailers/alpha.json": retailer("alpha", { brands }),
+      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "Chipio" }),
+    });
+    assert.match(run(root).errors.join("\n"), /is not one of the brands/);
+  });
+
+  it("fails when a tariff has a brand but its retailer lists no brands", () => {
+    const root = makeRepo({
+      "retailers/alpha.json": retailer("alpha"),
+      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "Chippio" }),
+    });
+    assert.match(run(root).errors.join("\n"), /lists no brands/);
+  });
+
+  it("fails on schema violations in brands and brand", () => {
+    const bad = makeRepo({
+      "retailers/alpha.json": retailer("alpha", {
+        brands: [{ name: "Chippio", website: null, id: "chippio" }],
+      }),
+    });
+    assert.match(run(bad).errors.join("\n"), /schema:/);
+    const badTariff = makeRepo({
+      "retailers/alpha.json": retailer("alpha", { brands }),
+      "tariffs/alpha/one.json": tariff("alpha", "one", { brand: "" }),
+    });
+    assert.match(run(badTariff).errors.join("\n"), /schema:/);
+  });
+
+  it("checkBrands matches tariff brands exactly, including case", () => {
+    const errors = checkBrands(
+      [{ rel: "retailers/alpha.json", doc: { id: "alpha", brands } }],
+      [{ rel: "tariffs/alpha/one.json", doc: { retailer_id: "alpha", brand: "chippio" } }],
+    );
+    assert.equal(errors.length, 1);
+  });
+});
