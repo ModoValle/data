@@ -1,0 +1,176 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
+  "retailer_id": "audax-renovables",
+  "tariff_id": "luz-por-suscripcion",
+  "name": "Luz por suscripción",
+  "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": null,
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": null,
+    "p1": null,
+    "p2": null
+  },
+  "power_pass_through": true,
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_electricity_tax": null,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": null,
+        "p1": null,
+        "p2": null
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [
+    {
+      "name": "Cuota de Suscripción",
+      "kind": "management_fee",
+      "amount": 4.92,
+      "unit": "eur_month",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": null
+    }
+  ],
+  "flat_fee": null,
+  "indexed": {
+    "index": "other",
+    "margin_eur_kwh": null,
+    "formula_text": "Energy at the wholesale market cost price, with a fixed monthly subscription fee instead of a margin per kWh: 'Acceso directo al precio de coste del mercado mayorista.'; 'Solo deberás pagar una minicuota fija mensual más lo consumido a precio de coste.'; 'Con el contrato de luz por suscripción no pagas primas ni sobre costes'."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "Energy billed at the wholesale market cost price ('Acceso directo al precio de coste del mercado mayorista.'); no EUR/kWh figure is published.",
+      "source_url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/"
+    },
+    {
+      "field": "/power_price",
+      "kind": "other",
+      "text": "Power billed at the regulated cost only ('Te facturaremos solo lo que estipula la regulación vigente.'); no EUR/kW figure is published.",
+      "source_url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Fixed monthly subscription fee 'Suscríbete a la energía a precio de coste por solo 5,95€/mes*'; footnote: 'Cuota: 4,92 € (5,95 € IVA incluido)'. 'Suscripción de la cuota fija sin subidas.'",
+      "source_url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": null,
+    "type": "not_published",
+    "price": null,
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Household electricity subscription: a fixed monthly fee plus consumption at the wholesale market cost price. Eligibility: 'La Cuota de Suscripción es contratable para suministros eléctricos con potencia contratada igual o inferior a 10kW y consumos anuales máximos de 10MWh/año.' No lock-in ('Sin permanencia: Sin preocupaciones ni compromiso, eres libre.') and no minimum consumption ('Sin consumo mínimo'). The subscription fee is shown with VAT included (5,95 €/mes) and without VAT (4,92 €/mes).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-18T11:36:00+01:00",
+  "not_published": [
+    "/energy_periods",
+    "/energy_price_eur_kwh/p1",
+    "/energy_price_eur_kwh/p2",
+    "/energy_price_eur_kwh/p3",
+    "/indexed/margin_eur_kwh",
+    "/power_price/unit",
+    "/surplus_compensation/offered",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_from",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "*La Cuota de Suscripción es contratable para suministros eléctricos con potencia contratada igual o inferior a 10kW y consumos anuales máximos de 10MWh/año. Cuota: 4,92 € (5,95 € IVA incluido)",
+      "fields": [
+        "/fees",
+        "/taxes/prices_include_taxes",
+        "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Energía consumida Acceso directo al precio de coste del mercado mayorista.",
+      "fields": [
+        "/pricing_type",
+        "/indexed",
+        "/energy_price_eur_kwh",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Potencia contratada Te facturaremos solo lo que estipula la regulación vigente.",
+      "fields": [
+        "/power_price",
+        "/power_pass_through"
+      ]
+    },
+    {
+      "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "Sin permanencia Sin preocupaciones ni compromiso, eres libre.",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.audaxenergy.es/es/contratar-luz-suscripcion/",
+      "checked_at": "2026-12-18T11:36:00+01:00",
+      "quote": "En Audax puedes contratar la luz por una suscripción y pagar según el precio del mercado mayorista.",
+      "fields": [
+        "/name",
+        "/segment"
+      ]
+    }
+  ]
+}
