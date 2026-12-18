@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
   "retailer_id": "domestica-gas-y-electricidad",
   "tariff_id": "luz-3-periodos",
+  "brand": "Visalia",
   "name": "Luz 3 Periodos",
   "url": "https://visalia.es/luz/luz-3-periodos/",
   "segment": "households",
@@ -84,12 +85,12 @@
     }
   ],
   "bundle": null,
-  "conditions": "Price pages have a 'Precios con impuestos' toggle and a footnote describing 'Los precios sin impuestos'; the toggle is labelled 'Precios con impuestos' (action to show prices with taxes), and the footnote describes 'Los precios sin impuestos', so the figures shown by default are without taxes. Site shared by several group retailers. Site visalia.es shared with Visalia Energía; the website of this retailer redirects to visalia.es, so the Visalia household tariffs are listed for this retailer too.",
+  "conditions": "Price pages have a 'Precios con impuestos' toggle and a footnote describing 'Los precios sin impuestos'; the toggle is labelled 'Precios con impuestos' (action to show prices with taxes), and the footnote describes 'Los precios sin impuestos', so the figures shown by default are without taxes. Sold under the Visalia brand by DOMÉSTICA GAS Y ELECTRICIDAD, S.L.U. (CIF B99340564), named as the supplier in the general conditions of the supply contract.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:06:30+01:00",
+  "checked_at": "2026-12-18T13:06:29+01:00",
   "not_published": [
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
@@ -121,6 +122,14 @@
       "quote": null,
       "fields": [
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://visalia.es/wp-content/uploads/2025/11/CG-Electricidad-Gas_VISALIA_290525DCOMPDO126.pdf",
+      "checked_at": "2026-12-18T13:06:29+01:00",
+      "quote": "El objeto del presente Contrato es el suministro de energía eléctrica y gas natural por DOMÉSTICA GAS Y ELECTRICIDAD S.L.U., que operará bajo la marca comercial VISALIA",
+      "fields": [
+        "/brand"
       ]
     }
   ]
