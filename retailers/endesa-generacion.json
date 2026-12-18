@@ -17,36 +17,34 @@
     "P"
   ],
   "status": "active",
-  "sells_to_households": "yes",
+  "sells_to_households": "no",
   "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
-  "prices_url": "https://www.endesa.com/es/luz-y-gas/luz",
-  "prices_format": "html",
-  "prices_include_taxes": false,
-  "evidence_url": "https://www.endesa.com/",
+  "segments": [],
+  "prices_url": null,
+  "prices_format": "none",
+  "prices_include_taxes": "unknown",
+  "evidence_url": "https://www.endesa.com/es/luz-y-gas/luz",
   "evidence": [
     {
-      "url": "https://www.endesa.com/",
-      "note": "Electricity tariffs for households: '0,169990 ... €/kWh'; 'Precios sin impuestos incluidos'. Different entity from Endesa Energía (endesa, R2-001)."
-    },
-    {
-      "url": "https://www.endesa.com/",
-      "checked_at": "2026-12-16T12:41:49+01:00",
-      "note": "segments: menu 'Hogares | Empresas y Autónomos'."
+      "url": "https://www.endesa.com/es/luz-y-gas/luz/conecta-de-endesa.html",
+      "checked_at": "2026-12-18T10:34:57+01:00",
+      "note": "Household tariff page of www.endesa.com: the withdrawal form is addressed to 'ENDESA ENERGÍA S.A.U. – Apartado 818, 08080 Barcelona'; the offer is 'válida para nuevas contrataciones de luz con Endesa Energía'."
     },
     {
       "url": "https://www.endesa.com/es/luz-y-gas/luz",
-      "checked_at": "2026-12-16T14:54:49+01:00",
-      "note": "Household tariff list 'Tarifas de Luz: Encuentra tu oferta de luz | Endesa': 'Tarifas de luz con precio estable', 'Tarifa Conecta Luz', 'Tarifa Luz 24h Online', 'Tarifa Única Luz'. Site shared with Endesa Energía."
+      "checked_at": "2026-12-18T10:34:57+01:00",
+      "note": "Household tariff list 'Tarifas de Luz: Encuentra tu oferta de luz | Endesa': 'Tarifa Conecta Luz', 'Tarifa Luz 24h Online', 'Tarifa Conecta 3 Periodos', 'Tarifa Luz 24h Mini', 'Tarifa Única Luz'; footnote 'Con la Tarifa Recarga en Casa de Endesa Energía'. ENDESA GENERACION SA is not named on these pages."
+    },
+    {
+      "url": "https://www.endesa.com/",
+      "checked_at": "2026-12-18T10:34:57+01:00",
+      "note": "The census website www.endesa.com is Endesa's commercial website; its household tariffs are recorded under ENDESA ENERGÍA S.A.U. (endesa, R2-001)."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Legal name Endesa Generación; the website is Endesa's commercial site.",
-  "checked_at": "2026-12-16T12:41:49+01:00",
+  "conditions": "www.endesa.com, the census website of ENDESA GENERACION SA (R2-252), is the commercial website of ENDESA ENERGÍA S.A.U. (endesa, R2-001). The household tariff pages of endesa.com name ENDESA ENERGÍA S.A.U. as the contracting entity ('nuevas contrataciones de luz con Endesa Energía'), so the Endesa household tariffs are recorded under endesa and not under this entry.",
+  "checked_at": "2026-12-18T10:34:57+01:00",
   "requests": 1
 }

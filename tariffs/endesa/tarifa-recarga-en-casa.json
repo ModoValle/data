@@ -7,7 +7,7 @@
   "segment": "households",
   "access_tariff": "2.0TD",
   "status": "active",
-  "pricing_type": "flat_fee",
+  "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
     "p1": 0.188878,
@@ -18,7 +18,7 @@
   "power_price": {
     "unit": "eur_kw_month",
     "p1": 2.849,
-    "p2": null
+    "p2": 2.849
   },
   "power_pass_through": null,
   "taxes": {
@@ -37,18 +37,24 @@
       "power_price": {
         "unit": "eur_kw_month",
         "p1": 2.849,
-        "p2": null
+        "p2": 2.849
       }
     },
     "derived": false,
     "rates_version": null
   },
-  "fees": [],
-  "flat_fee": {
-    "monthly_fee": 0.8219,
-    "includes_taxes": false,
-    "included": null
-  },
+  "fees": [
+    {
+      "name": "Tarifa Recarga en Casa daily fee",
+      "kind": "other",
+      "amount": 0.8219,
+      "unit": "eur_day",
+      "includes_taxes": false,
+      "optional": false,
+      "condition": "Includes up to 216.99 kWh per 30-day billing cycle; excess kWh billed at the energy price."
+    }
+  ],
+  "flat_fee": null,
   "indexed": null,
   "price_notes": [
     {
@@ -123,14 +129,13 @@
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Daily fee 0,8219 EUR/day without taxes for up to 216,99 kWh per 30-day cycle, from the page footnote about contracting until 14/07/2026; excess kWh billed separately.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. Daily fee of 0,8219 EUR/day without taxes ('0,8219€/día sin impuestos'), which covers up to 216,99 kWh per 30-day billing cycle (equivalent to 24,65 EUR per 30 days); advertised as 'Cuota inferior a 25€/mes para cargar hasta 15.000 km al año'. Excess kWh are billed separately at the energy price. The footnote states these prices apply to contracts signed until 14/07/2026.",
   "unusual": true,
   "unusual_reason": "daily fee for an energy allowance (up to 216,99 kWh per 30-day cycle)",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:28:36+01:00",
+  "checked_at": "2026-12-18T10:34:57+01:00",
   "not_published": [
-    "/power_price/p2",
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
     "/valid_from",
@@ -139,7 +144,7 @@
   "evidence": [
     {
       "url": "https://www.endesa.com/es/movilidad-electrica/tarifa-luz-coche-electrico.html",
-      "checked_at": "2026-12-16T15:28:36+01:00",
+      "checked_at": "2026-12-18T10:34:57+01:00",
       "quote": null,
       "fields": [
         "/energy_price_eur_kwh",

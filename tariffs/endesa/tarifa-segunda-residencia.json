@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/tariff.schema.json",
   "retailer_id": "endesa",
   "tariff_id": "tarifa-segunda-residencia",
-  "name": "Tarifa Segunda Residencia",
+  "name": "Tarifa Luz 24h Mini",
   "url": "https://www.endesa.com/es/luz-y-gas/luz/tarifa-segunda-residencia.html",
   "segment": "households",
   "access_tariff": "2.0TD",
@@ -115,12 +115,12 @@
     }
   ],
   "bundle": null,
-  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. P1 = punta-llano, P2 = valle. Power P2 0,849 EUR/kW (month) is as published for 'Término potencia hora valle'; P1 is 'Término potencia hora punta-llano' 2,849.",
+  "conditions": "Power labelled 'EUR/kW'; the text describes it as 'precio por kW/mes ... se paga mensualmente'. P1 = punta-llano, P2 = valle. Power P2 0,849 EUR/kW (month) is as published for 'Término potencia hora valle'; P1 is 'Término potencia hora punta-llano' 2,849. The tariff card is titled 'Tarifa Luz 24h Mini' and is aimed at low-consumption homes and second residences ('Hogares con bajo consumo y segundas residencias'); the page URL keeps the earlier slug tarifa-segunda-residencia.html.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:28:24+01:00",
+  "checked_at": "2026-12-18T10:34:57+01:00",
   "not_published": [
     "/lock_in/exit_penalty",
     "/lock_in/permanence",
@@ -132,7 +132,7 @@
   "evidence": [
     {
       "url": "https://www.endesa.com/es/luz-y-gas/luz/tarifa-segunda-residencia.html",
-      "checked_at": "2026-12-16T15:28:24+01:00",
+      "checked_at": "2026-12-18T10:34:57+01:00",
       "quote": null,
       "fields": [
         "/energy_price_eur_kwh",
