@@ -87,7 +87,6 @@
   "valid_to": null,
   "checked_at": "2026-12-18T17:56:00+01:00",
   "not_published": [
-    "/effective_from",
     "/fees",
     "/lock_in/permanence",
     "/valid_from",
