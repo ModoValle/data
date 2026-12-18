@@ -17,12 +17,9 @@
     "AN"
   ],
   "status": "active",
-  "sells_to_households": "yes",
+  "sells_to_households": "no",
   "unclear_reason": null,
-  "segments": [
-    "households",
-    "businesses"
-  ],
+  "segments": [],
   "prices_url": "https://www.feda.ad/per-particulars/tarifes",
   "prices_format": "html",
   "prices_include_taxes": "unknown",
@@ -40,12 +37,17 @@
       "url": "https://www.feda.ad/",
       "checked_at": "2026-12-16T12:56:39+01:00",
       "note": "segments: 'Per a particulars' and 'Per a empreses'."
+    },
+    {
+      "url": "https://www.feda.ad/per-particulars/tarifes",
+      "checked_at": "2026-12-18T12:10:00+01:00",
+      "note": "'Tarifes elèctriques (BOPA Decret 482/2025, del 23 de desembre del 2025)'; residential tariffs for Andorra such as the flat tariff ('Tarifa plana') and the subsidised domestic tariff; 'La tarifa inclou ... l'IGI.' No Spanish 2.0TD household tariff is published."
     }
   ],
   "membership_required": null,
   "service_area": null,
   "accepting_new_customers": null,
-  "conditions": "Andorran supplier; regulated Andorran tariffs.",
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "conditions": "Andorran electricity supplier. The residential tariffs published on feda.ad are regulated tariffs of Andorra, approved in the official gazette of Andorra (BOPA) and billed with the Andorran indirect tax (IGI), not Spanish 2.0TD household tariffs.",
+  "checked_at": "2026-12-18T12:10:00+01:00",
   "requests": 2
 }
