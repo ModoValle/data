@@ -47,7 +47,7 @@
     {
       "name": "Asistente 24h Plus",
       "kind": "service_fee",
-      "amount": 6.99,
+      "amount": 5.78,
       "unit": "eur_month",
       "includes_taxes": false,
       "optional": false,
@@ -60,7 +60,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "The page offers this tariff only together with Asistente 24h Plus (6.99 EUR/month, first 2 months free); there is no option without the service. The stored energy price 0.179900 EUR/kWh is the published price with that service.",
+      "text": "The page offers this tariff only together with Asistente 24h Plus (5.78 EUR/month without taxes, 6.99 EUR/month including 21% VAT, first 2 months free); there is no option without the service. The stored energy price 0.179900 EUR/kWh is the published price with that service.",
       "source_url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/"
     }
   ],
@@ -94,10 +94,10 @@
       "kind": "service",
       "mode": "included",
       "cost": {
-        "amount": 6.99,
+        "amount": 5.78,
         "unit": "eur_month",
         "includes_taxes": false,
-        "text": "6.99 EUR/month, first 2 months free; included with this tariff, which is only offered with it."
+        "text": "5.78 EUR/month without taxes, 6.99 EUR/month including 21% VAT, first 2 months free; included with this tariff, which is only offered with it."
       },
       "restricted_to_tariffs": null,
       "condition": null,
@@ -125,7 +125,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Same energy price 24 hours a day, fixed for 5 years ('el precio por kWh será siempre el mismo durante 5 años'). No lock-in ('Sin permanencia'). Offered only with Asistente 24h Plus, a mandatory service of 6.99 EUR/month (first 2 months free). Sign-up promotion: 60 EUR Waylet balance, for sign-ups until 10 January 2027. Plus 20 cts./l Waylet balance on fuel. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "conditions": "Same energy price 24 hours a day, fixed for 5 years ('el precio por kWh será siempre el mismo durante 5 años'). No lock-in ('Sin permanencia'). Offered only with Asistente 24h Plus, a mandatory service of 5.78 EUR/month without taxes, 6.99 EUR/month including 21% VAT, first 2 months free. Sign-up promotion: 60 EUR Waylet balance, for sign-ups until 10 January 2027. Plus 20 cts./l Waylet balance on fuel. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
@@ -172,6 +172,15 @@
       "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
       "fields": [
         "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/servicios-mantenimiento/asistente-24h/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "6,99 €/mes con IVA",
+      "fields": [
+        "/fees",
+        "/extras"
       ]
     }
   ]

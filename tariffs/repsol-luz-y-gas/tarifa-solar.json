@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "The energy price is 0.189900 EUR/kWh both without the optional Asistente 24h service and with it (4.99 EUR/month, first 2 months free).",
+      "text": "The energy price is 0.189900 EUR/kWh both without the optional Asistente 24h service and with it (4.12 EUR/month without taxes, 4.99 EUR/month including 21% VAT, first 2 months free).",
       "source_url": "https://www.repsol.es/particulares/hogar/energia-solar/tarifas/tarifa-solar/"
     },
     {
@@ -97,10 +97,10 @@
       "kind": "service",
       "mode": "optional_addon",
       "cost": {
-        "amount": 4.99,
+        "amount": 4.12,
         "unit": "eur_month",
         "includes_taxes": false,
-        "text": "Optional maintenance service, 4.99 EUR/month, first 2 months free; the energy price is the same with or without it; sign-up Waylet balance 60 EUR instead of 40 EUR."
+        "text": "Optional maintenance service, 4.12 EUR/month without taxes, 4.99 EUR/month including 21% VAT, first 2 months free; the energy price is the same with or without it; sign-up Waylet balance 60 EUR instead of 40 EUR."
       },
       "restricted_to_tariffs": null,
       "condition": null,
@@ -173,6 +173,14 @@
       "quote": "Condiciones generales del contrato de suministro de energía (PDF)",
       "fields": [
         "/conditions"
+      ]
+    },
+    {
+      "url": "https://www.repsol.es/particulares/hogar/servicios-mantenimiento/asistente-24h/",
+      "checked_at": "2026-12-18T11:00:00+01:00",
+      "quote": "4,99 €/mes con IVA",
+      "fields": [
+        "/extras"
       ]
     }
   ]

@@ -114,7 +114,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "Indexed tariff: hourly energy price based on the wholesale market cost plus the representation cost CREP 0.025000 EUR/kWh; 'sin asumir una prima de riesgo asociada a una tarifa fija'. Power at the regulated cost. No Asistente service is offered with this tariff. No lock-in ('Sin permanencia'). Sign-up promotion: 40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service, for sign-ups until 10 January 2027, paid in four quarterly instalments. Regulated bono social financing cost billed separately: '0,024688 €/día' (SNOEE not stated on this page). Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "conditions": "Indexed tariff: hourly energy price based on the wholesale market cost plus the representation cost CREP 0.025000 EUR/kWh; 'sin asumir una prima de riesgo asociada a una tarifa fija'. Power at the regulated cost. No Asistente service is advertised on the tariff page. No lock-in ('Sin permanencia'). Sign-up promotion: 40 EUR Waylet balance for electricity alone, 60 EUR with a value-added service, for sign-ups until 10 January 2027, paid in four quarterly instalments. Regulated bono social financing cost billed separately: '0,024688 €/día' (SNOEE not stated on this page). Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,

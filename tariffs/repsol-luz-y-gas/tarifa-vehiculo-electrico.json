@@ -47,7 +47,7 @@
     {
       "name": "Asistente 24h Plus VE",
       "kind": "service_fee",
-      "amount": 9.99,
+      "amount": 8.26,
       "unit": "eur_month",
       "includes_taxes": false,
       "optional": false,
@@ -68,6 +68,12 @@
       "kind": "other",
       "text": "The price card also shows a '24 horas' row at 0.239900 EUR/kWh above 'Hora punta' 0.239900 and 'Hora llana' 0.099900, and labels both power rows 'Hora valle' (0.099726 EUR/kW/día each).",
       "source_url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/"
+    },
+    {
+      "field": "/fees",
+      "kind": "other",
+      "text": "Asistente 24h Plus VE is shown on the tariff card at 9,99 €/mes. Repsol's service page for Asistente 24h and Asistente 24h Plus states the monthly prices 'con IVA'; stored 8.26 EUR/month without 21% VAT (9.99 / 1.21).",
+      "source_url": "https://www.repsol.es/particulares/hogar/servicios-mantenimiento/asistente-24h/"
     }
   ],
   "intro_offer": null,
@@ -100,10 +106,10 @@
       "kind": "service",
       "mode": "included",
       "cost": {
-        "amount": 9.99,
+        "amount": 8.26,
         "unit": "eur_month",
         "includes_taxes": false,
-        "text": "9.99 EUR/month; included with this tariff, which is only offered with it ('Asistente 24h Plus VE incluido en el precio')."
+        "text": "8.26 EUR/month without taxes, 9.99 EUR/month including 21% VAT; included with this tariff, which is only offered with it ('Asistente 24h Plus VE incluido en el precio')."
       },
       "restricted_to_tariffs": null,
       "condition": null,
@@ -148,7 +154,7 @@
     }
   ],
   "bundle": null,
-  "conditions": "EV tariff with two energy periods: peak ('Hora punta') and a cheaper night charging period ('Hora llana' on the card), 'entre las 00 h y las 8 h'. Only for supply points located in 'la Península Ibérica o Baleares'. Prices valid for 12 months ('vigencia de 12 meses'). No lock-in ('Sin permanencia'). Offered only with Asistente 24h Plus VE, a mandatory service of 9.99 EUR/month ('Asistente 24h Plus VE incluido en el precio'). Promotions: 120 EUR Waylet balance with the charger installation (four monthly instalments), 300 EUR bill discount over 5 years, and up to 40% of public charging paid back as Waylet balance. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
+  "conditions": "EV tariff with two energy periods: peak ('Hora punta') and a cheaper night charging period ('Hora llana' on the card), 'entre las 00 h y las 8 h'. Only for supply points located in 'la Península Ibérica o Baleares'. Prices valid for 12 months ('vigencia de 12 meses'). No lock-in ('Sin permanencia'). Offered only with Asistente 24h Plus VE, a mandatory service of 8.26 EUR/month without taxes, 9.99 EUR/month including 21% VAT ('Asistente 24h Plus VE incluido en el precio'). Promotions: 120 EUR Waylet balance with the charger installation (four monthly instalments), 300 EUR bill discount over 5 years, and up to 40% of public charging paid back as Waylet balance. Regulated costs billed on a separate line: bono social financing '0,024688 €/día' and SNOEE '0,00266 €/kWh'. Prices published without taxes ('Estos precios no incluyen impuestos'); the page has a 'Ver precios con impuestos' switch that is off by default.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
