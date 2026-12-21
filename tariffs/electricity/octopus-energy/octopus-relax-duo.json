@@ -18,7 +18,7 @@
   "power_price": {
     "unit": "eur_kw_month",
     "p1": 3.6,
-    "p2": 3.6
+    "p2": 3
   },
   "power_pass_through": null,
   "taxes": {
@@ -37,7 +37,7 @@
       "power_price": {
         "unit": "eur_kw_month",
         "p1": 3.6,
-        "p2": 3.6
+        "p2": 3
       }
     },
     "derived": false,
@@ -96,7 +96,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T14:52:20+01:00",
+  "checked_at": "2026-12-21T06:40:00+01:00",
   "not_published": [
     "/lock_in/exit_penalty",
     "/surplus_compensation/offered",
@@ -107,8 +107,8 @@
   "evidence": [
     {
       "url": "https://octopusenergy.es/precios",
-      "checked_at": "2026-12-16T14:52:20+01:00",
-      "quote": null,
+      "checked_at": "2026-12-21T06:40:00+01:00",
+      "quote": "'Valle (P2)' '3,00 €/kW/mes' (default view with the 'Con impuestos' switch off)",
       "fields": [
         "/energy_price_eur_kwh",
         "/power_price",
