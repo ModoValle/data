@@ -53,7 +53,9 @@
     "prices_include_taxes": null,
     "evidence_url": "https://www.bonarea-energia.com/es/Gas/TarifesGas"
   },
-  "service_area": null,
+  "service_area": [
+    "la Península Ibérica, excepto Portugal"
+  ],
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
@@ -80,8 +82,13 @@
       "url": "https://www.bonarea-energia.com/es/Gas/TarifesGas",
       "checked_at": "2026-12-18T19:00:00+01:00",
       "note": "Gas: publishes indexed household natural gas tariffs 'Tarifa Hogar sin calefacción' (RL.1) and 'Tarifa Hogar con calefacción' (RL.2, RL.3), with fixed terms; 'Tarifa Negocio' (RL.4 and RL05) on request."
+    },
+    {
+      "url": "https://www.bonarea-energia.com/es/Electricitat/FAQs",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area: 'bonÀrea ofrece sus servicios a cualquier persona con un punto de suministro eléctrico en la Península Ibérica, excepto Portugal'."
     }
   ],
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 4
 }

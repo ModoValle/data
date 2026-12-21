@@ -30,8 +30,14 @@
     "evidence_url": "https://www.helialuz.com/tarifas/"
   },
   "gas": null,
-  "service_area": null,
-  "membership_required": null,
+  "service_area": [
+    "todo el territorio peninsular"
+  ],
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "FAQ explicitly states membership is not required to become a customer."
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [
@@ -43,8 +49,13 @@
       "url": "https://www.helialuz.com/tarifas/",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 'hogares y pymes'."
+    },
+    {
+      "url": "https://www.helialuz.com/tus-preguntas/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area and membership_required: 'Podemos dar servicio tanto a particulares como a empresas situados en todo el territorio peninsular, quedando excluidas las Islas Canarias y Baleares.' And '¿Para ser cliente hay que ser socio? No es necesario, tu decides si quieres ser socio y cliente o sólo cliente.'"
     }
   ],
-  "checked_at": "2026-12-16T13:40:19+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 2
 }

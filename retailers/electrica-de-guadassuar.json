@@ -30,10 +30,16 @@
     "evidence_url": "https://www.electricaguadassuar.es/sede-electronica/carta-tarifa-unica-2-0/"
   },
   "gas": null,
-  "service_area": null,
-  "membership_required": null,
+  "service_area": [
+    "Guadassuar (ámbito local y comarcal)"
+  ],
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "The published bylaws limit electricity commercialization to the use and consumption of members and those living with them; becoming a member requires a 100 EUR contribution."
+  },
   "accepting_new_customers": null,
-  "conditions": "Cooperative; the website says a 100 EUR contribution is required to become a member, but does not say whether membership is required to sign up. The contracting page still shows 2021 text and power values printed as 'kW'.",
+  "conditions": "Cooperative; the contracting page still shows 2021 text and power values printed as 'kW'.",
   "evidence": [
     {
       "url": "https://www.electricaguadassuar.es/contratacion/",
@@ -53,8 +59,18 @@
       "url": "https://www.electricaguadassuar.es/wp-content/uploads/2022/02/CONDICIONES-GENERALES-CONTRATO-SUMINISTRO-COOPELEC.pdf",
       "checked_at": "2026-12-18T12:10:00+01:00",
       "note": "General conditions of the supply contract: prices do not include current taxes and levies (VAT, electricity tax, etc.)."
+    },
+    {
+      "url": "https://www.electricaguadassuar.es/la-cooperativa/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area: 'Actuamos en un ámbito local y comarcal y gestionamos directamente el consumo eléctrico de nuestros socios.'"
+    },
+    {
+      "url": "https://www.electricaguadassuar.es/sede-electronica/acuerdos-sociales-adoptados-por-electrica-de-guadassuar-coop-v/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "membership_required: Article 4 of the bylaws: 'La Cooperativa tiene por objeto la comercialización de todo tipo de productos energéticos, en particular la energía eléctrica, para uso y consumo de las personas socias y quienes convivan con ellas, en los términos previstos en la Ley'. Contracting page adds: 'Para ser socio de la cooperativa se tendrá que realizar una aportación de 100€.'"
     }
   ],
-  "checked_at": "2026-12-18T12:10:00+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 2
 }

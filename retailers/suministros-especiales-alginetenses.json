@@ -27,8 +27,14 @@
     "evidence_url": "https://www.electricadealginet.com/tarifas-20td/"
   },
   "gas": null,
-  "service_area": null,
-  "membership_required": null,
+  "service_area": [
+    "Comunidad Valenciana"
+  ],
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "The published bylaws allow operations with non-member third parties up to 50% of cooperative activity (mandatory share capital contribution for new members is 30.05 EUR)."
+  },
   "accepting_new_customers": null,
   "conditions": "Same website as electrica-de-alginet (R2-331, the S.L. retailer); different cooperative.",
   "evidence": [
@@ -44,8 +50,13 @@
       "url": "https://www.electricadealginet.com/tarifas-20td/",
       "checked_at": "2026-12-16T12:56:39+01:00",
       "note": "segments: the website does not say which type of customer it sells to."
+    },
+    {
+      "url": "https://grupcea.com/wp-content/uploads/2026/07/CEA-ESTATUTOS-CONSOLIDADOS-2023-7.pdf",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area and membership_required: Bylaws Art. 4: 'La Cooperativa podrá realizar operaciones con terceros no socios, hasta el límite máximo del 50% de la actividad cooperativizada.' Art. 6: 'La Cooperativa realizará mayoritariamente sus actividades cooperativizadas en la Comunidad Valenciana'. Mandatory contribution for new members is 30.05 EUR."
     }
   ],
-  "checked_at": "2026-12-16T12:56:39+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 3
 }

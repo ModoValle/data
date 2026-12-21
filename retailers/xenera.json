@@ -53,7 +53,9 @@
     "prices_include_taxes": "both",
     "evidence_url": "https://xenera.com/gl/tarifas/gas/contigo"
   },
-  "service_area": null,
+  "service_area": [
+    "España dentro de la península"
+  ],
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
@@ -80,8 +82,13 @@
       "url": "https://xenera.com/gl/tarifas/gas/contigo",
       "checked_at": "2026-12-18T19:00:00+01:00",
       "note": "Gas: publishes the household natural gas tariff 'A vaquiña contigo gas' (RL.1, RL.2) at market cost plus a management cost of 3 EUR/month, with and without taxes; offer valid until 31/12/2026."
+    },
+    {
+      "url": "https://xenera.com/es/preguntas-frecuentes",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area: 'Puedes contratar nuestros servicios, siempre que tu vivienda o empresa esté en España dentro de la península'."
     }
   ],
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 2
 }
