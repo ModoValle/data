@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "factor-energia",
   "name": "FACTOR ENERGÍA, S.A.",
+  "commercial_name": "factorenergia",
   "tax_id": "A61893871",
   "website": "https://www.factorenergia.com/es/",
   "electricity": {

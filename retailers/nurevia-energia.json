@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "nurevia-energia",
   "name": "NUREVIA ENERGÍA, S.L.U.",
+  "commercial_name": "Nurevia Energía",
   "tax_id": "B88697925",
   "website": "https://nurevia.es/",
   "brands": [

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "tractament-i-seleccio-de-residus",
   "name": "TRACTAMENT I SELECCIÓ DE RESIDUS, S.A.",
+  "commercial_name": "Barcelona Energia",
   "tax_id": "A08800880",
   "website": "https://www.barcelonaenergia.cat/es/",
   "electricity": {

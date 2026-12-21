@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "repsol-luz-y-gas",
   "name": "REPSOL COMERCIALIZADORA DE ELECTRICIDAD Y GAS, S.L.U",
+  "commercial_name": "Repsol",
   "tax_id": "B39540760",
   "website": "https://www.repsol.es/particulares/",
   "electricity": {

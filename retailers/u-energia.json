@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "u-energia",
   "name": "ELECTRICA SOLLERENSE, S.A.",
+  "commercial_name": "U energia",
   "tax_id": "A57048332",
   "website": "https://www.uenergia.es/es/",
   "electricity": {

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "reazziona-renovables",
   "name": "REAZZIONA RENOVABLES, S.L.",
+  "commercial_name": "Reazziona",
   "tax_id": "B12985073",
   "website": "https://reazziona.es/",
   "electricity": {

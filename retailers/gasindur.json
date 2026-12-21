@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "gasindur",
   "name": "GASINDUR, S.L.",
+  "commercial_name": "Gasindur",
   "tax_id": "B34041400",
   "website": "https://www.gasindur.com/",
   "electricity": null,

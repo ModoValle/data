@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "hanwha-energy-retail-spain",
   "name": "HANWHA ENERGY RETAIL SPAIN SL",
+  "commercial_name": "Imagina Energía",
   "tax_id": "B88480330",
   "website": "https://imaginaenergia.com/",
   "electricity": {

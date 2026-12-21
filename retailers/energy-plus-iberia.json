@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "energy-plus-iberia",
   "name": "ENERGY PLUS IBERIA, S.L.",
+  "commercial_name": "bualá",
   "tax_id": "B13772090",
   "website": "https://buala.es/",
   "electricity": {

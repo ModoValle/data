@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "electra-caldense",
   "name": "ELECTRA CALDENSE ENERGIA, S.A.",
+  "commercial_name": "Electra Caldense Energia",
   "tax_id": "A62420815",
   "website": "https://electracaldenseenergia.com/",
   "electricity": {

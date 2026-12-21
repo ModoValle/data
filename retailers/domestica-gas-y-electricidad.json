@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "domestica-gas-y-electricidad",
   "name": "DOMESTICA GAS Y ELECTRICIDAD SLU",
+  "commercial_name": "Visalia",
   "tax_id": "B99340564",
   "website": "https://visalia.es/",
   "brands": [

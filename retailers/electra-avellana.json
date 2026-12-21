@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "electra-avellana",
   "name": "ELECTRA AVELLANA COMERCIAL, S.L",
+  "commercial_name": "Electra Avellana",
   "tax_id": "B17659111",
   "website": "https://electraavellana.com/",
   "electricity": {

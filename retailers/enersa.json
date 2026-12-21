@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "enersa",
   "name": "ENERSA ELECTRICIDAD, S.A.",
+  "commercial_name": "ENERSA",
   "tax_id": "A56430010",
   "website": "https://enersaenergia.com/",
   "electricity": {

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "helioelec-energia-electrica",
   "name": "HELIOELEC ENERGIA ELECTRICA, S.L.",
+  "commercial_name": "Helioelec",
   "tax_id": "B42555284",
   "website": "https://www.helioelec.com/es/",
   "electricity": {

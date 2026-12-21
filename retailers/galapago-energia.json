@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "galapago-energia",
   "name": "GALAPAGO ENERGIA, S.L.U.",
+  "commercial_name": "papernest energía",
   "tax_id": "B13970926",
   "website": "https://www.papernest.es/energia/",
   "electricity": {

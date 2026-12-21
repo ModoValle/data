@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "helios-energia-inteligente",
   "name": "HELIOS ENERGÍA INTELIGENTE, S.L.",
+  "commercial_name": "Helios Energía",
   "tax_id": "B05299193",
   "website": "https://heliosenergia.es/",
   "electricity": {

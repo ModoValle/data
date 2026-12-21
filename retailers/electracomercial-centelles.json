@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "electracomercial-centelles",
   "name": "ELECTRACOMERCIAL CENTELLES, S.L.",
+  "commercial_name": "Electracentelles",
   "tax_id": "B62419015",
   "website": "https://www.electracentelles.cat/electracomercial-2/",
   "electricity": {

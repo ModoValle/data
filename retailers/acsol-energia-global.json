@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "acsol-energia-global",
   "name": "ACSOL ENERGÍA GLOBAL, S.A.",
+  "commercial_name": "ACSOL Energía",
   "tax_id": "A87623971",
   "website": "https://www.acsolenergia.es/",
   "electricity": {

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "plena-energia-renovable",
   "name": "PLENA ENERGIA RENOVABLE, S.L.",
+  "commercial_name": "Plena Energía",
   "tax_id": "B98729486",
   "website": "https://www.plena-energia.com/",
   "electricity": {

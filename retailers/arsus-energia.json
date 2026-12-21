@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "arsus-energia",
   "name": "ARSUS ENERGIA, S.L",
+  "commercial_name": "Arsus Energía",
   "tax_id": "B90053232",
   "website": "https://arsusenergia.es/",
   "electricity": {

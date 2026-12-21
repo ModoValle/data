@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "bon-preu",
   "name": "BON PREU, SAU",
+  "commercial_name": "BonpreuEsclat Energia",
   "tax_id": "A08665838",
   "website": "https://www.bonpreuesclat.cat/energia",
   "electricity": {

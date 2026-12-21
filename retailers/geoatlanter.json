@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "geoatlanter",
   "name": "GEOATLANTER SA",
+  "commercial_name": "Geoatlanter",
   "tax_id": "B85021426",
   "website": "https://www.geoatlanter.com/",
   "electricity": {

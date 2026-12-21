@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "crea-energia-eco",
   "name": "CREA ENERGIA ECO, S.L.U.",
+  "commercial_name": "CreaEnergia",
   "tax_id": "B67511865",
   "website": "https://www.crea-energia.com/",
   "electricity": {

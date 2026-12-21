@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "curenergia",
   "name": "CURENERGÍA COMERCIALIZADOR DE ÚLTIMO RECURSO S.A.U.",
+  "commercial_name": "Curenergía",
   "tax_id": "A95554630",
   "website": "https://www.curenergia.es/",
   "electricity": {

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "comercializadora-electrica-comunidad-solar",
   "name": "COMERCIALIZADORA ELECTRICA COMUNIDAD SOLAR, S.L.",
+  "commercial_name": "Comunidad Solar",
   "tax_id": "B67571802",
   "website": "https://comunidadsolar.es/comercializadora-y-tarifas",
   "electricity": {

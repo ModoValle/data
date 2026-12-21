@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "varaener",
   "name": "VARAENER, S.L.",
+  "commercial_name": "Varaener",
   "tax_id": "B72668205",
   "website": "https://varaener.com/",
   "electricity": {
