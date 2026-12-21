@@ -9,12 +9,18 @@
     {
       "name": "Nordy",
       "website": "https://nordy.es/",
-      "electricity_prices_url": "https://nordy.es/tarifas"
+      "electricity_prices_url": "https://nordy.es/tarifas",
+      "contact": {
+        "email": "clientes@nordy.es"
+      }
     },
     {
       "name": "Chippio",
       "website": "https://chippio.es/",
-      "electricity_prices_url": "https://chippio.es/tarifas-de-luz"
+      "electricity_prices_url": "https://chippio.es/tarifas-de-luz",
+      "contact": {
+        "email": "info@escandinavaelectricidad.es"
+      }
     }
   ],
   "electricity": {
@@ -53,6 +59,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@nordy.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Brands Nordy and Chippio. 'Chippio es una marca de Escandinava de Electricidad, S.L.U.' (Chippio contracting conditions).",
   "evidence": [

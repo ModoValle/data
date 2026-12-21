@@ -64,6 +64,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "naturgyclientes@naturgy.com"
+  },
+  "social": {
+    "x": "@Naturgy"
+  },
   "accepting_new_customers": null,
   "conditions": "Prices without taxes.",
   "evidence": [

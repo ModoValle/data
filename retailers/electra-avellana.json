@@ -33,6 +33,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "comercial@electraavellana.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Second review 2026-12-16: prices on the tariff detail page (not in the listing). Prices without taxes. Valid until 31/12/2026.",
   "evidence": [

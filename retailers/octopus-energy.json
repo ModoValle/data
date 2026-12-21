@@ -63,6 +63,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "hola@octopusenergy.es"
+  },
+  "social": {
+    "x": "@OctopusEnergyES"
+  },
   "accepting_new_customers": null,
   "conditions": "The page has a 'Con impuestos' toggle that is off by default (default displayed prices exclude taxes). 1-year lock-in on Octopus Relax Dúo.",
   "evidence": [

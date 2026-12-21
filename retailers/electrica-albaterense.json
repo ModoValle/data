@@ -33,6 +33,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@electricalbaterense.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Indexed with its own margin published.",
   "evidence": [

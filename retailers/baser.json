@@ -55,6 +55,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "hola@cliente.basercor.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Reference retailer: regulated PVPC, no prices of its own published.",
   "evidence": [

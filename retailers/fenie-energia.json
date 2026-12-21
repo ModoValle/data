@@ -56,6 +56,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@fenieenergia.es"
+  },
+  "social": {
+    "x": "@fenieenergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

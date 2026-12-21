@@ -56,6 +56,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "iner@inerenergia.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Same website as INER MADRID (R2-1095) and INER EUSKADI (R2-837).",
   "evidence": [

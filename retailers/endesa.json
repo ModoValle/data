@@ -57,6 +57,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencionalcliente@endesaonline.com"
+  },
+  "social": {
+    "x": "@Endesa"
+  },
   "accepting_new_customers": null,
   "conditions": "Prices without taxes (*). The census website endesaclientes.com redirects to endesa.com.",
   "evidence": [

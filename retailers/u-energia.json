@@ -37,6 +37,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencionalcliente@uenergia.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Brand: U energia. Shows prices without and with taxes. The census lists two websites (electricasollerense.es and el-gas.es).",
   "evidence": [

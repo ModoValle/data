@@ -61,6 +61,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "consulta@energianufri.com"
+  },
+  "social": {
+    "x": "@EnergiaNufri"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

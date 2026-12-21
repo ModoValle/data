@@ -62,6 +62,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "contacto@adienergia.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

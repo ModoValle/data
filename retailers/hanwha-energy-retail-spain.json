@@ -55,6 +55,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "hola@imaginaenergia.com"
+  },
+  "social": {
+    "x": "@Imagina_Energia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

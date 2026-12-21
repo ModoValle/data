@@ -34,6 +34,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "hola@movierenergia.es"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

@@ -33,6 +33,12 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencioncliente@agustitogrupo.com"
+  },
+  "social": {
+    "x": "@agustitogrupo"
+  },
   "accepting_new_customers": null,
   "conditions": "Brand Agustito (Ecothermic XXI, S.L.).",
   "evidence": [

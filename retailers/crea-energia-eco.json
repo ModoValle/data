@@ -60,6 +60,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atcliente@crea-energia.com"
+  },
+  "social": {
+    "x": "@CreaEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

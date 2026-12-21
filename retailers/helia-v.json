@@ -39,6 +39,12 @@
     "fee": null,
     "notes": "FAQ explicitly states membership is not required to become a customer."
   },
+  "contact": {
+    "email": "info@helialuz.es"
+  },
+  "social": {
+    "x": "@HeliaCoopV"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

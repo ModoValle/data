@@ -57,6 +57,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencionalcliente_exxi@energiaxxi.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Reference retailer.",
   "evidence": [

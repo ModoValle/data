@@ -41,6 +41,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@kirinrenovables.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Second review 2026-12-16: indexed with its own value published (management fee 5,95 €, period not stated). Borderline case: the amount is a management fee, not a per-kWh margin.",
   "evidence": [

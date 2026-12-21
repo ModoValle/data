@@ -34,6 +34,9 @@
     "fee": null,
     "notes": "Publishes different tariffs for members and for 'terceros no socios', so membership is not required."
   },
+  "contact": {
+    "email": "cooperativa@electricadecallosa.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Indexed with its own fee published. The supply website is linked from the home page.",
   "evidence": [

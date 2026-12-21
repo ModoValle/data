@@ -30,6 +30,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@electricadealginet.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Local cooperative of Alginet; the website does not say whether membership is required. Different entity from Suministros Especiales Alginetenses S.Coop V. (R2-384).",
   "evidence": [

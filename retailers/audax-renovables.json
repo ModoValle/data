@@ -56,6 +56,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@audaxenergy.com"
+  },
+  "social": {
+    "x": "@AudaxRenovables"
+  },
   "accepting_new_customers": null,
   "conditions": "Real website audaxenergy.es (the census domain audaxenergia.com does not respond). The household offer with a published price is the electricity subscription at https://www.audaxenergy.es/es/contratar-luz-suscripcion/ (fixed monthly fee 4,92 € without VAT, 5,95 € with VAT). The household 'Tarifa Indexada Luz' publishes no prices or margin, has a 12-month lock-in, and is contracted through an offer request.",
   "evidence": [

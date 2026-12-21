@@ -9,7 +9,10 @@
     {
       "name": "Contigo Energía",
       "website": "https://contigoenergia.com/",
-      "electricity_prices_url": "https://contigoenergia.com/hogares/tarifas-luz/"
+      "electricity_prices_url": "https://contigoenergia.com/hogares/tarifas-luz/",
+      "contact": {
+        "email": "info@contigoenergia.com"
+      }
     }
   ],
   "electricity": {

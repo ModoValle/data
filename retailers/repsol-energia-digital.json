@@ -60,6 +60,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@ekiluzenergia.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

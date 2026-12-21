@@ -65,6 +65,12 @@
     "la Península Ibérica"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "hola@niba.es"
+  },
+  "social": {
+    "x": "@niba_es"
+  },
   "accepting_new_customers": null,
   "conditions": "Brand niba (Fastlight, S.L.). The census website is www.niba.es.",
   "evidence": [

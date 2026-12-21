@@ -41,6 +41,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@comunidad.solar"
+  },
   "accepting_new_customers": null,
   "conditions": "Megahome only if Comunidad Solar did your installation or if a community member invites you; Megapark goes with remote self-consumption or energy communities.",
   "evidence": [

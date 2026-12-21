@@ -57,6 +57,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "social": {
+    "x": "@LogosEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

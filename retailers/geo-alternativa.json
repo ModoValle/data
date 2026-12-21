@@ -55,6 +55,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@mipodo.com"
+  },
+  "social": {
+    "x": "@mipodo"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

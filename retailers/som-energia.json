@@ -43,6 +43,9 @@
     "fee": 100,
     "notes": "Cooperative: to sign up you normally have to be a member (contribution of €100); the website allows sponsored people to sign up without becoming members. Doubtful."
   },
+  "social": {
+    "x": "@somenergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

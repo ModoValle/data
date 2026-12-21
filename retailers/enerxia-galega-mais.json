@@ -61,6 +61,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@maisenerxia.com"
+  },
+  "social": {
+    "x": "@maisenerxia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

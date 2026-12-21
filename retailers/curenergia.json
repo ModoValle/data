@@ -56,6 +56,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@tucurenergia.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Reference retailer.",
   "evidence": [

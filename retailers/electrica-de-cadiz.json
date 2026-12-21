@@ -32,6 +32,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@electricadecadiz.es"
+  },
   "accepting_new_customers": null,
   "conditions": "The prices are on the subdomain promociones.electricadecadiz.es, not on /tarifas. Prices without taxes and without adjustment services or FNEE. Only supplies of up to 10 kW. No lock-in.",
   "evidence": [

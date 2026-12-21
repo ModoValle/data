@@ -61,6 +61,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "gestion.clientes@repsolluzygas.com"
+  },
+  "social": {
+    "x": "@Repsol"
+  },
   "accepting_new_customers": null,
   "conditions": "Household electricity tariffs with published prices are on https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas-luz/. Prices are shown without taxes by default ('Ver precios con impuestos' switch, off by default).",
   "evidence": [

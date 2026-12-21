@@ -40,6 +40,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "hola@vimcoenergia.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Prices without taxes.",
   "evidence": [

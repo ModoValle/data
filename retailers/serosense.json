@@ -33,6 +33,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "serosense@serosense.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Second review 2026-12-16: the prices are on serosense.cat, a domain linked from the official website. The tariff page says \"Precios con impuestos\" but shows 0 €/kWh (probably loaded by JS), so it is unknown whether the 0,119995 includes taxes.",
   "evidence": [
