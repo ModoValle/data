@@ -49,7 +49,7 @@
   "price_notes": [],
   "intro_offer": null,
   "lock_in": {
-    "permanence": null,
+    "permanence": false,
     "duration_months": null,
     "exit_penalty": null
   },
@@ -100,9 +100,8 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:10:36+01:00",
+  "checked_at": "2026-12-21T16:40:00+01:00",
   "not_published": [
-    "/lock_in/permanence",
     "/surplus_compensation/cap",
     "/surplus_compensation/virtual_battery/offered",
     "/valid_from",
@@ -125,6 +124,14 @@
       "quote": null,
       "fields": [
         "/conditions"
+      ]
+    },
+    {
+      "url": "https://niba.es/luz-y-gas",
+      "checked_at": "2026-12-21T16:40:00+01:00",
+      "quote": "Todas nuestras opciones son 100% verdes, sin permanencia y pensadas para hacerte la vida más fácil. [...] Sin letra pequeña Sin papeleo Sin permanencia",
+      "fields": [
+        "/lock_in/permanence"
       ]
     }
   ]
