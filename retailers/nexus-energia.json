@@ -56,6 +56,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencion.cliente@nexusenergia.com"
+  },
+  "social": {
+    "x": "@NexusEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

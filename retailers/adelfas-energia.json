@@ -64,6 +64,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "adelfas@adelfas.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Indexed at cost price with its own fee published. adelfasenergia.es linked from adelfas.es.",
   "evidence": [

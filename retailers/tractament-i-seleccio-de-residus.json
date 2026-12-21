@@ -35,6 +35,9 @@
     "Área Metropolitana de Barcelona"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "consulta@barcelonaenergia.cat"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

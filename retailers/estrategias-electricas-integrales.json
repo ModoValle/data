@@ -39,6 +39,12 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencionalcliente@oppidumenergia.com"
+  },
+  "social": {
+    "x": "@oppidumenergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

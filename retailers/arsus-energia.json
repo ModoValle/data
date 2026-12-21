@@ -52,6 +52,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "social": {
+    "x": "@ArsusEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

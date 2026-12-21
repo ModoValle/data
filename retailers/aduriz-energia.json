@@ -32,6 +32,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@aduriz.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Shows amounts with and without taxes. Also sells fibre, mobile and alarms.",
   "evidence": [

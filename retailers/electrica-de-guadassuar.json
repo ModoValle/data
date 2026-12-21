@@ -39,6 +39,9 @@
     "fee": 100,
     "notes": "The published bylaws limit electricity commercialization to the use and consumption of members and those living with them; becoming a member requires a 100 EUR contribution."
   },
+  "contact": {
+    "email": "info@coopelec.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Cooperative; the contracting page still shows 2021 text and power values printed as 'kW'.",
   "evidence": [

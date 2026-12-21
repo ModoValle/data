@@ -59,6 +59,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencion.clientes@sampolenergia.com"
+  },
+  "social": {
+    "x": "@SampolEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": "Indexed with its own management cost published.",
   "evidence": [

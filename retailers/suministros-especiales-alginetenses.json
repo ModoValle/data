@@ -36,6 +36,9 @@
     "fee": null,
     "notes": "The published bylaws allow operations with non-member third parties up to 50% of cooperative activity (mandatory share capital contribution for new members is 30.05 EUR)."
   },
+  "contact": {
+    "email": "info@electricadealginet.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Same website as electrica-de-alginet (R2-331, the S.L. retailer); different cooperative.",
   "evidence": [

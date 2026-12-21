@@ -39,6 +39,12 @@
     "fee": 100,
     "notes": "Contracting requires being a member (100 EUR refundable share capital contribution) or being sponsored by an existing member."
   },
+  "contact": {
+    "email": "clientes@nosaenerxia.gal"
+  },
+  "social": {
+    "x": "@NosaEnerxia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

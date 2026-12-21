@@ -55,6 +55,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@electracaldenseenergia.com"
+  },
+  "social": {
+    "x": "@EnergiaElectra"
+  },
   "accepting_new_customers": null,
   "conditions": "Second review 2026-12-16: real website electracaldenseenergia.com (the census one does not respond). Does not state whether prices include taxes.",
   "evidence": [

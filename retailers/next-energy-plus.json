@@ -39,6 +39,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@nextenergyplus.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Indexed with its own management fee published.",
   "evidence": [

@@ -37,6 +37,9 @@
     "fee": 100,
     "notes": "Contracting requires being a cooperative member (mandatory refundable 100 EUR share capital contribution)."
   },
+  "contact": {
+    "email": "info@solabria.es"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

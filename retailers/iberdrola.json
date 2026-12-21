@@ -55,6 +55,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@tuiberdrola.es"
+  },
   "accepting_new_customers": null,
   "conditions": "Prices shown without and with taxes ('Incluir impuestos' switch, off by default). Household tariffs are published on https://www.iberdrola.es/luz/tarifas.",
   "evidence": [

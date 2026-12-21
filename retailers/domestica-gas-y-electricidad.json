@@ -10,7 +10,13 @@
       "name": "Visalia",
       "website": "https://visalia.es/",
       "electricity_prices_url": "https://visalia.es/luz/",
-      "gas_prices_url": "https://visalia.es/gas/"
+      "gas_prices_url": "https://visalia.es/gas/",
+      "contact": {
+        "email": "clientes.domestico@grupovisalia.com"
+      },
+      "social": {
+        "x": "@visalia_es"
+      }
     }
   ],
   "electricity": {
@@ -65,6 +71,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes.domestico@grupovisalia.com"
+  },
+  "social": {
+    "x": "@visalia_es"
+  },
   "accepting_new_customers": null,
   "conditions": "DOMESTICA GAS Y ELECTRICIDAD SLU supplies electricity and gas under the commercial brand Visalia (visalia.es). The Visalia household electricity tariffs are recorded under this entry.",
   "evidence": [

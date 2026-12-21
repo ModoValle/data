@@ -33,6 +33,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "hola@polarenergia.com"
+  },
   "accepting_new_customers": null,
   "conditions": "The page /tarifas-hogares-y-empresas/ is almost empty; the prices are on the home page.",
   "evidence": [

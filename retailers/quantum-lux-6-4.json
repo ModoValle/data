@@ -34,6 +34,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@quantiumlux.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

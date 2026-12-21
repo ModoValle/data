@@ -62,6 +62,9 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@irisenergia.net"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

@@ -63,6 +63,12 @@
     "la Península Ibèrica i a les Illes Balears"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "clientenergia@bonpreu.cat"
+  },
+  "social": {
+    "x": "@bonpreuesclat"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

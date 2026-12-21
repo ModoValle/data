@@ -41,6 +41,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "contacto@geoatlanter.com"
+  },
   "accepting_new_customers": null,
   "conditions": "Retail sales are made under the Próxima Energía brand at proximaenergia.com, linked from geoatlanter.com.",
   "evidence": [

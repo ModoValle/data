@@ -56,6 +56,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@catgas.cat"
+  },
+  "social": {
+    "x": "@catgas_energia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

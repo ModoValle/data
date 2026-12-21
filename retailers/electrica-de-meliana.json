@@ -34,6 +34,9 @@
     "fee": null,
     "notes": "The published bylaws limit electricity supply to the use and consumption of members and those living with them. The fee is not published."
   },
+  "contact": {
+    "email": "info@electricademeliana.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

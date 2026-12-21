@@ -39,6 +39,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "clientes@masalla-energia.com"
+  },
   "accepting_new_customers": null,
   "conditions": "The census website without www does not respond; www.masalla-energia.com does.",
   "evidence": [

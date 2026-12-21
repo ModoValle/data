@@ -66,6 +66,9 @@
     "todo el territorio nacional excepto Ceuta y Melilla"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "info@eleiaenergia.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

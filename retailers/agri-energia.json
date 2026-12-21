@@ -57,6 +57,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "oficina@agrienergia.com"
+  },
+  "social": {
+    "x": "@Agri_Energia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

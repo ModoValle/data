@@ -37,6 +37,9 @@
     "fee": 100,
     "notes": "Contribution of €100 to the share capital. To contract the electricity you must be part of the cooperative, either directly or through sponsorship by an existing member. The contribution is refunded when leaving."
   },
+  "contact": {
+    "email": "atencion@lacorrientecoop.es"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

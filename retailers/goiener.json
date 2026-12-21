@@ -37,6 +37,9 @@
     "fee": 100,
     "notes": "You must become a member (contribution of €100 to the share capital) to contract the electricity."
   },
+  "contact": {
+    "email": "goiener@goiener.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

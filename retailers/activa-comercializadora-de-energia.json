@@ -34,6 +34,12 @@
     "la España peninsular"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "clientes@activaenergia.es"
+  },
+  "social": {
+    "x": "@activaenergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

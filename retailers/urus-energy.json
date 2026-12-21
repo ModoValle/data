@@ -35,6 +35,12 @@
     "suministros peninsulares"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "info@urusenergy.com"
+  },
+  "social": {
+    "x": "@urusenergyofi"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

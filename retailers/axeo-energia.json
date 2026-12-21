@@ -39,6 +39,9 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "info@axeoenergia.es"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

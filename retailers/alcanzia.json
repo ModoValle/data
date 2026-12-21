@@ -60,6 +60,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "comercial@alcanzia.es"
+  },
+  "social": {
+    "x": "@AlcanziaEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

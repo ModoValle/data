@@ -64,6 +64,9 @@
     "territorio Peninsular"
   ],
   "membership_required": null,
+  "contact": {
+    "email": "atencioncliente@metclientes.com"
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [

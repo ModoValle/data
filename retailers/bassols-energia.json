@@ -38,6 +38,12 @@
   "gas": null,
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "comercial@bassolsenergia.com"
+  },
+  "social": {
+    "x": "@bassolsenergia"
+  },
   "accepting_new_customers": null,
   "conditions": "Website in Catalan. Prices are shown with the 'Preu amb impostos' selector. Tariffs for supplies of up to 15 kW.",
   "evidence": [

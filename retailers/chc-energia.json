@@ -56,6 +56,12 @@
   },
   "service_area": null,
   "membership_required": null,
+  "contact": {
+    "email": "atencion.clientes@chcenergia.es"
+  },
+  "social": {
+    "x": "@ChcEnergia"
+  },
   "accepting_new_customers": null,
   "conditions": "Household 2.0TD electricity tariffs with published prices: Plan Estrella Dúo, Plan Ilumina Dúo Promo and Plan Vehículo Eléctrico (https://www.chcenergia.es/luz), and the solar tariffs Batería Virtual and Plan Ahorro Solar (https://www.chcenergia.es/solar). Prices are shown without taxes by default; tariff pages have a switch 'Mostrar precios con IVA incluido' that shows prices with the electricity tax and VAT. No lock-in on any tariff.",
   "evidence": [
