@@ -77,7 +77,7 @@
     "type": "fixed",
     "price": {
       "value": 0.07,
-      "includes_taxes": null
+      "includes_taxes": false
     },
     "cap": "energy_term",
     "cap_text": "'La compensación está limitada por la energía consumida de la red.'",
@@ -90,7 +90,7 @@
       "conditions": null,
       "availability": null
     },
-    "conditions": "Surplus compensation page: 'El excedente que produzcas y no uses te lo compramos con un precio marcado por tu tipo de tarifa de luz contratada. La tarifa siempre luz el precio es de: 0,07 €/kWh'; FAQ: 'En el caso de TotalEnergies este es siempre de 0,07€/kWh.' Whether taxes are included in the surplus price is not stated.",
+    "conditions": "Surplus compensation page: 'El excedente que produzcas y no uses te lo compramos con un precio marcado por tu tipo de tarifa de luz contratada. La tarifa siempre luz el precio es de: 0,07 €/kWh'; FAQ: 'En el caso de TotalEnergies este es siempre de 0,07€/kWh.' General contracting conditions (clause 12) state that applicable taxes are applied on top of the surplus compensation amount.",
     "evidence_url": "https://www.totalenergies.es/es/hogares/autoconsumo-solar/compensacion-excedentes"
   },
   "extras": [
@@ -118,7 +118,7 @@
   "unusual_reason": "price depends on an annual consumption threshold (below or above 4,000 kWh/year)",
   "valid_from": "2026-12-01",
   "valid_to": null,
-  "checked_at": "2026-12-18T11:15:00+01:00",
+  "checked_at": "2026-12-21T22:14:10Z",
   "not_published": [
     "/surplus_compensation/virtual_battery/offered",
     "/valid_to"
@@ -197,6 +197,14 @@
       "quote": "En el caso de TotalEnergies este es siempre de 0,07€/kWh.",
       "fields": [
         "/surplus_compensation"
+      ]
+    },
+    {
+      "url": "https://www.totalenergies.es/es/condiciones-generales-contratacion",
+      "checked_at": "2026-12-21T22:14:10Z",
+      "quote": "Sobre el valor del importe de compensación de excedentes se aplicarán los impuestos que correspondan en cada momento conforme a la normativa vigente.",
+      "fields": [
+        "/surplus_compensation/price/includes_taxes"
       ]
     }
   ]

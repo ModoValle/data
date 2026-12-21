@@ -54,7 +54,7 @@
     "type": "fixed",
     "price": {
       "value": 0.082,
-      "includes_taxes": null
+      "includes_taxes": false
     },
     "cap": null,
     "cap_text": null,
@@ -72,7 +72,7 @@
       "availability": null
     },
     "conditions": null,
-    "evidence_url": null
+    "evidence_url": "https://www.safe-forest.es/solar"
   },
   "extras": [],
   "bundle": null,
@@ -81,7 +81,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T16:00:12+01:00",
+  "checked_at": "2026-12-21T22:14:10Z",
   "not_published": [
     "/extras",
     "/surplus_compensation/cap",
@@ -100,6 +100,14 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.safe-forest.es/solar",
+      "checked_at": "2026-12-21T22:14:10Z",
+      "quote": "Sin impuestos: IVA (21 %) e impuesto eléctrico aparte. El excedente, siempre sin impuestos.",
+      "fields": [
+        "/surplus_compensation/price/includes_taxes"
       ]
     }
   ]
