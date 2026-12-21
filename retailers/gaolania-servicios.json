@@ -47,13 +47,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://ganaenergia.com/tarifas-gas",
+    "prices_format": "html",
+    "prices_include_taxes": false,
+    "evidence_url": "https://ganaenergia.com/tarifas-gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -63,22 +66,17 @@
     {
       "url": "https://ganaenergia.com/tarifas-luz/tramos-horarios",
       "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "Read with a browser on 2026-12-16 (direct requests blocked by a Cloudflare challenge); prices taken from https://ganaenergia.com/tarifas-luz/tramos-horarios. Tarifa Tramos Horarios: energy valle 0,110 €/kWh, llano 0,134 €/kWh, punta 0,201 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus compensated at 0,06 €/kWh; up to 15 kW. 'No se incluyen impuestos y otros costes asociados.'"
+      "note": "Tarifa Tramos Horarios: energy valle 0,110 €/kWh, llano 0,134 €/kWh, punta 0,201 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus compensated at 0,06 €/kWh; up to 15 kW. 'No se incluyen impuestos y otros costes asociados.'"
     },
     {
       "url": "https://ganaenergia.com/tarifas-luz/24-horas",
       "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "Read with a browser on 2026-12-16 (direct requests blocked by a Cloudflare challenge); prices taken from https://ganaenergia.com/tarifas-luz/24-horas. Tarifa 24 horas: energy 0,149 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
+      "note": "Tarifa 24 horas: energy 0,149 €/kWh; power P1 and P2 0,099 €/kW/día; 'Precio del kWh fijo durante 12 meses'; surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
     },
     {
       "url": "https://ganaenergia.com/tarifas-luz/precio-mercado",
       "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "Read with a browser on 2026-12-16 (direct requests blocked by a Cloudflare challenge); prices taken from https://ganaenergia.com/tarifas-luz/precio-mercado. Tarifa Precio de Mercado (indexed): 'Nuestro único beneficio: 0,2€/día'; power per BOE P1 0,076 and P2 0,002 €/kW/día; energy shown valle 0,206, llano 0,220, punta 0,301 €/kWh is 'Precio variable. Mostramos la media de los últimos 6 meses' (reference only, not a contracted price); 'Te devolvemos 5€ al mes en carburante' (conditional discount); surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
-    },
-    {
-      "url": "https://ganaenergia.com/robots.txt",
-      "checked_at": "2026-12-16T14:20:00+01:00",
-      "note": "robots.txt allows the tariff pages; it disallows PDFs ('Disallow: *.pdf$'). The block is Cloudflare, not robots.txt."
+      "note": "Tarifa Precio de Mercado (indexed): 'Nuestro único beneficio: 0,2€/día'; power per BOE P1 0,076 and P2 0,002 €/kW/día; energy shown valle 0,206, llano 0,220, punta 0,301 €/kWh is 'Precio variable. Mostramos la media de los últimos 6 meses' (reference only, not a contracted price); 'Te devolvemos 5€ al mes en carburante' (conditional discount); surplus 0,06 €/kWh; up to 15 kW. Prices exclude taxes."
     },
     {
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
@@ -86,11 +84,11 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 671, 'GAOLANIA SERVICIOS S.L.', NIF B98717457; Estado blank (active)."
     },
     {
-      "url": "https://www.ganaenergia.com/",
-      "checked_at": "2026-12-18T19:00:00+01:00",
-      "note": "Gas: the household natural gas offer could not be verified because the website content was unavailable."
+      "url": "https://ganaenergia.com/tarifas-gas",
+      "checked_at": "2026-12-21T14:35:00+01:00",
+      "note": "Gas: publishes indexed household natural gas tariff ('Tarifa de gas a precio de coste') for RL.1, RL.2 and RL.3 with ex-tax fixed terms (3.83, 8.17 and 19.32 EUR/month), indicative last-year average energy prices and explicit margins (0.02, 0.01 and 0.01 EUR/kWh); no lock-in."
     }
   ],
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2026-12-21T14:35:00+01:00",
   "requests": 6
 }

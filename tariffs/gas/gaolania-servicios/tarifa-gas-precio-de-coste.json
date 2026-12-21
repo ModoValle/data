@@ -1,0 +1,132 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "gaolania-servicios",
+  "tariff_id": "tarifa-gas-precio-de-coste",
+  "name": "Tarifa de gas a precio de coste",
+  "url": "https://ganaenergia.com/tarifas-gas",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 3.83,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1044,
+      "ex_tax": {
+        "fixed_term": 3.83,
+        "variable_term_eur_kwh": 0.1044
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.17,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.1023,
+      "ex_tax": {
+        "fixed_term": 8.17,
+        "variable_term_eur_kwh": 0.1023
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.32,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.0989,
+      "ex_tax": {
+        "fixed_term": 19.32,
+        "variable_term_eur_kwh": 0.0989
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "'*No se incluyen impuestos y otros costes asociados. Precios medios del último año calculados en base a esta fórmula.'"
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Wholesale gas cost (MIBGAS) plus Servicio Gana Energía margin: 0.02 EUR/kWh (RL.1), 0.01 EUR/kWh (RL.2), 0.01 EUR/kWh (RL.3)."
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Published variable terms (RL.1 0.1044, RL.2 0.1023, RL.3 0.0989 EUR/kWh ex-tax) are last-year average prices ('Precios medios del último año'). The explicit retail margin ('Nuestro único beneficio' / 'Servicio Gana Energía') is 0.02 EUR/kWh for RL.1 and 0.01 EUR/kWh for RL.2 and RL.3.",
+      "source_url": "https://ganaenergia.com/tarifas-gas"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Tu Asistente Gas",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 0.302755,
+        "unit": "eur_day",
+        "includes_taxes": false,
+        "text": "0,302755 €/día + IVA"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://ganaenergia.com/tarifas-gas",
+        "quote": "Con Tu Asistente Gas tienes la revisión bienal obligatoria e imprevistos cubiertos. Imprevistos cubiertos por solo 0,302755 €/día + IVA."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Indexed household natural gas tariff ('Tu tarifa de gas a precio de coste') for RL.1, RL.2 and RL.3; no lock-in ('Sin permanencia'). Billed every two months. Retail margin ('Servicio Gana Energía') is 0.02 EUR/kWh for RL.1 and 0.01 EUR/kWh for RL.2 and RL.3.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T14:35:00+01:00",
+  "evidence": [
+    {
+      "url": "https://ganaenergia.com/tarifas-gas",
+      "checked_at": "2026-12-21T14:35:00+01:00",
+      "quote": "Tu tarifa de gas a precio de coste. Gas Segmento RL.1: Término fijo 3,83 €/mes, Consumo gas 0,1044 €/kWh, Nuestro único beneficio: 0,02 €/kWh. Gas Segmento RL.2: Término fijo 8,17 €/mes, Consumo gas 0,1023 €/kWh, Nuestro único beneficio: 0,01 €/kWh. Gas Segmento RL.3: Término fijo 19,32 €/mes, Consumo gas 0,0989 €/kWh, Nuestro único beneficio: 0,01 €/kWh. *No se incluyen impuestos y otros costes asociados. Precios medios del último año calculados en base a esta fórmula. Sin permanencia.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes/prices_include_taxes",
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://ganaenergia.com/blog/como-funciona-tarifa-gas-gana-energia/",
+      "checked_at": "2026-12-21T14:35:00+01:00",
+      "quote": "El precio del kWh de gas es variable según cómo evoluciona el mercado gasista. Puedes consultar los precios del gas natural de cada día en la web de Mibgas, el operador de gas en España.",
+      "fields": [
+        "/indexed/index",
+        "/indexed/formula_text"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

@@ -43,22 +43,24 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://inerenergia.es/gas/hogar"
   },
   "service_area": null,
   "membership_required": null,
   "accepting_new_customers": null,
-  "conditions": "Same website as INER MADRID (R2-1095) and INER EUSKADI (R2-837). Rendered with a headless browser.",
+  "conditions": "Same website as INER MADRID (R2-1095) and INER EUSKADI (R2-837).",
   "evidence": [
     {
       "url": "https://inerenergia.es/luz/hogar",
-      "note": "JS website, read with a headless browser: Tarifa 2.0 TD 'TRANQUILIDAD' energy 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Option 'Ver precios con impuestos y descuentos'."
+      "note": "Tarifa 2.0 TD 'TRANQUILIDAD' energy 0,1986 €/kWh; 'LA CLÁSICA' Valle 0,1571, Llano 0,1930, Punta 0,2746 €/kWh; 'A PRECIO DE COSTE' + 4,99 €/mes. Option 'Ver precios con impuestos y descuentos'."
     },
     {
       "url": "https://inerenergia.es/luz/hogar",
@@ -71,11 +73,11 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 579, 'INER ENERGIA CASTILLA-LA MANCHA, S.L', NIF B02494375; Estado blank (active)."
     },
     {
-      "url": "https://inerenergia.es/",
-      "checked_at": "2026-12-18T19:00:00+01:00",
-      "note": "Gas: the household natural gas offer could not be verified because the website content was unavailable."
+      "url": "https://inerenergia.es/gas/hogar",
+      "checked_at": "2026-12-21T14:35:00+01:00",
+      "note": "Gas: dedicated residential natural gas page ('TARIFA GAS Hogar — Te presentamos las tarifas de GAS de Iner') invites customers to sign up by calling 900 848 402 without publishing numeric gas tariff prices."
     }
   ],
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2026-12-21T14:35:00+01:00",
   "requests": 11
 }
