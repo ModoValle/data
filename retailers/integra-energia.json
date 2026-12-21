@@ -48,13 +48,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.integraenergia.es/contratacion-gas",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.integraenergia.es/contratacion-gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -63,7 +66,7 @@
   "evidence": [
     {
       "url": "https://www.integraenergia.es/tarifa-vigente-hogar",
-      "note": "'Tarifas Vigentes - Luz y Gas', 'Precios sin impuestos': only conditions and per-bill management costs (1,50 €/factura); the price plan does not appear in the HTML or in the web reader."
+      "note": "'Tarifas Vigentes - Luz y Gas', 'Precios sin impuestos': only conditions and per-bill management costs (1,50 €/factura); no current numeric price plan is published on the page."
     },
     {
       "url": "https://www.integraenergia.es/",
@@ -85,6 +88,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 573, 'INTEGRACIÓN EUROPEA DE ENERGÍA, S.A.U.', NIF A74340464; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 4
 }

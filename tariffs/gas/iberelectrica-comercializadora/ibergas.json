@@ -1,0 +1,111 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "iberelectrica-comercializadora",
+  "tariff_id": "ibergas",
+  "name": "Tarifa IberGas",
+  "url": "https://iberelectrica.com/suministro-de-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 0.253815,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 0.253815,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 0.455827,
+      "fixed_term_unit": "eur_day",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 0.455827,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": null
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Published fixed-term daily prices are ex-tax; the general gas supply conditions state that VAT/IGIC and special gas taxes are added separately."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Término de Energía Variable = ((PMM + Kt + FEEi + Peajet)/1000)"
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/indexed/formula_text",
+      "kind": "formula",
+      "text": "PMM is the monthly average of MIBGAS daily auctions, Kt is a tariff constant, FEEi is Ibereléctrica's management fee, and Peajet are regulated access tolls (all in EUR/MWh divided by 1000). Numeric values for Kt and FEEi are not published on the tariff page. RL.3 prices are only available on request ('Solicitar precios').",
+      "source_url": "https://iberelectrica.com/suministro-de-gas/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "RL.1: 0.21 EUR/day remaining; RL.2: 0.52 EUR/day remaining",
+      "source_url": "https://iberelectrica.com/wp-content/pdf/condiciones-del-contrato-de-suministro-gas-anual.pdf"
+    }
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "MIBGAS-indexed household natural gas tariff for RL.1 (<5,000 kWh/year) and RL.2 (5,000-15,000 kWh/year) access tolls. General gas supply conditions state a 1-year contract duration with early termination penalty per remaining day (0.21 EUR/day for RL.1; 0.52 EUR/day for RL.2).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T14:20:00+01:00",
+  "evidence": [
+    {
+      "url": "https://iberelectrica.com/suministro-de-gas/",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "RL. 1 (< 5 MWh): Término Fijo 0,253815 €/día, Término Variable Index. MIBGAS. RL. 2: Término Fijo 0,455827 €/día, Término Variable Index. MIBGAS. La fórmula será la siguiente: Término de Energía Variable = ((PMM + Kt + FEEi + Peajet)/1000).",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/pricing_type",
+        "/indexed/index",
+        "/indexed/formula_text"
+      ]
+    },
+    {
+      "url": "https://iberelectrica.com/wp-content/pdf/condiciones-del-contrato-de-suministro-gas-anual.pdf",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "El presente contrato tendrá una duración de un año... deberá abonar una penalización por importe de: RL. 1 0,21 €/día restante contrato; RL. 2 0,52 €/día restante contrato. Se añadirá el correspondiente I.V.A/I.G.I.C. y los Impuestos Especiales del Gas.",
+      "fields": [
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months",
+        "/lock_in/exit_penalty"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/tolls/rl3",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

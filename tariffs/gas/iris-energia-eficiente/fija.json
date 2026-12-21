@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "iris-energia-eficiente",
+  "tariff_id": "fija",
+  "name": "Fija",
+  "url": "https://www.irisenergia.es/tarifas-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 5.114896,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.092068,
+      "ex_tax": {
+        "fixed_term": 5.114896,
+        "variable_term_eur_kwh": 0.092068
+      }
+    },
+    "rl2": {
+      "fixed_term": 9.453298,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.090294,
+      "ex_tax": {
+        "fixed_term": 9.453298,
+        "variable_term_eur_kwh": 0.090294
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.568056,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.086856,
+      "ex_tax": {
+        "fixed_term": 19.568056,
+        "variable_term_eur_kwh": 0.086856
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published before hydrocarbon tax and VAT. Pages also publish tax-included prices (21% VAT and 0.00234 EUR/kWh IEH stated on the tariff pages): RL.1 6.189024 EUR/month and 0.114234 EUR/kWh; RL.2 11.438491 EUR/month and 0.112087 EUR/kWh; RL.3 23.677348 EUR/month and 0.107927 EUR/kWh."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de Mantenimiento Premium",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "9.95 EUR/month ex-tax (12.04 EUR/month VAT included)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.irisenergia.es/precios-gas?tarifaid=13&tarifaname=13fijarl01",
+        "quote": "Servicio de mantenimiento premium, con un coste mensual de 9.95€ (12.04€ IVA incluido)."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff with 12-month price stability and 12-month contract permanence from activation. Prices may be updated on 1 January each year by CPI (IPC real) and regulated component changes.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T14:20:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.irisenergia.es/precios-gas?tarifaid=13&tarifaname=13fijarl01",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 5.114896 €/mes, Término variable 0.092068 €/kWh. Precios con impuestos: Término fijo 6.189024 €/mes, Término variable 0.114234 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    },
+    {
+      "url": "https://www.irisenergia.es/precios-gas?tarifaid=14&tarifaname=14fijarl02",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 9.453298 €/mes, Término variable 0.090294 €/kWh. Precios con impuestos: Término fijo 11.438491 €/mes, Término variable 0.112087 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    },
+    {
+      "url": "https://www.irisenergia.es/precios-gas?tarifaid=15&tarifaname=15fijarl03",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 19.568056 €/mes, Término variable 0.086856 €/kWh. Precios con impuestos: Término fijo 23.677348 €/mes, Término variable 0.107927 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

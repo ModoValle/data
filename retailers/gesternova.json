@@ -39,13 +39,13 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
+    "sells_to_households": "no",
+    "unclear_reason": null,
     "segments": [],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://gesternova.com/"
   },
   "service_area": null,
   "membership_required": null,
@@ -54,7 +54,7 @@
   "evidence": [
     {
       "url": "https://gesternova.com/",
-      "note": "curl no response; read with the web reader. 'Representación de productores de energía - Gesternova'; 'Trabajamos por y para los productores'. No sale of supply to consumers visible."
+      "note": "'Representación de productores de energía - Gesternova'; 'Trabajamos por y para los productores'. No sale of supply to consumers visible."
     },
     {
       "url": "https://gesternova.com/",
@@ -67,6 +67,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 636, 'GESTERNOVA, S.A.', NIF A84337849; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 5
 }

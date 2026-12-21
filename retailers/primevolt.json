@@ -42,13 +42,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://primevolt.es/gas-para-hogares/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://primevolt.es/gas-para-hogares/"
   },
   "service_area": null,
   "membership_required": null,
@@ -70,6 +73,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 881, 'PRIMEVOLT ENERGY, S.L.', NIF B24927550; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 2
 }

@@ -42,13 +42,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households"
+    ],
+    "prices_url": "https://wekiwi.es/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://wekiwi.es/"
   },
   "service_area": null,
   "membership_required": null,
@@ -57,7 +59,7 @@
   "evidence": [
     {
       "url": "https://www.wekiwi.es/",
-      "note": "curl did not connect; the headless browser did load the website: 'Wekiwi: Somos la mejor compañía de luz para ti'; 'Wekiwi ahora forma parte de Eni Plenitude'. No tariffs or prices."
+      "note": "'Wekiwi: Somos la mejor compañía de luz para ti'; 'Wekiwi ahora forma parte de Eni Plenitude'. No tariffs or prices published."
     },
     {
       "url": "https://wekiwi.es/te-ayudamos-plenitude/",
@@ -74,6 +76,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 760, 'WEKIWI SL', NIF B67686782; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 7
 }

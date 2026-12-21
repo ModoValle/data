@@ -1,0 +1,141 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "comercializadora-adi-espana",
+  "tariff_id": "fijo-plus",
+  "name": "FIJO PLUS",
+  "url": "https://www.adienergia.com/tarifas-gas.php",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 10.164896,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.112793,
+      "ex_tax": {
+        "fixed_term": 10.164896,
+        "variable_term_eur_kwh": 0.112793
+      }
+    },
+    "rl2": {
+      "fixed_term": 13.953298,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.110694,
+      "ex_tax": {
+        "fixed_term": 13.953298,
+        "variable_term_eur_kwh": 0.110694
+      }
+    },
+    "rl3": {
+      "fixed_term": 24.068056,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.121665,
+      "ex_tax": {
+        "fixed_term": 24.068056,
+        "variable_term_eur_kwh": 0.121665
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published before hydrocarbon tax and VAT. Pages also publish tax-included prices (21% VAT and 0.00234 EUR/kWh IEH stated on the tariff pages): RL.1 12.328305 EUR/month and 0.136799 EUR/kWh; RL.2 16.922998 EUR/month and 0.134253 EUR/kWh; RL.3 29.190494 EUR/month and 0.130083 EUR/kWh."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "The published tax-included figures do not match standard 21% VAT + 0.00234 EUR/kWh IEH arithmetic on the published ex-tax figures (in particular, RL.3 ex-tax variable term is published as 0.121665 EUR/kWh while tax-included is 0.130083 EUR/kWh). Stored values are the published ex-tax figures verbatim.",
+      "source_url": "https://www.adienergia.com/precios-gas.php?variante_id=16"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de Mantenimiento Premium",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "9.95 EUR/month ex-tax (12.04 EUR/month VAT included)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.adienergia.com/precios-gas.php?variante_id=14",
+        "quote": "Servicio de mantenimiento premium, con un coste mensual de 9.95€ (12.04€ IVA incluido)."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff with 12-month price stability and 12-month contract permanence from activation. Prices may be updated on 1 January each year by CPI (IPC real) and regulated component changes.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T14:20:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.adienergia.com/precios-gas.php?variante_id=14",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 10.164896 €/mes, Término variable 0.112793 €/kWh. Precios con impuestos: Término fijo 12.328305 €/mes, Término variable 0.136799 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    },
+    {
+      "url": "https://www.adienergia.com/precios-gas.php?variante_id=15",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 13.953298 €/mes, Término variable 0.110694 €/kWh. Precios con impuestos: Término fijo 16.922998 €/mes, Término variable 0.134253 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    },
+    {
+      "url": "https://www.adienergia.com/precios-gas.php?variante_id=16",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 24.068056 €/mes, Término variable 0.121665 €/kWh. Precios con impuestos: Término fijo 29.190494 €/mes, Término variable 0.130083 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

@@ -48,13 +48,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
-    "prices_include_taxes": null,
-    "evidence_url": null
+    "sells_to_households": "yes",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.adienergia.com/tarifas-gas.php",
+    "prices_format": "html",
+    "prices_include_taxes": "both",
+    "evidence_url": "https://www.adienergia.com/tarifas-gas.php"
   },
   "service_area": null,
   "membership_required": null,
@@ -76,6 +79,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 709, 'COMERCIALIZADORA ADI ESPAÑA, S.L', NIF B67580118; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 2
 }

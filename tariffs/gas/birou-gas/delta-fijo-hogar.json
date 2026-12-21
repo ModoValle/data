@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "birou-gas",
+  "tariff_id": "delta-fijo-hogar",
+  "name": "Tarifa Delta Fijo Hogar",
+  "url": "https://logosenergia.es/hogar/tarifas-de-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 7.13,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.157838,
+      "ex_tax": {
+        "fixed_term": 7.13,
+        "variable_term_eur_kwh": 0.157838
+      }
+    },
+    "rl2": {
+      "fixed_term": 10.87,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.151031,
+      "ex_tax": {
+        "fixed_term": 10.87,
+        "variable_term_eur_kwh": 0.151031
+      }
+    },
+    "rl3": {
+      "fixed_term": 20.84,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.146691,
+      "ex_tax": {
+        "fixed_term": 20.84,
+        "variable_term_eur_kwh": 0.146691
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are base undiscounted prices before hydrocarbon tax and VAT. Page also publishes tax-included figures: RL.1 8.63 EUR/month and 0.146069 EUR/kWh discounted (0.160669 EUR/kWh crossed out); RL.2 13.15 EUR/month and 0.139892 EUR/kWh discounted (0.153862 EUR/kWh crossed out); RL.3 25.21 EUR/month and 0.135954 EUR/kWh discounted (0.149523 EUR/kWh crossed out)."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "other",
+      "text": "Base undiscounted ex-tax variable prices are stored in tolls. With the 25% first-year discount applied, ex-tax variable prices are 0.118378 EUR/kWh (RL.1), 0.113273 EUR/kWh (RL.2), and 0.110019 EUR/kWh (RL.3).",
+      "source_url": "https://logosenergia.es/hogar/tarifas-de-gas/"
+    }
+  ],
+  "intro_offer": {
+    "months": 12,
+    "discount_percent": 25,
+    "applies_to": "variable",
+    "conditions": "25% discount applied on the variable energy term during the first year ('-25% DESCUENTO APLICADO EN EL PRECIO DE LA TARIFA DURANTE EL PRIMER AÑO')."
+  },
+  "lock_in": {
+    "permanence": null,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff offered under the LoGOs Energía brand (Birou Gas, S.L.U., CIF B39806062). Regulated tariffs, tolls, and charges may be updated according to changes approved by the Administration.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T14:20:00+01:00",
+  "evidence": [
+    {
+      "url": "https://logosenergia.es/hogar/tarifas-de-gas/",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "TARIFA DELTA FIJO HOGAR. RL.1 TÉRMINO FIJO (€/MES) → 7,13€/MES. -25% DESCUENTO APLICADO EN EL PRECIO DE LA TARIFA DURANTE EL PRIMER AÑO: RL.1 0,118378 €/kWh (0,157838 €/kWh). RL.2: 10,87€/MES, 0,113273 €/kWh (0,151031 €/kWh). RL.3: 20,84€/MES, 0,110019 €/kWh (0,146691 €/kWh). Los precios indicados no incluyen IVA ni impuesto de hidrocarburos.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/intro_offer",
+        "/taxes"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/lock_in/permanence",
+    "/lock_in/duration_months",
+    "/lock_in/exit_penalty",
+    "/valid_from",
+    "/valid_to"
+  ]
+}
