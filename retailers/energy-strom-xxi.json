@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "energy-strom-xxi",
   "name": "ENERGY STROM XXI SL",
+  "commercial_name": "Opción Energía",
   "tax_id": "B66040312",
   "website": "https://www.opcionenergia.com/",
   "electricity": {

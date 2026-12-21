@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "activa-comercializadora-de-energia",
   "name": "ACTIVA COMERCIALIZADORA DE ENERGIA SL",
+  "commercial_name": "Activa Energía",
   "tax_id": "B40620742",
   "website": "https://www.activaenergia.com/",
   "electricity": {

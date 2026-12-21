@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "nexus-energia",
   "name": "NEXUS ENERGIA SA",
+  "commercial_name": "Nexus Energía",
   "tax_id": "A62332580",
   "website": "https://www.nexusenergia.com/",
   "electricity": {

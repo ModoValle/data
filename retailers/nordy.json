@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "nordy",
   "name": "ESCANDINAVA DE ELECTRICIDAD, S.L.U",
+  "commercial_name": "Nordy",
   "tax_id": "B85551273",
   "website": "https://nordy.es/",
   "brands": [

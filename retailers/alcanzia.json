@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "alcanzia",
   "name": "ALCANZIA ENERGIA, S.L.",
+  "commercial_name": "Alcanzia",
   "tax_id": "B98373269",
   "website": "https://www.alcanzia.es/",
   "electricity": {

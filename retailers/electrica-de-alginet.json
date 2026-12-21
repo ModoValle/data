@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "electrica-de-alginet",
   "name": "COMERCIALIZADORA SUMINISTROS ESPECIALES ALGINETENSES, S.L",
+  "commercial_name": "Eléctrica de Alginet",
   "tax_id": "B97007975",
   "website": "https://www.electricadealginet.com/",
   "electricity": {

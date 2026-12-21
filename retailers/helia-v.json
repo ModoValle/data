@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "helia-v",
   "name": "HELIA COOP V",
+  "commercial_name": "Helia Luz",
   "tax_id": "F98894306",
   "website": "https://www.helialuz.com/",
   "electricity": {

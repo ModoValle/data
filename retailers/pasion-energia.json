@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "pasion-energia",
   "name": "PASIÓN ENERGÍA, S.L.",
+  "commercial_name": "Pasión Energía",
   "tax_id": "B01969112",
   "website": "https://pasionenergia.com/",
   "electricity": {

@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "endesa",
   "name": "ENDESA ENERGÍA S.A.U.",
+  "commercial_name": "Endesa",
   "tax_id": "A81948077",
   "website": "https://www.endesa.com/",
   "electricity": {

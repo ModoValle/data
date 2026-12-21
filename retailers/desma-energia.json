@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "desma-energia",
   "name": "DESMA SOLUCIONES, S.L.U.",
+  "commercial_name": "Desma Energía",
   "tax_id": "B21638713",
   "website": "https://desma.es/",
   "electricity": {

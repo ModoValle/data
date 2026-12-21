@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "eam-salvaterra",
   "name": "ELECTRA ALTO MIÑO COMERCIALIZADORA DE ENERGÍA, SLU",
+  "commercial_name": "EAM – Electra Alto Miño",
   "tax_id": "B36878510",
   "website": "https://eamsalvaterra.com/",
   "electricity": {

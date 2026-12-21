@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "adelfas-energia",
   "name": "ADELFAS ENERGIA SL",
+  "commercial_name": "Adelfas Energía",
   "tax_id": "B26500231",
   "website": "https://adelfas.es/",
   "electricity": {

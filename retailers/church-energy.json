@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "church-energy",
   "name": "CHURCH ENERGY, S.L.",
+  "commercial_name": "Church Energy",
   "tax_id": "B19401231",
   "website": "https://www.churchenergia.com/",
   "electricity": {

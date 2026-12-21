@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "aire-limpio",
   "name": "AIRE LIMPIO, S.L.",
+  "commercial_name": "Airelimpio Energía",
   "tax_id": "B02469096",
   "website": "https://www.airelimpioenergia.com/",
   "electricity": {

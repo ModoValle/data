@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "cooperativa-electrica-de-castellar",
   "name": "COOPERATIVA ELECTRICA DE CASTELLAR, S.C.V",
+  "commercial_name": "Coop Castellar",
   "tax_id": "F46025136",
   "website": "https://coopcastellar.com/",
   "electricity": {

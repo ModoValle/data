@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "electrica-de-callosa-de-segura",
   "name": "ELÉCTRICA DE CALLOSA DE SEGURA COOP. V.L.",
+  "commercial_name": "Comercializadora CEC",
   "tax_id": "F03013331",
   "website": "https://comercializacion.electricadecallosa.es/web/",
   "electricity": {

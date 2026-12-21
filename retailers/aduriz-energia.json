@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "aduriz-energia",
   "name": "ADURIZ ENERGÍA S.L.U.",
+  "commercial_name": "Aduriz Energía",
   "tax_id": "B09378720",
   "website": "https://adurizenergia.es/",
   "electricity": {

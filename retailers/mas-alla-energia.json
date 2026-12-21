@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "mas-alla-energia",
   "name": "MAS ALLA PRODUCTOS ENERGETICOS, S.L.",
+  "commercial_name": "Más Allá Energía",
   "tax_id": "B75383729",
   "website": "https://www.masalla-energia.com/",
   "electricity": {

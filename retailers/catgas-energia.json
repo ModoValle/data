@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "catgas-energia",
   "name": "CATGAS ENERGIA SA",
+  "commercial_name": "Catgas",
   "tax_id": "A61293387",
   "website": "https://catgas.cat/",
   "electricity": {

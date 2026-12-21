@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "onaro",
   "name": "MERKAOÑA, S.L.",
+  "commercial_name": "Onaro",
   "tax_id": "B20795860",
   "website": "https://onaro.eus/",
   "electricity": {

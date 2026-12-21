@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "octopus-energy",
   "name": "OCTOPUS ENERGY ESPAÑA, S.L.U.",
+  "commercial_name": "Octopus Energy",
   "tax_id": "B40563082",
   "website": "https://octopusenergy.es/",
   "electricity": {

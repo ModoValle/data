@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "la-corriente-sdad",
   "name": "LA CORRIENTE SDAD COOP",
+  "commercial_name": "La Corriente",
   "tax_id": "F87460515",
   "website": "https://lacorrientecoop.es/",
   "electricity": {

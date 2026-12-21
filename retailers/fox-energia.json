@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "fox-energia",
   "name": "FOX ENERGÍA S.A",
+  "commercial_name": "Fox Energía",
   "tax_id": "A54855093",
   "website": "https://www.foxenergia.com/",
   "electricity": {

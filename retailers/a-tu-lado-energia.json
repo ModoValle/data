@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "a-tu-lado-energia",
   "name": "HIDROELÉCTRICA EL CARMEN ENERGÍA, S.L",
+  "commercial_name": "A tu lado Energía",
   "tax_id": "B82773888",
   "website": "https://atuladoenergia.com/",
   "electricity": {

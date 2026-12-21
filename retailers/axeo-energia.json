@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
   "id": "axeo-energia",
   "name": "AXEO ENERGIA SL",
+  "commercial_name": "Axeo Energía",
   "tax_id": "B27543370",
   "website": "https://axeoenergia.es/",
   "electricity": {
