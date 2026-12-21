@@ -3,7 +3,7 @@
   "id": "alpex-iberica-de-energia",
   "name": "ALPEX IBERICA DE ENERGIA, S.L.U",
   "tax_id": "B87910352",
-  "website": "https://www.alpexenergia.es",
+  "website": "https://switchenergia.es/",
   "electricity": {
     "status": "active",
     "scope": [
@@ -17,14 +17,17 @@
         "deregistered_at": null
       }
     ],
-    "census_website": "www.alpexenergia.es",
-    "sells_to_households": "unclear",
-    "unclear_reason": "website_down",
-    "segments": [],
+    "census_website": "https://switchenergia.es/",
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses",
+      "communities"
+    ],
     "prices_url": null,
     "prices_format": "none",
     "prices_include_taxes": "unknown",
-    "evidence_url": "https://www.alpexenergia.es"
+    "evidence_url": "https://switchenergia.es/"
   },
   "gas": {
     "status": "active",
@@ -70,8 +73,18 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 765, 'ALPEX IBÉRICA DE ENERGÍA, S.L.', NIF B87910352; Estado blank (active)."
+    },
+    {
+      "url": "https://switchenergia.es/aviso-legal/",
+      "checked_at": "2026-12-21T06:39:00+01:00",
+      "note": "Legal notice of switchenergia.es (the website now listed in the CNMC census for R2-761): 'Denominación social : Alpex Ibérica de Energía S.L. NIF : B87910352', same tax_id as this retailer. The site trades as 'Switch Energía'."
+    },
+    {
+      "url": "https://switchenergia.es/",
+      "checked_at": "2026-12-21T06:37:00+01:00",
+      "note": "Homepage titled 'Switch Energía para empresas: luz y gas sin letra pequeña'; the menu offers 'Luz para empresas', 'Gas para empresas' and 'Energía para comunidades de propietarios'. No household offer and no published prices; quotes are given after uploading a bill. The previous website www.alpexenergia.es did not respond on 2026-12-21."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 11
+  "checked_at": "2026-12-21T06:39:00+01:00",
+  "requests": 15
 }
