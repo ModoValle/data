@@ -3,7 +3,7 @@
   "id": "repsol-comercial-de-productos-petroliferos",
   "name": "REPSOL COMERCIAL DE PRODUCTOS PETROLIFEROS, S.A.",
   "tax_id": "A80298839",
-  "website": null,
+  "website": "https://www.repsol.es/particulares/aviso-legal/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.repsol.es/particulares/aviso-legal/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 545, 'REPSOL COMERCIAL DE PRODUCTOS PETROLIFEROS, S.A.', NIF A80298839; Estado blank (active)."
+    },
+    {
+      "url": "https://www.repsol.es/particulares/aviso-legal/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: service stations and fuel products company (renamed Repsol Soluciones Energéticas, S.A.); Repsol's household piped natural gas is marketed by Repsol Comercializadora de Electricidad y Gas, S.L.U. (NIF B39540760)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

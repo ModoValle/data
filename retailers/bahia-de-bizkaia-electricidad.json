@@ -3,7 +3,7 @@
   "id": "bahia-de-bizkaia-electricidad",
   "name": "BAHIA DE BIZKAIA ELECTRICIDAD, S.L.",
   "tax_id": "B48969877",
-  "website": null,
+  "website": "https://www.bbe.es/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,13 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
+    "sells_to_households": "no",
+    "unclear_reason": null,
     "segments": [],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.bbe.es/quienes-somos/introduccion/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +35,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 41, 'BAHIA DE BIZKAIA ELECTRICIDAD, S.L.', NIF B48969877; Estado blank (active); no activity start date published."
+    },
+    {
+      "url": "https://www.bbe.es/quienes-somos/introduccion/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: 785 MW combined-cycle power plant in Zierbena ('central eléctrica de ciclo combinado'); electricity generator, no household natural gas retail."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

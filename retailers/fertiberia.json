@@ -3,7 +3,7 @@
   "id": "fertiberia",
   "name": "FERTIBERIA, S.A.",
   "tax_id": "A28165298",
-  "website": null,
+  "website": "https://www.fertiberia.com/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,13 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
+    "sells_to_households": "no",
+    "unclear_reason": null,
     "segments": [],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.fertiberia.com/nuestro-grupo/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +35,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 66, 'FERTIBERIA, S.A.', NIF A28165298; Estado blank (active)."
+    },
+    {
+      "url": "https://www.fertiberia.com/nuestro-grupo/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: industrial fertilizer and ammonia manufacturer for agriculture and industry; no household natural gas retail."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

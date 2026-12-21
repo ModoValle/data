@@ -3,7 +3,7 @@
   "id": "edison-next-gas-360",
   "name": "EDISON NEXT GAS 360, S.L.U.",
   "tax_id": "B86799590",
-  "website": null,
+  "website": "https://edisonnext.es/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "launching",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://edisonnext.es/conoce-edison-next/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 869, 'EDISON NEXT GAS 360, S.L.U.', NIF B86799590; Estado blank (active); activity start date 01/01/2027, later than the census date."
+    },
+    {
+      "url": "https://edisonnext.es/conoce-edison-next/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: industrial decarbonization and cogeneration gas subsidiary of Edison Next in Spain; no household natural gas retail."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

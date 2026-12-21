@@ -3,7 +3,7 @@
   "id": "met-international",
   "name": "MET INTERNATIONAL AG",
   "tax_id": "CHE395558271MWST",
-  "website": null,
+  "website": "https://international.met.com/en/what-we-do/about-our-company/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://international.met.com/en/what-we-do/about-our-company/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 542, 'MET INTERNATIONAL AG', NIF CHE395558271MWST; Estado blank (active)."
+    },
+    {
+      "url": "https://international.met.com/en/what-we-do/about-our-company/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: Swiss wholesale energy trading arm of MET Group; does not sell household natural gas directly (group retail in Spain is under MET Energía España)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

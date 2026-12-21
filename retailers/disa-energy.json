@@ -3,7 +3,7 @@
   "id": "disa-energy",
   "name": "DISA ENERGY S.L.U.",
   "tax_id": "B59979807",
-  "website": null,
+  "website": "https://www.disagrupo.es/gas-natural/hogar/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,15 +18,21 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
     "prices_url": null,
-    "prices_format": null,
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.disagrupo.es/gas-natural/hogar/"
   },
-  "service_area": null,
+  "service_area": [
+    "Península",
+    "Baleares"
+  ],
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
@@ -35,8 +41,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 648, 'DISA ENERGY S.L.U.', NIF B59979807; Estado blank (active)."
+    },
+    {
+      "url": "https://www.disagrupo.es/gas-natural/hogar/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: 'DISA Energy S.L.U... comercializar Gas Natural en todas sus formas, tanto para uso vehicular, doméstico, residencial y empresarial'; offers household natural gas ('El gas natural de tu casa ahora con DISA', 'Oferta personalizada a las necesidades de tu consumo') by phone without published prices."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }
