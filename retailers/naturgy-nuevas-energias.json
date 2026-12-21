@@ -3,7 +3,7 @@
   "id": "naturgy-nuevas-energias",
   "name": "NATURGY NUEVAS ENERGIAS S.L.U",
   "tax_id": "B88263249",
-  "website": null,
+  "website": "https://www.naturgy.es/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,13 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
+    "sells_to_households": "no",
+    "unclear_reason": null,
     "segments": [],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.economiadigital.es/empresas/naturgy-biometano.html"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +35,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 758, 'NATURGY NUEVAS ENERGIAS S.L.U', NIF B88263249; Estado blank (active)."
+    },
+    {
+      "url": "https://www.economiadigital.es/empresas/naturgy-biometano.html",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: Naturgy subsidiary dedicated to renewable gases (biomethane production and injection); no household piped natural gas retail."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

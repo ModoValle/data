@@ -3,7 +3,7 @@
   "id": "naturgy-comercializadora-empresas",
   "name": "NATURGY COMERCIALIZADORA EMPRESAS SA",
   "tax_id": "A44760742",
-  "website": null,
+  "website": "https://www.naturgy.es/negocios_y_autonomos/gas",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.naturgy.es/negocios_y_autonomos/gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 797, 'NATURGY COMERCIALIZADORA EMPRESAS SA', NIF A44760742; Estado blank (active)."
+    },
+    {
+      "url": "https://www.naturgy.es/negocios_y_autonomos/gas",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: business and corporate gas retail entity of Naturgy; household natural gas is marketed by Naturgy Iberia."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

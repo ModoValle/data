@@ -3,7 +3,7 @@
   "id": "internacional-de-alcoholes",
   "name": "INTERNACIONAL DE ALCOHOLES, S.A.",
   "tax_id": "A13035266",
-  "website": null,
+  "website": "https://www.interalco.es/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.interalco.es/gas"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 826, 'INTERNACIONAL DE ALCOHOLES, S.A.', NIF A13035266; Estado blank (active)."
+    },
+    {
+      "url": "https://www.interalco.es/gas",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: explicitly states 'Comercializamos gas natural para empresas que utilizan esta fuente de energía en sus procesos productivos' and LNG for companies and industries (NIF A13035266); no household offer."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "gasindur",
+  "tariff_id": "tarifas-formula-variable-mensual-mibgas",
+  "name": "Tarifas fórmula variable mensual Mibgas",
+  "url": "https://www.gasindur.com/es/gasnatural.html",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "indexed",
+  "effective_from": "2026-12-21",
+  "effective_until": "2026-12-27",
+  "tolls": {
+    "rl1": {
+      "fixed_term": 7.86,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 7.86,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl2": {
+      "fixed_term": 12.05,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 12.05,
+        "variable_term_eur_kwh": null
+      }
+    },
+    "rl3": {
+      "fixed_term": 19.05,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": null,
+      "ex_tax": {
+        "fixed_term": 19.05,
+        "variable_term_eur_kwh": null
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": null,
+    "hydrocarbon_tax_eur_kwh": null,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Prices are published excluding taxes ('Impuestos no incluidos.')."
+  },
+  "fees": [],
+  "indexed": {
+    "index": "MIBGAS",
+    "margin_eur_kwh": null,
+    "formula_text": "Facturación mensual energía = Tpf + (Tpv + Tgv) x Consumo mensual (KWh/mes), where Tgv = Precio MIBGAS-ES mes de facturación + A. Published ex-tax parameters for Week 52 (2026-12-21 to 2026-12-27): RL.1 Tpv 0.021829, A 0.033172, reference Tgv 0.115562 EUR/kWh; RL.2 Tpv 0.019614, A 0.025101, reference Tgv 0.107491 EUR/kWh; RL.3 Tpv 0.016127, A 0.023303, reference Tgv 0.105693 EUR/kWh."
+  },
+  "flat_fee": null,
+  "price_notes": [
+    {
+      "field": "/tolls",
+      "kind": "formula",
+      "text": "Variable billing splits into toll/other costs (Tpv: RL.1 0.021829, RL.2 0.019614, RL.3 0.016127 EUR/kWh) plus weekly-revised MIBGAS-ES gas price including coefficient A (reference Tgv for Week 52 based on MIBGAS-ES 2026-11-21 to 2026-12-20: RL.1 0.115562 with A 0.033172; RL.2 0.107491 with A 0.025101; RL.3 0.105693 with A 0.023303 EUR/kWh).",
+      "source_url": "https://www.gasindur.com/es/gasnatural.html"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": null,
+    "exit_penalty": {
+      "amount": null,
+      "formula": "0.2 EUR/remaining day for RL1, 0.5 EUR/remaining day for RL2, and 2 EUR/remaining day for RL3 upon early termination by the customer.",
+      "source_url": "https://www.gasindur.com/es/gasnatural.html"
+    }
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Weekly-revised MIBGAS-ES indexed natural gas tariff for RL.1 (0-5,000 kWh/year), RL.2 (5,000-15,000 kWh/year), and RL.3 (15,000-50,000 kWh/year). Early termination carries a daily remaining-term indemnity. The same page also publishes separate satellite-plant tariffs (RLPS.1-RLPS.3).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.gasindur.com/es/gasnatural.html",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "quote": "Tarifas fórmula variable mensual Mibgas. PRECIOS DE SEMANA nº52 (Del 21 al 27 de DICIEMBRE de 2.026). Impuestos no incluidos. RL.1 Término fijo de peaje 7,86 €/mes, Tpv 0,021829 €/kWh, Tgv 0,115562 €/kWh, A 0,033172; RL.2 Término fijo 12,05 €/mes, Tpv 0,019614 €/kWh, Tgv 0,107491 €/kWh, A 0,025101; RL.3 Término fijo 19,05 €/mes, Tpv 0,016127 €/kWh, Tgv 0,105693 €/kWh, A 0,023303.",
+      "fields": [
+        "/name",
+        "/effective_from",
+        "/effective_until",
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl3/fixed_term",
+        "/taxes/prices_include_taxes",
+        "/indexed/index",
+        "/indexed/formula_text"
+      ]
+    },
+    {
+      "url": "https://www.gasindur.com/es/gasnatural.html",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "quote": "Facturación mensual energía = Tpf + (Tpv + Tgv) x Consumo mensual (KWh/mes). Tgv mes facturado = Precio MIBGAS-ES mes de facturación + A. [...] siendo las indemnizaciones de 0,2 €/día restante en el caso de tarifa RL1, de 0, 5 €/día restante en tarifas RL2, de 2 €/día restante en tarifas RL3.",
+      "fields": [
+        "/indexed/formula_text",
+        "/lock_in/permanence",
+        "/lock_in/exit_penalty"
+      ]
+    }
+  ],
+  "not_published": [
+    "/fees",
+    "/lock_in/duration_months",
+    "/tolls/rl1/variable_term_eur_kwh",
+    "/tolls/rl2/variable_term_eur_kwh",
+    "/tolls/rl3/variable_term_eur_kwh",
+    "/valid_from",
+    "/valid_to"
+  ]
+}

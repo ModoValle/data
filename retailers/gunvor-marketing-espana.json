@@ -3,7 +3,7 @@
   "id": "gunvor-marketing-espana",
   "name": "GUNVOR MARKETING (ESPAñA) SL",
   "tax_id": "B88389762",
-  "website": null,
+  "website": "https://centalion.com/moving-energy/trading/natural-gas/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://centalion.com/moving-energy/trading/natural-gas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 796, 'GUNVOR MARKETING (ESPAñA) SL', NIF B88389762; Estado blank (active)."
+    },
+    {
+      "url": "https://centalion.com/moving-energy/trading/natural-gas/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: physical energy commodities trading group operating in wholesale natural gas and power generation supply; no household natural gas retail."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }

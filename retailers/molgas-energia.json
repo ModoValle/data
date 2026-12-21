@@ -3,7 +3,7 @@
   "id": "molgas-energia",
   "name": "MOLGAS ENERGÍA, S.A.U.",
   "tax_id": "A81466625",
-  "website": null,
+  "website": "https://molgasenergy.com/es/",
   "electricity": null,
   "gas": {
     "status": "active",
@@ -18,13 +18,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://molgasenergy.com/es/nuestra-empresa/"
   },
   "service_area": null,
   "membership_required": null,
@@ -35,8 +37,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 42, 'MOLGAS ENERGÍA, S.A.U.', NIF A81466625; Estado blank (active); no activity start date published."
+    },
+    {
+      "url": "https://molgasenergy.com/es/nuestra-empresa/",
+      "checked_at": "2026-12-21T12:30:00+01:00",
+      "note": "Gas: European LNG and bioLNG supplier for industrial, mobility, and maritime sectors ('sectores industrial, de la movilidad y marítimo'); no household piped natural gas."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
-  "requests": 0
+  "checked_at": "2026-12-21T12:30:00+01:00",
+  "requests": 1
 }
