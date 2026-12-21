@@ -41,13 +41,15 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://ignis.es/Comercializadora"
   },
   "service_area": null,
   "membership_required": null,
@@ -56,7 +58,7 @@
   "evidence": [
     {
       "url": "https://ignis.es/Comercializadora",
-      "note": "The census website (grandesconsumidores.ignisenergia.es) redirects to ignis.es/Comercializadora. 'entendemos que la energía es un pilar crítico para la rentabilidad y operatividad de los grandes consumidores de energía'; 'adaptándonos a las exigencias técnicas y financieras de tu empresa'. Read with the web reader."
+      "note": "The census website (grandesconsumidores.ignisenergia.es) redirects to ignis.es/Comercializadora. 'entendemos que la energía es un pilar crítico para la rentabilidad y operatividad de los grandes consumidores de energía'; 'adaptándonos a las exigencias técnicas y financieras de tu empresa'."
     },
     {
       "url": "https://ignis.es/Comercializadora",
@@ -69,6 +71,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 871, 'MORTERO SOLAR SPAIN, S.L.', NIF B56989304; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 3
 }

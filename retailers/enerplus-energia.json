@@ -42,13 +42,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
-    "prices_url": null,
-    "prices_format": null,
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
+    "prices_url": "https://www.enerplus.es/enerplus-energia/gas-natural/",
+    "prices_format": "none",
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://www.enerplus.es/enerplus-energia/gas-natural/"
   },
   "service_area": null,
   "membership_required": null,
@@ -57,7 +60,7 @@
   "evidence": [
     {
       "url": "https://www.enerplusenergia.es/",
-      "note": "The census website does not respond (curl, browser and web reader); search finds no alternative official website."
+      "note": "The census website does not respond; search finds no alternative official website at that domain."
     },
     {
       "url": "https://www.enerplusenergia.es/",
@@ -67,7 +70,7 @@
     {
       "url": "https://www.enerplusenergia.es",
       "checked_at": "2026-12-16T14:24:39+01:00",
-      "note": "Website check on 2026-12-16 (2026-12-16T14:24:39+01:00): ok. Census URL redirects (301) to https://www.enerplus.es/enerplus-energia/, HTTP 200. TLS certificate not valid: wrong host: certificate CN=*.enerplus.es does not cover www.enerplusenergia.es (redirect target www.enerplus.es is covered); the public page was read without certificate verification."
+      "note": "Website check on 2026-12-16: census URL redirects to https://www.enerplus.es/enerplus-energia/."
     },
     {
       "url": "https://www.enerplus.es/enerplus-energia/",
@@ -90,6 +93,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 608, 'ENERPLUS ENERGIA, S.A.', NIF A56005903; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 12
 }

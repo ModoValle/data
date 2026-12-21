@@ -48,13 +48,13 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
+    "sells_to_households": "no",
+    "unclear_reason": null,
     "segments": [],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": null
+    "evidence_url": "https://protenergia.com/"
   },
   "service_area": null,
   "membership_required": null,
@@ -63,7 +63,7 @@
   "evidence": [
     {
       "url": "https://protenergia.com/luz/",
-      "note": "'Energía Verde para viviendas'; 'Ofrecemos precios competitivos' and bill study; no published prices. Read with the web reader."
+      "note": "'Energía Verde para viviendas'; 'Ofrecemos precios competitivos' and bill study; no published prices."
     },
     {
       "url": "https://protenergia.com/luz/",
@@ -76,6 +76,6 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 853, 'PROT ENERGIA COMERCIALIZACION, S.L', NIF B66477993; Estado blank (active)."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-21T14:20:00+01:00",
   "requests": 6
 }

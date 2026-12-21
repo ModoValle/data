@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/gas-tariff.schema.json",
+  "retailer_id": "acsol-energia-global",
+  "tariff_id": "fija-plus-2026",
+  "name": "Fija PLUS 2026",
+  "url": "https://www.acsolenergia.es/tarifas-gas/",
+  "segment": "households",
+  "status": "active",
+  "pricing_type": "fixed",
+  "effective_from": null,
+  "effective_until": null,
+  "tolls": {
+    "rl1": {
+      "fixed_term": 4.584896,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.103793,
+      "ex_tax": {
+        "fixed_term": 4.584896,
+        "variable_term_eur_kwh": 0.103793
+      }
+    },
+    "rl2": {
+      "fixed_term": 8.117298,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.096694,
+      "ex_tax": {
+        "fixed_term": 8.117298,
+        "variable_term_eur_kwh": 0.096694
+      }
+    },
+    "rl3": {
+      "fixed_term": 18.232056,
+      "fixed_term_unit": "eur_month",
+      "variable_term_eur_kwh": 0.093256,
+      "ex_tax": {
+        "fixed_term": 18.232056,
+        "variable_term_eur_kwh": 0.093256
+      }
+    }
+  },
+  "taxes": {
+    "prices_include_taxes": "both",
+    "includes_vat": false,
+    "includes_hydrocarbon_tax": false,
+    "vat_rate_percent": 21,
+    "hydrocarbon_tax_eur_kwh": 0.00234,
+    "tax_territory": "peninsula_balearics",
+    "derived": false,
+    "rates_version": null,
+    "note": "Stored numbers are published before hydrocarbon tax and VAT. Pages also publish tax-included prices (21% VAT and 0.00234 EUR/kWh IEH stated on the tariff pages): RL.1 5.547724 EUR/month and 0.128421 EUR/kWh; RL.2 9.821931 EUR/month and 0.119831 EUR/kWh; RL.3 22.060788 EUR/month and 0.115671 EUR/kWh."
+  },
+  "fees": [],
+  "indexed": null,
+  "flat_fee": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": true,
+    "duration_months": 12,
+    "exit_penalty": null
+  },
+  "extras": [
+    {
+      "name": "Servicio de Mantenimiento Premium",
+      "kind": "service",
+      "mode": "optional_addon",
+      "cost": {
+        "amount": 9.95,
+        "unit": "eur_month",
+        "includes_taxes": false,
+        "text": "9.95 EUR/month ex-tax (12.04 EUR/month VAT included)"
+      },
+      "restricted_to_tariffs": null,
+      "condition": null,
+      "evidence": {
+        "url": "https://www.acsolenergia.es/precios-gas?tarifaid=19&tarifaname=19fija-plus-2026rl01",
+        "quote": "Servicio de mantenimiento premium, con un coste mensual de 9.95€ (12.04€ IVA incluido)."
+      }
+    }
+  ],
+  "bundle": null,
+  "conditions": "Fixed-price household natural gas tariff with 12-month price stability and 12-month contract permanence from activation. Prices may be updated on 1 January each year by CPI (IPC real) and regulated component changes.",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-21T14:20:00+01:00",
+  "evidence": [
+    {
+      "url": "https://www.acsolenergia.es/precios-gas?tarifaid=19&tarifaname=19fija-plus-2026rl01",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 4.584896 €/mes, Término variable 0.103793 €/kWh. Precios con impuestos: Término fijo 5.547724 €/mes, Término variable 0.128421 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl1/fixed_term",
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    },
+    {
+      "url": "https://www.acsolenergia.es/precios-gas?tarifaid=20&tarifaname=20fija-plus-2026rl02",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 8.117298 €/mes, Término variable 0.096694 €/kWh. Precios con impuestos: Término fijo 9.821931 €/mes, Término variable 0.119831 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl2/fixed_term",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    },
+    {
+      "url": "https://www.acsolenergia.es/precios-gas?tarifaid=21&tarifaname=21fija-plus-2026rl03",
+      "checked_at": "2026-12-21T14:20:00+01:00",
+      "quote": "Precios sin impuestos: Término fijo 18.232056 €/mes, Término variable 0.093256 €/kWh. Precios con impuestos: Término fijo 22.060788 €/mes, Término variable 0.115671 €/kWh. La permanencia del contrato es de 12 meses desde su activación.",
+      "fields": [
+        "/tolls/rl3/fixed_term",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/taxes",
+        "/lock_in/permanence",
+        "/lock_in/duration_months"
+      ]
+    }
+  ],
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/lock_in/exit_penalty",
+    "/valid_from",
+    "/valid_to"
+  ]
+}
