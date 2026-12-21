@@ -45,13 +45,16 @@
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": "no_public_prices",
+    "unclear_reason": null,
+    "segments": [
+      "households",
+      "businesses"
+    ],
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
-    "evidence_url": "https://cye-energia.com/"
+    "evidence_url": "https://cye-energia.com/tarifas/"
   },
   "service_area": null,
   "membership_required": null,
@@ -60,11 +63,11 @@
   "evidence": [
     {
       "url": "https://cye-energia.com/tarifas-electricas-hogar/",
-      "note": "'Tarifas Eléctricas Hogar'; 'Tarifa 2.0TD ... Para hogares y pequeños' (rendered with a browser)."
+      "note": "'Tarifas Eléctricas Hogar'; 'Tarifa 2.0TD ... Para hogares y pequeños'."
     },
     {
       "url": "https://cye-energia.com/tarifa-electricidad-20td/",
-      "note": "Tarifa 2.0TD: 'Sin impuestos' and 'Con impuestos' columns (indexed option, e.g. energy Punta 0.245814 / 0.312643 €/kWh, 12-month average); 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'; fixed option. Read with the web reader."
+      "note": "Tarifa 2.0TD: 'Sin impuestos' and 'Con impuestos' columns (indexed option, e.g. energy Punta 0.245814 / 0.312643 €/kWh, 12-month average); 'La comisión de CYE en contratos indexados es de 0.015 €/kWh'; fixed option."
     },
     {
       "url": "https://cye-energia.com/tarifas-electricas-hogar/",
@@ -77,11 +80,11 @@
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 729, 'CYE ENERGIA S.L.', NIF B98516693; Estado blank (active)."
     },
     {
-      "url": "https://cye-energia.com/",
-      "checked_at": "2026-12-18T19:00:00+01:00",
-      "note": "Gas: the website presents the company as an electricity retailer ('Somos tu compañía eléctrica de confianza') and lists electricity tariffs only, with no mention of gas. No explicit statement on household gas sales."
+      "url": "https://cye-energia.com/tarifas/",
+      "checked_at": "2026-12-21T14:35:00+01:00",
+      "note": "Gas: the tariffs page lists fixed and indexed natural gas tariffs ('Tarifas de Gas', RL.1 to RL.4) for households and businesses, and the general supply conditions cover electricity and natural gas, but the published price cards repeat identical values across all four bands so reliable per-band prices are not published."
     }
   ],
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2026-12-21T14:35:00+01:00",
   "requests": 9
 }
