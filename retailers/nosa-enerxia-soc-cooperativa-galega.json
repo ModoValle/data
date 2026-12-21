@@ -30,8 +30,14 @@
     "evidence_url": "https://www.nosaenerxia.com/es"
   },
   "gas": null,
-  "service_area": null,
-  "membership_required": null,
+  "service_area": [
+    "el territorio peninsular español"
+  ],
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "Contracting requires being a member (100 EUR refundable share capital contribution) or being sponsored by an existing member."
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [
@@ -51,8 +57,18 @@
       "url": "https://www.nosaenerxia.com/es",
       "checked_at": "2026-12-16T13:19:00+01:00",
       "note": "segments: 'Hogar y negocios (Tarifa 2.0TD)'; Empresas 3.0TD."
+    },
+    {
+      "url": "https://nosaenerxia.gal/es/preguntas-frecuentes/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area and membership_required: 'su actividad es la comercialización de energía eléctrica con certificado de origen renovable 100%, en el territorio peninsular español'. 'En el caso de Nosa Enerxía S.Coop.Galega, la aportación al capital social es de 100 €, que se le devolverían al decidir abandonar la cooperativa.'"
+    },
+    {
+      "url": "https://nosaenerxia.gal/es/contratar/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "membership_required: 'Para formalizar el contrato, debes ser socia o contar con el aval de una persona socia, si aún no lo eres.'"
     }
   ],
-  "checked_at": "2026-12-16T13:19:00+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 8
 }

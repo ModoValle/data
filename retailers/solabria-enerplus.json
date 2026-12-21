@@ -31,7 +31,11 @@
   },
   "gas": null,
   "service_area": null,
-  "membership_required": null,
+  "membership_required": {
+    "required": true,
+    "fee": 100,
+    "notes": "Contracting requires being a cooperative member (mandatory refundable 100 EUR share capital contribution)."
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [
@@ -47,8 +51,18 @@
       "url": "https://solabria.es/tarifas/",
       "checked_at": "2026-12-16T13:19:00+01:00",
       "note": "segments: households and small businesses."
+    },
+    {
+      "url": "https://solabria.es/preguntas-frecuentes/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "membership_required: 'La aportación obligatoria de 100€ al capital social que se realiza para asociarse en la cooperativa' ('reembolsable según se recoge en los estatutos')."
+    },
+    {
+      "url": "https://plataforma.solabria.es/forms/AltaContrato/P1_DatosSocio?_lang_set=es",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "membership_required: Online contracting form Step 1 ('1. Datos de socio/a') requires 'DNI/NIF del Socio/a*' and 'Número de socio/a*'."
     }
   ],
-  "checked_at": "2026-12-16T13:19:00+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 4
 }

@@ -30,7 +30,9 @@
     "evidence_url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052"
   },
   "gas": null,
-  "service_area": null,
+  "service_area": [
+    "Área Metropolitana de Barcelona"
+  ],
   "membership_required": null,
   "accepting_new_customers": null,
   "conditions": null,
@@ -51,8 +53,13 @@
       "url": "https://www.tersa.cat/es/comercializadora-de-energia-municipal_95052",
       "checked_at": "2026-12-16T13:40:19+01:00",
       "note": "segments: 'Tarifas ciudadanas' and 'Tarifas empresas'."
+    },
+    {
+      "url": "https://www.barcelonaenergia.cat/es/preguntas-frecuentes/",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "service_area: '¿Quién puede contratar con Barcelona Energia? Pueden contratar con nosotros, todos aquellos suministros cuyos titulares, sean personas físicas o jurídicas, no estén acogidos al bono social y estén ubicados en el Área Metropolitana de Barcelona.'"
     }
   ],
-  "checked_at": "2026-12-16T13:40:19+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 9
 }

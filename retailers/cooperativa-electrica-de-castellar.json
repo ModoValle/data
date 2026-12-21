@@ -33,7 +33,11 @@
   "service_area": [
     "Comunidad Valenciana"
   ],
-  "membership_required": null,
+  "membership_required": {
+    "required": false,
+    "fee": null,
+    "notes": "The published bylaws allow operations with non-member third parties up to 50% of cooperative activity."
+  },
   "accepting_new_customers": null,
   "conditions": null,
   "evidence": [
@@ -55,8 +59,13 @@
       "url": "https://coopcastellar.com/tarifas/",
       "checked_at": "2026-12-18T12:10:00+01:00",
       "note": "Tariffs page links 'Tarifas hasta 31-12-2026' (January 2026 sheet) and 'Tarifas a partir del 01-01-2027' (January 2027 sheet)."
+    },
+    {
+      "url": "https://coopcastellar.com/wp-content/uploads/2024/06/ESTATUTOS-ACTUALIZADOS-VERSION-WEB_ultima-modificacion-AGO-2023.pdf",
+      "checked_at": "2026-12-21T16:50:00+01:00",
+      "note": "membership_required and service_area: Bylaws Art. 2: 'La Cooperativa podrá realizar operaciones con terceros no socios, hasta el límite máximo de 50% de la actividad cooperativizada.' Art. 3: 'su ámbito el de la Comunidad Valenciana.'"
     }
   ],
-  "checked_at": "2026-12-18T12:10:00+01:00",
+  "checked_at": "2026-12-21T16:50:00+01:00",
   "requests": 4
 }
