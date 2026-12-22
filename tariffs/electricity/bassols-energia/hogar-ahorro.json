@@ -10,9 +10,9 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.263,
-    "p2": 0.192,
-    "p3": 0.158
+    "p1": 0.252,
+    "p2": 0.181,
+    "p3": 0.148
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -30,9 +30,9 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.263,
-        "p2": 0.192,
-        "p3": 0.158
+        "p1": 0.252,
+        "p2": 0.181,
+        "p3": 0.148
       },
       "power_price": {
         "unit": "eur_kw_day",
@@ -82,7 +82,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:37:57+01:00",
+  "checked_at": "2026-12-22T08:06:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -101,6 +101,15 @@
         "/power_price",
         "/taxes/prices_include_taxes"
       ]
+    },
+    {
+      "url": "https://bassolsenergia.com/es/tarifas-de-luz/",
+      "checked_at": "2026-12-22T08:06:00+01:00",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh"
+      ],
+      "quote": "Hogar ahorro (3 periodos): Energía P1 0,252 / P2 0,181 / P3 0,148 €/kWh sin imp. (0,305 / 0,219 / 0,178 con imp.); Potencia P1 0,122 / P2 0,094 €/kW·día sin imp."
     }
   ]
 }
