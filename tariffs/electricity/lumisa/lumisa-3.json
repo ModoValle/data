@@ -10,15 +10,15 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.304471,
-    "p2": 0.245647,
-    "p3": 0.198588
+    "p1": 0.269271,
+    "p2": 0.222212,
+    "p3": 0.175153
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.11888,
-    "p2": 0.11888
+    "p1": 0.108888,
+    "p2": 0.108888
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.304471,
-        "p2": 0.245647,
-        "p3": 0.198588
+        "p1": 0.269271,
+        "p2": 0.222212,
+        "p3": 0.175153
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.11888,
-        "p2": 0.11888
+        "p1": 0.108888,
+        "p2": 0.108888
       }
     },
     "derived": false,
@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "The card shows two energy prices per period: the base price (0,304471 / 0,245647 / 0,198588 EUR/kWh), stored as the primary price, and the price with the 15% first-year discount (0,2588 / 0,2088 / 0,1688 EUR/kWh), stored in intro_offer.",
+      "text": "The card shows two energy prices per period: the base price (0,269271 / 0,222212 / 0,175153 EUR/kWh), stored as the primary price, and the price with the 15% first-year discount (0,22888 / 0,18888 / 0,14888 EUR/kWh), stored in intro_offer.",
       "source_url": "https://lumisa.es/es/tarifa-fija"
     },
     {
@@ -64,9 +64,9 @@
     "months": 12,
     "discount_percent": 15,
     "energy_price_eur_kwh": {
-      "p1": 0.2588,
-      "p2": 0.2088,
-      "p3": 0.1688
+      "p1": 0.22888,
+      "p2": 0.18888,
+      "p3": 0.14888
     },
     "applies_to": "energy",
     "conditions": "15% discount on the energy term during the first 12 months of the contract; afterwards the public sale price applies. Only for online sign-ups, and the promotional code must be entered in the online sign-up form ('será imprescindible que el cliente introduzca el Código Promocional en el formulario online de contratación'). If consumption is 0 kWh for two consecutive months, the discount is withdrawn and the public sale price applies from the third bill. Combinable only with the Plan Amigo promotion."
@@ -101,7 +101,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T11:36:00+01:00",
+  "checked_at": "2026-12-23T08:08:00+01:00",
   "not_published": [
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
@@ -172,6 +172,17 @@
       "fields": [
         "/lock_in"
       ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifa-fija",
+      "checked_at": "2026-12-23T08:08:00+01:00",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/intro_offer/energy_price_eur_kwh",
+        "/taxes/ex_tax"
+      ],
+      "quote": "Lumisa 3 (Sin impuestos): P1 0,269271 (promo 0,22888), P2 0,222212 (promo 0,18888), P3 0,175153 (promo 0,14888) €/kWh; Potencia 0,108888 €/kW día P1/P2."
     }
   ]
 }

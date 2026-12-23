@@ -10,15 +10,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.235,
+    "p1": 0.20888,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.11888,
-    "p2": 0.11888
+    "p1": 0.108888,
+    "p2": 0.108888
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.235,
+        "p1": 0.20888,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.11888,
-        "p2": 0.11888
+        "p1": 0.108888,
+        "p2": 0.108888
       }
     },
     "derived": false,
@@ -100,7 +100,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T11:36:00+01:00",
+  "checked_at": "2026-12-23T08:08:00+01:00",
   "not_published": [
     "/valid_from",
     "/valid_to"
@@ -176,6 +176,16 @@
       "fields": [
         "/surplus_compensation/virtual_battery/conditions"
       ]
+    },
+    {
+      "url": "https://lumisa.es/es/tarifas-solar-bateria-virtual",
+      "checked_at": "2026-12-23T08:08:00+01:00",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax"
+      ],
+      "quote": "Lumisa Solar (Sin impuestos): Las 24 horas 0,20888 €/kWh; Potencia 0,108888 €/kW día P1/P2; Compensación de excedentes 0,045 €/kWh."
     }
   ]
 }
