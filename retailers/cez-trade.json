@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/retailer.schema.json",
+  "id": "cez-trade",
+  "name": "ČEZ Trade, a.s",
+  "tax_id": "CZ22207660",
+  "website": null,
+  "electricity": null,
+  "gas": {
+    "status": "active",
+    "census_entries": [
+      {
+        "sifco_code": "906",
+        "status": "active",
+        "registered_at": "2027-02-01",
+        "deregistered_at": null,
+        "scope_text": "mayorista",
+        "customer_service_phone": "+420 211 042 530"
+      }
+    ],
+    "census_website": null,
+    "sells_to_households": "no",
+    "unclear_reason": null,
+    "segments": [],
+    "prices_url": null,
+    "prices_format": null,
+    "prices_include_taxes": null,
+    "evidence_url": null
+  },
+  "service_area": null,
+  "membership_required": null,
+  "accepting_new_customers": null,
+  "conditions": null,
+  "evidence": [
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-24T08:08:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 906, 'ČEZ Trade, a.s', NIF CZ22207660, Prague (Czech Republic); Estado blank (active), registered 2027-02-01; Ámbito actuación 'mayorista' (wholesale)."
+    }
+  ],
+  "checked_at": "2026-12-24T08:08:00+01:00",
+  "requests": 0
+}

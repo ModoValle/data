@@ -46,14 +46,7 @@
   "fees": [],
   "flat_fee": null,
   "indexed": null,
-  "price_notes": [
-    {
-      "field": "/power_price",
-      "kind": "other",
-      "text": "The power prices are printed with the unit '€/kWh/día'; they are stored as EUR/kW/day (eur_kw_day), the usual unit of the 2.0TD power term.",
-      "source_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/"
-    }
-  ],
+  "price_notes": [],
   "intro_offer": null,
   "lock_in": {
     "permanence": true,
@@ -122,7 +115,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T12:10:00+01:00",
+  "checked_at": "2026-12-24T08:08:00+01:00",
   "not_published": [
     "/valid_from",
     "/valid_to"
@@ -192,6 +185,15 @@
         "/surplus_compensation/virtual_battery",
         "/extras"
       ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "checked_at": "2026-12-24T08:08:00+01:00",
+      "fields": [
+        "/power_price",
+        "/price_notes"
+      ],
+      "quote": "Power term unit updated on page to €/kW/día; energy and power prices unchanged."
     }
   ]
 }
