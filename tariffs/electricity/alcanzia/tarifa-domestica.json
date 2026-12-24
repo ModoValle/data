@@ -48,15 +48,9 @@
   "indexed": null,
   "price_notes": [
     {
-      "field": "/power_price",
-      "kind": "other",
-      "text": "The power prices are printed with the unit '€/kWh/día'; they are stored as EUR/kW/day (eur_kw_day), the usual unit of the 2.0TD power term.",
-      "source_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/"
-    },
-    {
       "field": "/energy_price_eur_kwh",
       "kind": "range",
-      "text": "'Precio energía hasta 5.000 kWh/año P1, P2 y P3: 0,153817 €/kWh' (stored); 'Precio energía más de 5.000 kWh/año P1, P2 y P3: 0,180417 €/kWh'.",
+      "text": "'Precio energía hasta 5.000 kWh/año P1, P2 y P3: 0,153817 €/kWh' (0,195629 €/kWh with IEE and VAT). The previous >5,000 kWh/year band is no longer published on the page.",
       "source_url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/"
     }
   ],
@@ -123,12 +117,12 @@
     }
   ],
   "bundle": null,
-  "conditions": "Only valid for homes ('*Tarifa sujeta a condición: solo válida para viviendas'). The energy price depends on annual consumption: 0,153817 EUR/kWh up to 5,000 kWh/year (stored) and 0,180417 EUR/kWh above 5,000 kWh/year (0,195629 and 0,229460 EUR/kWh with IEE and VAT). EASY tariffs are mixed tariffs: a fixed energy price plus a variable charge for the regulated adjustment services (REE). The adjustment services are updated if, in the billing cycle, their cost published by REE rises or falls by more than 20% versus the reference value, currently 12 EUR/MWh. The prices do not include the regulated cost of financing the social bonus ('Financiación del Bono Social'), which is added to the bill. Prices may change with regulated charges, tolls and taxes. Contract duration one year, tacitly renewed yearly. Power for contracted power up to 15 kW ('Precio potencia hasta 15kW').",
+  "conditions": "Only valid for homes ('*Tarifa sujeta a condición: solo válida para viviendas') with annual consumption up to 5,000 kWh/year ('Precio energía hasta 5.000 kWh/año'). EASY tariffs are mixed tariffs: a fixed energy price plus a variable charge for the regulated adjustment services (REE). The adjustment services are updated if, in the billing cycle, their cost published by REE rises or falls by more than 20% versus the reference value, currently 12 EUR/MWh. The prices do not include the regulated cost of financing the social bonus ('Financiación del Bono Social'), which is added to the bill. Prices may change with regulated charges, tolls and taxes. Contract duration one year, tacitly renewed yearly. Power for contracted power up to 15 kW ('Precio potencia hasta 15 kW').",
   "unusual": true,
   "unusual_reason": "energy price depends on annual consumption: 0.153817 EUR/kWh up to 5,000 kWh/year and 0.180417 EUR/kWh above 5,000 kWh/year",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T12:10:00+01:00",
+  "checked_at": "2026-12-24T08:08:00+01:00",
   "not_published": [
     "/valid_from",
     "/valid_to"
@@ -192,6 +186,16 @@
         "/surplus_compensation/virtual_battery",
         "/extras"
       ]
+    },
+    {
+      "url": "https://www.alcanzia.es/luz-hogar/tarifa-fija-luz/",
+      "checked_at": "2026-12-24T08:08:00+01:00",
+      "fields": [
+        "/power_price",
+        "/price_notes",
+        "/conditions"
+      ],
+      "quote": "Tarifa Doméstica: Precio potencia hasta 15 kW P1 y P2: 0,088930 €/kW/día; Precio energía hasta 5.000 kWh/año P1, P2 y P3: 0,153817 €/kWh (Con IEE e IVA: 0,195629 €/kWh)."
     }
   ]
 }
