@@ -86,12 +86,12 @@
     }
   ],
   "bundle": null,
-  "conditions": "Offer for new residential natural gas contracts (RL.1, RL.2, RL.3) for individuals, valid until 31 December 2026 and not combinable with other promotions. 12-month contract with automatic annual renewal, no lock-in or exit penalty, no mandatory add-ons, online billing.",
+  "conditions": "Offer for new residential natural gas contracts (RL.1, RL.2, RL.3) for individuals, valid until 31 January 2027 and not combinable with other promotions. 12-month contract with automatic annual renewal, no lock-in or exit penalty, no mandatory add-ons, online billing.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
-  "valid_to": "2026-12-31",
-  "checked_at": "2026-12-18T18:20:00+01:00",
+  "valid_to": "2027-01-31",
+  "checked_at": "2026-12-25T08:15:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
@@ -122,6 +122,15 @@
         "/valid_to",
         "/conditions"
       ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/gas/tarifa_por_uso_gas",
+      "checked_at": "2026-12-25T08:15:00+01:00",
+      "fields": [
+        "/valid_to",
+        "/conditions"
+      ],
+      "quote": "Oferta vigente hasta el 31/01/2027 y no acumulable a otras promociones."
     }
   ]
 }

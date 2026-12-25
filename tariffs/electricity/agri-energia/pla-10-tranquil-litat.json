@@ -73,12 +73,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Preus vàlids fins al 4 de gener de 2027. | For contracted power 0 to 15 kW. The 'Tarifa Digital' and 'Tarifa Dual' pages show the same electricity prices.",
+  "conditions": "Preus vàlids fins al 12 de gener de 2027. | For contracted power 0 to 15 kW. The 'Tarifa Digital' and 'Tarifa Dual' pages show the same electricity prices.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
-  "valid_to": "2027-01-04",
-  "checked_at": "2026-12-16T15:38:09+01:00",
+  "valid_to": "2027-01-12",
+  "checked_at": "2026-12-25T08:15:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -105,6 +105,15 @@
       "fields": [
         "/lock_in/permanence"
       ]
+    },
+    {
+      "url": "https://agrienergia.com/tarifa-domestic-10/",
+      "checked_at": "2026-12-25T08:15:00+01:00",
+      "fields": [
+        "/valid_to",
+        "/conditions"
+      ],
+      "quote": "Preus vàlids fins al 12 de gener de 2027."
     }
   ]
 }
