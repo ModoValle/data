@@ -31,7 +31,7 @@
     "tax_territory": "peninsula_balearics",
     "derived": false,
     "rates_version": null,
-    "note": "Stored numbers are published before hydrocarbon tax and VAT ('Preus amb costos regulats del sistema inclosos'; prices with IEH and VAT listed separately: fixed term 9,5227 EUR/month, variable term 0,135145 EUR/kWh). 'Preus vàlids fins al 4 de gener de 2027'."
+    "note": "Stored numbers are published before hydrocarbon tax and VAT ('Preus amb costos regulats del sistema inclosos'; prices with IEH and VAT listed separately: fixed term 9,5227 EUR/month, variable term 0,135145 EUR/kWh). 'Preus vàlids fins al 12 de gener de 2027'."
   },
   "fees": [],
   "indexed": null,
@@ -52,12 +52,18 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'L'opció per a llars i negocis amb calefacció de gas. (RL.2)'. Fixed-price household natural gas plan for the RL.2 access toll. Prices valid until 4 January 2027 ('Preus vàlids fins al 4 de gener de 2027').",
+  "conditions": "'L'opció per a llars i negocis amb calefacció de gas. (RL.2)'. Fixed-price household natural gas plan for the RL.2 access toll. Prices valid until 12 January 2027 ('Preus vàlids fins al 12 de gener de 2027').",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
-  "valid_to": "2027-01-04",
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "valid_to": "2027-01-12",
+  "checked_at": "2026-12-25T08:15:00+01:00",
+  "not_published": [
+    "/effective_from",
+    "/effective_until",
+    "/fees",
+    "/valid_from"
+  ],
   "evidence": [
     {
       "url": "https://agrienergia.com/gas/",
@@ -69,12 +75,15 @@
         "/taxes/prices_include_taxes",
         "/valid_to"
       ]
+    },
+    {
+      "url": "https://agrienergia.com/gas/",
+      "checked_at": "2026-12-25T08:15:00+01:00",
+      "fields": [
+        "/valid_to",
+        "/conditions"
+      ],
+      "quote": "Preus vàlids fins al 12 de gener de 2027."
     }
-  ],
-  "not_published": [
-    "/effective_from",
-    "/effective_until",
-    "/fees",
-    "/valid_from"
   ]
 }
