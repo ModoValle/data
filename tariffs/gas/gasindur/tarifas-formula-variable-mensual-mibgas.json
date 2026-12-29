@@ -7,8 +7,8 @@
   "segment": "households",
   "status": "active",
   "pricing_type": "indexed",
-  "effective_from": "2026-12-21",
-  "effective_until": "2026-12-27",
+  "effective_from": "2026-12-28",
+  "effective_until": "2027-01-03",
   "tolls": {
     "rl1": {
       "fixed_term": 7.86,
@@ -53,14 +53,14 @@
   "indexed": {
     "index": "MIBGAS",
     "margin_eur_kwh": null,
-    "formula_text": "Facturación mensual energía = Tpf + (Tpv + Tgv) x Consumo mensual (KWh/mes), where Tgv = Precio MIBGAS-ES mes de facturación + A. Published ex-tax parameters for Week 52 (2026-12-21 to 2026-12-27): RL.1 Tpv 0.021829, A 0.033172, reference Tgv 0.115562 EUR/kWh; RL.2 Tpv 0.019614, A 0.025101, reference Tgv 0.107491 EUR/kWh; RL.3 Tpv 0.016127, A 0.023303, reference Tgv 0.105693 EUR/kWh."
+    "formula_text": "Facturación mensual energía = Tpf + (Tpv + Tgv) x Consumo mensual (KWh/mes), where Tgv = Precio MIBGAS-ES mes de facturación + A. Published ex-tax parameters for Week 53 (2026-12-28 to 2027-01-03): RL.1 Tpv 0.021829, A 0.033486, reference Tgv 0.110656 EUR/kWh; RL.2 Tpv 0.019614, A 0.025297, reference Tgv 0.102467 EUR/kWh; RL.3 Tpv 0.016127, A 0.023484, reference Tgv 0.100654 EUR/kWh."
   },
   "flat_fee": null,
   "price_notes": [
     {
       "field": "/tolls",
       "kind": "formula",
-      "text": "Variable billing splits into toll/other costs (Tpv: RL.1 0.021829, RL.2 0.019614, RL.3 0.016127 EUR/kWh) plus weekly-revised MIBGAS-ES gas price including coefficient A (reference Tgv for Week 52 based on MIBGAS-ES 2026-11-21 to 2026-12-20: RL.1 0.115562 with A 0.033172; RL.2 0.107491 with A 0.025101; RL.3 0.105693 with A 0.023303 EUR/kWh).",
+      "text": "Variable billing splits into toll/other costs (Tpv: RL.1 0.021829, RL.2 0.019614, RL.3 0.016127 EUR/kWh) plus weekly-revised MIBGAS-ES gas price including coefficient A (reference Tgv for Week 53 based on MIBGAS-ES 2026-11-28 to 2026-12-27: RL.1 0.110656 with A 0.033486; RL.2 0.102467 with A 0.025297; RL.3 0.100654 with A 0.023484 EUR/kWh).",
       "source_url": "https://www.gasindur.com/es/gasnatural.html"
     }
   ],
@@ -81,7 +81,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-21T12:30:00+01:00",
+  "checked_at": "2026-12-29T08:07:00+01:00",
   "evidence": [
     {
       "url": "https://www.gasindur.com/es/gasnatural.html",
@@ -107,6 +107,17 @@
         "/indexed/formula_text",
         "/lock_in/permanence",
         "/lock_in/exit_penalty"
+      ]
+    },
+    {
+      "url": "https://www.gasindur.com/es/gasnatural.html",
+      "checked_at": "2026-12-29T08:07:00+01:00",
+      "quote": "Tarifas fórmula variable mensual Mibgas. PRECIOS DE SEMANA nº53 (Del 28 de DICIEMBRE al 3 de ENERO de 2.027). Impuestos no incluidos. RL.1 Término fijo de peaje 7,86 €/mes, Tpv 0,021829 €/kWh, Tgv 0,110656 €/kWh, A 0,033486; RL.2 Término fijo 12,05 €/mes, Tpv 0,019614 €/kWh, Tgv 0,102467 €/kWh, A 0,025297; RL.3 Término fijo 19,05 €/mes, Tpv 0,016127 €/kWh, Tgv 0,100654 €/kWh, A 0,023484. [...] El Precio Variable del gas (Tgv) es revisable semanalmente y está calculado en base a los precios MIBGAS-ES desde el día 28 de NOVIEMBRE al 27 de DICIEMBRE 2026, e incluye el término A reflejado en la tabla (no hay que sumarlo).",
+      "fields": [
+        "/effective_from",
+        "/effective_until",
+        "/indexed/formula_text",
+        "/price_notes"
       ]
     }
   ],
