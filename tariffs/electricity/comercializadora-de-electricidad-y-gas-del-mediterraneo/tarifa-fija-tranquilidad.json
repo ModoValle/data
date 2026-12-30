@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.15195,
-    "p2": 0.03582
+    "p1": 0.156193,
+    "p2": 0.052078
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.15195,
-        "p2": 0.03582
+        "p1": 0.156193,
+        "p2": 0.052078
       }
     },
     "derived": false,
@@ -102,12 +102,12 @@
     }
   ],
   "bundle": null,
-  "conditions": "'Precio constante durante 1 año.' | For supplies under 15 kW. Taxes: terms page says 'Todas las tarifas se verán incrementadas con el importe correspondiente a los impuestos vigentes'. 'Sin permanencia'. Conflicts: the same page headline says 'Precio fijo durante 5 años' while the tariff card says 'Precio constante durante 1 año.'; https://www.energiasdelmediterraneo.es/hogares/ shows this tariff with power Punta 0,156193 and Valle 0,052078 EUR/kW-día. Home page https://www.energiasdelmediterraneo.es/ also says 'Precio fijo o indexado (tú eliges)', but no indexed household tariff is published on the pages.",
-  "unusual": true,
-  "unusual_reason": "conflicting figures on the same site",
+  "conditions": "'Precio constante durante 1 año.' | For supplies under 15 kW. Taxes: terms page says 'Todas las tarifas se verán incrementadas con el importe correspondiente a los impuestos vigentes'. 'Sin permanencia'. The electricity page now shows the same power prices as https://www.energiasdelmediterraneo.es/hogares/: Punta 0,156193 and Valle 0,052078 EUR/kW-día. Home page https://www.energiasdelmediterraneo.es/ also says 'Precio fijo o indexado (tú eliges)', but no indexed household tariff is published on the pages.",
+  "unusual": false,
+  "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:45:34+01:00",
+  "checked_at": "2026-12-30T08:05:00+01:00",
   "not_published": [
     "/fees",
     "/surplus_compensation/offered",
@@ -142,6 +142,16 @@
       "fields": [
         "/extras"
       ]
+    },
+    {
+      "url": "https://www.energiasdelmediterraneo.es/hogares/electricidad/",
+      "checked_at": "2026-12-30T08:05:00+01:00",
+      "fields": [
+        "/power_price",
+        "/taxes/ex_tax/power_price",
+        "/conditions"
+      ],
+      "quote": "Tarifa Fija Tranquilidad. Potencia Punta: 0,156193 €/kW-día Valle: 0,052078 €/kW-día. Mismo precio las 24 horas del día. Precio constante durante 1 año. Energia 0,128 €/kWh"
     }
   ]
 }

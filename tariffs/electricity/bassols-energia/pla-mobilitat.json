@@ -12,7 +12,7 @@
   "energy_price_eur_kwh": {
     "p1": 0.25,
     "p2": 0.179,
-    "p3": 0.146
+    "p3": 0.145
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -32,7 +32,7 @@
       "energy_price_eur_kwh": {
         "p1": 0.25,
         "p2": 0.179,
-        "p3": 0.146
+        "p3": 0.145
       },
       "power_price": {
         "unit": "eur_kw_day",
@@ -100,7 +100,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-29T08:07:00+01:00",
+  "checked_at": "2026-12-30T08:05:00+01:00",
   "not_published": [
     "/fees",
     "/surplus_compensation/virtual_battery/offered",
@@ -135,6 +135,15 @@
         "/taxes/ex_tax/energy_price_eur_kwh"
       ],
       "quote": "Pla mobilitat: Energia P1 0,250 / P2 0,179 / P3 0,146 €/kWh sense imp. (0,303 / 0,217 / 0,176 amb imp.); Potència P1 0,126 / P2 0,066 €/kW·dia; Excedents 0,064 €/kWh."
+    },
+    {
+      "url": "https://bassolsenergia.com/tarifes/vehicle-electric/",
+      "checked_at": "2026-12-30T08:05:00+01:00",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh"
+      ],
+      "quote": "Pla mobilitat: Energia P1 0,250 / P2 0,179 / P3 0,145 €/kWh sense imp. (0,302 / 0,217 / 0,176 amb imp.); Potència P1 0,126 / P2 0,066 €/kW·dia; Excedents 0,064 €/kWh."
     }
   ]
 }
