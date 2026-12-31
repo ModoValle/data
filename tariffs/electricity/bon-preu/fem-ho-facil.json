@@ -10,15 +10,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.149937,
+    "p1": 0.148048,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.093151,
-    "p2": 0.093151
+    "p1": 0.091904,
+    "p2": 0.093084
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.149937,
+        "p1": 0.148048,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.093151,
-        "p2": 0.093151
+        "p1": 0.091904,
+        "p2": 0.093084
       }
     },
     "derived": false,
@@ -85,7 +85,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:12:38+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/virtual_battery/offered",
@@ -102,6 +102,17 @@
         "/power_price",
         "/taxes/prices_include_taxes"
       ]
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax/power_price"
+      ],
+      "quote": "Fem-ho Fàcil! Preu d'energia sense impostos* Preu 24 h: 0,148048 €/kWh. Preu potència sense impostos Punta (P1): 0,091904 €/kW/dia Plana (P2): 0,093084 €/kW/dia"
     }
   ]
 }

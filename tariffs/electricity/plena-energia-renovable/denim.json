@@ -79,10 +79,10 @@
   "bundle": null,
   "conditions": "'Tarifas para tu Hogar', 'Energía consumida (24h)'. '* Impuestos NO incluidos. Ver precios con impuestos'. 'Batería virtual gratuita y excedentes.' Home page card 'ENERGÍA DENIM' labelled 'Con impuestos': 0,129 EUR/kWh, power 0,0821 EUR/kW/day, 'Tarifa exclusiva para 2.0TD'. Household gas offered ('Tarifas de Gas').",
   "unusual": true,
-  "unusual_reason": "Doubtful data: the home page shows DENIM with different power prices (0,0821 EUR/kW/day) and energy 0,129 EUR/kWh labelled with taxes.",
+  "unusual_reason": "Doubtful data: the home page shows DENIM with different power prices (0,0821 EUR/kW/day) and energy 0,129 EUR/kWh labelled with taxes.; Doubtful data: on 2026-12-31 the household tariffs page no longer shows the fixed DENIM prices and instead presents an indexed tariff 'Denim Flex' with energy 'A precio de coste' and no published amount; it is not stated whether DENIM is withdrawn.",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:59:00+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -113,6 +113,14 @@
       "fields": [
         "/taxes/prices_include_taxes"
       ]
+    },
+    {
+      "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/unusual"
+      ],
+      "quote": "Tarifa indexada Denim Flex. Energía A precio de coste. Nuestro equipo Un pequeño coste. Pagas la energía a lo que cuesta en el mercado. Más un pequeño coste por el trabajo de nuestro equipo."
     }
   ]
 }

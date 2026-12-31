@@ -10,15 +10,15 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.344871,
-    "p2": 0.258543,
-    "p3": 0.213641
+    "p1": 0.339824,
+    "p2": 0.256835,
+    "p3": 0.213561
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_year",
-    "p1": 29.704413,
-    "p2": 2.725423
+    "p1": 29.24942,
+    "p2": 2.701063
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.344871,
-        "p2": 0.258543,
-        "p3": 0.213641
+        "p1": 0.339824,
+        "p2": 0.256835,
+        "p3": 0.213561
       },
       "power_price": {
         "unit": "eur_kw_year",
-        "p1": 29.704413,
-        "p2": 2.725423
+        "p1": 29.24942,
+        "p2": 2.701063
       }
     },
     "derived": false,
@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "Published breakdown per period: free price + tolls + charges (e.g. P1 0.247318 + 0.033261 + 0.064292).",
+      "text": "Published breakdown per period: free price + tolls + charges (e.g. P1 0.247282 + 0.030961 + 0.061581).",
       "source_url": "https://www.goiener.com/es/tarifas/fijas/2-0td/"
     }
   ],
@@ -106,13 +106,12 @@
   "unusual": false,
   "unusual_reason": null,
   "valid_from": "2026-10-01",
-  "valid_to": null,
-  "checked_at": "2026-12-16T15:11:48+01:00",
+  "valid_to": "2027-03-31",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/cap",
-    "/surplus_compensation/virtual_battery/offered",
-    "/valid_to"
+    "/surplus_compensation/virtual_battery/offered"
   ],
   "evidence": [
     {
@@ -124,6 +123,18 @@
         "/power_price",
         "/taxes/prices_include_taxes"
       ]
+    },
+    {
+      "url": "https://www.goiener.com/es/tarifas/fijas/2-0td/",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax/power_price",
+        "/valid_to"
+      ],
+      "quote": "Potencia €/kW-año P1 29,249420 P2 2,701063. Energía €/kWh P1 0,339824 P2 0,256835 P3 0,213561. Válido desde: 01/10/2026. Válido hasta: 31/03/2027. estos precios no incluyen los costes de financiación del bono social, el alquiler del equipo de medida o los impuestos asociados al suministro eléctrico como son el Impuesto Especial de Electricidad y el IVA."
     }
   ]
 }

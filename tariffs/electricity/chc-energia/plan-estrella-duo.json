@@ -50,7 +50,7 @@
     {
       "field": "/intro_offer",
       "kind": "other",
-      "text": "New-customer promotion, not reflected in the stored prices: a total discount of 50 EUR applied as 10 EUR on each of 5 consecutive bills, for new customers who sign up online or by phone with e-billing.",
+      "text": "New-customer promotion, not reflected in the stored prices: 'Descuento 15€ en la 1ª factura', for new customers who sign up online or by phone with e-billing. Any unused remainder is not carried over to the next bill.",
       "source_url": "https://chcenergia.es/luz/plan-estrella-duo"
     }
   ],
@@ -63,7 +63,7 @@
       "p3": null
     },
     "applies_to": "whole_bill",
-    "conditions": "Total discount of 50 EUR, applied over 5 consecutive bills as a 10 EUR discount on the total amount of each bill. For new customers who sign up through the online and phone channels, with e-billing ('Para nuevos clientes que contraten a través de los canales online y telefónico, con facturación electrónica')."
+    "conditions": "Discount of 15 EUR on the first bill of the first month; if the bill is lower than this amount, the difference is not carried over to the next bill ('Si la factura no llega a esta cuantía, la diferencia no se guarda para la siguiente.'). For new customers who sign up through the online and phone channels, with e-billing ('Para nuevos clientes que contraten a través de los canales online y telefónico, con facturación electrónica')."
   },
   "lock_in": {
     "permanence": false,
@@ -97,12 +97,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Fixed-price tariff with the same energy price 24 hours a day ('Mismo precio de energía las 24 horas'), for homes or small businesses ('Viviendas o pequeños negocios') with contracted power from 0 to 15 kW. Surplus compensation 0.04 EUR/kWh. New-customer promotion of 50 EUR over 5 bills (see intro_offer). No lock-in ('ninguna de las tarifas de CHC Energía tiene permanencia'). The general conditions of the electricity contract (V2.4/2026) set a contract duration of at most one year, renewed automatically for periods of the same length, and a price revision by the CPI after twelve months from the contract start. Prices are shown without taxes by default; each tariff page has a switch 'Mostrar precios con IVA incluido', off by default, which shows the prices with the electricity tax (5.11%) and VAT (21%). Prices do not include the bono social financing cost (9,011295 €/CUPS) or the FNEE contribution (0,002871 €/kWh), which are billed separately.",
+  "conditions": "Fixed-price tariff with the same energy price 24 hours a day ('Mismo precio de energía las 24 horas'), for homes or small businesses ('Viviendas o pequeños negocios') with contracted power from 0 to 15 kW. Surplus compensation 0.04 EUR/kWh. New-customer promotion of 15 EUR on the first bill (see intro_offer). No lock-in ('ninguna de las tarifas de CHC Energía tiene permanencia'). The general conditions of the electricity contract (V2.4/2026) set a contract duration of at most one year, renewed automatically for periods of the same length, and a price revision by the CPI after twelve months from the contract start. Prices are shown without taxes by default; each tariff page has a switch 'Mostrar precios con IVA incluido', off by default, which shows the prices with the electricity tax (5.11%) and VAT (21%). Prices do not include the bono social financing cost (9,011295 €/CUPS) or the FNEE contribution (0,002871 €/kWh), which are billed separately.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T11:50:00+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "not_published": [
     "/intro_offer/months",
     "/surplus_compensation/cap",
@@ -209,6 +209,14 @@
       "fields": [
         "/conditions"
       ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-estrella-duo",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/intro_offer"
+      ],
+      "quote": "Descuento 15€ en la 1ª factura. Se descuentan 15€ en la primera factura del primer mes. Si la factura no llega a esta cuantía, la diferencia no se guarda para la siguiente. Además, esta solución de energía incluye un descuento de 15€ en primera factura*. Para nuevos clientes que contraten a través de los canales online y telefónico, con facturación electrónica."
     }
   ]
 }
