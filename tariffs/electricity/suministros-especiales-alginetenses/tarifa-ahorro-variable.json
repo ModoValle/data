@@ -87,12 +87,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Site electricadealginet.com is the website of both 'Comercializadora Suministros Especiales Alginetenses, S.L' and 'Suministros Especiales Alginetenses S.Coop V.'; the same tariffs are listed for both. 'Sin permanencia'. 'DURACIÓN DEL CONTRATO 365 días'. Tax basis from the general conditions: contract prices do not include taxes (IVA, electricity tax).",
+  "conditions": "Site electricadealginet.com is the website of both 'Comercializadora Suministros Especiales Alginetenses, S.L' and 'Suministros Especiales Alginetenses S.Coop V.'; the same tariffs are listed for both. 'Sin permanencia'. 'DURACIÓN DEL CONTRATO 365 días'. Tax basis from the general conditions: contract prices do not include taxes (IVA, electricity tax). These prices are listed under 'Tarifas 2026', kept as valid until 2026-12-31; the 2027 prices are in 'tarifa-ahorro-variable-2027' from 2027-01-01.",
   "unusual": true,
   "unusual_reason": "doubtful data: the variable tariff shows exactly the same energy and power prices as the fixed 3-period tariff",
   "valid_from": null,
-  "valid_to": null,
-  "checked_at": "2026-12-16T15:59:00+01:00",
+  "valid_to": "2026-12-31",
+  "checked_at": "2026-12-31T08:14:32+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -100,8 +100,7 @@
     "/surplus_compensation/availability",
     "/surplus_compensation/cap",
     "/surplus_compensation/virtual_battery/offered",
-    "/valid_from",
-    "/valid_to"
+    "/valid_from"
   ],
   "evidence": [
     {
@@ -120,6 +119,15 @@
       "quote": null,
       "fields": [
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Tarifas 2027 para suministros con potencia contratada inferior o igual a 15W ... Tarifas 2026 ... Los precios de la tarifa ESTABLE 24h SON VÁLIDOS hasta el 31 de diciembre de 2026. ... Los precios de la tarifa ESTABLE 3 PERIODOS SON VÁLIDOS hasta el 31 de diciembre de 2026.",
+      "fields": [
+        "/valid_to",
+        "/conditions"
       ]
     }
   ]

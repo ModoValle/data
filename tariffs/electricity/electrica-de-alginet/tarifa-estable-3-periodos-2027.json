@@ -1,0 +1,132 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "electrica-de-alginet",
+  "tariff_id": "tarifa-estable-3-periodos-2027",
+  "name": "TARIFA ESTABLE 3 PERÍODOS",
+  "url": "https://www.electricadealginet.com/tarifas-20td/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "time_of_use",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": 0.238731,
+    "p2": 0.162173,
+    "p3": 0.129794
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.10193,
+    "p2": 0.030755
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": 0.238731,
+        "p2": 0.162173,
+        "p3": 0.129794
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.10193,
+        "p2": 0.030755
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": null,
+  "price_notes": [],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.068795,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Tarifas 2027. Los precios de la tarifa ESTABLE 3 PERIODOS SON VÁLIDOS hasta el 30 de junio de 2027. | Succeeds 'tarifa-estable-3-periodos' for this price period. Start date: the day after the 2026 prices end on 31 December 2026. | Site electricadealginet.com is the website of both 'Comercializadora Suministros Especiales Alginetenses, S.L' and 'Suministros Especiales Alginetenses S.Coop V.'; the same tariffs are listed for both. 'Sin permanencia'. 'DURACIÓN DEL CONTRATO 365 días'. Tax basis from the general conditions: contract prices do not include taxes (IVA, electricity tax).",
+  "unusual": false,
+  "unusual_reason": null,
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-06-30",
+  "checked_at": "2026-12-31T08:14:32+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Tarifas 2027 ... TARIFA ESTABLE 3 PERÍODOS ... P3 VALLE 0,129794 €/kWh ... P2 LLANO 0,162173 €/kWh ... P1 PUNTA 0,238731 €/kWh ... P3 VALLE 0,030755 €/kW día ... P1 PUNTA 0,101930 €/kW día ... EXCEDENTES AUTOCONSUMO 0,068795 €/kWh ... * Los precios de la tarifa ESTABLE 3 PERIODOS SON VÁLIDOS hasta el 30 de junio de 2027.",
+      "fields": [
+        "/name",
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax/energy_price_eur_kwh",
+        "/taxes/ex_tax/power_price",
+        "/surplus_compensation/price",
+        "/valid_to"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Tarifas 2027 para suministros con potencia contratada inferior o igual a 15W ... Tarifas 2026 ... Los precios de la tarifa ESTABLE 24h SON VÁLIDOS hasta el 31 de diciembre de 2026. ... Los precios de la tarifa ESTABLE 3 PERIODOS SON VÁLIDOS hasta el 31 de diciembre de 2026.",
+      "fields": [
+        "/valid_from"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "DURACIÓN DEL CONTRATO 365 días ... Sin permanencia",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/condiciones-generales/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Estos precios no incluyen los impuestos y tributos vigentes en cada momento (IVA, Impuesto Especial sobre la electricidad, etc. )",
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}
