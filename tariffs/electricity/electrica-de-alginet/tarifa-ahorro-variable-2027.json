@@ -1,0 +1,146 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ModoValle/data/main/schemas/electricity-tariff.schema.json",
+  "retailer_id": "electrica-de-alginet",
+  "tariff_id": "tarifa-ahorro-variable-2027",
+  "name": "TARIFA AHORRO VARIABLE",
+  "url": "https://www.electricadealginet.com/tarifas-20td/",
+  "segment": "households",
+  "access_tariff": "2.0TD",
+  "status": "active",
+  "pricing_type": "indexed",
+  "energy_periods": "p1p2p3",
+  "energy_price_eur_kwh": {
+    "p1": null,
+    "p2": null,
+    "p3": null
+  },
+  "energy_price_unit": "eur_kwh",
+  "power_price": {
+    "unit": "eur_kw_day",
+    "p1": 0.10193,
+    "p2": 0.030755
+  },
+  "power_pass_through": null,
+  "taxes": {
+    "prices_include_taxes": false,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": null,
+    "electricity_tax_rate_percent": null,
+    "tax_territory": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.10193,
+        "p2": 0.030755
+      }
+    },
+    "derived": false,
+    "rates_version": null
+  },
+  "fees": [],
+  "flat_fee": null,
+  "indexed": {
+    "index": "OMIE",
+    "margin_eur_kwh": null,
+    "formula_text": "'Los precios de la tarifa AHORRO VARIABLE cambiarán en función del resultado del precio medio mensual del mercado mayorista eléctrico (OMIE).' The page shows P1 PUNTA 0,238731, P2 LLANO 0,162173, P3 VALLE 0,129794 €/kWh, the same figures as TARIFA ESTABLE 3 PERÍODOS; no reference month is stated."
+  },
+  "price_notes": [
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "formula",
+      "text": "'Los precios de la tarifa AHORRO VARIABLE cambiarán en función del resultado del precio medio mensual del mercado mayorista eléctrico (OMIE).' The page shows P1 PUNTA 0,238731, P2 LLANO 0,162173, P3 VALLE 0,129794 €/kWh, the same figures as TARIFA ESTABLE 3 PERÍODOS; no reference month is stated.",
+      "source_url": "https://www.electricadealginet.com/tarifas-20td/"
+    }
+  ],
+  "intro_offer": null,
+  "lock_in": {
+    "permanence": false,
+    "duration_months": null,
+    "exit_penalty": null
+  },
+  "surplus_compensation": {
+    "offered": true,
+    "type": "fixed",
+    "price": {
+      "value": 0.068795,
+      "includes_taxes": false
+    },
+    "cap": null,
+    "cap_text": null,
+    "availability": null,
+    "virtual_battery": {
+      "offered": null,
+      "name": null,
+      "cost": null,
+      "expiry": null,
+      "conditions": null,
+      "availability": null
+    },
+    "conditions": null,
+    "evidence_url": null
+  },
+  "extras": [],
+  "bundle": null,
+  "conditions": "Tarifas 2027. The page does not state an end date for this tariff. | Succeeds 'tarifa-ahorro-variable' for this price period. Start date: the day after the 2026 prices end on 31 December 2026. | Site electricadealginet.com is the website of both 'Comercializadora Suministros Especiales Alginetenses, S.L' and 'Suministros Especiales Alginetenses S.Coop V.'; the same tariffs are listed for both. 'Sin permanencia'. 'DURACIÓN DEL CONTRATO 365 días'. Tax basis from the general conditions: contract prices do not include taxes (IVA, electricity tax).",
+  "unusual": true,
+  "unusual_reason": "doubtful data: the variable tariff shows exactly the same energy and power prices as the fixed 3-period tariff",
+  "valid_from": "2027-01-01",
+  "valid_to": null,
+  "checked_at": "2026-12-31T08:14:32+01:00",
+  "not_published": [
+    "/extras",
+    "/fees",
+    "/indexed/margin_eur_kwh",
+    "/surplus_compensation/availability",
+    "/surplus_compensation/cap",
+    "/surplus_compensation/virtual_battery/offered",
+    "/valid_to"
+  ],
+  "evidence": [
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Tarifas 2027 ... TARIFA AHORRO VARIABLE ... P3 VALLE 0,129794 €/kWh ... P2 LLANO 0,162173 €/kWh ... P1 PUNTA 0,238731 €/kWh ... P3 VALLE 0,030755 €/kW día ... P1 PUNTA 0,101930 €/kW día ... EXCEDENTES AUTOCONSUMO 0,068795 €/kWh ... * Los precios de la tarifa AHORRO VARIABLE cambiarán en función del resultado del precio medio mensual del mercado mayorista eléctrico (OMIE).",
+      "fields": [
+        "/name",
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax/energy_price_eur_kwh",
+        "/taxes/ex_tax/power_price",
+        "/surplus_compensation/price",
+        "/indexed/formula_text",
+        "/price_notes"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Tarifas 2026 ... Los precios de la tarifa ESTABLE 24h SON VÁLIDOS hasta el 31 de diciembre de 2026. Tarifas 2027 para suministros con potencia contratada inferior o igual a 15W",
+      "fields": [
+        "/valid_from"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/tarifas-20td/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Sin permanencia. DURACIÓN DEL CONTRATO 365 días",
+      "fields": [
+        "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.electricadealginet.com/condiciones-generales/",
+      "checked_at": "2026-12-31T08:14:32+01:00",
+      "quote": "Estos precios no incluyen los impuestos y tributos vigentes en cada momento (IVA, Impuesto Especial sobre la electricidad, etc. )",
+      "fields": [
+        "/taxes/prices_include_taxes"
+      ]
+    }
+  ]
+}
