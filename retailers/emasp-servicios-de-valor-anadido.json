@@ -6,21 +6,21 @@
   "website": null,
   "electricity": null,
   "gas": {
-    "status": "active",
+    "status": "deregistered",
     "census_entries": [
       {
         "sifco_code": "620",
-        "status": "active",
+        "status": "deregistered",
         "registered_at": "2017-07-06",
-        "deregistered_at": null,
+        "deregistered_at": "2026-12-31",
         "scope_text": null,
         "customer_service_phone": null
       }
     ],
     "census_website": null,
-    "sells_to_households": "unclear",
-    "unclear_reason": "not_stated",
-    "segments": [],
+    "sells_to_households": null,
+    "unclear_reason": null,
+    "segments": null,
     "prices_url": null,
     "prices_format": null,
     "prices_include_taxes": null,
@@ -35,8 +35,13 @@
       "url": "https://sede.cnmc.gob.es/listado/censo/4",
       "checked_at": "2026-12-18T16:54:00+01:00",
       "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 620, 'EMASP Servicios de Valor Añadido, S.L', NIF B71308910; Estado blank (active)."
+    },
+    {
+      "url": "https://sede.cnmc.gob.es/listado/censo/4",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "note": "CNMC gas retailer census ('Listado de Comercializadoras de gas'): SIFCO 620, 'EMASP Servicios de Valor Añadido, S.L', NIF B71308910; Estado 'Baja', delisted on 31/12/2026."
     }
   ],
-  "checked_at": "2026-12-18T16:54:00+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "requests": 0
 }

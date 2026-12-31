@@ -50,11 +50,11 @@
   "extras": [],
   "bundle": null,
   "conditions": "Household gas at purchase cost ('¡Te damos el gas al mismo precio que lo compramos! [...] al mismo precio que lo compramos nosotros en el mercado'). Prices valid for RL-01. No lock-in ('Sin permanencia').",
-  "unusual": false,
-  "unusual_reason": null,
+  "unusual": true,
+  "unusual_reason": "Doubtful data: on 2026-12-31 the household tariffs page describes household gas at purchase cost plus a small fee, without amounts, and no longer shows the previously published gas prices; the stored prices are kept.",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "evidence": [
     {
       "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
@@ -67,6 +67,14 @@
         "/taxes/prices_include_taxes",
         "/lock_in/permanence"
       ]
+    },
+    {
+      "url": "https://www.plena-energia.com/tarifas-para-tu-hogar",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/unusual"
+      ],
+      "quote": "Te damos el gas al precio que lo compramos, más un pequeño coste por el trabajo de nuestro equipo. Precio de coste. Gas A precio de coste. Nuestro equipo Un pequeño coste."
     }
   ],
   "not_published": [

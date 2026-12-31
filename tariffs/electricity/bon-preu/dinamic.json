@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.075904,
-    "p2": 0.001988
+    "p1": 0.074656,
+    "p2": 0.001921
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.075904,
-        "p2": 0.001988
+        "p1": 0.074656,
+        "p2": 0.001921
       }
     },
     "derived": false,
@@ -99,7 +99,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:12:38+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/cap",
@@ -117,6 +117,15 @@
         "/power_price",
         "/taxes/prices_include_taxes"
       ]
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/power_price",
+        "/taxes/ex_tax/power_price"
+      ],
+      "quote": "Dinàmic. Preu potència sense impostos Punta (P1): 0,074656 €/kW/dia Plana (P2): 0,001921 €/kW/dia. Al preu de cost només s'hi afegirà el cost de gestió de BonpreuEsclat Energia de 0,009 €/kWh."
     }
   ]
 }

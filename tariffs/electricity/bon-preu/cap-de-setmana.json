@@ -52,6 +52,12 @@
       "kind": "other",
       "text": "'No inclou SSAA (Servei d'Ajust establert per Red Eléctrica): 0,0222 €/kWh (valor orientatiu de novembre)'.",
       "source_url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu"
+    },
+    {
+      "field": "/energy_price_eur_kwh",
+      "kind": "other",
+      "text": "On 2026-12-31 the desktop layout shows Cap de Setmana with energy P1 0,280802 / P2 0,186278 / P3 0,137754 €/kWh and power P1 0,091904 / P2 0,093084 €/kW/dia, while the mobile layout shows energy P1 0,285813 / P2 0,188032 / P3 0,137896 €/kWh and power P1 0,093151 / P2 0,093151 €/kW/dia, both 'sense impostos'. Stored prices are unchanged while the two blocks differ.",
+      "source_url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu"
     }
   ],
   "intro_offer": null,
@@ -92,10 +98,10 @@
   "bundle": null,
   "conditions": "'El Pla Fem-ho Fàcil, el Pla Nit i Dia i el Pla Cap de Setmana no són contractables amb autoconsum ni amb la compensació d'excedents.'",
   "unusual": true,
-  "unusual_reason": "one free day of energy per week",
+  "unusual_reason": "one free day of energy per week; Doubtful data: on 2026-12-31 the same page shows two different price blocks for this plan, one in the desktop layout and one in the mobile layout, both labelled 'sense impostos'; the stored prices are kept until the page is consistent.",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:12:38+01:00",
+  "checked_at": "2026-12-31T08:10:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/virtual_battery/offered",
@@ -112,6 +118,15 @@
         "/power_price",
         "/taxes/prices_include_taxes"
       ]
+    },
+    {
+      "url": "https://www.bonpreuesclat.cat/plans-energia-bonpreu",
+      "checked_at": "2026-12-31T08:10:00+01:00",
+      "fields": [
+        "/unusual",
+        "/price_notes"
+      ],
+      "quote": "Cap de Setmana. Desktop layout: energy P1 0,280802 / P2 0,186278 / P3 0,137754 €/kWh and power P1 0,091904 / P2 0,093084 €/kW/dia. Mobile layout: energy P1 0,285813 / P2 0,188032 / P3 0,137896 €/kWh and power P1 0,093151 / P2 0,093151 €/kW/dia. Both blocks: 'Preu d'energia sense impostos'."
     }
   ]
 }
