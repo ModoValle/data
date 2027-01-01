@@ -11,15 +11,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.149,
+    "p1": 0.16,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
-    "unit": "eur_kw_year",
-    "p1": 48.7,
-    "p2": 21.73
+    "unit": "eur_kw_day",
+    "p1": 0.1072,
+    "p2": 0.1072
   },
   "power_pass_through": null,
   "taxes": {
@@ -31,14 +31,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.149,
+        "p1": 0.16,
         "p2": null,
         "p3": null
       },
       "power_price": {
-        "unit": "eur_kw_year",
-        "p1": 48.7,
-        "p2": 21.73
+        "unit": "eur_kw_day",
+        "p1": 0.1072,
+        "p2": 0.1072
       }
     },
     "derived": false,
@@ -150,7 +150,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T12:55:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/virtual_battery/offered",
@@ -243,6 +243,16 @@
       "quote": "Descuento 30 € IVA incl. Contratando online *(10€/mes durante 3 meses)",
       "fields": [
         "/extras"
+      ]
+    },
+    {
+      "url": "https://luzegasr.gal/es/tarifas-luz-gas",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "0,160 €/kWh ... Tramo valle 0,1072 €/kW día ... Tramo punta 0,1072 €/kW día",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price",
+        "/taxes/ex_tax"
       ]
     }
   ]

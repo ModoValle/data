@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.094146,
-    "p2": 0.01348
+    "p1": 0.0929,
+    "p2": 0.013413
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.094146,
-        "p2": 0.01348
+        "p1": 0.0929,
+        "p2": 0.013413
       }
     },
     "derived": false,
@@ -118,7 +118,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:59:27+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -158,6 +158,16 @@
       "quote": null,
       "fields": [
         "/extras"
+      ]
+    },
+    {
+      "url": "https://www.uenergia.es/es/luz/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Luz Dinamica Sin impuestos 0,092900 0,013413 ... Con impuestos** 0,118156 0,017060",
+      "fields": [
+        "/power_price/p1",
+        "/power_price/p2",
+        "/taxes/ex_tax/power_price"
       ]
     }
   ]

@@ -12,21 +12,21 @@
   "effective_until": null,
   "tolls": {
     "rl1": {
-      "fixed_term": 3.7553,
+      "fixed_term": 3.6647,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.107,
+      "variable_term_eur_kwh": 0.122,
       "ex_tax": {
-        "fixed_term": 3.7553,
-        "variable_term_eur_kwh": 0.107
+        "fixed_term": 3.6647,
+        "variable_term_eur_kwh": 0.122
       }
     },
     "rl2": {
-      "fixed_term": 7.8789,
+      "fixed_term": 7.9696,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.096,
+      "variable_term_eur_kwh": 0.116,
       "ex_tax": {
-        "fixed_term": 7.8789,
-        "variable_term_eur_kwh": 0.096
+        "fixed_term": 7.9696,
+        "variable_term_eur_kwh": 0.116
       }
     },
     "rl3": null
@@ -94,7 +94,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T18:45:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
@@ -114,6 +114,15 @@
         "/tolls/rl2/variable_term_eur_kwh",
         "/lock_in/permanence",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-gas",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Tarifa RL.1 ... 0,1220 €/kWh ... 3,6647 €/mes ... Tarifa RL.2 ... 0,1160 €/kWh ... 7,9696 €/mes",
+      "fields": [
+        "/tolls/rl1",
+        "/tolls/rl2"
       ]
     }
   ]

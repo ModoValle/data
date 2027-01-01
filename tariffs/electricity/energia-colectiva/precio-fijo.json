@@ -11,15 +11,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.125,
+    "p1": 0.145,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.088,
-    "p2": 0.088
+    "p1": 0.0873,
+    "p2": 0.0873
   },
   "power_pass_through": null,
   "taxes": {
@@ -31,14 +31,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.125,
+        "p1": 0.145,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.088,
-        "p2": 0.088
+        "p1": 0.0873,
+        "p2": 0.0873
       }
     },
     "derived": false,
@@ -99,7 +99,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:02:40+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/cap",
@@ -125,6 +125,16 @@
       "fields": [
         "/surplus_compensation/price",
         "/extras"
+      ]
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz/precio-fijo",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "0,145 €/kWh ... Valle 0,0873 €/kW día ... Punta 0,0873 €/kW día",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price",
+        "/taxes/ex_tax"
       ]
     }
   ]

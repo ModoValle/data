@@ -10,15 +10,15 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.25786,
-    "p2": 0.179563,
-    "p3": 0.159633
+    "p1": 0.273951,
+    "p2": 0.198245,
+    "p3": 0.179444
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.09782,
-    "p2": 0.023905
+    "p1": 0.096574,
+    "p2": 0.018359
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.25786,
-        "p2": 0.179563,
-        "p3": 0.159633
+        "p1": 0.273951,
+        "p2": 0.198245,
+        "p3": 0.179444
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.09782,
-        "p2": 0.023905
+        "p1": 0.096574,
+        "p2": 0.018359
       }
     },
     "derived": false,
@@ -88,8 +88,8 @@
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
-  "valid_to": "2026-12-31",
-  "checked_at": "2026-12-16T15:57:32+01:00",
+  "valid_to": "2027-03-31",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -117,6 +117,17 @@
       "fields": [
         "/surplus_compensation/virtual_battery/conditions",
         "/surplus_compensation/virtual_battery/cost"
+      ]
+    },
+    {
+      "url": "https://electraavellana.com/tarifes/habitatge/habitatge-estalvi/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Hora punta (P1) 0,096574 0,273951 ... Hora pla (P2) 0,018359 0,198245 ... 0,179444 ... Preus vigents fins a 31/03/2027.",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax",
+        "/valid_to"
       ]
     }
   ]

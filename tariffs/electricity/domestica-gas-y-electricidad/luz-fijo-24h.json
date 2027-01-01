@@ -11,7 +11,7 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.144757,
+    "p1": 0.139989,
     "p2": null,
     "p3": null
   },
@@ -90,7 +90,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T13:06:29+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
@@ -130,6 +130,15 @@
       "quote": "El objeto del presente Contrato es el suministro de energía eléctrica y gas natural por DOMÉSTICA GAS Y ELECTRICIDAD S.L.U., que operará bajo la marca comercial VISALIA",
       "fields": [
         "/brand"
+      ]
+    },
+    {
+      "url": "https://visalia.es/luz/fijo24horas/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Energía En todas las franjas horarias 0,139989 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/taxes/ex_tax/energy_price_eur_kwh/p1"
       ]
     }
   ]
