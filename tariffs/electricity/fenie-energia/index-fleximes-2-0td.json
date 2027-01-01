@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.075903,
-    "p2": 0.001987
+    "p1": 0.074656,
+    "p2": 0.001921
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.075903,
-        "p2": 0.001987
+        "p1": 0.074656,
+        "p2": 0.001921
       }
     },
     "derived": false,
@@ -99,7 +99,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:08:21+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/price",
@@ -136,6 +136,15 @@
       "quote": null,
       "fields": [
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/index-fleximes",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Término de potencia P1 0,074656 €/kW día ... P2 0,001921 €/kW día",
+      "fields": [
+        "/power_price",
+        "/taxes/ex_tax/power_price"
       ]
     }
   ]

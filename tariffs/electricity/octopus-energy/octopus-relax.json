@@ -10,14 +10,14 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.149,
+    "p1": 0.147,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_month",
-    "p1": 3.6,
+    "p1": 3.57,
     "p2": 3
   },
   "power_pass_through": null,
@@ -30,13 +30,13 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.149,
+        "p1": 0.147,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_month",
-        "p1": 3.6,
+        "p1": 3.57,
         "p2": 3
       }
     },
@@ -96,7 +96,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-21T06:40:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/offered",
@@ -121,6 +121,16 @@
       "quote": "'Sin afectar al precio del consumo de tu casa'",
       "fields": [
         "/extras"
+      ]
+    },
+    {
+      "url": "https://octopusenergy.es/precios",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Octopus Relax ... Energía consumida 0,147€/kWh ... Punta (P1) 3,57€/kW/mes",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price/p1",
+        "/taxes/ex_tax"
       ]
     }
   ]

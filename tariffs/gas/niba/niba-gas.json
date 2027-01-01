@@ -13,28 +13,28 @@
     "rl1": {
       "fixed_term": 6.37,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.109,
+      "variable_term_eur_kwh": 0.111,
       "ex_tax": {
         "fixed_term": 6.37,
-        "variable_term_eur_kwh": 0.109
+        "variable_term_eur_kwh": 0.111
       }
     },
     "rl2": {
       "fixed_term": 11.37,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.119,
+      "variable_term_eur_kwh": 0.121,
       "ex_tax": {
         "fixed_term": 11.37,
-        "variable_term_eur_kwh": 0.119
+        "variable_term_eur_kwh": 0.121
       }
     },
     "rl3": {
       "fixed_term": 20.71,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.125,
+      "variable_term_eur_kwh": 0.127,
       "ex_tax": {
         "fixed_term": 20.71,
-        "variable_term_eur_kwh": 0.125
+        "variable_term_eur_kwh": 0.127
       }
     }
   },
@@ -66,7 +66,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T19:00:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "evidence": [
     {
       "url": "https://niba.es/luz-y-gas",
@@ -90,6 +90,16 @@
       "fields": [
         "/taxes/includes_vat",
         "/conditions"
+      ]
+    },
+    {
+      "url": "https://niba.es/luz-y-gas",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "GAS RL1 Término fijo(6,37€/mes) Término variable(0,111€/kWh) GAS RL2 Término fijo(11,37€/mes) Término variable(0,121€/kWh) GAS RL3 Término fijo(20,71€/mes) Término variable(0,127€/kWh)",
+      "fields": [
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/variable_term_eur_kwh"
       ]
     }
   ],

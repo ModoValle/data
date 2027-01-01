@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.105975,
-    "p2": 0.03206
+    "p1": 0.104729,
+    "p2": 0.031993
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.105975,
-        "p2": 0.03206
+        "p1": 0.104729,
+        "p2": 0.031993
       }
     },
     "derived": false,
@@ -88,14 +88,13 @@
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
-  "valid_to": null,
-  "checked_at": "2026-12-16T14:56:09+01:00",
+  "valid_to": "2027-01-31",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/indexed/margin_eur_kwh",
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
-    "/valid_from",
-    "/valid_to"
+    "/valid_from"
   ],
   "evidence": [
     {
@@ -106,6 +105,16 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/luz/tarifa_dinamica_luz",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Período Punta (P1) 0,104729 €/kW*día ... Período Valle (P2) 0,031993 €/kW*día ... Vigencia hasta el 31/01/2027 y no acumulable a otras promociones.",
+      "fields": [
+        "/power_price",
+        "/taxes/ex_tax/power_price",
+        "/valid_to"
       ]
     }
   ]

@@ -17,7 +17,7 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_month",
-    "p1": 2.28,
+    "p1": 2.25,
     "p2": 0.06
   },
   "power_pass_through": null,
@@ -36,7 +36,7 @@
       },
       "power_price": {
         "unit": "eur_kw_month",
-        "p1": 2.28,
+        "p1": 2.25,
         "p2": 0.06
       }
     },
@@ -117,7 +117,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T14:52:20+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/offered",
@@ -142,6 +142,15 @@
       "quote": "'Sin afectar al precio del consumo de tu casa'",
       "fields": [
         "/extras"
+      ]
+    },
+    {
+      "url": "https://octopusenergy.es/precios",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Octopus Flexi ... Punta (P1) 2,25€/kW/mes",
+      "fields": [
+        "/power_price/p1",
+        "/taxes/ex_tax/power_price/p1"
       ]
     }
   ]

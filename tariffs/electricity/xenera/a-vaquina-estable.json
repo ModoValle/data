@@ -119,12 +119,12 @@
     }
   ],
   "bundle": null,
-  "conditions": "Oferta válida ata 31/12/2026 | 'Subministracións con potencia contratada de ata 10 kW'; 'Só dispoñible para novas contratacións'. Power: '0,093083 €/kW día en P1 e P3'. 'Custo de xestión 3 € / mes', 'Para subministracións con potencia contratada inferior a 10 kW e consumo anual menor de 8.000 kWh/ano.' Stable energy price applies to consumption until 30 June 2027; afterwards a single 24h price based on wholesale markets. The price switch is labelled 'Prezos con impostos'; each price is published twice, marked in the page as without taxes and with taxes, and the stored values are the ones without taxes. The catalog page shows '0,117246 €/kWh, sen impostos'.",
+  "conditions": "Oferta válida ata 31/1/2027 | 'Subministracións con potencia contratada de ata 10 kW'; 'Só dispoñible para novas contratacións'. Power: '0,093083 €/kW día en P1 e P3'. 'Custo de xestión 3 € / mes', 'Para subministracións con potencia contratada inferior a 10 kW e consumo anual menor de 5.000 kWh/ano.' Stable energy price applies to consumption until 30 June 2027; afterwards a single 24h price based on wholesale markets. The price switch is labelled 'Prezos con impostos'; each price is published twice, marked in the page as without taxes and with taxes, and the stored values are the ones without taxes. The catalog page shows '0,117246 €/kWh, sen impostos'.",
   "unusual": true,
   "unusual_reason": "doubtful period assignment: power labelled \"en P1 e P3\"",
   "valid_from": null,
-  "valid_to": "2026-12-31",
-  "checked_at": "2026-12-31T08:10:00+01:00",
+  "valid_to": "2027-01-31",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/lock_in/permanence",
     "/surplus_compensation/offered",
@@ -160,6 +160,15 @@
         "/energy_price_eur_kwh"
       ],
       "quote": "Tarifa a Vaquiña Estable por 0,117246 €/kWh, sen impostos, suxeito a condicións"
+    },
+    {
+      "url": "https://xenera.com/gl/tarifas/luz/estable",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Oferta válida ata 31/1/2027 ... **Para subministracións con potencia contratada inferior a 10 kW e consumo anual menor de 5.000 kWh/ano.",
+      "fields": [
+        "/valid_to",
+        "/conditions"
+      ]
     }
   ]
 }

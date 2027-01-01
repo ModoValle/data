@@ -10,9 +10,9 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.294443,
-    "p2": 0.213682,
-    "p3": 0.164962
+    "p1": 0.289164,
+    "p2": 0.21174,
+    "p3": 0.164646
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
@@ -30,9 +30,9 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.294443,
-        "p2": 0.213682,
-        "p3": 0.164962
+        "p1": 0.289164,
+        "p2": 0.21174,
+        "p3": 0.164646
       },
       "power_price": {
         "unit": null,
@@ -82,7 +82,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T13:26:51+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -103,6 +103,15 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://reazziona.es/luz/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Luz Baleares 2.0TD por periodos Punta 0,289164 Llano 0,211740 Valle 0,164646",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh"
       ]
     }
   ]

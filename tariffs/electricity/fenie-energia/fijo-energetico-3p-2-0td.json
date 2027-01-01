@@ -10,15 +10,15 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.224884,
-    "p2": 0.143616,
-    "p3": 0.117322
+    "p1": 0.206652,
+    "p2": 0.128721,
+    "p3": 0.104057
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.113699,
-    "p2": 0.113699
+    "p1": 0.113042,
+    "p2": 0.113042
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.224884,
-        "p2": 0.143616,
-        "p3": 0.117322
+        "p1": 0.206652,
+        "p2": 0.128721,
+        "p3": 0.104057
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.113699,
-        "p2": 0.113699
+        "p1": 0.113042,
+        "p2": 0.113042
       }
     },
     "derived": false,
@@ -78,7 +78,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:08:14+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/price",
@@ -115,6 +115,16 @@
       "quote": null,
       "fields": [
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-energetico-3p",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Término de energía P1 0,206652 €/ kWh ... P2 0,128721 €/ kWh ... P3 0,104057 €/ kWh ... Término de potencia P1 0,113042 €/kW día ... P2 0,113042 €/kW día",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price",
+        "/taxes/ex_tax"
       ]
     }
   ]
