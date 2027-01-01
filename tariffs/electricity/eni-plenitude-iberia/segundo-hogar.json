@@ -6,7 +6,7 @@
   "url": "https://eniplenitude.es/hogar/tarifas-luz/segundo-hogar/",
   "segment": "households",
   "access_tariff": "2.0TD",
-  "status": "active",
+  "status": "discontinued",
   "pricing_type": "indexed",
   "energy_periods": "hourly",
   "energy_price_eur_kwh": {
@@ -94,12 +94,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "'¿No estás? Pagas la potencia al precio regulado y una cuota de 3,5 €/mes.' Fee shown 3,5 €/mes without taxes, 4,24 with taxes. 'Sin permanencia ni penalizaciones.' The table title \"Tarifa Tu Segundo Hogar FEE 0 €/MWh\" is not a published margin value; the formula defines \"Fee = retribución por la operación e intermediación en el mercado\" without a value.",
+  "conditions": "'¿No estás? Pagas la potencia al precio regulado y una cuota de 3,5 €/mes.' Fee shown 3,5 €/mes without taxes, 4,24 with taxes. 'Sin permanencia ni penalizaciones.' The table title \"Tarifa Tu Segundo Hogar FEE 0 €/MWh\" is not a published margin value; the formula defines \"Fee = retribución por la operación e intermediación en el mercado\" without a value. | No longer listed in the public catalog; the tariff page redirects to https://eniplenitude.es/hogar/tarifas-luz/.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:08:50+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -119,6 +119,15 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-luz/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "TARIFAS LUZ ... Tarifa Fija Luz | Fácil Plus 36 meses ... Tarifa Fija Luz | Fácil Plus",
+      "fields": [
+        "/status",
+        "/conditions"
       ]
     }
   ]

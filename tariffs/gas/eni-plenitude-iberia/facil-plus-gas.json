@@ -11,30 +11,30 @@
   "effective_until": null,
   "tolls": {
     "rl1": {
-      "fixed_term": 5.1787,
+      "fixed_term": 5.95,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.089911,
+      "variable_term_eur_kwh": 0.099999,
       "ex_tax": {
-        "fixed_term": 5.1787,
-        "variable_term_eur_kwh": 0.089911
+        "fixed_term": 5.95,
+        "variable_term_eur_kwh": 0.099999
       }
     },
     "rl2": {
-      "fixed_term": 8.9124,
+      "fixed_term": 9.6837,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.087843,
+      "variable_term_eur_kwh": 0.099999,
       "ex_tax": {
-        "fixed_term": 8.9124,
-        "variable_term_eur_kwh": 0.087843
+        "fixed_term": 9.6837,
+        "variable_term_eur_kwh": 0.099999
       }
     },
     "rl3": {
-      "fixed_term": 18.8812,
+      "fixed_term": 19.6526,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.089528,
+      "variable_term_eur_kwh": 0.099999,
       "ex_tax": {
-        "fixed_term": 18.8812,
-        "variable_term_eur_kwh": 0.089528
+        "fixed_term": 19.6526,
+        "variable_term_eur_kwh": 0.099999
       }
     }
   },
@@ -47,7 +47,7 @@
     "tax_territory": "peninsula_balearics",
     "derived": false,
     "rates_version": null,
-    "note": "Stored numbers are published without taxes ('Sin impuestos'). Page also publishes a tax-included table (RL.1 6.2662 EUR/month, 0.111624 EUR/kWh; RL.2 10.7840 EUR/month, 0.109121 EUR/kWh; RL.3 22.8463 EUR/month, 0.111160 EUR/kWh) using 21% VAT and 0.00234 EUR/kWh IEH."
+    "note": "Stored numbers are published without taxes ('Sin impuestos'). Page also publishes a tax-included table (RL.1 7.1995 EUR/month, 0.123830 EUR/kWh; RL.2 11.7173 EUR/month, 0.123830 EUR/kWh; RL.3 23.7796 EUR/month, 0.123830 EUR/kWh) consistent with 21% VAT and 0.00234 EUR/kWh IEH."
   },
   "fees": [],
   "indexed": null,
@@ -56,7 +56,7 @@
     {
       "field": "/tolls",
       "kind": "other",
-      "text": "Ex-tax variable term breakdown published on the page (Peajes Energía + Precios Energía = Término Energía): RL.1 0.015240 + 0.074671 = 0.089911 EUR/kWh; RL.2 0.013172 + 0.074671 = 0.087843 EUR/kWh; RL.3 0.009782 + 0.079746 = 0.089528 EUR/kWh.",
+      "text": "Ex-tax variable term breakdown published on the page (Peajes Energía + Precios Energía = Término Energía): RL.1 0.015240 + 0.084759 = 0.099999 EUR/kWh; RL.2 0.013172 + 0.086827 = 0.099999 EUR/kWh; RL.3 0.009782 + 0.090217 = 0.099999 EUR/kWh.",
       "source_url": "https://eniplenitude.es/hogar/tarifas-gas/facil/"
     }
   ],
@@ -91,7 +91,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T18:20:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
@@ -121,6 +121,17 @@
       "fields": [
         "/lock_in/permanence",
         "/conditions"
+      ]
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-gas/facil/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Sin impuestos ... 5.000 kWh(RL.1) 5,9500 0,099999 ... 15.000KWh(RL.2) 9,6837 0,099999 ... 50.000KWh(RL.3) 19,6526 0,099999",
+      "fields": [
+        "/tolls/rl1",
+        "/tolls/rl2",
+        "/tolls/rl3",
+        "/price_notes"
       ]
     }
   ]

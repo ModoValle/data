@@ -10,15 +10,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.089992,
+    "p1": 0.129999,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.112498,
-    "p2": 0.112498
+    "p1": 0.111111,
+    "p2": 0.111111
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.089992,
+        "p1": 0.129999,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.112498,
-        "p2": 0.112498
+        "p1": 0.111111,
+        "p2": 0.111111
       }
     },
     "derived": false,
@@ -50,7 +50,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "0.089992 'Hasta 5 MWh de consumo anual' (with taxes 0.114457); 0.138437 for 'Más de 5 MWh de consumo anual' (with taxes 0.176072). 'fijo durante 36 meses'. Consumption per SIPS at signup.",
+      "text": "0.129999 'Hasta 5 MWh de consumo anual' (with taxes 0.165341); 0.159999 for 'Más de 5 MWh de consumo anual' (with taxes 0.203496). 'fijo durante 36 meses'. Consumption per SIPS at signup.",
       "source_url": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/"
     }
   ],
@@ -85,7 +85,7 @@
   "unusual_reason": "price depends on annual consumption (up to / more than 5 MWh)",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:08:33+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
@@ -101,6 +101,17 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Sin impuestos 0,111111 0,129999 Con impuestos 0,141318 0,165341 ... Sin impuestos 0,111111 0,159999 Con impuestos 0,141318 0,203496",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price",
+        "/taxes/ex_tax",
+        "/price_notes"
       ]
     }
   ]

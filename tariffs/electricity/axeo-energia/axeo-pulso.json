@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "unknown",
-    "p1": 2.28,
-    "p2": 0.06
+    "p1": 2.24,
+    "p2": 0.058
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "unknown",
-        "p1": 2.28,
-        "p2": 0.06
+        "p1": 2.24,
+        "p2": 0.058
       }
     },
     "derived": false,
@@ -105,7 +105,7 @@
   "unusual_reason": "Power price unit as published (\"EUR/kW/30 days\") is not a known power unit; stored as unknown",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:43:09+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_periods",
     "/extras",
@@ -125,6 +125,17 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://axeoenergia.es/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "P1 · Punta 2,24 €/kW/30 días ... P2 · Valle 0,058 €/kW/30 días",
+      "fields": [
+        "/power_price/p1",
+        "/power_price/p2",
+        "/taxes/ex_tax/power_price/p1",
+        "/taxes/ex_tax/power_price/p2"
       ]
     }
   ]
