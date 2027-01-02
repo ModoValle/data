@@ -11,7 +11,7 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.179,
+    "p1": 0.177,
     "p2": null,
     "p3": null
   },
@@ -31,7 +31,7 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.179,
+        "p1": 0.177,
         "p2": null,
         "p3": null
       },
@@ -86,7 +86,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:18:35+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/surplus_compensation/cap",
     "/surplus_compensation/virtual_battery/availability",
@@ -113,6 +113,15 @@
       "quote": null,
       "fields": [
         "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://nordy.es/tarifas",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Tarifa 24 Horas ... 0,177 €/kWh sin IVA ... Potencia P1 y P2 32,49€/kW año",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/taxes/ex_tax/energy_price_eur_kwh/p1"
       ]
     }
   ]

@@ -10,14 +10,14 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.25,
-    "p2": 0.179,
+    "p1": 0.245,
+    "p2": 0.177,
     "p3": 0.145
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.126,
+    "p1": 0.125,
     "p2": 0.066
   },
   "power_pass_through": null,
@@ -30,13 +30,13 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.25,
-        "p2": 0.179,
+        "p1": 0.245,
+        "p2": 0.177,
         "p3": 0.145
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.126,
+        "p1": 0.125,
         "p2": 0.066
       }
     },
@@ -100,7 +100,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-30T08:05:00+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/fees",
     "/surplus_compensation/virtual_battery/offered",
@@ -144,6 +144,16 @@
         "/taxes/ex_tax/energy_price_eur_kwh"
       ],
       "quote": "Pla mobilitat: Energia P1 0,250 / P2 0,179 / P3 0,145 €/kWh sense imp. (0,302 / 0,217 / 0,176 amb imp.); Potència P1 0,126 / P2 0,066 €/kW·dia; Excedents 0,064 €/kWh."
+    },
+    {
+      "url": "https://bassolsenergia.com/tarifes/vehicle-electric/",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Pla mobilitat ... Preu amb impostos ... Vall 0,145 €/kWh Plana 0,177 €/kWh Punta 0,245 €/kWh ... Vall 0,175 €/kWh Plana 0,214 €/kWh Punta 0,296 €/kWh ... Vall 0,066 €/kW dia Punta 0,125 €/kW dia The block heading reads 'Preu amb impostos', but two sets are listed. The second set is marked as the price with taxes and is the first set multiplied by 1.21 (VAT). The stored values are the first set.",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price/p1",
+        "/taxes/ex_tax"
+      ]
     }
   ]
 }

@@ -10,7 +10,7 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.179,
+    "p1": 0.189,
     "p2": null,
     "p3": null
   },
@@ -30,7 +30,7 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.179,
+        "p1": 0.189,
         "p2": null,
         "p3": null
       },
@@ -78,7 +78,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T11:50:00+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/surplus_compensation/offered",
     "/surplus_compensation/virtual_battery/offered",
@@ -165,6 +165,15 @@
       "quote": "La revisión de precios por variación del Índice de Precios al Consumo (IPC), o del índice que lo sustituya, se realizará una vez transcurridos doce (12) meses desde la fecha de inicio del Contrato, salvo que CHC decida posponer dicha revisión.",
       "fields": [
         "/conditions"
+      ]
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Precio 0,189000 €/kWh ... 0,240382 €/kWh ... Punta 0,078144 €/kW día ... Valle 0,059938 €/kW día ... Para visualizar los precios con impuestos, es necesario activar la opción «Mostrar precios con IVA incluido».",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/taxes/ex_tax/energy_price_eur_kwh"
       ]
     }
   ]

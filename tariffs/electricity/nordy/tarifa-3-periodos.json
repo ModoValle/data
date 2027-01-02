@@ -11,8 +11,8 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.259,
-    "p2": 0.239,
+    "p1": 0.254,
+    "p2": 0.237,
     "p3": 0.209
   },
   "energy_price_unit": "eur_kwh",
@@ -31,8 +31,8 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.259,
-        "p2": 0.239,
+        "p1": 0.254,
+        "p2": 0.237,
         "p3": 0.209
       },
       "power_price": {
@@ -51,7 +51,7 @@
     {
       "field": "/energy_price_eur_kwh",
       "kind": "other",
-      "text": "Published as Valle 0,209, Llano 0,239, Punta 0,259 '€/kWh sin IVA'; all three are above the Tarifa 24 Horas price 0,179, as published.",
+      "text": "Published as Valle 0,209, Llano 0,237, Punta 0,254 '€/kWh sin IVA'; all three are above the Tarifa 24 Horas price 0,177, as published.",
       "source_url": "https://nordy.es/tarifas"
     }
   ],
@@ -93,7 +93,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:18:35+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/surplus_compensation/cap",
     "/surplus_compensation/virtual_battery/availability",
@@ -120,6 +120,16 @@
       "quote": null,
       "fields": [
         "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://nordy.es/tarifas",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Tarifa 3 Periodos ... Valle 0,209 Llano 0,237 Punta 0,254 €/kWh sin IVA ... En valle pagas un 18 % menos que en punta.",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/taxes/ex_tax/energy_price_eur_kwh",
+        "/price_notes"
       ]
     }
   ]

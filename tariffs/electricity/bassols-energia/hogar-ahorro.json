@@ -10,14 +10,14 @@
   "pricing_type": "time_of_use",
   "energy_periods": "p1p2p3",
   "energy_price_eur_kwh": {
-    "p1": 0.251,
-    "p2": 0.18,
+    "p1": 0.246,
+    "p2": 0.178,
     "p3": 0.146
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.122,
+    "p1": 0.12,
     "p2": 0.094
   },
   "power_pass_through": null,
@@ -30,13 +30,13 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.251,
-        "p2": 0.18,
+        "p1": 0.246,
+        "p2": 0.178,
         "p3": 0.146
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.122,
+        "p1": 0.12,
         "p2": 0.094
       }
     },
@@ -82,7 +82,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-30T08:05:00+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -137,6 +137,16 @@
         "/taxes/ex_tax/energy_price_eur_kwh"
       ],
       "quote": "Hogar ahorro (3 periodos): Energía P1 0,251 / P2 0,180 / P3 0,146 €/kWh sin imp. (0,304 / 0,218 / 0,177 con imp.); Potencia P1 0,122 / P2 0,094 €/kW·día sin imp."
+    },
+    {
+      "url": "https://bassolsenergia.com/es/tarifas-de-luz/",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Hogar Ahorro ... Precio con impuestos ... Valle 0,146 €/kWh Llano 0,178 €/kWh Punta 0,246 €/kWh ... Valle 0,176 €/kWh Llano 0,215 €/kWh Punta 0,297 €/kWh ... Valle 0,094 €/kW dia Punta 0,120 €/kW dia The block heading reads 'Precio con impuestos', but two sets are listed. The second set is marked as the price with taxes and is the first set multiplied by 1.21 (VAT). The stored values are the first set.",
+      "fields": [
+        "/energy_price_eur_kwh",
+        "/power_price/p1",
+        "/taxes/ex_tax"
+      ]
     }
   ]
 }
