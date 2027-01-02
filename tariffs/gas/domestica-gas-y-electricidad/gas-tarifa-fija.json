@@ -14,28 +14,28 @@
     "rl1": {
       "fixed_term": 5.13,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.09494,
+      "variable_term_eur_kwh": 0.08304,
       "ex_tax": {
         "fixed_term": 5.13,
-        "variable_term_eur_kwh": 0.09494
+        "variable_term_eur_kwh": 0.08304
       }
     },
     "rl2": {
       "fixed_term": 8.87,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.092872,
+      "variable_term_eur_kwh": 0.080972,
       "ex_tax": {
         "fixed_term": 8.87,
-        "variable_term_eur_kwh": 0.092872
+        "variable_term_eur_kwh": 0.080972
       }
     },
     "rl3": {
       "fixed_term": 18.84,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.089482,
+      "variable_term_eur_kwh": 0.077582,
       "ex_tax": {
         "fixed_term": 18.84,
-        "variable_term_eur_kwh": 0.089482
+        "variable_term_eur_kwh": 0.077582
       }
     }
   },
@@ -67,7 +67,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T18:45:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
@@ -89,6 +89,16 @@
         "/tolls/rl3/variable_term_eur_kwh",
         "/lock_in/permanence",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://visalia.es/gas/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Término variable RL. 1 0,083040 €/kWh RL. 2 0,080972 €/kWh RL. 3 0,077582 €/kWh",
+      "fields": [
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/variable_term_eur_kwh"
       ]
     }
   ]

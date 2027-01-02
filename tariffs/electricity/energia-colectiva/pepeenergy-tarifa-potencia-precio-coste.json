@@ -11,15 +11,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.198,
+    "p1": 0.232,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.0759,
-    "p2": 0.002
+    "p1": 0.0747,
+    "p2": 0.0019
   },
   "power_pass_through": null,
   "taxes": {
@@ -31,14 +31,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.198,
+        "p1": 0.232,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.0759,
-        "p2": 0.002
+        "p1": 0.0747,
+        "p2": 0.0019
       }
     },
     "derived": false,
@@ -138,7 +138,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T12:35:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/virtual_battery/offered",
@@ -213,6 +213,16 @@
       "quote": "Sin cortes de luz, sin visitas en casa y sin permanencia",
       "fields": [
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-potencia-precio-coste",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "0,2320 €/kWh ... Valle 0,0019 €/kW día ... Punta 0,0747 €/kW día",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price",
+        "/taxes/ex_tax"
       ]
     }
   ]

@@ -18,8 +18,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.0759,
-    "p2": 0.002
+    "p1": 0.0747,
+    "p2": 0.0019
   },
   "power_pass_through": null,
   "taxes": {
@@ -37,8 +37,8 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.0759,
-        "p2": 0.002
+        "p1": 0.0747,
+        "p2": 0.0019
       }
     },
     "derived": false,
@@ -113,7 +113,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:04:32+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/surplus_compensation/availability",
     "/surplus_compensation/cap",
@@ -146,6 +146,15 @@
       "quote": null,
       "fields": [
         "/surplus_compensation/price"
+      ]
+    },
+    {
+      "url": "https://lucera.es/tarifas-luz/precio-coste",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Valle 0,0019 €/kW día ... Punta 0,0747 €/kW día",
+      "fields": [
+        "/power_price",
+        "/taxes/ex_tax/power_price"
       ]
     }
   ]
