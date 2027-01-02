@@ -13,10 +13,10 @@
     "rl1": {
       "fixed_term": 5.41,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.110038,
+      "variable_term_eur_kwh": 0.098038,
       "ex_tax": {
         "fixed_term": 5.41,
-        "variable_term_eur_kwh": 0.110038
+        "variable_term_eur_kwh": 0.098038
       }
     },
     "rl2": null,
@@ -50,7 +50,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T18:45:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
@@ -68,6 +68,14 @@
         "/tolls/rl1/variable_term_eur_kwh",
         "/lock_in/permanence",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-gas/rl1",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Término de energía 0,098038 €/ kWh 0,121457 €/ kWh ... Término fijo 5,41 €/mes 6,55 €/mes",
+      "fields": [
+        "/tolls/rl1/variable_term_eur_kwh"
       ]
     }
   ]

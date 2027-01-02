@@ -88,8 +88,8 @@
   "unusual": true,
   "unusual_reason": "personalised flat monthly fee with annual consumption cap",
   "valid_from": null,
-  "valid_to": null,
-  "checked_at": "2026-12-16T14:55:45+01:00",
+  "valid_to": "2027-01-31",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_periods",
     "/fees",
@@ -97,8 +97,7 @@
     "/power_price/p2",
     "/power_price/unit",
     "/surplus_compensation/virtual_battery/offered",
-    "/valid_from",
-    "/valid_to"
+    "/valid_from"
   ],
   "evidence": [
     {
@@ -117,6 +116,14 @@
       "quote": null,
       "fields": [
         "/surplus_compensation/offered"
+      ]
+    },
+    {
+      "url": "https://www.naturgy.es/hogar/luz/tarifa_plana_zen_luz",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Oferta válida hasta el 31/01/2027 y no acumulable a otras promociones.",
+      "fields": [
+        "/valid_to"
       ]
     }
   ]
