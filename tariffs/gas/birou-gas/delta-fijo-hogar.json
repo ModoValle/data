@@ -13,28 +13,28 @@
     "rl1": {
       "fixed_term": 7.13,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.157838,
+      "variable_term_eur_kwh": 0.157305,
       "ex_tax": {
         "fixed_term": 7.13,
-        "variable_term_eur_kwh": 0.157838
+        "variable_term_eur_kwh": 0.157305
       }
     },
     "rl2": {
       "fixed_term": 10.87,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.151031,
+      "variable_term_eur_kwh": 0.150498,
       "ex_tax": {
         "fixed_term": 10.87,
-        "variable_term_eur_kwh": 0.151031
+        "variable_term_eur_kwh": 0.150498
       }
     },
     "rl3": {
       "fixed_term": 20.84,
       "fixed_term_unit": "eur_month",
-      "variable_term_eur_kwh": 0.146691,
+      "variable_term_eur_kwh": 0.146159,
       "ex_tax": {
         "fixed_term": 20.84,
-        "variable_term_eur_kwh": 0.146691
+        "variable_term_eur_kwh": 0.146159
       }
     }
   },
@@ -47,7 +47,7 @@
     "tax_territory": "peninsula_balearics",
     "derived": false,
     "rates_version": null,
-    "note": "Stored numbers are base undiscounted prices before hydrocarbon tax and VAT. Page also publishes tax-included figures: RL.1 8.63 EUR/month and 0.146069 EUR/kWh discounted (0.160669 EUR/kWh crossed out); RL.2 13.15 EUR/month and 0.139892 EUR/kWh discounted (0.153862 EUR/kWh crossed out); RL.3 25.21 EUR/month and 0.135954 EUR/kWh discounted (0.149523 EUR/kWh crossed out)."
+    "note": "Stored numbers are base undiscounted prices before hydrocarbon tax and VAT. Page also publishes tax-included figures: RL.1 8.63 EUR/month and 0.145586 EUR/kWh discounted (0.160136 EUR/kWh crossed out); RL.2 13.15 EUR/month and 0.139408 EUR/kWh discounted (0.153329 EUR/kWh crossed out); RL.3 25.21 EUR/month and 0.135470 EUR/kWh discounted (0.148990 EUR/kWh crossed out)."
   },
   "fees": [],
   "indexed": null,
@@ -56,7 +56,7 @@
     {
       "field": "/tolls",
       "kind": "other",
-      "text": "Base undiscounted ex-tax variable prices are stored in tolls. With the 25% first-year discount applied, ex-tax variable prices are 0.118378 EUR/kWh (RL.1), 0.113273 EUR/kWh (RL.2), and 0.110019 EUR/kWh (RL.3).",
+      "text": "Base undiscounted ex-tax variable prices are stored in tolls; they are the crossed-out figures. With the 25% first-year discount applied, ex-tax variable prices are 0.117979 EUR/kWh (RL.1), 0.112873 EUR/kWh (RL.2), and 0.110019 EUR/kWh (RL.3).",
       "source_url": "https://logosenergia.es/hogar/tarifas-de-gas/"
     }
   ],
@@ -78,7 +78,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-21T14:20:00+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "evidence": [
     {
       "url": "https://logosenergia.es/hogar/tarifas-de-gas/",
@@ -93,6 +93,18 @@
         "/tolls/rl3/variable_term_eur_kwh",
         "/intro_offer",
         "/taxes"
+      ]
+    },
+    {
+      "url": "https://logosenergia.es/hogar/tarifas-de-gas/",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "TARIFA RL.1 ... *No incluye impuestos ... -25% DESCUENTO APLICADO EN EL PRECIO DE LA TARIFA DURANTE EL PRIMER AÑO ... RL.1 0,117979€/kWh 0,157305€/kWh ... RL.2 0,112873€/kWh 0,150498€/kWh ... RL.3 0,110019€/kWh 0,146159€/kWh. Los precios indicados no incluyen IVA ni impuesto de hidrocarburos.",
+      "fields": [
+        "/tolls/rl1/variable_term_eur_kwh",
+        "/tolls/rl2/variable_term_eur_kwh",
+        "/tolls/rl3/variable_term_eur_kwh",
+        "/price_notes",
+        "/taxes/note"
       ]
     }
   ],

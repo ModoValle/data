@@ -10,14 +10,14 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.194,
+    "p1": 0.192,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.099,
+    "p1": 0.098,
     "p2": 0.099
   },
   "power_pass_through": null,
@@ -30,13 +30,13 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.194,
+        "p1": 0.192,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.099,
+        "p1": 0.098,
         "p2": 0.099
       }
     },
@@ -82,7 +82,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-29T08:07:00+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -119,6 +119,16 @@
         "/taxes/ex_tax/energy_price_eur_kwh"
       ],
       "quote": "Hogar 24 horas: Energía 0,194 €/kWh sin imp. (0,235 €/kWh con imp.); Potencia 0,099 €/kW·día P1/P2 sin imp."
+    },
+    {
+      "url": "https://bassolsenergia.com/es/tarifas-de-luz/",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Hogar 24 horas ... Precio con impuestos ... Valle 0,192 €/kWh Llano 0,192 €/kWh Punta 0,192 €/kWh ... Valle 0,232 €/kWh ... Valle 0,099 €/kW dia Punta 0,098 €/kW dia ... Valle 0,120 €/kW dia Punta 0,119 €/kW dia The block heading reads 'Precio con impuestos', but two sets are listed. The second set is marked as the price with taxes and is the first set multiplied by 1.21 (VAT). The stored values are the first set.",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price/p1",
+        "/taxes/ex_tax"
+      ]
     }
   ]
 }

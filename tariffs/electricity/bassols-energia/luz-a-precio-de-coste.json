@@ -17,7 +17,7 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.076,
+    "p1": 0.075,
     "p2": 0.002
   },
   "power_pass_through": null,
@@ -36,7 +36,7 @@
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.076,
+        "p1": 0.075,
         "p2": 0.002
       }
     },
@@ -103,7 +103,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:37:57+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -123,6 +123,15 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://bassolsenergia.com/es/tarifas-de-luz/",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Luz a precio de coste ... Precio con impuestos ... Valle 0,002 €/kW dia Punta 0,075 €/kW dia ... Valle 0,002 €/kW dia Punta 0,090 €/kW dia The block heading reads 'Precio con impuestos', but two sets are listed. The second set is marked as the price with taxes and is the first set multiplied by 1.21 (VAT). The stored values are the first set.",
+      "fields": [
+        "/power_price/p1",
+        "/taxes/ex_tax/power_price"
       ]
     }
   ]

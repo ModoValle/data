@@ -10,15 +10,15 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.139,
+    "p1": 0.149,
     "p2": null,
     "p3": null
   },
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.105277,
-    "p2": 0.08075
+    "p1": 0.108533,
+    "p2": 0.083248
   },
   "power_pass_through": null,
   "taxes": {
@@ -30,14 +30,14 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.139,
+        "p1": 0.149,
         "p2": null,
         "p3": null
       },
       "power_price": {
         "unit": "eur_kw_day",
-        "p1": 0.105277,
-        "p2": 0.08075
+        "p1": 0.108533,
+        "p2": 0.083248
       }
     },
     "derived": false,
@@ -102,7 +102,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-31T08:10:00+01:00",
+  "checked_at": "2027-01-02T08:20:13+01:00",
   "not_published": [
     "/intro_offer/months",
     "/surplus_compensation/cap",
@@ -217,6 +217,16 @@
         "/intro_offer"
       ],
       "quote": "Descuento 15€ en la 1ª factura. Se descuentan 15€ en la primera factura del primer mes. Si la factura no llega a esta cuantía, la diferencia no se guarda para la siguiente. Además, esta solución de energía incluye un descuento de 15€ en primera factura*. Para nuevos clientes que contraten a través de los canales online y telefónico, con facturación electrónica."
+    },
+    {
+      "url": "https://chcenergia.es/luz/plan-estrella-duo",
+      "checked_at": "2027-01-02T08:20:13+01:00",
+      "quote": "Precio 0,149000 €/kWh ... 0,189507 €/kWh ... Punta 0,108533 €/kW día ... 0,138039 €/kW día ... Valle 0,083248 €/kW día ... 0,105880 €/kW día ... Para visualizar los precios con impuestos, es necesario activar la opción «Mostrar precios con IVA incluido».",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/power_price",
+        "/taxes/ex_tax"
+      ]
     }
   ]
 }
