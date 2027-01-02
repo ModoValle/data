@@ -10,7 +10,7 @@
   "pricing_type": "fixed",
   "energy_periods": "single",
   "energy_price_eur_kwh": {
-    "p1": 0.181,
+    "p1": 0.18,
     "p2": null,
     "p3": null
   },
@@ -30,7 +30,7 @@
     "tax_territory": null,
     "ex_tax": {
       "energy_price_eur_kwh": {
-        "p1": 0.181,
+        "p1": 0.18,
         "p2": null,
         "p3": null
       },
@@ -85,7 +85,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-25T08:15:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/extras",
     "/fees",
@@ -120,6 +120,15 @@
         "/taxes/ex_tax/energy_price_eur_kwh"
       ],
       "quote": "Llar Solar 24 hores (Guardiola Solar): Energia 0,181 €/kWh sense imp. (0,219 amb imp.); Potència 0,127 €/kW·dia."
+    },
+    {
+      "url": "https://bassolsenergia.com/tarifes/autoconsum/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Llar Solar 24 hores ... Vall 0,180 €/kWh Plana 0,180 €/kWh Punta 0,180 €/kWh",
+      "fields": [
+        "/energy_price_eur_kwh/p1",
+        "/taxes/ex_tax/energy_price_eur_kwh/p1"
+      ]
     }
   ]
 }

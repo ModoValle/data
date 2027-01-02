@@ -17,8 +17,8 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_year",
-    "p1": 31.526906,
-    "p2": 0.90293
+    "p1": 31.071913,
+    "p2": 0.87857
   },
   "power_pass_through": null,
   "taxes": {
@@ -36,8 +36,8 @@
       },
       "power_price": {
         "unit": "eur_kw_year",
-        "p1": 31.526906,
-        "p2": 0.90293
+        "p1": 31.071913,
+        "p2": 0.87857
       }
     },
     "derived": false,
@@ -89,7 +89,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:40:24+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -112,6 +112,17 @@
         "/taxes/prices_include_taxes",
         "/surplus_compensation/price",
         "/surplus_compensation/virtual_battery"
+      ]
+    },
+    {
+      "url": "https://adurizenergia.es/electricidad/tarifas/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Punta* 31,071913 €/kW año sin impuestos 39,519236 €/kW año ... Valle* 0,878570 €/kW año sin impuestos 1,117421 €/kW año",
+      "fields": [
+        "/power_price/p1",
+        "/power_price/p2",
+        "/taxes/ex_tax/power_price/p1",
+        "/taxes/ex_tax/power_price/p2"
       ]
     }
   ]

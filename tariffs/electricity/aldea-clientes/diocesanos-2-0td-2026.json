@@ -17,18 +17,29 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.089601,
-    "p2": 0.015686
+    "p1": 0.088355,
+    "p2": 0.015619
   },
   "power_pass_through": null,
   "taxes": {
     "prices_include_taxes": "selectable",
-    "includes_vat": null,
-    "includes_electricity_tax": null,
-    "vat_rate_percent": null,
-    "electricity_tax_rate_percent": null,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": 21,
+    "electricity_tax_rate_percent": 5.11,
     "tax_territory": null,
-    "ex_tax": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.088355,
+        "p2": 0.015619
+      }
+    },
     "derived": false,
     "rates_version": null
   },
@@ -78,7 +89,7 @@
   "unusual_reason": "Doubtful data: labelled 2.0TD but the power table lists six power periods (P1-P6), and P3-P6 show 5 EUR/kW with no time unit.",
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:41:45+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -100,6 +111,17 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.aldeaenergy.com/tarifas",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Diocesanos 2.0TD 2026 ... Potencia P1 - Punta 0,088355 0,112373€/kW/día ... Potencia P2 - Punta 0,015619 0,019865€/kW/día",
+      "fields": [
+        "/power_price/p1",
+        "/power_price/p2",
+        "/taxes/ex_tax/power_price/p1",
+        "/taxes/ex_tax/power_price/p2"
       ]
     }
   ]

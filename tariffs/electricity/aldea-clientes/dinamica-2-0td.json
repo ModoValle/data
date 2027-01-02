@@ -17,18 +17,29 @@
   "energy_price_unit": "eur_kwh",
   "power_price": {
     "unit": "eur_kw_day",
-    "p1": 0.081382,
-    "p2": 0.007467
+    "p1": 0.080135,
+    "p2": 0.0074
   },
   "power_pass_through": null,
   "taxes": {
     "prices_include_taxes": "selectable",
-    "includes_vat": null,
-    "includes_electricity_tax": null,
-    "vat_rate_percent": null,
-    "electricity_tax_rate_percent": null,
+    "includes_vat": false,
+    "includes_electricity_tax": false,
+    "vat_rate_percent": 21,
+    "electricity_tax_rate_percent": 5.11,
     "tax_territory": null,
-    "ex_tax": null,
+    "ex_tax": {
+      "energy_price_eur_kwh": {
+        "p1": null,
+        "p2": null,
+        "p3": null
+      },
+      "power_price": {
+        "unit": "eur_kw_day",
+        "p1": 0.080135,
+        "p2": 0.0074
+      }
+    },
     "derived": false,
     "rates_version": null
   },
@@ -88,7 +99,7 @@
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-16T15:41:45+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/energy_price_eur_kwh/p1",
     "/energy_price_eur_kwh/p2",
@@ -109,6 +120,17 @@
         "/energy_price_eur_kwh",
         "/power_price",
         "/taxes/prices_include_taxes"
+      ]
+    },
+    {
+      "url": "https://www.aldeaenergy.com/tarifas",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "Dinámica 2.0TD ... Potencia P1 - Punta 0,080135 0,101918€/kW/día ... Potencia P2 - Valle 0,0074 0,009412€/kW/día",
+      "fields": [
+        "/power_price/p1",
+        "/power_price/p2",
+        "/taxes/ex_tax/power_price/p1",
+        "/taxes/ex_tax/power_price/p2"
       ]
     }
   ]

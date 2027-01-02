@@ -5,7 +5,7 @@
   "name": "Tarifa Tendencia Gas",
   "url": "https://eniplenitude.es/hogar/tarifas-gas/tendencia/",
   "segment": "households",
-  "status": "active",
+  "status": "discontinued",
   "pricing_type": "indexed",
   "effective_from": null,
   "effective_until": null,
@@ -83,12 +83,12 @@
   },
   "extras": [],
   "bundle": null,
-  "conditions": "Indexed household natural gas tariff (Sin Telemedida, RL.1, RL.2, RL.3) passing through MIBGAS market prices via formula PE = Promedio(Mibgas)*1.05 + ATRs plus a 3.50 EUR/month ex-tax management fee; no lock-in or exit penalties.",
+  "conditions": "Indexed household natural gas tariff (Sin Telemedida, RL.1, RL.2, RL.3) passing through MIBGAS market prices via formula PE = Promedio(Mibgas)*1.05 + ATRs plus a 3.50 EUR/month ex-tax management fee; no lock-in or exit penalties. | No longer listed in the public catalog; the tariff page redirects to https://eniplenitude.es/hogar/tarifas-gas/.",
   "unusual": false,
   "unusual_reason": null,
   "valid_from": null,
   "valid_to": null,
-  "checked_at": "2026-12-18T18:20:00+01:00",
+  "checked_at": "2027-01-01T08:12:00+01:00",
   "not_published": [
     "/effective_from",
     "/effective_until",
@@ -115,6 +115,15 @@
       "fields": [
         "/indexed",
         "/lock_in/permanence"
+      ]
+    },
+    {
+      "url": "https://eniplenitude.es/hogar/tarifas-gas/",
+      "checked_at": "2027-01-01T08:12:00+01:00",
+      "quote": "TARIFAS GAS ... Tarifa Fija Gas | Fácil Plus",
+      "fields": [
+        "/status",
+        "/conditions"
       ]
     }
   ]
